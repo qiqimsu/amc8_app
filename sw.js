@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v5';
+const CACHE_NAME = 'amc8-pro-v6';
 const ASSETS = [
   'index.html',
   'style.css',

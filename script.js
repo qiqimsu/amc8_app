@@ -525,6 +525,7 @@ function renderCalculatorVisibility() {
   const layout = document.querySelector(".quiz-layout");
   const toggle = document.getElementById("calculator-toggle");
   panel.hidden = !calculatorVisible;
+  panel.classList.toggle("hidden", !calculatorVisible);
   layout.classList.toggle("calculator-hidden", !calculatorVisible);
   toggle.textContent = calculatorVisible ? "Hide calculator" : "Show calculator";
   toggle.setAttribute("aria-expanded", String(calculatorVisible));
