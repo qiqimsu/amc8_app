@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v6';
+const CACHE_NAME = 'amc8-pro-v7';
 const ASSETS = [
   'index.html',
   'style.css',
@@ -7,10 +7,21 @@ const ASSETS = [
   'data/index.json'
 ];
 
+async function cacheAppFiles() {
+  const cache = await caches.open(CACHE_NAME);
+  await cache.addAll(ASSETS);
+
+  const manifestResponse = await cache.match('data/index.json');
+  if (!manifestResponse) throw new Error('Problem set manifest was not cached.');
+  const sets = await manifestResponse.json();
+  const setPaths = sets
+    .filter(set => set.available !== false)
+    .map(set => set.filePath);
+  await cache.addAll(setPaths);
+}
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
-  );
+  event.waitUntil(cacheAppFiles());
   self.skipWaiting();
 });
 
@@ -47,7 +58,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match(event.request))
+        .catch(() => caches.match(event.request, { ignoreSearch: true }))
     );
     return;
   }

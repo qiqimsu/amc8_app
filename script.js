@@ -1,5 +1,6 @@
 const USERS_KEY = "amc8_users";
 const SESSION_KEY = "amc8_current_user";
+const GUEST_ACCOUNT = "__guest__";
 const SUPPORT_FIELDS = [
   { field: "hint", buttonId: "hint-btn" },
   { field: "big_hint", buttonId: "big-hint-btn" },
@@ -78,9 +79,19 @@ async function initAuth() {
     currentUser = savedEmail;
     await initApp();
   } else {
-    showScreen("auth-screen");
+    await startGuestAccount();
   }
 }
+
+async function startGuestAccount() {
+  currentUser = GUEST_ACCOUNT;
+  localStorage.setItem(SESSION_KEY, GUEST_ACCOUNT);
+  await initApp();
+}
+
+document.getElementById("continue-as-guest").addEventListener("click", async () => {
+  await startGuestAccount();
+});
 
 document.getElementById("auth-submit").addEventListener("click", async () => {
   const email = document.getElementById("email").value.trim().toLowerCase();
@@ -129,19 +140,27 @@ document.getElementById("logout-btn").addEventListener("click", () => {
   localStorage.removeItem(SESSION_KEY);
   currentUser = null;
   clearInterval(timerInterval);
+  document.getElementById("auth-message").textContent = "";
   showScreen("auth-screen");
 });
 
 async function initApp() {
-  document.getElementById("account-name").textContent = `Signed in as ${currentUser}`;
+  document.getElementById("account-name").textContent = currentUser === GUEST_ACCOUNT
+    ? "Guest account — progress saved on this device"
+    : `Signed in as ${currentUser}`;
   ensureUserProgress(currentUser);
-  await loadSetManifest();
+  try {
+    await loadSetManifest();
+  } catch (error) {
+    document.getElementById("set-selection").textContent =
+      `Unable to load problem sets: ${error.message}`;
+  }
   renderHistory();
   showScreen("setup-screen");
 }
 
 async function loadSetManifest() {
-  const response = await fetch(`data/index.json?updated=${Date.now()}`, { cache: "no-store" });
+  const response = await fetch("data/index.json", { cache: "no-store" });
   if (!response.ok) throw new Error("Unable to load problem sets.");
   availableSets = await response.json();
 
@@ -276,7 +295,7 @@ async function loadSetProblems(set) {
   }
 
   const loadPromise = (async () => {
-    const response = await fetch(`${set.filePath}?updated=${Date.now()}`, { cache: "no-store" });
+    const response = await fetch(set.filePath, { cache: "no-store" });
     if (!response.ok) throw new Error(`Unable to load ${set.displayName}.`);
     const data = await response.json();
     const problems = Array.isArray(data) ? data : data?.questions;

@@ -32,3 +32,10 @@ and 2015-2026 sections, with practice sets in their own section. Select a
 group to include all available sets in it, or expand it to choose individual
 sets. Global Select all and Clear all actions are also available; unavailable
 sets remain disabled.
+
+The app opens in a guest account by default. Guest progress and test history
+are saved in the current browser on this device. Existing local accounts can
+still be used from Switch account.
+For offline practice, open the app online once using HTTPS or localhost. The
+service worker downloads the app and every available problem set, then serves
+them from cache when the network is unavailable.

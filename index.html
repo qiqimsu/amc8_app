@@ -13,7 +13,7 @@
     <section id="auth-screen" class="screen">
       <div class="auth-card card">
         <h1>AMC8 Trainer</h1>
-        <p>Sign in or create a local account to save progress.</p>
+        <p>Practice as a guest, or sign in to a local account to keep separate progress.</p>
         <label>Email
           <input id="email" type="email" autocomplete="username">
         </label>
@@ -21,7 +21,8 @@
           <input id="password" type="password" autocomplete="current-password">
         </label>
         <p id="auth-message" class="message" aria-live="polite"></p>
-        <button id="auth-submit" class="btn-primary" type="button">Sign in / Create account</button>
+        <button id="continue-as-guest" class="btn-primary" type="button">Continue as guest</button>
+        <button id="auth-submit" class="btn-secondary" type="button">Sign in / Create account</button>
         <button id="forgot-password" class="btn-link" type="button">Forgot password</button>
       </div>
     </section>
@@ -31,8 +32,9 @@
         <div>
           <h1>AMC8 Trainer</h1>
           <p id="account-name"></p>
+          <p>Open the app online once to download all problem sets for offline use.</p>
         </div>
-        <button id="logout-btn" class="btn-secondary" type="button">Log out</button>
+        <button id="logout-btn" class="btn-secondary" type="button">Switch account</button>
       </header>
 
       <div class="setup-grid">
