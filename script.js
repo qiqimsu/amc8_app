@@ -164,6 +164,20 @@ async function loadSetManifest() {
   updateProblemTypeSelection();
 }
 
+document.getElementById("select-all-sets").addEventListener("click", () => {
+  document.querySelectorAll("#set-selection input[type=checkbox]:not(:disabled)").forEach(input => {
+    input.checked = true;
+  });
+  updateProblemTypeSelection();
+});
+
+document.getElementById("clear-all-sets").addEventListener("click", () => {
+  document.querySelectorAll("#set-selection input[type=checkbox]").forEach(input => {
+    input.checked = false;
+  });
+  updateProblemTypeSelection();
+});
+
 function getProblemType(problem) {
   return problem &&
     typeof problem === "object" &&

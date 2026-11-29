@@ -24,3 +24,5 @@ Problem entries may include optional "hint" and "big_hint" strings alongside
 or absent.
 Problem types are read from the selected sets. Type filters start selected and
 can be adjusted before starting a test.
+The set selector also provides Select all and Clear all actions; unavailable
+sets remain disabled.
