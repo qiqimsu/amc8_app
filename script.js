@@ -102,7 +102,12 @@ async function startGuestAccount() {
 }
 
 document.getElementById("continue-as-guest").addEventListener("click", async () => {
-  await startGuestAccount();
+  try {
+    await startGuestAccount();
+  } catch (error) {
+    currentUser = null;
+    showAuthError(`Unable to continue as guest: ${error.message}`);
+  }
 });
 
 document.getElementById("auth-submit").addEventListener("click", async () => {
@@ -169,6 +174,11 @@ async function initApp() {
   }
   renderHistory();
   showScreen("setup-screen");
+}
+
+function showAuthError(message) {
+  document.getElementById("auth-message").textContent = message;
+  showScreen("auth-screen");
 }
 
 async function loadSetManifest() {
@@ -608,6 +618,14 @@ document.getElementById("sound-toggle").addEventListener("click", () => {
   renderAudioControls();
 });
 
+document.getElementById("test-sound").addEventListener("click", async () => {
+  try {
+    await playTone(660, 0.35, "sine", 0.18);
+  } catch (error) {
+    reportAudioError(error);
+  }
+});
+
 document.getElementById("music-toggle").addEventListener("click", async () => {
   if (musicEnabled) {
     setMusicEnabled(false);
@@ -633,7 +651,9 @@ function getAudioContext() {
 
 async function playTone(frequency, duration, waveform, volume) {
   const context = getAudioContext();
-  if (context.state === "suspended") await context.resume();
+  if (context.state !== "running") await context.resume();
+  if (context.state !== "running") throw new Error("Audio playback could not be started.");
+  document.getElementById("audio-status").textContent = "";
 
   const oscillator = context.createOscillator();
   const gain = context.createGain();
@@ -651,24 +671,31 @@ async function playTone(frequency, duration, waveform, volume) {
 
 function playAnswerSound(correct) {
   if (!soundEffectsEnabled) return;
-  const frequency = correct ? 784 : 220;
+  const notes = correct ? [659, 880] : [330, 220];
   const waveform = correct ? "sine" : "triangle";
-  void playTone(frequency, 0.2, waveform, 0.07).catch(reportAudioError);
+  notes.forEach((frequency, index) => {
+    setTimeout(() => {
+      void playTone(frequency, 0.24, waveform, 0.14).catch(reportAudioError);
+    }, index * 110);
+  });
 }
 
 async function startBackgroundMusic() {
   const context = getAudioContext();
-  if (context.state === "suspended") await context.resume();
+  if (context.state !== "running") await context.resume();
+  if (context.state !== "running") throw new Error("Audio playback could not be started.");
   clearInterval(musicInterval);
   musicNoteIndex = 0;
 
-  const playNextNote = () => {
+  const playNextNote = async () => {
     const frequency = MUSIC_NOTES[musicNoteIndex % MUSIC_NOTES.length];
     musicNoteIndex++;
-    void playTone(frequency, 0.42, "sine", 0.025).catch(reportAudioError);
+    await playTone(frequency, 0.48, "sine", 0.055);
   };
-  playNextNote();
-  musicInterval = setInterval(playNextNote, 500);
+  await playNextNote();
+  musicInterval = setInterval(() => {
+    void playNextNote().catch(reportAudioError);
+  }, 550);
 }
 
 function setMusicEnabled(enabled) {
@@ -1246,7 +1273,9 @@ function showHistoryDetail(history, index) {
 }
 
 window.addEventListener("DOMContentLoaded", () => {
-  initAuth();
+  initAuth().catch(error => {
+    showAuthError(`Unable to start the app: ${error.message}`);
+  });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   }
