@@ -22,3 +22,5 @@ rejects a selected set if any problem has no options or an invalid answer index.
 Problem entries may include optional "hint" and "big_hint" strings alongside
 "explanation". The quiz disables the corresponding button when a field is empty
 or absent.
+Problem types are read from the selected sets. Type filters start selected and
+can be adjusted before starting a test.

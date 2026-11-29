@@ -18,6 +18,8 @@ let roundAnswers = [];
 let elapsedSeconds = 0;
 let timerInterval = null;
 let roundStartTime = 0;
+const setProblemCache = new Map();
+let typeLoadGeneration = 0;
 
 async function sha256(value) {
   const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
@@ -155,6 +157,101 @@ async function loadSetManifest() {
     label.append(checkbox, details);
     container.appendChild(label);
   });
+
+  container.querySelectorAll("input[type=checkbox]").forEach(checkbox => {
+    checkbox.addEventListener("change", updateProblemTypeSelection);
+  });
+  updateProblemTypeSelection();
+}
+
+function getProblemType(problem) {
+  return problem &&
+    typeof problem === "object" &&
+    typeof problem.type === "string" &&
+    problem.type.trim()
+    ? problem.type.trim()
+    : "General";
+}
+
+async function loadSetProblems(set) {
+  if (setProblemCache.has(set.setId)) {
+    return setProblemCache.get(set.setId);
+  }
+
+  const loadPromise = (async () => {
+    const response = await fetch(`${set.filePath}?updated=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) throw new Error(`Unable to load ${set.displayName}.`);
+    const data = await response.json();
+    const problems = Array.isArray(data) ? data : data?.questions;
+    if (!Array.isArray(problems)) {
+      throw new Error(`${set.displayName} does not contain a valid problem list.`);
+    }
+    return problems;
+  })();
+  setProblemCache.set(set.setId, loadPromise);
+
+  try {
+    return await loadPromise;
+  } catch (error) {
+    setProblemCache.delete(set.setId);
+    throw error;
+  }
+}
+
+async function updateProblemTypeSelection() {
+  const typeContainer = document.getElementById("type-selection");
+  const startButton = document.getElementById("start-test");
+  const existingTypeInputs = [...typeContainer.querySelectorAll("input[type=checkbox]")];
+  const previouslyKnownTypes = new Set(existingTypeInputs.map(input => input.value));
+  const previouslySelectedTypes = new Set(
+    existingTypeInputs.filter(input => input.checked).map(input => input.value)
+  );
+  const hasPreviousSelection = existingTypeInputs.length > 0;
+  const checkedSetIds = [...document.querySelectorAll("#set-selection input:checked")]
+    .map(input => input.value);
+  const selectedSets = availableSets.filter(set => checkedSetIds.includes(set.setId));
+  const generation = ++typeLoadGeneration;
+
+  if (selectedSets.length === 0) {
+    typeContainer.textContent = "Select one or more problem sets to load available types.";
+    startButton.disabled = false;
+    return;
+  }
+
+  startButton.disabled = true;
+  typeContainer.textContent = "Loading problem types...";
+  try {
+    const problemLists = await Promise.all(selectedSets.map(loadSetProblems));
+    if (generation !== typeLoadGeneration) return;
+
+    const types = [...new Set(problemLists.flat().map(getProblemType))].sort((a, b) => a.localeCompare(b));
+    typeContainer.replaceChildren();
+    if (types.length === 0) {
+      typeContainer.textContent = "No problems are available in the selected sets.";
+      startButton.disabled = false;
+      return;
+    }
+
+    types.forEach(type => {
+      const label = document.createElement("label");
+      label.className = "type-option";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.value = type;
+      checkbox.checked = !hasPreviousSelection ||
+        !previouslyKnownTypes.has(type) ||
+        previouslySelectedTypes.has(type);
+      const name = document.createElement("span");
+      name.textContent = type;
+      label.append(checkbox, name);
+      typeContainer.appendChild(label);
+    });
+    startButton.disabled = false;
+  } catch (error) {
+    if (generation !== typeLoadGeneration) return;
+    typeContainer.textContent = `Unable to load problem types: ${error.message}`;
+    startButton.disabled = true;
+  }
 }
 
 function shuffle(items) {
@@ -172,18 +269,18 @@ document.getElementById("start-test").addEventListener("click", async () => {
     alert("Select at least one problem set.");
     return;
   }
+  const selectedTypes = new Set(
+    [...document.querySelectorAll("#type-selection input:checked")].map(input => input.value)
+  );
+  if (selectedTypes.size === 0) {
+    alert("Select at least one problem type.");
+    return;
+  }
 
   try {
     selectedSetEntries = availableSets.filter(set => checkedIds.includes(set.setId));
     const results = await Promise.all(selectedSetEntries.map(async set => {
-      const response = await fetch(`${set.filePath}?updated=${Date.now()}`, { cache: "no-store" });
-      if (!response.ok) throw new Error(`Unable to load ${set.displayName}.`);
-      const data = await response.json();
-      const problems = Array.isArray(data) ? data : data?.questions;
-      if (!Array.isArray(problems)) {
-        throw new Error(`${set.displayName} does not contain a valid problem list.`);
-      }
-
+      const problems = await loadSetProblems(set);
       const invalidIds = problems
         .map((problem, index) => ({
           problem,
@@ -209,9 +306,9 @@ document.getElementById("start-test").addEventListener("click", async () => {
       return problems;
     }));
 
-    allProblems = results.flat();
+    allProblems = results.flat().filter(problem => selectedTypes.has(getProblemType(problem)));
     if (allProblems.length === 0) {
-      alert("The selected problem sets contain no questions.");
+      alert("No problems match the selected types in the selected sets.");
       return;
     }
 
@@ -229,6 +326,18 @@ document.getElementById("start-test").addEventListener("click", async () => {
   } catch (error) {
     alert(error.message);
   }
+});
+
+document.getElementById("select-all-types").addEventListener("click", () => {
+  document.querySelectorAll("#type-selection input[type=checkbox]").forEach(input => {
+    input.checked = true;
+  });
+});
+
+document.getElementById("clear-all-types").addEventListener("click", () => {
+  document.querySelectorAll("#type-selection input[type=checkbox]").forEach(input => {
+    input.checked = false;
+  });
 });
 
 function stateStartRound(initialProblems) {
