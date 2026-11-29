@@ -113,8 +113,71 @@ button {
 
 .set-selection {
   display: grid;
-  gap: 10px;
+  gap: 12px;
   margin-top: 14px;
+}
+
+.set-group {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.set-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: #f8fafc;
+}
+
+.set-group-toggle {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  padding: 4px 0;
+  background: transparent;
+  color: var(--text);
+  font-weight: 700;
+  text-align: left;
+}
+
+.set-group-toggle::before {
+  content: "+";
+  width: 14px;
+  color: var(--primary);
+  text-align: center;
+}
+
+.set-group-toggle[aria-expanded="true"]::before {
+  content: "-";
+}
+
+.set-group-select {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 6px !important;
+  white-space: nowrap;
+  font-size: 0.9rem;
+  font-weight: 600 !important;
+}
+
+.set-group-select input {
+  margin: 0;
+}
+
+.set-group-items {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+}
+
+.set-group-items[hidden] {
+  display: none;
 }
 
 .set-option {

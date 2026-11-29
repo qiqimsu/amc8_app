@@ -24,5 +24,8 @@ Problem entries may include optional "hint" and "big_hint" strings alongside
 or absent.
 Problem types are read from the selected sets. Type filters start selected and
 can be adjusted before starting a test.
-The set selector also provides Select all and Clear all actions; unavailable
+The set selector groups AMC 8 years into 1985-1994, 1995-2004, 2005-2014,
+and 2015-2026 sections, with practice sets in their own section. Select a
+group to include all available sets in it, or expand it to choose individual
+sets. Global Select all and Clear all actions are also available; unavailable
 sets remain disabled.

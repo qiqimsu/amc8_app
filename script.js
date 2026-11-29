@@ -5,6 +5,12 @@ const SUPPORT_FIELDS = [
   { field: "big_hint", buttonId: "big-hint-btn" },
   { field: "explanation", buttonId: "explanation-btn" },
 ];
+const YEAR_SET_GROUPS = [
+  { id: "years-1985-1994", label: "AMC 8 1985-1994", start: 1985, end: 1994 },
+  { id: "years-1995-2004", label: "AMC 8 1995-2004", start: 1995, end: 2004 },
+  { id: "years-2005-2014", label: "AMC 8 2005-2014", start: 2005, end: 2014 },
+  { id: "years-2015-2026", label: "AMC 8 2015-2026", start: 2015, end: 2026 },
+];
 
 let currentUser = null;
 let availableSets = [];
@@ -136,47 +142,120 @@ async function loadSetManifest() {
   availableSets = await response.json();
 
   const container = document.getElementById("set-selection");
-  container.innerHTML = "";
+  container.replaceChildren();
+
+  const groups = [
+    ...YEAR_SET_GROUPS.map(group => ({ ...group, sets: [] })),
+    { id: "practice-sets", label: "Practice sets", sets: [] },
+  ];
   availableSets.forEach(set => {
-    const label = document.createElement("label");
-    label.className = "set-option";
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-    checkbox.value = set.setId;
-    checkbox.disabled = set.available === false;
-    if (checkbox.disabled) label.classList.add("unavailable");
-
-    const details = document.createElement("span");
-    const name = document.createElement("strong");
-    name.textContent = set.displayName;
-    const description = document.createElement("small");
-    description.textContent = set.available === false
-      ? `${set.description} (Not uploaded yet)`
-      : set.description;
-    details.append(name, description);
-    label.append(checkbox, details);
-    container.appendChild(label);
+    const match = /^amc8_(\d{4})$/.exec(set.setId);
+    const year = match ? Number(match[1]) : null;
+    const group = groups.find(candidate =>
+      candidate.start !== undefined && year >= candidate.start && year <= candidate.end
+    ) || groups[groups.length - 1];
+    group.sets.push(set);
   });
 
-  container.querySelectorAll("input[type=checkbox]").forEach(checkbox => {
-    checkbox.addEventListener("change", updateProblemTypeSelection);
+  groups.filter(group => group.sets.length > 0).forEach(group => {
+    const groupElement = document.createElement("section");
+    groupElement.className = "set-group";
+
+    const header = document.createElement("div");
+    header.className = "set-group-header";
+    const toggle = document.createElement("button");
+    toggle.className = "set-group-toggle";
+    toggle.type = "button";
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-controls", `${group.id}-items`);
+    toggle.textContent = group.label;
+
+    const items = document.createElement("div");
+    items.className = "set-group-items";
+    items.id = `${group.id}-items`;
+    items.hidden = true;
+    toggle.addEventListener("click", () => {
+      const expanded = toggle.getAttribute("aria-expanded") !== "true";
+      toggle.setAttribute("aria-expanded", String(expanded));
+      items.hidden = !expanded;
+    });
+
+    const selectLabel = document.createElement("label");
+    selectLabel.className = "set-group-select";
+    const groupCheckbox = document.createElement("input");
+    groupCheckbox.type = "checkbox";
+    groupCheckbox.setAttribute("aria-label", `Select all ${group.label} sets`);
+    const selectText = document.createElement("span");
+    selectText.textContent = "Select all";
+    selectLabel.append(groupCheckbox, selectText);
+    header.append(toggle, selectLabel);
+
+    group.sets.forEach(set => {
+      const label = document.createElement("label");
+      label.className = "set-option";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.value = set.setId;
+      checkbox.disabled = set.available === false;
+      if (checkbox.disabled) label.classList.add("unavailable");
+
+      const details = document.createElement("span");
+      const name = document.createElement("strong");
+      name.textContent = set.displayName;
+      const description = document.createElement("small");
+      description.textContent = set.available === false
+        ? `${set.description} (Not uploaded yet)`
+        : set.description;
+      details.append(name, description);
+      label.append(checkbox, details);
+      items.appendChild(label);
+    });
+
+    groupElement.append(header, items);
+    container.appendChild(groupElement);
   });
+  updateSetGroupControls();
   updateProblemTypeSelection();
 }
 
+document.getElementById("set-selection").addEventListener("change", event => {
+  if (event.target.matches(".set-group-select input")) {
+    const checked = event.target.checked;
+    event.target.closest(".set-group").querySelectorAll(".set-option input:not(:disabled)")
+      .forEach(input => {
+        input.checked = checked;
+      });
+  }
+  updateSetGroupControls();
+  updateProblemTypeSelection();
+});
+
 document.getElementById("select-all-sets").addEventListener("click", () => {
-  document.querySelectorAll("#set-selection input[type=checkbox]:not(:disabled)").forEach(input => {
+  document.querySelectorAll("#set-selection .set-option input:not(:disabled)").forEach(input => {
     input.checked = true;
   });
+  updateSetGroupControls();
   updateProblemTypeSelection();
 });
 
 document.getElementById("clear-all-sets").addEventListener("click", () => {
-  document.querySelectorAll("#set-selection input[type=checkbox]").forEach(input => {
+  document.querySelectorAll("#set-selection .set-option input").forEach(input => {
     input.checked = false;
   });
+  updateSetGroupControls();
   updateProblemTypeSelection();
 });
+
+function updateSetGroupControls() {
+  document.querySelectorAll("#set-selection .set-group").forEach(group => {
+    const groupCheckbox = group.querySelector(".set-group-select input");
+    const availableInputs = [...group.querySelectorAll(".set-option input:not(:disabled)")];
+    const selectedCount = availableInputs.filter(input => input.checked).length;
+    groupCheckbox.disabled = availableInputs.length === 0;
+    groupCheckbox.checked = availableInputs.length > 0 && selectedCount === availableInputs.length;
+    groupCheckbox.indeterminate = selectedCount > 0 && selectedCount < availableInputs.length;
+  });
+}
 
 function getProblemType(problem) {
   return problem &&
@@ -221,7 +300,7 @@ async function updateProblemTypeSelection() {
     existingTypeInputs.filter(input => input.checked).map(input => input.value)
   );
   const hasPreviousSelection = existingTypeInputs.length > 0;
-  const checkedSetIds = [...document.querySelectorAll("#set-selection input:checked")]
+  const checkedSetIds = [...document.querySelectorAll("#set-selection .set-option input:checked")]
     .map(input => input.value);
   const selectedSets = availableSets.filter(set => checkedSetIds.includes(set.setId));
   const generation = ++typeLoadGeneration;
@@ -278,7 +357,8 @@ function shuffle(items) {
 }
 
 document.getElementById("start-test").addEventListener("click", async () => {
-  const checkedIds = [...document.querySelectorAll("#set-selection input:checked")].map(input => input.value);
+  const checkedIds = [...document.querySelectorAll("#set-selection .set-option input:checked")]
+    .map(input => input.value);
   if (checkedIds.length === 0) {
     alert("Select at least one problem set.");
     return;
