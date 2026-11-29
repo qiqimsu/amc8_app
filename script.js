@@ -55,6 +55,7 @@ function getUser(email) {
 
 function ensureUserProgress(email) {
   const users = loadUsers();
+  users[email] = users[email] || { history: [] };
   users[email].history = Array.isArray(users[email].history) ? users[email].history : [];
   saveUsers(users);
 }
