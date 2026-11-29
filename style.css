@@ -302,14 +302,9 @@ button {
   gap: 8px;
 }
 
-.error-summary {
+.error-summary-details {
   display: grid;
   gap: 10px;
-  margin-bottom: 16px;
-}
-
-.error-summary:empty {
-  display: none;
 }
 
 .error-summary-heading,
@@ -358,6 +353,15 @@ button {
 
 .history-entry {
   align-items: stretch;
+}
+
+.error-summary-entry {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.error-summary-entry .history-item {
+  color: var(--text);
 }
 
 .history-item {

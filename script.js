@@ -953,6 +953,9 @@ document.getElementById("review-btn").addEventListener("click", () => {
 
 document.getElementById("back-summary-btn").addEventListener("click", () => showScreen("summary-screen"));
 document.getElementById("back-history-btn").addEventListener("click", () => showScreen("setup-screen"));
+document.getElementById("back-error-summary-btn").addEventListener("click", () => {
+  showScreen("setup-screen");
+});
 
 function renderReview(container, answers) {
   container.innerHTML = "";
@@ -1001,15 +1004,8 @@ function renderHistory() {
   const history = getUser(currentUser)?.history || [];
   const summary = document.getElementById("history-summary");
   const list = document.getElementById("history-list");
-  const errorSummary = document.getElementById("error-summary");
-  const wrongAnswers = [];
-  history.forEach((session, sessionIndex) => {
-    (session.answers || []).forEach((answer, answerIndex) => {
-      if (!answer.correct) wrongAnswers.push({ session, sessionIndex, answer, answerIndex });
-    });
-  });
+  const wrongAnswers = getWrongAnswers(history);
   selectedWrongAnswers.clear();
-  renderErrorSummary(errorSummary, wrongAnswers);
 
   if (history.length === 0) {
     summary.textContent = "No completed tests yet.";
@@ -1024,6 +1020,23 @@ function renderHistory() {
   `;
 
   list.innerHTML = "";
+  const errorSummaryEntry = document.createElement("article");
+  errorSummaryEntry.className = "history-entry error-summary-entry";
+  const errorSummaryButton = document.createElement("button");
+  errorSummaryButton.type = "button";
+  errorSummaryButton.className = "history-item";
+  const errorSummaryTitle = document.createElement("strong");
+  errorSummaryTitle.textContent = "Error summary";
+  const errorSummaryCount = document.createElement("span");
+  errorSummaryCount.textContent = `${wrongAnswers.length} incorrect problem${wrongAnswers.length === 1 ? "" : "s"}`;
+  const errorSummaryDetails = document.createElement("small");
+  errorSummaryDetails.className = "history-item-details";
+  errorSummaryDetails.textContent = "Review and manage incorrect answers from all past tests";
+  errorSummaryButton.append(errorSummaryTitle, errorSummaryCount, errorSummaryDetails);
+  errorSummaryButton.addEventListener("click", openErrorSummary);
+  errorSummaryEntry.appendChild(errorSummaryButton);
+  list.appendChild(errorSummaryEntry);
+
   history.slice(0, 20).forEach((session, index) => {
     const entry = document.createElement("article");
     entry.className = "history-entry";
@@ -1063,6 +1076,26 @@ function renderHistory() {
   });
 }
 
+function getWrongAnswers(history) {
+  const wrongAnswers = [];
+  history.forEach((session, sessionIndex) => {
+    (session.answers || []).forEach((answer, answerIndex) => {
+      if (!answer.correct) wrongAnswers.push({ session, sessionIndex, answer, answerIndex });
+    });
+  });
+  return wrongAnswers;
+}
+
+function openErrorSummary() {
+  const history = getUser(currentUser)?.history || [];
+  selectedWrongAnswers.clear();
+  showScreen("error-summary-screen");
+  renderErrorSummary(
+    document.getElementById("error-summary-detail-list"),
+    getWrongAnswers(history)
+  );
+}
+
 function getSessionConfiguration(session) {
   const answers = session.answers || [];
   const sets = [...new Set(answers.map(answer => answer.problemSetName).filter(Boolean))];
@@ -1084,7 +1117,7 @@ function renderErrorSummary(container, wrongAnswers) {
   const heading = document.createElement("div");
   heading.className = "error-summary-heading";
   const title = document.createElement("h3");
-  title.textContent = `Error summary (${wrongAnswers.length})`;
+  title.textContent = `Incorrect problems (${wrongAnswers.length})`;
   heading.appendChild(title);
 
   if (wrongAnswers.length > 0) {
@@ -1183,6 +1216,9 @@ function deleteWrongAnswers(entries) {
   });
   saveUsers(users);
   renderHistory();
+  if (!document.getElementById("error-summary-screen").classList.contains("hidden")) {
+    openErrorSummary();
+  }
 }
 
 function deleteHistorySession(index) {

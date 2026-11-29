@@ -113,7 +113,6 @@
           <h2>Past tests</h2>
           <button id="clear-history-btn" class="btn-secondary" type="button">Clear history</button>
         </div>
-        <section id="error-summary" class="error-summary" aria-label="Incorrect problems from past tests"></section>
         <div id="history-list" class="history-list">No history yet.</div>
       </div>
     </section>
@@ -202,6 +201,14 @@
         <h1>Saved test review</h1>
       </div>
       <div id="history-detail-list" class="review-list"></div>
+    </section>
+
+    <section id="error-summary-screen" class="screen hidden">
+      <div class="review-header">
+        <button id="back-error-summary-btn" class="btn-link" type="button">&larr; Back to past tests</button>
+        <h1>Error summary</h1>
+      </div>
+      <div id="error-summary-detail-list" class="error-summary-details"></div>
     </section>
   </main>
   <script src="script.js"></script>
