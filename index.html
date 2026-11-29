@@ -2,47 +2,118 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>AMC8 Practice App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>AMC8 Trainer Pro</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <main class="app">
+    <section id="auth-screen" class="screen">
+      <div class="auth-card card">
+        <h1>AMC8 Trainer</h1>
+        <p>Sign in or create a local account to save progress.</p>
+        <label>Email
+          <input id="email" type="email" autocomplete="username">
+        </label>
+        <label>Password
+          <input id="password" type="password" autocomplete="current-password">
+        </label>
+        <p id="auth-message" class="message" aria-live="polite"></p>
+        <button id="auth-submit" class="btn-primary" type="button">Sign in / Create account</button>
+        <button id="forgot-password" class="btn-link" type="button">Forgot password</button>
+      </div>
+    </section>
 
-  <!-- ====================  LOGIN / SIGN‑UP MODAL ==================== -->
-  <div id="login-modal" class="modal">
-    <h2>Login / Sign up</h2>
-    <input id="email" type="email" placeholder="Email">
-    <input id="password" type="password" placeholder="Password">
-    <button id="login-btn">Login / Sign up</button>
-    <p id="login-msg" class="msg"></p>
-    <p id="forgot-link" style="cursor:pointer;color:blue;text-decoration:underline;">
-      Forgot password?
-    </p>
-  </div>
+    <section id="setup-screen" class="screen hidden">
+      <header class="topbar">
+        <div>
+          <h1>AMC8 Trainer</h1>
+          <p id="account-name"></p>
+        </div>
+        <button id="logout-btn" class="btn-secondary" type="button">Log out</button>
+      </header>
 
-  <!-- ====================  SET SELECTOR (first page) ==================== -->
-  <div id="set-selector" class="hidden">
-    <h3>Select problem sets</h3>
-    <label><input type="checkbox" value="set_algebra.json"> Algebra</label>
-    <label><input type="checkbox" value="set_geometry.json"> Geometry</label>
-    <label><input type="checkbox" value="set_counting.json"> Counting</label>
-    <label><input type="checkbox" value="set_mix_50.json"> Mix 50</label>
-    <button id="start-quiz">Start Quiz</button>
-  </div>
+      <div class="setup-grid">
+        <div class="card">
+          <h2>Problem sets</h2>
+          <p>Select one or more sets to combine.</p>
+          <div id="set-selection" class="set-selection"></div>
+        </div>
 
-  <!-- ====================  QUIZ CONTAINER ==================== -->
-  <div id="quiz-container" class="hidden">
-    <div id="timer" class="hidden">Time left: <span id="time">60</span>s</div>
-    <div id="question-area"></div>
-    <button id="next-btn">Next</button>
-  </div>
+        <div class="card">
+          <h2>Test setup</h2>
+          <label>Number of rounds
+            <input id="round-count" type="number" min="1" max="10" value="1">
+          </label>
+          <label>Problems per round
+            <input id="problem-count" type="number" min="1" max="200" value="10">
+          </label>
+          <label class="check-row">
+            <input id="shuffle-options" type="checkbox" checked>
+            Shuffle problem order
+          </label>
+          <button id="start-test" class="btn-primary" type="button">Start test</button>
+        </div>
 
-  <!-- ====================  POST‑QUIZ ==================== -->
-  <div id="post-quiz" class="hidden">
-    <p>Your score: <span id="final-score"></span></p>
-    <button id="play-again">Play again</button>
-  </div>
+        <div class="card">
+          <h2>History summary</h2>
+          <div id="history-summary">No completed tests yet.</div>
+        </div>
+      </div>
 
-  <!-- ====================  SCRIPTS ==================== -->
+      <div class="card history-card">
+        <h2>Past tests</h2>
+        <div id="history-list" class="history-list">No history yet.</div>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="screen hidden">
+      <header class="quiz-header">
+        <span id="round-indicator"></span>
+        <span id="timer">00:00</span>
+        <span id="progress-indicator"></span>
+      </header>
+      <article class="card question-card">
+        <span id="question-type" class="badge"></span>
+        <h2 id="question-text"></h2>
+        <div id="options-list" class="options-list"></div>
+        <button id="hint-btn" class="btn-secondary" type="button">Show hint</button>
+        <p id="hint-text" class="hint hidden"></p>
+      </article>
+      <button id="next-btn" class="btn-primary hidden" type="button">Next problem</button>
+    </section>
+
+    <section id="summary-screen" class="screen hidden">
+      <div class="card summary-card">
+        <h1>Round complete</h1>
+        <div id="score-text" class="score-circle"></div>
+        <div id="summary-stats"></div>
+        <div class="summary-actions">
+          <button id="review-btn" class="btn-secondary" type="button">Review answers</button>
+          <button id="next-round-btn" class="btn-primary" type="button">Next round</button>
+          <button id="play-again-btn" class="btn-primary hidden" type="button">Play again</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="review-screen" class="screen hidden">
+      <div class="review-header">
+        <button id="back-summary-btn" class="btn-link" type="button">&larr; Back to summary</button>
+        <h1>Answer review</h1>
+      </div>
+      <div id="review-list" class="review-list"></div>
+    </section>
+
+    <section id="history-detail-screen" class="screen hidden">
+      <div class="review-header">
+        <button id="back-history-btn" class="btn-link" type="button">&larr; Back to setup</button>
+        <h1>Saved test review</h1>
+      </div>
+      <div id="history-detail-list" class="review-list"></div>
+    </section>
+  </main>
   <script src="script.js"></script>
 </body>
 </html>

@@ -1,241 +1,426 @@
-/* ==============================================================
-   1️⃣  AUTH & PROGRESS (LOCAL STORAGE ONLY)
-   ============================================================== */
+const USERS_KEY = "amc8_users";
+const SESSION_KEY = "amc8_current_user";
 
-/* ----------  Helpers ---------- */
-const USERS_KEY = 'amc8_users';   // key in localStorage
+let currentUser = null;
+let availableSets = [];
+let selectedSetEntries = [];
+let allProblems = [];
+let roundProblems = [];
+let currentIndex = 0;
+let currentRound = 1;
+let totalRounds = 1;
+let roundAnswers = [];
+let elapsedSeconds = 0;
+let timerInterval = null;
+let roundStartTime = 0;
 
-// Simple SHA‑256 hash (Web Crypto API)
-async function hashPassword(password) {
-  const encoder = new TextEncoder();
-  const data = encoder.encode(password);
-  const hashBuffer = await crypto.subtle.digest('SHA-256', data);
-  const hashArray = Array.from(new Uint8Array(hashBuffer));
-  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+async function sha256(value) {
+  const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, "0")).join("");
 }
 
 function loadUsers() {
-  const json = localStorage.getItem(USERS_KEY);
-  return json ? JSON.parse(json) : {};
+  try {
+    return JSON.parse(localStorage.getItem(USERS_KEY) || "{}");
+  } catch {
+    return {};
+  }
 }
 
 function saveUsers(users) {
   localStorage.setItem(USERS_KEY, JSON.stringify(users));
 }
 
-/* ----------  Sign‑Up / Sign‑In ---------- */
-async function signUp(email, password) {
-  const users = loadUsers();
-  if (users[email]) throw new Error('User already exists');
-
-  const pwdHash = await hashPassword(password);
-  users[email] = { pwdHash, progress: {} };
-  saveUsers(users);
-  return { email };
+function getUser(email) {
+  return loadUsers()[email] || null;
 }
 
-async function signIn(email, password) {
+function ensureUserProgress(email) {
   const users = loadUsers();
-  const user = users[email];
-  if (!user) throw new Error('User not found');
-
-  const pwdHash = await hashPassword(password);
-  if (pwdHash !== user.pwdHash) throw new Error('Wrong password');
-
-  return { email };
-}
-
-/* ----------  Password Reset ---------- */
-async function resetPassword(email, newPassword) {
-  const users = loadUsers();
-  const user = users[email];
-  if (!user) throw new Error('User not found');
-
-  const newHash = await hashPassword(newPassword);
-  user.pwdHash = newHash;
-  saveUsers(users);
-  return { email };
-}
-
-/* ----------  Progress ---------- */
-function loadProgress(email) {
-  const users = loadUsers();
-  return users[email]?.progress || {};
-}
-
-function saveProgress(email, progress) {
-  const users = loadUsers();
-  if (!users[email]) throw new Error('User not found');
-  users[email].progress = progress;
+  users[email].history = Array.isArray(users[email].history) ? users[email].history : [];
   saveUsers(users);
 }
 
-/* ==============================================================
-   2️⃣  UI HANDLERS
-   ============================================================== */
+function saveHistorySession(session) {
+  const users = loadUsers();
+  const user = users[currentUser];
+  user.history = Array.isArray(user.history) ? user.history : [];
+  user.history.unshift(session);
+  saveUsers(users);
+  renderHistory();
+}
 
-let currentUser = null;
+function showScreen(id) {
+  document.querySelectorAll(".screen").forEach(screen => screen.classList.add("hidden"));
+  document.getElementById(id).classList.remove("hidden");
+}
 
-// Login / Sign‑up button
-document.getElementById('login-btn').onclick = async () => {
-  const email = document.getElementById('email').value.trim();
-  const password = document.getElementById('password').value;
+async function initAuth() {
+  const savedEmail = localStorage.getItem(SESSION_KEY);
+  if (savedEmail && getUser(savedEmail)) {
+    currentUser = savedEmail;
+    await initApp();
+  } else {
+    showScreen("auth-screen");
+  }
+}
+
+document.getElementById("auth-submit").addEventListener("click", async () => {
+  const email = document.getElementById("email").value.trim().toLowerCase();
+  const password = document.getElementById("password").value;
+  const message = document.getElementById("auth-message");
+
+  if (!email || !password) {
+    message.textContent = "Enter an email and password.";
+    return;
+  }
+
+  const users = loadUsers();
   try {
-    currentUser = await signIn(email, password);
-  } catch (e) {
-    try {
-      currentUser = await signUp(email, password);
-    } catch (e2) {
-      document.getElementById('login-msg').textContent = e2.message;
-      return;
+    if (users[email]) {
+      if (await sha256(password) !== users[email].passwordHash) {
+        message.textContent = "Incorrect password.";
+        return;
+      }
+    } else {
+      users[email] = { passwordHash: await sha256(password), history: [] };
+      saveUsers(users);
     }
-  }
-  document.getElementById('login-modal').classList.add('hidden');
-  loadUserProgress();   // start the app
-};
-
-// Forgot‑password flow
-document.getElementById('forgot-link').onclick = async () => {
-  const email = prompt('Enter your email to reset password:');
-  if (!email) return;
-
-  const users = loadUsers();
-  if (!users[email]) {
-    alert('No account found with that email.');
-    return;
-  }
-
-  const newPassword = prompt('Enter a new password:');
-  if (!newPassword) return;
-
-  const confirmPassword = prompt('Confirm new password:');
-  if (newPassword !== confirmPassword) {
-    alert('Passwords do not match.');
-    return;
-  }
-
-  try {
-    await resetPassword(email, newPassword);
-    alert('Password reset successful! You can now log in with the new password.');
-  } catch (e) {
-    alert('Error resetting password: ' + e.message);
-  }
-};
-
-/* ==============================================================
-   3️⃣  QUIZ LOGIC (minimal example – replace with your own)
-   ============================================================== */
-
-function loadUserProgress() {
-  const progress = loadProgress(currentUser.email);
-  // Example: show last set if you want to resume
-  console.log('Loaded progress:', progress);
-  // You can now call startQuiz() with the selected sets
-}
-
-// Set selector
-document.getElementById('start-quiz').onclick = async () => {
-  const questions = await loadSelectedSets();
-  startQuiz(questions);
-  document.getElementById('set-selector').classList.add('hidden');
-  document.getElementById('quiz-container').classList.remove('hidden');
-};
-
-// Load selected sets (shuffle)
-async function loadSelectedSets() {
-  const checkboxes = document.querySelectorAll('#set-selector input[type=checkbox]:checked');
-  const allQuestions = [];
-  for (const cb of checkboxes) {
-    const data = await fetch(`data/sets/${cb.value}`).then(r => r.json());
-    allQuestions.push(...data.questions); // adjust if your JSON structure differs
-  }
-  // shuffle
-  for (let i = allQuestions.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [allQuestions[i], allQuestions[j]] = [allQuestions[j], allQuestions[i]];
-  }
-  return allQuestions;
-}
-
-// --- Minimal quiz skeleton (replace with your real logic) ---
-let currentQuestionIndex = 0;
-let score = 0;
-let questions = [];
-
-function startQuiz(qs) {
-  questions = qs;
-  currentQuestionIndex = 0;
-  score = 0;
-  showQuestion();
-  startTimer(60); // 60‑second timer
-}
-
-function showQuestion() {
-  const q = questions[currentQuestionIndex];
-  const area = document.getElementById('question-area');
-  area.innerHTML = `
-    <p>${q.text}</p>
-    ${q.options.map((opt, i) => `<label><input type="radio" name="ans" value="${i}"> ${opt}</label>`).join('')}
-    <button class="hint-btn">Hint</button>
-    <div class="hint" style="display:none;">${q.hint || ''}</div>
-  `;
-}
-
-document.addEventListener('click', e => {
-  if (e.target.classList.contains('hint-btn')) {
-    const hintDiv = e.target.nextElementSibling;
-    hintDiv.style.display = hintDiv.style.display === 'none' ? 'block' : 'none';
+    currentUser = email;
+    localStorage.setItem(SESSION_KEY, email);
+    await initApp();
+  } catch (error) {
+    message.textContent = error.message || "Unable to access account.";
   }
 });
 
-document.getElementById('next-btn').onclick = () => {
-  const selected = document.querySelector('input[name=ans]:checked');
-  if (!selected) {
-    alert('Please select an answer.');
+document.getElementById("forgot-password").addEventListener("click", async () => {
+  const email = document.getElementById("email").value.trim().toLowerCase();
+  if (!email || !getUser(email)) {
+    alert("No account exists for that email.");
     return;
   }
-  const ans = parseInt(selected.value, 10);
-  if (ans === questions[currentQuestionIndex].answer) score++;
-  currentQuestionIndex++;
-  if (currentQuestionIndex < questions.length) {
-    showQuestion();
-  } else {
-    finishQuiz();
-  }
-};
+  const newPassword = prompt("Enter a new password:");
+  if (!newPassword) return;
+  const users = loadUsers();
+  users[email].passwordHash = await sha256(newPassword);
+  saveUsers(users);
+  alert("Password updated.");
+});
 
-function finishQuiz() {
+document.getElementById("logout-btn").addEventListener("click", () => {
+  localStorage.removeItem(SESSION_KEY);
+  currentUser = null;
   clearInterval(timerInterval);
-  document.getElementById('final-score').textContent = score;
-  document.getElementById('post-quiz').classList.remove('hidden');
-  document.getElementById('quiz-container').classList.add('hidden');
+  showScreen("auth-screen");
+});
 
-  // Save progress
-  const progress = loadProgress(currentUser.email);
-  progress.lastScore = score;
-  progress.lastSet = questions.map(q => q.id || q.text); // adjust as needed
-  progress.history = progress.history || [];
-  progress.history.push({ date: Date.now(), score });
-  saveProgress(currentUser.email, progress);
+async function initApp() {
+  document.getElementById("account-name").textContent = `Signed in as ${currentUser}`;
+  ensureUserProgress(currentUser);
+  await loadSetManifest();
+  renderHistory();
+  showScreen("setup-screen");
 }
 
-document.getElementById('play-again').onclick = () => {
-  document.getElementById('post-quiz').classList.add('hidden');
-  document.getElementById('quiz-container').classList.remove('hidden');
-  // Optionally let user pick sets again
-  document.getElementById('set-selector').classList.remove('hidden');
-};
+async function loadSetManifest() {
+  const response = await fetch(`data/index.json?updated=${Date.now()}`, { cache: "no-store" });
+  if (!response.ok) throw new Error("Unable to load problem sets.");
+  availableSets = await response.json();
 
-function startTimer(duration) {
-  let time = duration;
-  document.getElementById('timer').classList.remove('hidden');
-  document.getElementById('time').textContent = time;
-  timerInterval = setInterval(() => {
-    time--;
-    document.getElementById('time').textContent = time;
-    if (time <= 0) {
-      clearInterval(timerInterval);
-      finishQuiz(); // auto‑submit
+  const container = document.getElementById("set-selection");
+  container.innerHTML = "";
+  availableSets.forEach(set => {
+    const label = document.createElement("label");
+    label.className = "set-option";
+    label.innerHTML = `
+      <input type="checkbox" value="${set.setId}">
+      <span><strong>${set.displayName}</strong><small>${set.description}</small></span>
+    `;
+    container.appendChild(label);
+  });
+}
+
+function shuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+document.getElementById("start-test").addEventListener("click", async () => {
+  const checkedIds = [...document.querySelectorAll("#set-selection input:checked")].map(input => input.value);
+  if (checkedIds.length === 0) {
+    alert("Select at least one problem set.");
+    return;
+  }
+
+  try {
+    selectedSetEntries = availableSets.filter(set => checkedIds.includes(set.setId));
+    const results = await Promise.all(selectedSetEntries.map(async set => {
+      const response = await fetch(`${set.filePath}?updated=${Date.now()}`, { cache: "no-store" });
+      if (!response.ok) throw new Error(`Unable to load ${set.displayName}.`);
+      const data = await response.json();
+      return Array.isArray(data) ? data : (data.questions || []);
+    }));
+
+    allProblems = results.flat();
+    if (allProblems.length === 0) {
+      alert("The selected problem sets contain no questions.");
+      return;
     }
+
+    totalRounds = Math.min(10, Math.max(1, Number.parseInt(document.getElementById("round-count").value, 10) || 1));
+    const requestedCount = Number.parseInt(document.getElementById("problem-count").value, 10) || 10;
+    const shouldShuffle = document.getElementById("shuffle-options").checked;
+    let problemCount = Math.min(allProblems.length, Math.max(1, requestedCount));
+    allProblems = shouldShuffle ? shuffle(allProblems) : allProblems;
+
+    const firstRoundQuestions = allProblems.slice(0, problemCount);
+    if (problemCount > allProblems.length) problemCount = allProblems.length;
+
+    currentRound = 1;
+    stateStartRound(firstRoundQuestions);
+  } catch (error) {
+    alert(error.message);
+  }
+});
+
+function stateStartRound(initialProblems) {
+  roundProblems = initialProblems
+    ? [...initialProblems]
+    : shuffle(allProblems).slice(0, document.getElementById("problem-count").value);
+  currentIndex = 0;
+  roundAnswers = [];
+  elapsedSeconds = 0;
+  roundStartTime = Date.now();
+  startTimer();
+  showScreen("quiz-screen");
+  renderProblem();
+}
+
+function startTimer() {
+  clearInterval(timerInterval);
+  document.getElementById("timer").textContent = "00:00";
+  timerInterval = setInterval(() => {
+    elapsedSeconds++;
+    const minutes = Math.floor(elapsedSeconds / 60).toString().padStart(2, "0");
+    const seconds = (elapsedSeconds % 60).toString().padStart(2, "0");
+    document.getElementById("timer").textContent = `${minutes}:${seconds}`;
   }, 1000);
 }
+
+function formatElapsed(seconds) {
+  const minutes = Math.floor(seconds / 60);
+  const remainder = seconds % 60;
+  return `${minutes}:${remainder.toString().padStart(2, "0")}`;
+}
+
+function renderProblem() {
+  const problem = roundProblems[currentIndex];
+  if (!problem) {
+    showSummary();
+    return;
+  }
+
+  document.getElementById("round-indicator").textContent = `Round ${currentRound}/${totalRounds}`;
+  document.getElementById("progress-indicator").textContent =
+    `Problem ${currentIndex + 1}/${roundProblems.length}`;
+  document.getElementById("question-type").textContent = problem.type || "Problem";
+  document.getElementById("question-text").textContent = problem.question || problem.text || "";
+  document.getElementById("hint-text").textContent =
+    problem.hint || "Identify the important quantities, choose a strategy, and eliminate choices that do not fit.";
+  document.getElementById("hint-text").classList.add("hidden");
+  document.getElementById("hint-btn").textContent = "Show hint";
+  document.getElementById("hint-btn").disabled = false;
+  document.getElementById("next-btn").classList.add("hidden");
+
+  const optionsList = document.getElementById("options-list");
+  optionsList.innerHTML = "";
+  (problem.options || []).forEach((option, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "option-btn";
+    button.textContent = option;
+    button.addEventListener("click", () => handleAnswer(index, button));
+    optionsList.appendChild(button);
+  });
+}
+
+document.getElementById("hint-btn").addEventListener("click", () => {
+  const hint = document.getElementById("hint-text");
+  const hidden = hint.classList.toggle("hidden");
+  document.getElementById("hint-btn").textContent = hidden ? "Show hint" : "Hide hint";
+});
+
+function handleAnswer(selectedIndex, selectedButton) {
+  const problem = roundProblems[currentIndex];
+  const buttons = [...document.querySelectorAll(".option-btn")];
+  if (buttons[selectedIndex]?.disabled) return;
+
+  buttons.forEach(button => button.disabled = true);
+  const correct = selectedIndex === problem.answer;
+  selectedButton.classList.add(correct ? "correct" : "incorrect");
+  if (!correct && buttons[problem.answer]) {
+    buttons[problem.answer].classList.add("correct");
+  }
+
+  roundAnswers.push({
+    problem,
+    selectedIndex,
+    correct,
+  });
+  document.getElementById("next-btn").classList.remove("hidden");
+  document.getElementById("hint-btn").disabled = true;
+}
+
+document.getElementById("next-btn").addEventListener("click", () => {
+  currentIndex++;
+  if (currentIndex < roundProblems.length) {
+    renderProblem();
+  } else {
+    showSummary();
+  }
+});
+
+function showSummary() {
+  clearInterval(timerInterval);
+  showScreen("summary-screen");
+
+  const correctCount = roundAnswers.filter(answer => answer.correct).length;
+  const total = roundProblems.length;
+  document.getElementById("score-text").textContent = `${correctCount}/${total}`;
+  document.getElementById("summary-stats").innerHTML =
+    `<p>Accuracy: ${total ? Math.round((correctCount / total) * 100) : 0}%</p>` +
+    `<p>Time: ${formatElapsed(elapsedSeconds)}</p>` +
+    `<p>Round ${currentRound} of ${totalRounds}</p>`;
+
+  const nextRoundButton = document.getElementById("next-round-btn");
+  const playAgainButton = document.getElementById("play-again-btn");
+  if (currentRound < totalRounds) {
+    nextRoundButton.classList.remove("hidden");
+    playAgainButton.classList.add("hidden");
+  } else {
+    nextRoundButton.classList.add("hidden");
+    playAgainButton.classList.remove("hidden");
+  }
+  saveCurrentSession();
+}
+
+document.getElementById("next-round-btn").addEventListener("click", () => {
+  currentRound++;
+  const requestedCount = Math.min(allProblems.length, Math.max(1,
+    Number.parseInt(document.getElementById("problem-count").value, 10) || 10));
+  stateStartRound(shuffle(allProblems).slice(0, requestedCount));
+});
+
+document.getElementById("play-again-btn").addEventListener("click", () => {
+  document.getElementById("start-test").click();
+});
+
+document.getElementById("review-btn").addEventListener("click", () => {
+  showScreen("review-screen");
+  renderReview(document.getElementById("review-list"), roundAnswers);
+});
+
+document.getElementById("back-summary-btn").addEventListener("click", () => showScreen("summary-screen"));
+document.getElementById("back-history-btn").addEventListener("click", () => showScreen("setup-screen"));
+
+function renderReview(container, answers) {
+  container.innerHTML = "";
+  answers.forEach((answer, index) => {
+    const problem = answer.problem;
+    const item = document.createElement("article");
+    item.className = `review-item ${answer.correct ? "correct" : "incorrect"}`;
+    item.innerHTML = `
+      <div class="status">${answer.correct ? "Correct" : "Incorrect"}</div>
+      <h3>${index + 1}. ${problem.question || problem.text || ""}</h3>
+      <p><strong>Your answer:</strong> ${problem.options?.[answer.selectedIndex] ?? "No answer"}</p>
+      <p><strong>Correct answer:</strong> ${problem.options?.[problem.answer] ?? "Unavailable"}</p>
+      <div class="explanation"><strong>Explanation:</strong> ${problem.explanation || "No explanation provided."}</div>
+    `;
+    container.appendChild(item);
+  });
+}
+
+function saveCurrentSession() {
+  const correctCount = roundAnswers.filter(answer => answer.correct).length;
+  const session = {
+    date: new Date().toISOString(),
+    round: currentRound,
+    totalRounds,
+    sets: selectedSetEntries.map(set => set.displayName),
+    score: `${correctCount}/${roundAnswers.length}`,
+    accuracy: roundAnswers.length ? Math.round((correctCount / roundAnswers.length) * 100) : 0,
+    elapsedSeconds,
+    answers: roundAnswers.map(answer => ({
+      question: answer.problem.question || answer.problem.text || "",
+      options: answer.problem.options || [],
+      selectedIndex: answer.selectedIndex,
+      correctIndex: answer.problem.answer,
+      correct: answer.correct,
+      explanation: answer.problem.explanation || "",
+    })),
+  };
+  saveHistorySession(session);
+}
+
+function renderHistory() {
+  if (!currentUser) return;
+  const history = getUser(currentUser)?.history || [];
+  const summary = document.getElementById("history-summary");
+  const list = document.getElementById("history-list");
+
+  if (history.length === 0) {
+    summary.textContent = "No completed tests yet.";
+    list.textContent = "No history yet.";
+    return;
+  }
+
+  const average = Math.round(history.reduce((sum, session) => sum + (session.accuracy || 0), 0) / history.length);
+  summary.innerHTML = `
+    <p><strong>${history.length}</strong> completed rounds</p>
+    <p><strong>${average}%</strong> average accuracy</p>
+  `;
+
+  list.innerHTML = "";
+  history.slice(0, 20).forEach((session, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "history-item";
+    const date = new Date(session.date).toLocaleString();
+    button.innerHTML = `
+      <strong>${session.score}</strong>
+      <span>${session.accuracy}% accuracy</span>
+      <span>${formatElapsed(session.elapsedSeconds || 0)}</span>
+      <small>${date}</small>
+    `;
+    button.addEventListener("click", () => showHistoryDetail(history, index));
+    list.appendChild(button);
+  });
+}
+
+function showHistoryDetail(history, index) {
+  const session = history[index];
+  const answers = (session.answers || []).map(answer => ({
+    problem: {
+      question: answer.question,
+      options: answer.options,
+      answer: answer.correctIndex,
+      explanation: answer.explanation,
+    },
+    selectedIndex: answer.selectedIndex,
+    correct: answer.correct,
+  }));
+  showScreen("history-detail-screen");
+  renderReview(document.getElementById("history-detail-list"), answers);
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  initAuth();
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+});
