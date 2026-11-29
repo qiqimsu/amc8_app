@@ -31,6 +31,7 @@ let calculatorResultDisplayed = false;
 let calculatorErrorDisplayed = false;
 let calculatorVisible = true;
 const setProblemCache = new Map();
+const selectedWrongAnswers = new Set();
 let typeLoadGeneration = 0;
 
 async function sha256(value) {
@@ -313,7 +314,15 @@ async function loadSetProblems(set) {
     if (!Array.isArray(problems)) {
       throw new Error(`${set.displayName} does not contain a valid problem list.`);
     }
-    return problems;
+    return problems.map((problem, index) => {
+      if (!problem || typeof problem !== "object") return problem;
+      return {
+        ...problem,
+        problemId: problem.id ?? index + 1,
+        problemSetId: set.setId,
+        problemSetName: set.displayName,
+      };
+    });
   })();
   setProblemCache.set(set.setId, loadPromise);
 
@@ -881,6 +890,9 @@ function saveCurrentSession() {
       selectedIndex: answer.selectedIndex,
       correctIndex: answer.problem.answer,
       correct: answer.correct,
+      problemId: answer.problem.problemId ?? answer.problem.id ?? null,
+      problemSetId: answer.problem.problemSetId || null,
+      problemSetName: answer.problem.problemSetName || null,
       explanation: answer.problem.explanation || "",
     })),
   };
@@ -892,6 +904,15 @@ function renderHistory() {
   const history = getUser(currentUser)?.history || [];
   const summary = document.getElementById("history-summary");
   const list = document.getElementById("history-list");
+  const errorSummary = document.getElementById("error-summary");
+  const wrongAnswers = [];
+  history.forEach((session, sessionIndex) => {
+    (session.answers || []).forEach((answer, answerIndex) => {
+      if (!answer.correct) wrongAnswers.push({ session, sessionIndex, answer, answerIndex });
+    });
+  });
+  selectedWrongAnswers.clear();
+  renderErrorSummary(errorSummary, wrongAnswers);
 
   if (history.length === 0) {
     summary.textContent = "No completed tests yet.";
@@ -907,19 +928,172 @@ function renderHistory() {
 
   list.innerHTML = "";
   history.slice(0, 20).forEach((session, index) => {
+    const entry = document.createElement("article");
+    entry.className = "history-entry";
     const button = document.createElement("button");
     button.type = "button";
     button.className = "history-item";
     const date = new Date(session.date).toLocaleString();
-    button.innerHTML = `
-      <strong>${session.score}</strong>
-      <span>${session.accuracy}% accuracy</span>
-      <span>${formatElapsed(session.elapsedSeconds || 0)}</span>
-      <small>${date}</small>
-    `;
+    const values = [
+      session.score || "0/0",
+      `${session.accuracy || 0}% accuracy`,
+      formatElapsed(session.elapsedSeconds || 0),
+      date,
+    ];
+    values.forEach((value, valueIndex) => {
+      const element = document.createElement(valueIndex === 3 ? "small" : "span");
+      if (valueIndex === 0) {
+        const score = document.createElement("strong");
+        score.textContent = value;
+        element.appendChild(score);
+      } else {
+        element.textContent = value;
+      }
+      button.appendChild(element);
+    });
+    const details = document.createElement("small");
+    details.className = "history-item-details";
+    details.textContent = getSessionConfiguration(session);
+    button.appendChild(details);
     button.addEventListener("click", () => showHistoryDetail(history, index));
-    list.appendChild(button);
+    const deleteButton = document.createElement("button");
+    deleteButton.type = "button";
+    deleteButton.className = "delete-button";
+    deleteButton.textContent = "Delete test";
+    deleteButton.addEventListener("click", () => deleteHistorySession(index));
+    entry.append(button, deleteButton);
+    list.appendChild(entry);
   });
+}
+
+function getSessionConfiguration(session) {
+  const answers = session.answers || [];
+  const sets = [...new Set(answers.map(answer => answer.problemSetName).filter(Boolean))];
+  const problems = answers.map(answer => {
+    const setName = answer.problemSetName || answer.problemSetId;
+    const id = answer.problemId;
+    return `${setName || "Problem set unavailable"} · Problem ${id ?? "ID unavailable"}`;
+  });
+  const setSummary = sets.length > 0
+    ? sets.join(", ")
+    : (session.sets || []).join(", ") || "Problem set unavailable";
+  return `Problem set${sets.length === 1 ? "" : "s"}: ${setSummary} · Problems: ${
+    problems.length > 0 ? problems.join(", ") : "IDs unavailable"
+  }`;
+}
+
+function renderErrorSummary(container, wrongAnswers) {
+  container.replaceChildren();
+  const heading = document.createElement("div");
+  heading.className = "error-summary-heading";
+  const title = document.createElement("h3");
+  title.textContent = `Error summary (${wrongAnswers.length})`;
+  heading.appendChild(title);
+
+  if (wrongAnswers.length > 0) {
+    const selectAllLabel = document.createElement("label");
+    const selectAll = document.createElement("input");
+    selectAll.type = "checkbox";
+    selectAll.setAttribute("aria-label", "Select all incorrect problems");
+    selectAll.addEventListener("change", () => {
+      container.querySelectorAll(".wrong-answer-checkbox").forEach(checkbox => {
+        checkbox.checked = selectAll.checked;
+        if (selectAll.checked) selectedWrongAnswers.add(checkbox.value);
+        else selectedWrongAnswers.delete(checkbox.value);
+      });
+      updateDeleteSelectedButton(container);
+    });
+    selectAllLabel.append(selectAll, document.createTextNode("Select all"));
+    const deleteSelected = document.createElement("button");
+    deleteSelected.type = "button";
+    deleteSelected.className = "delete-button";
+    deleteSelected.textContent = "Delete selected";
+    deleteSelected.disabled = true;
+    deleteSelected.addEventListener("click", () => {
+      const selectedEntries = wrongAnswers.filter(({ sessionIndex, answerIndex }) =>
+        selectedWrongAnswers.has(`${sessionIndex}:${answerIndex}`)
+      );
+      if (selectedEntries.length > 0) deleteWrongAnswers(selectedEntries);
+    });
+    heading.append(selectAllLabel, deleteSelected);
+  }
+  container.appendChild(heading);
+
+  if (wrongAnswers.length === 0) {
+    const empty = document.createElement("p");
+    empty.textContent = "No incorrect problems in past tests.";
+    container.appendChild(empty);
+    return;
+  }
+
+  const items = document.createElement("div");
+  items.className = "error-summary-items";
+  wrongAnswers.forEach(({ session, sessionIndex, answer, answerIndex }) => {
+    const item = document.createElement("div");
+    item.className = "error-summary-item";
+    const label = document.createElement("label");
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.className = "wrong-answer-checkbox";
+    checkbox.value = `${sessionIndex}:${answerIndex}`;
+    checkbox.addEventListener("change", () => {
+      if (checkbox.checked) selectedWrongAnswers.add(checkbox.value);
+      else selectedWrongAnswers.delete(checkbox.value);
+      updateDeleteSelectedButton(container);
+    });
+    const text = document.createElement("span");
+    const setName = answer.problemSetName || answer.problemSetId || "Problem set unavailable";
+    const problemId = answer.problemId ?? "ID unavailable";
+    text.textContent = `${new Date(session.date).toLocaleString()} · ${setName} · Problem ${problemId}`;
+    label.append(checkbox, text);
+    const deleteButton = document.createElement("button");
+    deleteButton.type = "button";
+    deleteButton.className = "delete-button";
+    deleteButton.textContent = "Delete problem";
+    deleteButton.addEventListener("click", () =>
+      deleteWrongAnswers([{ session, sessionIndex, answer, answerIndex }])
+    );
+    item.append(label, deleteButton);
+    items.appendChild(item);
+  });
+  container.appendChild(items);
+}
+
+function updateDeleteSelectedButton(container) {
+  const button = container.querySelector(".error-summary-heading .delete-button");
+  if (button) button.disabled = selectedWrongAnswers.size === 0;
+}
+
+function deleteWrongAnswers(entries) {
+  if (!confirm(`Delete ${entries.length} incorrect problem${entries.length === 1 ? "" : "s"} from saved history?`)) {
+    return;
+  }
+  const users = loadUsers();
+  const history = users[currentUser].history;
+  const bySession = new Map();
+  entries.forEach(({ sessionIndex, answerIndex }) => {
+    if (!bySession.has(sessionIndex)) bySession.set(sessionIndex, []);
+    bySession.get(sessionIndex).push(answerIndex);
+  });
+  bySession.forEach((answerIndexes, sessionIndex) => {
+    const session = history[sessionIndex];
+    answerIndexes.sort((a, b) => b - a).forEach(answerIndex => session.answers.splice(answerIndex, 1));
+    const correctCount = session.answers.filter(answer => answer.correct).length;
+    session.score = `${correctCount}/${session.answers.length}`;
+    session.accuracy = session.answers.length
+      ? Math.round((correctCount / session.answers.length) * 100)
+      : 0;
+  });
+  saveUsers(users);
+  renderHistory();
+}
+
+function deleteHistorySession(index) {
+  if (!confirm("Delete this saved test and all of its answers? This cannot be undone.")) return;
+  const users = loadUsers();
+  users[currentUser].history.splice(index, 1);
+  saveUsers(users);
+  renderHistory();
 }
 
 function showHistoryDetail(history, index) {
