@@ -93,6 +93,8 @@
         <span id="round-indicator"></span>
         <span id="timer">00:00</span>
         <span id="progress-indicator"></span>
+        <button id="calculator-toggle" class="btn-secondary" type="button"
+          aria-controls="calculator-panel" aria-expanded="true">Hide calculator</button>
       </header>
       <div class="quiz-layout">
         <article class="card question-card">
@@ -106,7 +108,7 @@
           </div>
           <div id="support-content" class="support-content hidden" aria-live="polite"></div>
         </article>
-        <aside class="card calculator-card" aria-label="Calculator">
+        <aside id="calculator-panel" class="card calculator-card" aria-label="Calculator">
           <h2>Calculator</h2>
           <output id="calculator-display" class="calculator-display" aria-live="polite">0</output>
           <div class="calculator-keypad">

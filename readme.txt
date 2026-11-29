@@ -24,8 +24,9 @@ Problem entries may include optional "hint" and "big_hint" strings alongside
 or absent.
 Problem types are read from the selected sets. Type filters start selected and
 can be adjusted before starting a test.
-The quiz includes a four-operation calculator beside each problem. Its display
-is cleared when moving to the next problem.
+The quiz includes a four-operation calculator beside each problem. It can be
+shown or hidden with the quiz header control; its display is cleared when
+moving to the next problem.
 The set selector groups AMC 8 years into 1985-1994, 1995-2004, 2005-2014,
 and 2015-2026 sections, with practice sets in their own section. Select a
 group to include all available sets in it, or expand it to choose individual

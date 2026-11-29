@@ -27,6 +27,7 @@ let roundStartTime = 0;
 let calculatorExpression = "";
 let calculatorResultDisplayed = false;
 let calculatorErrorDisplayed = false;
+let calculatorVisible = true;
 const setProblemCache = new Map();
 let typeLoadGeneration = 0;
 
@@ -513,6 +514,21 @@ document.querySelector(".calculator-keypad").addEventListener("click", event => 
   const button = event.target.closest("[data-calculator-key]");
   if (button) handleCalculatorKey(button.dataset.calculatorKey);
 });
+
+document.getElementById("calculator-toggle").addEventListener("click", () => {
+  calculatorVisible = !calculatorVisible;
+  renderCalculatorVisibility();
+});
+
+function renderCalculatorVisibility() {
+  const panel = document.getElementById("calculator-panel");
+  const layout = document.querySelector(".quiz-layout");
+  const toggle = document.getElementById("calculator-toggle");
+  panel.hidden = !calculatorVisible;
+  layout.classList.toggle("calculator-hidden", !calculatorVisible);
+  toggle.textContent = calculatorVisible ? "Hide calculator" : "Show calculator";
+  toggle.setAttribute("aria-expanded", String(calculatorVisible));
+}
 
 function clearCalculator() {
   calculatorExpression = "";

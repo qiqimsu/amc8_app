@@ -317,6 +317,11 @@ button {
 .quiz-header {
   width: 100%;
   font-weight: 800;
+  flex-wrap: wrap;
+}
+
+.quiz-header #calculator-toggle {
+  margin-left: auto;
 }
 
 .quiz-layout {
@@ -327,6 +332,10 @@ button {
   width: 100%;
 }
 
+.quiz-layout.calculator-hidden {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .question-card {
   width: 100%;
 }
@@ -335,6 +344,10 @@ button {
   position: sticky;
   top: 16px;
   padding: 18px;
+}
+
+.calculator-card[hidden] {
+  display: none;
 }
 
 .calculator-card h2 {
