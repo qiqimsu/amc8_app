@@ -1,402 +1,402 @@
 [
   {
     "id": 1,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 1.",
+    "type": "Time & Unit Conversion",
+    "question": "The longest professional tennis match ever played lasted a total of 11 hours and 5 minutes. How many minutes was this?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "605",
+      "655",
+      "665",
+      "1005",
+      "1105"
     ],
     "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 1.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 1, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 1 leads to Choice C (0-indexed option 2)."
+    "hint": "Convert the hours to minutes first.",
+    "big_hint": "Multiply 11 hours by 60 minutes per hour, then add the extra 5 minutes.",
+    "explanation": "There are 60 minutes in an hour. The total time is 11 × 60 + 5 = 665 minutes. Thus, the correct answer is C."
   },
   {
     "id": 2,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 2.",
+    "type": "Geometry: Area of a Triangle",
+    "question": "In rectangle ABCD, AB = 6 and AD = 8. Point M is the midpoint of AD. What is the area of triangle AMC?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "12",
+      "15",
+      "18",
+      "20",
+      "24"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 2.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 2, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 2 leads to Choice D (0-indexed option 3)."
+    "answer": 0,
+    "hint": "Since M is the midpoint of AD, find AM.",
+    "big_hint": "Use AM as the base and the rectangle’s vertical side length as the height.",
+    "explanation": "Since M is the midpoint of AD, AM = 8 / 2 = 4. The altitude from C to AM has length AB = 6. The triangle’s area is (1/2) × 4 × 6 = 12. Thus, the correct answer is A."
   },
   {
     "id": 3,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 3.",
+    "type": "Statistics: Mean",
+    "question": "Four students take an exam. Three of their scores are 70, 80, and 90. If the average of their four scores is 70, then what is the remaining score?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "40",
+      "50",
+      "55",
+      "60",
+      "70"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 3.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 3, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 3 leads to Choice E (0-indexed option 4)."
+    "answer": 0,
+    "hint": "First find the total score needed for an average of 70.",
+    "big_hint": "Subtract the three known scores from the required total.",
+    "explanation": "The total of four scores must be 4 × 70 = 280. The remaining score is 280 − 70 − 80 − 90 = 40. Thus, the correct answer is A."
   },
   {
     "id": 4,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 4.",
+    "type": "Rate & Unit Conversion",
+    "question": "When Cheenu was a boy he could run 15 miles in 3 hours and 30 minutes. As an old man he can now walk 10 miles in 4 hours. How many more minutes per mile does Cheenu take walking now than he took running as a boy?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "6",
+      "10",
+      "15",
+      "18",
+      "30"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 4.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 4, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 4 leads to Choice A (0-indexed option 0)."
+    "answer": 1,
+    "hint": "Compare the two paces in minutes per mile.",
+    "big_hint": "Convert 3 hours 30 minutes to minutes before dividing by 15.",
+    "explanation": "As a boy, Cheenu ran 15 miles in 3 × 60 + 30 = 210 minutes, or 210 / 15 = 14 minutes per mile. Now he walks 10 miles in 4 × 60 = 240 minutes, or 240 / 10 = 24 minutes per mile. The difference is 24 − 14 = 10 minutes per mile. Thus, the correct answer is B."
   },
   {
     "id": 5,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 5.",
+    "type": "Number Theory: Remainders",
+    "question": "The number N is a two-digit number with the following properties: When N is divided by 9, the remainder is 1. When N is divided by 10, the remainder is 3. What is the remainder when N is divided by 11?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "0",
+      "2",
+      "4",
+      "5",
+      "7"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 5.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 5, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 5 leads to Choice B (0-indexed option 1)."
+    "answer": 4,
+    "hint": "The remainder when divided by 10 tells you the units digit of N.",
+    "big_hint": "List the two-digit numbers ending in 3 and test which has remainder 1 modulo 9.",
+    "explanation": "The number must end in 3, so the possibilities are 13, 23, 33, 43, 53, 63, 73, 83, and 93. Only 73 has remainder 1 when divided by 9, since its digit sum is 10. Finally, 73 = 6 × 11 + 7, so the requested remainder is 7. Thus, the correct answer is E."
   },
   {
     "id": 6,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 6.",
+    "type": "Statistics: Median",
+    "question": "The following bar graph represents the length (in letters) of the names of 19 people. The frequencies for name lengths 3, 4, 5, 6, and 7 are 7, 3, 1, 4, and 4, respectively. What is the median length of these names?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
     ],
-    "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 6.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 6, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 6 leads to Choice C (0-indexed option 2)."
+    "answer": 1,
+    "hint": "With 19 names, the median is the 10th value after sorting.",
+    "big_hint": "Count cumulative frequencies from the shortest names upward.",
+    "explanation": "With 19 people, the median is the 10th name length in sorted order. Seven names have length 3, and the next three have length 4, so the 10th value is 4. Thus, the correct answer is B."
   },
   {
     "id": 7,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 7.",
+    "type": "Number Theory: Perfect Squares",
+    "question": "Which of the following numbers is not a perfect square?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1^2016",
+      "2^2017",
+      "3^2018",
+      "4^2019",
+      "5^2020"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 7.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 7, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 7 leads to Choice D (0-indexed option 3)."
+    "answer": 1,
+    "hint": "Even exponents automatically make perfect squares.",
+    "big_hint": "Also remember that a perfect-square base raised to any positive integer power stays a square.",
+    "explanation": "A number raised to an even exponent is a perfect square, so choices A, C, and E are squares. Since 4 is itself a square, 4^2019 is also a square. But 2^2017 has an odd exponent on the prime factor 2, so it is not a perfect square. Thus, the correct answer is B."
   },
   {
     "id": 8,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 8.",
+    "type": "Algebra: Summation Patterns",
+    "question": "Find the value of the expression 100 − 98 + 96 − 94 + 92 − 90 + ⋯ + 8 − 6 + 4 − 2.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "20",
+      "40",
+      "50",
+      "80",
+      "100"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 8.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 8, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 8 leads to Choice E (0-indexed option 4)."
+    "answer": 2,
+    "hint": "Group the expression into pairs of consecutive terms.",
+    "big_hint": "Count how many pairs of the form n − (n − 2) appear.",
+    "explanation": "Group the terms as (100 − 98) + (96 − 94) + ⋯ + (4 − 2). Each pair equals 2, and there are 25 pairs. The sum is 2 × 25 = 50. Thus, the correct answer is C."
   },
   {
     "id": 9,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 9.",
+    "type": "Number Theory: Prime Factorization",
+    "question": "What is the sum of the distinct prime integer divisors of 2016?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "9",
+      "12",
+      "16",
+      "49",
+      "63"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 9.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 9, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 9 leads to Choice A (0-indexed option 0)."
+    "answer": 1,
+    "hint": "Factor 2016 into primes.",
+    "big_hint": "The word “distinct” means to count each prime divisor only once.",
+    "explanation": "The prime factorization is 2016 = 2^5 × 3^2 × 7. Its distinct prime divisors are 2, 3, and 7, whose sum is 2 + 3 + 7 = 12. Thus, the correct answer is B."
   },
   {
     "id": 10,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 10.",
+    "type": "Algebra: Custom Operations",
+    "question": "Suppose that a * b means 3a − b. What is the value of x if 2 * (5 * x) = 1?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1/10",
+      "2",
+      "10/3",
+      "10",
+      "14"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 10.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 10, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 10 leads to Choice B (0-indexed option 1)."
+    "answer": 3,
+    "hint": "Start by simplifying the inner operation 5 * x.",
+    "big_hint": "Apply the definition a * b = 3a − b twice, from the inside out.",
+    "explanation": "First, 5 * x = 3(5) − x = 15 − x. Applying the operation again gives 2 * (15 − x) = 3(2) − (15 − x) = x − 9. Thus x − 9 = 1, so x = 10. The correct answer is D."
   },
   {
     "id": 11,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 11.",
+    "type": "Number Theory: Digits",
+    "question": "Determine how many two-digit numbers satisfy the following property: When the number is added to the number obtained by reversing its digits, the sum is 132.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "5",
+      "7",
+      "9",
+      "11",
+      "12"
     ],
-    "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 11.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 11, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 11 leads to Choice C (0-indexed option 2)."
+    "answer": 1,
+    "hint": "Write the two-digit number as 10a + b.",
+    "big_hint": "Adding the reversed number gives 11(a + b).",
+    "explanation": "Let a be the tens digit and b the units digit. Adding the number and its reversal gives (10a + b) + (10b + a) = 11(a + b) = 132, so a + b = 12. The valid digit pairs are (3,9), (4,8), (5,7), (6,6), (7,5), (8,4), and (9,3), giving 7 numbers. Thus, the correct answer is B."
   },
   {
     "id": 12,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 12.",
+    "type": "Ratios & Fractions",
+    "question": "Jefferson Middle School has the same number of boys and girls. Three-fourths of the girls and two-thirds of the boys went on a field trip. What fraction of the students on the field trip were girls? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1/2",
+      "9/17",
+      "7/13",
+      "2/3",
+      "14/15"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 12.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 12, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 12 leads to Choice D (0-indexed option 3)."
+    "answer": 1,
+    "hint": "Choose a convenient equal number of boys and girls.",
+    "big_hint": "Using 12 boys and 12 girls makes both fractions whole numbers.",
+    "explanation": "Suppose there are 12 girls and 12 boys. Then 3/4 of 12 = 9 girls and 2/3 of 12 = 8 boys go on the trip. The fraction of field-trip students who are girls is 9 / (9 + 8) = 9/17. Thus, the correct answer is B."
   },
   {
     "id": 13,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 13.",
+    "type": "Probability: Counting",
+    "question": "Two different numbers are randomly selected from the set {−2, −1, 0, 3, 4, 5} and multiplied together. What is the probability that the product is 0? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1/6",
+      "1/5",
+      "1/4",
+      "1/3",
+      "1/2"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 13.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 13, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 13 leads to Choice E (0-indexed option 4)."
+    "answer": 3,
+    "hint": "A product is 0 exactly when one of the selected numbers is 0.",
+    "big_hint": "Count selections containing 0 out of all ways to choose two different numbers.",
+    "explanation": "There are C(6,2) = 15 ways to select two different numbers. A product is 0 exactly when one selected number is 0, and there are 5 choices for the other number. The probability is 5/15 = 1/3. Thus, the correct answer is D."
   },
   {
     "id": 14,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 14.",
+    "type": "Rate & Unit Conversion",
+    "question": "Karl’s car uses a gallon of gas every 35 miles, and his gas tank holds 14 gallons when it is full. One day, Karl started with a full tank of gas, drove 350 miles, bought 8 gallons of gas, and continued driving to his destination. When he arrived, his gas tank was half full. How many miles did Karl drive that day?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "525",
+      "560",
+      "595",
+      "665",
+      "735"
     ],
     "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 14.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 14, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 14 leads to Choice A (0-indexed option 0)."
+    "hint": "Track gallons of gas rather than miles at first.",
+    "big_hint": "After the 350-mile drive and the refill, compare the new amount of gas to half a tank.",
+    "explanation": "Driving 350 miles uses 350/35 = 10 gallons, leaving 14 − 10 = 4 gallons. After buying 8 gallons, the tank contains 12 gallons. Arriving half full means 7 gallons remain, so 12 − 7 = 5 gallons were used after the refill. That is 5 × 35 = 175 miles. Total distance = 350 + 175 = 525 miles. Thus, the correct answer is A."
   },
   {
     "id": 15,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 15.",
+    "type": "Number Theory: Divisibility & Exponents",
+    "question": "What is the largest power of 2 that is a divisor of 13^4 − 11^4?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "8",
+      "16",
+      "32",
+      "64",
+      "128"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 15.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 15, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 15 leads to Choice B (0-indexed option 1)."
+    "answer": 2,
+    "hint": "Factor 13^4 − 11^4 as a difference of squares.",
+    "big_hint": "After factoring, count only the powers of 2 in the product.",
+    "explanation": "Using the difference of squares, 13^4 − 11^4 = (13^2 + 11^2)(13^2 − 11^2) = 290 × 48 = 32 × 435. Since 435 is odd, the largest power of 2 dividing the expression is 32. Thus, the correct answer is C."
   },
   {
     "id": 16,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 16.",
+    "type": "Rates: Relative Speed",
+    "question": "Annie and Bonnie are running laps around a 400-meter oval track. They started together, but Annie has pulled ahead, because she runs 25% faster than Bonnie. How many laps will Annie have run when she first catches up to Bonnie from behind?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1 1/4",
+      "3 1/3",
+      "4",
+      "5",
+      "25"
     ],
-    "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 16.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 16, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 16 leads to Choice C (0-indexed option 2)."
+    "answer": 3,
+    "hint": "A 25% faster pace means Annie runs 5/4 as far as Bonnie in the same time.",
+    "big_hint": "Annie first passes Bonnie when she has gained one full lap.",
+    "explanation": "For every lap Bonnie runs, Annie runs 1 1/4 laps, gaining 1/4 lap. To gain one full lap, Bonnie must run 4 laps. By then Annie has run 4 × 5/4 = 5 laps. Thus, the correct answer is D."
   },
   {
     "id": 17,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 17.",
+    "type": "Counting: Permutations & Restrictions",
+    "question": "An ATM password at Fred’s Bank is composed of four digits from 0 to 9, with repeated digits allowable. If no password may begin with the sequence 9, 1, 1, then how many passwords are possible?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "30",
+      "7290",
+      "9000",
+      "9990",
+      "9999"
     ],
     "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 17.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 17, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 17 leads to Choice D (0-indexed option 3)."
+    "hint": "First count all four-digit passwords when leading zeroes are allowed.",
+    "big_hint": "Then subtract the passwords whose first three digits are forced to be 9, 1, 1.",
+    "explanation": "There are 10 choices for each of the four digits, giving 10^4 = 10,000 passwords. Exactly 10 passwords begin with 9, 1, 1, because the final digit can be anything. Therefore, 10,000 − 10 = 9,990 passwords are allowed. Thus, the correct answer is D."
   },
   {
     "id": 18,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 18.",
+    "type": "Counting: Elimination",
+    "question": "In an All-Area track meet, 216 sprinters enter a 100-meter dash competition. The track has 6 lanes, so only 6 sprinters can compete at a time. At the end of each race, the five non-winners are eliminated, and the winner will compete again in a later race. How many races are needed to determine the champion sprinter?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "36",
+      "42",
+      "43",
+      "60",
+      "72"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 18.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 18, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 18 leads to Choice E (0-indexed option 4)."
+    "answer": 2,
+    "hint": "Think about how many sprinters are eliminated in each race.",
+    "big_hint": "To leave one champion from 216 sprinters, all but one sprinter must be eliminated.",
+    "explanation": "Each race eliminates 5 sprinters. To leave one champion, 216 − 1 = 215 sprinters must be eliminated. Therefore, 215 / 5 = 43 races are required. Thus, the correct answer is C."
   },
   {
     "id": 19,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 19.",
+    "type": "Algebra: Consecutive Integers",
+    "question": "The sum of 25 consecutive even integers is 10,000. What is the largest of these 25 consecutive even integers?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "360",
+      "388",
+      "412",
+      "416",
+      "424"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 19.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 19, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 19 leads to Choice A (0-indexed option 0)."
+    "answer": 4,
+    "hint": "For an odd number of consecutive terms, the average is the middle term.",
+    "big_hint": "There are 12 even integers larger than the middle term.",
+    "explanation": "The average is 10,000 / 25 = 400, which is the middle integer. The largest is 12 even integers above it, so 400 + 12 × 2 = 424. Thus, the correct answer is E."
   },
   {
     "id": 20,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 20.",
+    "type": "Number Theory: Least Common Multiple",
+    "question": "The least common multiple of a and b is 12, and the least common multiple of b and c is 15. What is the least possible value of the least common multiple of a and c?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "20",
+      "30",
+      "60",
+      "120",
+      "180"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 20.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 20, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 20 leads to Choice B (0-indexed option 1)."
+    "answer": 0,
+    "hint": "Since b appears in both least common multiples, start with possible values of b.",
+    "big_hint": "Which factors of 12 and 15 must come from a and c because b cannot supply them?",
+    "explanation": "Since b divides both 12 and 15, it divides 3. Thus b cannot supply the factor 4 in lcm(a,b) or the factor 5 in lcm(b,c). We must have 4 dividing a and 5 dividing c, so lcm(a,c) is a multiple of 20. This minimum is attained by a = 4, b = 3, and c = 5. Thus, the correct answer is A."
   },
   {
     "id": 21,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 21.",
+    "type": "Probability: Sequential Events",
+    "question": "A box contains 3 red chips and 2 green chips. Chips are drawn randomly, one at a time without replacement, until all 3 of the reds are drawn or until both green chips are drawn. What is the probability that the 3 reds are drawn? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "3/10",
+      "2/5",
+      "1/2",
+      "3/5",
+      "2/3"
     ],
-    "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 21.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 21, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 21 leads to Choice C (0-indexed option 2)."
+    "answer": 1,
+    "hint": "The stopping result is determined by which color appears last in the full ordering of the chips.",
+    "big_hint": "Count equally likely positions for the two green chips among the five total chip positions.",
+    "explanation": "The 3 reds are drawn before both green chips exactly when a green chip is last in the full ordering. There are C(5,2) = 10 equally likely choices for the two green positions, and 4 have a green chip in the last position. The probability is 4/10 = 2/5. Thus, the correct answer is B."
   },
   {
     "id": 22,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 22.",
+    "type": "Geometry: Area",
+    "question": "Rectangle DEFA below is a 3 × 4 rectangle with DC = CB = BA = 1. What is the area of the shaded “bat wings”?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "2",
+      "2 1/2",
+      "3",
+      "3 1/2",
+      "4"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 22.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 22, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 22 leads to Choice D (0-indexed option 3)."
+    "answer": 2,
+    "hint": "Use the intersection point of the two diagonals that form the bat wings.",
+    "big_hint": "Similar triangles give the height of the small triangle cut off at the top.",
+    "explanation": "Let H be the intersection of CF and BE, and let I and G be the midpoints of AD and EF. Triangle BCE has area (1/2) × 1 × 4 = 2. By symmetry, triangles BCH and EFH are similar. Their bases are in the ratio 1:3, so their altitudes are also in that ratio; this gives IH = 1. Thus triangle BCH has area (1/2) × 1 × 1 = 1/2, and triangle ECH has area 2 − 1/2 = 3/2. The two shaded wings have total area 2 × 3/2 = 3. Thus, the correct answer is C."
   },
   {
     "id": 23,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 23.",
+    "type": "Geometry: Circles & Angles",
+    "question": "Two congruent circles centered at points A and B each pass through the other circle’s center. The line containing both A and B is extended to intersect the circles at points C and D. The circles intersect at two points, one of which is E. What is the degree measure of angle CED?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "90",
+      "105",
+      "120",
+      "135",
+      "150"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 23.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 23, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 23 leads to Choice E (0-indexed option 4)."
+    "answer": 2,
+    "hint": "The centers and one intersection point form an equilateral triangle.",
+    "big_hint": "Use the fact that angles subtending diameters are right angles.",
+    "explanation": "AE = EB = AB because they are radii of congruent circles, so triangle AEB is equilateral and angle AEB = 60°. DB and AC are diameters, so angles DEB and AEC are each 90°. Therefore angle CED = 90° + 90° − 60° = 120°. Thus, the correct answer is C."
   },
   {
     "id": 24,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 24.",
+    "type": "Number Theory: Divisibility & Digits",
+    "question": "The digits 1, 2, 3, 4, and 5 are each used once to write a five-digit number PQRST. The three-digit number PQR is divisible by 4, the three-digit number QRS is divisible by 5, and the three-digit number RST is divisible by 3. What is P?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ],
     "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 24.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 24, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 24 leads to Choice A (0-indexed option 0)."
+    "hint": "The divisibility by 5 condition determines S.",
+    "big_hint": "Once S is known, list the possible two-digit endings QR that make PQR divisible by 4.",
+    "explanation": "Since QRS is divisible by 5, S = 5. Since PQR is divisible by 4, QR must be 12, 24, or 32. If QR = 12 or 32, then R = 2 and RST cannot be divisible by 3 with the remaining digits. Thus QR = 24, so R = 4 and RST = 45T. Only T = 3 makes 453 divisible by 3. The remaining digits give PQRST = 12453, so P = 1. Thus, the correct answer is A."
   },
   {
     "id": 25,
-    "type": "AMC 8 Problem Solving",
-    "question": "2016 AMC 8 Problem 25.",
+    "type": "Geometry: Semicircle & Similarity",
+    "question": "A semicircle is inscribed in an isosceles triangle with base 16 and height 15 so that the diameter of the semicircle is contained in the base of the triangle as shown. What is the radius of the semicircle? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "4√3",
+      "120/17",
+      "10",
+      "17√2/2",
+      "17√3/2"
     ],
     "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 25.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 25, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 25 leads to Choice B (0-indexed option 1)."
+    "hint": "Draw the radius to the point where the semicircle touches a side of the triangle.",
+    "big_hint": "Compare the area of the right half of the triangle using two different bases.",
+    "explanation": "Let O be the center of the semicircle, the midpoint of the triangle’s base. The right half of the isosceles triangle is a right triangle with legs 8 and 15, so its slanted side BC is 17 by the Pythagorean theorem. Its area using base 8 and height 15 is (1/2) × 8 × 15 = 60. The radius OE is perpendicular to the tangent side BC, so the same area is (1/2) × 17 × r. Hence 60 = 17r/2, giving r = 120/17. Thus, the correct answer is B."
   }
 ]

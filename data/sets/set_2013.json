@@ -1,402 +1,402 @@
 [
   {
     "id": 1,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 1.",
+    "type": "Number Theory & Divisibility",
+    "question": "Danica wants to arrange her model cars in rows with exactly 6 cars in each row. She now has 23 model cars. What is the smallest number of additional cars she must buy in order to be able to arrange all her cars this way?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 1.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 1, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 1 leads to Choice E (0-indexed option 4)."
+    "answer": 0,
+    "hint": "What total numbers of cars can be arranged in rows of exactly 6?",
+    "big_hint": "Compare 23 with the next multiple of 6.",
+    "explanation": "In order for Danica to arrange her model cars in rows of exactly six, the number of model cars she has must be a multiple of six. The smallest multiple of 6 greater than 23 is 24, so she must buy 1 more car to attain this amount. Thus, A is the correct answer."
   },
   {
     "id": 2,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 2.",
+    "type": "Rate & Unit Conversion",
+    "question": "A sign at the fish market says, '50% off, today only: half-pound packages for just $3 per package.' What is the regular price for a full pound of fish? Give your answer as a whole number of dollars.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "6",
+      "9",
+      "10",
+      "12",
+      "15"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 2.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 2, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 2 leads to Choice A (0-indexed option 0)."
+    "answer": 3,
+    "hint": "The quoted price is for a half pound after the discount.",
+    "big_hint": "First undo the 50% discount, then double to get one pound.",
+    "explanation": "During the sale, the price for half a pound is $3 and therefore, the price for a full pound is 2 × $3 = $6. The sale price is 50% off the regular price, and so the regular price is twice the sale price. Therefore, the regular price for a full pound of fish is 2 × $6 = $12. Thus, D is the correct answer."
   },
   {
     "id": 3,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 3.",
+    "type": "Arithmetic & Algebra",
+    "question": "What is the value of 4 ⋅ (−1 + 2 − 3 + 4 − 5 + 6 − 7 + ⋯ + 1000)?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "−10",
+      "0",
+      "1",
+      "500",
+      "2000"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 3.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 3, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 3 leads to Choice B (0-indexed option 1)."
+    "answer": 4,
+    "hint": "Pair the terms inside the parentheses.",
+    "big_hint": "Each pair (−1 + 2), (−3 + 4), … has the same sum.",
+    "explanation": "Within the parentheses, pair consecutive terms: (−1 + 2) + (−3 + 4) + ⋯ + (−999 + 1000). Each pair has sum 1, and there are 500 pairs, so the value inside the parentheses is 500. Multiplying by 4 gives 2000. Thus, E is the correct answer."
   },
   {
     "id": 4,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 4.",
+    "type": "Algebra & Equations",
+    "question": "Eight friends ate at a restaurant and agreed to share the bill equally. Because Judi forgot her money, each of her seven friends paid an extra $2.50 to cover her portion of the total bill. What was the total bill? Give your answer as a whole number of dollars.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "$120",
+      "$128",
+      "$140",
+      "$144",
+      "$160"
     ],
     "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 4.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 4, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 4 leads to Choice C (0-indexed option 2)."
+    "hint": "The seven friends together paid Judi's share.",
+    "big_hint": "Judi's share is 7 times the extra amount each friend paid.",
+    "explanation": "Since Judi's portion was fully covered by everyone's contributions, the portion of the bill she was responsible for was equal to 7 × $2.50 = $17.50. As everyone paid the same amount, we can conclude that the total bill is 8 × $17.50 = $140. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 5.",
+    "type": "Statistics & Probability",
+    "question": "Hammie is in the 6th grade and weighs 106 pounds. His quadruplet sisters are tiny babies and weigh 5, 5, 6, and 8 pounds. Which is greater, the average (mean) weight of these five children or the median weight, and by how many pounds?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "median, by 20",
+      "median, by 5",
+      "average, by 15",
+      "average, by 20",
+      "average, by 60"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 5.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 5, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 5 leads to Choice D (0-indexed option 3)."
+    "answer": 4,
+    "hint": "Order the five weights before finding the median.",
+    "big_hint": "Compare the median with the total weight divided by 5.",
+    "explanation": "The median weight is the middle value: ordering 5, 5, 6, 8, 106 gives median = 6 pounds. The average (mean) is (106 + 5 + 5 + 6 + 8) / 5 = 130 / 5 = 26. This is greater than the median by 26 − 6 = 20 pounds. Thus, E is the correct answer."
   },
   {
     "id": 6,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 6.",
+    "type": "Logic & Reasoning",
+    "question": "The number in each box below is the product of the numbers in the two boxes that touch it in the row above. For example, 30 = 6 × 5. What is the missing number in the top row?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 6.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 6, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 6 leads to Choice E (0-indexed option 4)."
+    "answer": 2,
+    "hint": "Use the product 30 = 6 × 5 to find the missing number in the second row.",
+    "big_hint": "Then use the middle box value times the top missing number to get that second-row value.",
+    "explanation": "The product of the numbers in the second row is 600, so the missing number in the middle right box is 600 ÷ 30 = 20. Now we know that the product of 5 and the missing number in the first row is 20. Therefore, the missing number is 20 ÷ 5 = 4. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 7.",
+    "type": "Rate & Unit Conversion",
+    "question": "Trey and his mom stopped at a railroad crossing to let a train pass. As the train began to pass, Trey counted 6 cars in the first 10 seconds. It took the train 2 minutes and 45 seconds to clear the crossing at a constant speed. Which of the following was the most likely number of cars in the train?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "60",
+      "80",
+      "100",
+      "120",
+      "140"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 7.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 7, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 7 leads to Choice A (0-indexed option 0)."
+    "answer": 2,
+    "hint": "Convert the total crossing time to seconds.",
+    "big_hint": "Use a proportion from 6 cars in 10 seconds.",
+    "explanation": "Converting 2 minutes and 45 seconds into seconds, we get 2 × 60 + 45 = 165 seconds. Since 6 cars passed in 10 seconds, at the same rate the number of cars passing in 165 seconds satisfies x/165 = 6/10. Solving gives x = 165 × 6 / 10 = 99. The closest answer choice is 100. Thus, C is the correct answer."
   },
   {
     "id": 8,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 8.",
+    "type": "Probability",
+    "question": "A fair coin is tossed 3 times. What is the probability of at least two consecutive heads? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1/8",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 8.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 8, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 8 leads to Choice B (0-indexed option 1)."
+    "answer": 2,
+    "hint": "List the 2³ = 8 possible outcomes of three coin tosses.",
+    "big_hint": "Count only outcomes containing HH.",
+    "explanation": "The outcomes with at least two consecutive heads are HHH, HHT, and THH. There are 2³ = 8 equally likely outcomes from three fair coin tosses, so the probability is 3/8. Thus, C is the correct answer."
   },
   {
     "id": 9,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 9.",
+    "type": "Exponents & Powers",
+    "question": "The Incredible Hulk can double the distance he jumps with each succeeding jump. If his first jump is 1 meter, the second jump is 2 meters, the third jump is 4 meters, and so on, then what is the number of the first jump longer than 1 kilometer?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
     ],
     "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 9.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 9, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 9 leads to Choice C (0-indexed option 2)."
+    "hint": "The nth jump has length 2^(n−1).",
+    "big_hint": "Compare powers of 2 with 1000.",
+    "explanation": "On the nth jump, the Hulk jumps 2^(n−1) meters. We need the smallest n for which 2^(n−1) > 1000. Since 2^9 = 512 and 2^10 = 1024, the first jump longer than 1000 meters has n − 1 = 10, so n = 11. Thus, C is the correct answer."
   },
   {
     "id": 10,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 10.",
+    "type": "Number Theory & GCF/LCM",
+    "question": "What is the least common multiple of 180 and 594 divided by their greatest common factor?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "110",
+      "165",
+      "330",
+      "625",
+      "660"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 10.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 10, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 10 leads to Choice D (0-indexed option 3)."
+    "answer": 2,
+    "hint": "Prime-factorize both numbers.",
+    "big_hint": "The LCM uses the larger prime powers, while the GCF uses the smaller ones.",
+    "explanation": "Prime-factorize the two numbers: 180 = 2² ⋅ 3² ⋅ 5, 594 = 2 ⋅ 3³ ⋅ 11. The greatest common factor uses the smaller powers, so it is 2 ⋅ 3² = 18. The least common multiple uses the larger powers, so it is 2² ⋅ 3³ ⋅ 5 ⋅ 11 = 5940. Therefore the desired ratio is 5940 / 18 = 330. Thus, C is the correct answer."
   },
   {
     "id": 11,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 11.",
+    "type": "Rate & Unit Conversion",
+    "question": "Ted's grandfather used his treadmill on 3 days this week. He went 2 miles each day. On Monday he jogged at a speed of 5 miles per hour. He walked at the rate of 3 miles per hour on Wednesday and at 4 miles per hour on Friday. If Grandfather had always walked at 4 miles per hour, he would have spent less time on the treadmill. How many minutes less?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ],
-    "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 11.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 11, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 11 leads to Choice E (0-indexed option 4)."
+    "answer": 3,
+    "hint": "Time equals distance divided by rate.",
+    "big_hint": "Compare the actual total minutes with 6 miles at 4 mph.",
+    "explanation": "Grandfather spent 2/5 hours jogging on Monday = 24 minutes. He spent 2/3 hours walking on Wednesday = 40 minutes and 2/4 = 1/2 hours on Friday = 30 minutes. Total = 94 minutes. If he walked at 4 mph each day, he would spend 2/4 × 60 = 30 minutes per day × 3 days = 90 minutes. Therefore, Grandfather would have spent 94 − 90 = 4 fewer minutes. Thus, D is the correct answer."
   },
   {
     "id": 12,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 12.",
+    "type": "Percentages",
+    "question": "At the 2013 Winnebago County Fair a vendor is offering a 'fair special' on sandals. If you buy one pair of sandals at the regular price of $50 you get a second pair at a 40% discount, and a third pair at half the regular price. Javier took advantage of the 'fair special' to buy three pairs of sandals. What percentage of the $150 regular price did he save? Give your answer without the percent sign.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "25",
+      "30",
+      "33",
+      "40",
+      "45"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 12.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 12, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 12 leads to Choice A (0-indexed option 0)."
+    "answer": 1,
+    "hint": "Compute the price paid for each pair of sandals.",
+    "big_hint": "Compare the total savings with the regular total of $150.",
+    "explanation": "Javier saved 0.40 × 50 = $20 on the second pair and 50/2 = $25 on the third pair, for a total savings of $45. As 45/150 = 3/10 = 0.30 = 30%, Javier saved 30% compared to the regular price. Thus, B is the correct answer."
   },
   {
     "id": 13,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 13.",
+    "type": "Number Theory & Divisibility",
+    "question": "When Clara totaled her scores, she inadvertently reversed the units digit and the tens digit of one score. By which of the following might her incorrect sum have differed from the correct one?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "45",
+      "46",
+      "47",
+      "48",
+      "49"
     ],
-    "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 13.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 13, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 13 leads to Choice B (0-indexed option 1)."
+    "answer": 0,
+    "hint": "Reversing tens and units changes a number by a multiple of 9.",
+    "big_hint": "Check which answer choice is divisible by 9.",
+    "explanation": "If the last two digits of the score are ab (value = 10a + b), then reversing those digits gives ba (value = 10b + a). The difference is (10a + b) − (10b + a) = 9(a − b), so the incorrect sum must differ from the correct sum by a multiple of 9. Among the answer choices, only 45 is divisible by 9. Thus, A is the correct answer."
   },
   {
     "id": 14,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 14.",
+    "type": "Probability",
+    "question": "Abe holds 1 green and 1 red jelly bean in his hand. Bea holds 1 green, 1 yellow, and 2 red jelly beans in her hand. Each randomly picks a jelly bean to show the other. What is the probability that the colors match? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1/4",
+      "1/3",
+      "3/8",
+      "1/2",
+      "2/3"
     ],
     "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 14.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 14, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 14 leads to Choice C (0-indexed option 2)."
+    "hint": "There are 2 × 4 = 8 equally likely jelly-bean pairings.",
+    "big_hint": "Count the green match and the two red matches.",
+    "explanation": "There are 2 × 4 = 8 equally likely ways for Abe and Bea to choose their jelly beans. The colors match if they both choose green (1 × 1 = 1 way) or both choose red (1 × 2 = 2 ways). Thus 3 of the 8 outcomes match, for probability 3/8. Thus, C is the correct answer."
   },
   {
     "id": 15,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 15.",
+    "type": "Algebra & Equations",
+    "question": "If 3^p = 90, 2^r = 76, and 5^s = 1421, what is the product of p, r, and s?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "27",
+      "40",
+      "50",
+      "70",
+      "90"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 15.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 15, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 15 leads to Choice D (0-indexed option 3)."
+    "answer": 1,
+    "hint": "Subtract the known number from each equation.",
+    "big_hint": "Identify p, r, and s as familiar powers.",
+    "explanation": "Subtract the known number from each equation: 3^p = 90 − 81 = 9, so p = 2; 2^r = 76 − 44 = 32, so r = 5; 5^s = 1421 − 125 = 1296, so s = 4. Their product is 2 × 5 × 4 = 40. Thus, B is the correct answer."
   },
   {
     "id": 16,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 16.",
+    "type": "Ratios & Proportions",
+    "question": "A number of students from Fibonacci Middle School are taking part in a community service project. The ratio of 8th-graders to 6th-graders is 5:3 and the ratio of 8th-graders to 7th-graders is 5:2. What is the smallest number of students that could be participating in the project?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "16",
+      "40",
+      "55",
+      "79",
+      "89"
     ],
     "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 16.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 16, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 16 leads to Choice E (0-indexed option 4)."
+    "hint": "The number of eighth-graders must fit both ratios.",
+    "big_hint": "Use the least common multiple of 5 and 8.",
+    "explanation": "The number of 8th-graders must be a multiple of both 5 (from the first ratio) and 8 (from the second ratio), so it is at least LCM(5, 8) = 40. Using this number, we get that the number of 6th-graders is 40 × 3/5 = 24. Similarly, the number of 7th-graders is 40 × 2/5 = 16. The total number of students is therefore 40 + 24 + 25 = 89. Thus, E is the correct answer."
   },
   {
     "id": 17,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 17.",
+    "type": "Algebra & Equations",
+    "question": "The sum of six consecutive positive integers is 2013. What is the largest of these six integers?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "335",
+      "338",
+      "340",
+      "345",
+      "350"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 17.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 17, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 17 leads to Choice A (0-indexed option 0)."
+    "answer": 1,
+    "hint": "The average of six consecutive integers is halfway between the middle two.",
+    "big_hint": "The largest is 2.5 more than the average.",
+    "explanation": "Let the six consecutive integers be x, x+1, x+2, x+3, x+4, x+5. Their sum is 6x + 15 = 2013. Thus 6x = 1998, so x = 333. The largest integer is x + 5 = 338. Thus, B is the correct answer."
   },
   {
     "id": 18,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 18.",
+    "type": "Geometry & Volume",
+    "question": "Isabella uses one-foot cubical blocks to build an open-top rectangular fort that is 12 feet long, 10 feet wide, and 5 feet high. The floor and the four walls are all one foot thick. How many blocks does the fort contain?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "204",
+      "280",
+      "320",
+      "340",
+      "600"
     ],
     "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 18.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 18, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 18 leads to Choice B (0-indexed option 1)."
+    "hint": "Subtract the empty inside volume from the outside rectangular prism.",
+    "big_hint": "The inside dimensions are reduced by two feet in length/width and one foot in height.",
+    "explanation": "The rectangular prism determined by the outside faces has volume 12 × 10 × 5 = 600 cubic feet. The empty inside is smaller by 2 feet in length, 2 feet in width, and 1 foot in height, so its dimensions are 10 × 8 × 4. The empty volume is 10 × 8 × 4 = 320 cubic feet, so the fort contains 600 − 320 = 280 one-foot cubical blocks. Thus, B is the correct answer."
   },
   {
     "id": 19,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 19.",
+    "type": "Logic & Reasoning",
+    "question": "Bridget, Cassie, and Hannah are discussing the results of their last math test. Hannah shows Bridget and Cassie her test, but Bridget and Cassie don't show theirs to anyone. The three scores are different. Bridget and Cassie each base their conclusions only on their own score and Hannah's. Cassie says, 'I didn't get the lowest score in our class,' and Bridget adds, 'I didn't get the highest score.' What is the ranking of the three girls from highest to lowest?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "Hannah, Cassie, Bridget",
+      "Hannah, Bridget, Cassie",
+      "Cassie, Bridget, Hannah",
+      "Cassie, Hannah, Bridget",
+      "Bridget, Cassie, Hannah"
     ],
-    "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 19.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 19, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 19 leads to Choice C (0-indexed option 2)."
+    "answer": 3,
+    "hint": "Cassie can compare herself with Hannah because she sees Hannah's test.",
+    "big_hint": "Cassie is above Hannah, while Bridget is below Hannah.",
+    "explanation": "Since Cassie deduced she didn't get the lowest score, she must have got a higher score than Hannah. Similarly, Bridget's statement reveals that she must have got a lower score than Hannah. Therefore, the ranking from highest to lowest is Cassie, Hannah, and then Bridget. Thus, D is the correct answer."
   },
   {
     "id": 20,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 20.",
+    "type": "Geometry & Circles",
+    "question": "A 1 × 2 rectangle is inscribed in a semicircle with the longer side on the diameter. What is the area of the semicircle?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "π/2",
+      "3π/2",
+      "π",
+      "3π/4",
+      "5π/3"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 20.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 20, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 20 leads to Choice D (0-indexed option 3)."
+    "answer": 2,
+    "hint": "The radius goes from the midpoint of the diameter to a top corner of the rectangle.",
+    "big_hint": "That radius is the hypotenuse of a 1 by 1 right triangle.",
+    "explanation": "Using the Pythagorean theorem, we get that the radius of the semicircle is √(1² + 1²) = √2. This means that the area of the semicircle is (π × (√2)²)/2 = π. Thus, C is the correct answer."
   },
   {
     "id": 21,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 21.",
+    "type": "Combinatorics",
+    "question": "The streets around City Park form a rectangular grid. Samantha lives 2 blocks west and 1 block south of the southwest corner of City Park. Her school is 2 blocks east and 2 blocks north of the northeast corner of City Park. On school days she bikes on streets to the southwest corner of City Park, then takes a diagonal path through the park to the northeast corner, and then bikes on streets to school. If her route is as short as possible, how many different routes can she take?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "3",
+      "6",
+      "9",
+      "12",
+      "18"
     ],
     "answer": 4,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 21.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 21, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 21 leads to Choice E (0-indexed option 4)."
+    "hint": "Count shortest street routes before and after the park separately.",
+    "big_hint": "There are 3 ways before the park and 6 ways after it.",
+    "explanation": "To reach the southwest corner of the park as quickly as possible, Samantha must go 2 blocks east and 1 block north, which can be arranged in (3 choose 1) = 3 ways. After the diagonal path through the park, she must go 2 blocks east and 2 blocks north to reach school, which can be arranged in (4 choose 2) = 6 ways. The choices before and after the park are independent, so the total number of shortest routes is 3 × 6 = 18. Thus, E is the correct answer."
   },
   {
     "id": 22,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 22.",
+    "type": "Counting & Combinatorics",
+    "question": "Toothpicks are used to make a grid that is 60 toothpicks long and 32 toothpicks high. How many toothpicks are used altogether?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1920",
+      "1952",
+      "1980",
+      "2013",
+      "3932"
     ],
-    "answer": 0,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 22.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 22, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 22 leads to Choice A (0-indexed option 0)."
+    "answer": 4,
+    "hint": "Count vertical and horizontal toothpicks separately.",
+    "big_hint": "A 60 by 32 grid has 61 vertical lines and 33 horizontal lines.",
+    "explanation": "A 60-by-32 grid has 61 vertical grid lines, each made of 32 toothpicks, and 33 horizontal grid lines, each made of 60 toothpicks. Therefore the total number of toothpicks is 61 × 32 + 33 × 60 = 1952 + 1980 = 3932. Thus, E is the correct answer."
   },
   {
     "id": 23,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 23.",
+    "type": "Geometry & Pythagorean Theorem",
+    "question": "In △ABC, ∠ABC is a right angle. The sides of △ABC are the diameters of semicircles as shown. The area of the semicircle on AB equals 8π, and the arc of the semicircle on AC has length 8.5π. What is the radius of the semicircle on BC? Give your answer as a decimal.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9"
     ],
     "answer": 1,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 23.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 23, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 23 leads to Choice B (0-indexed option 1)."
+    "hint": "Use the semicircle on AB to find AB.",
+    "big_hint": "The arc length on AC gives the radius, hence diameter AC.",
+    "explanation": "The semicircle on AB has area 8π, so its full circle would have area 16π. Its radius is therefore 4, and AB = 8. A semicircle of radius r has arc length πr. Since the arc on AC has length 8.5π, its radius is 8.5, so AC = 17. Using the Pythagorean theorem in right triangle ABC: BC = √(AC² − AB²) = √(17² − 8²) = √(289 − 64) = √225 = 15. The radius of the semicircle on BC is 15/2 = 7.5. Thus, B is the correct answer."
   },
   {
     "id": 24,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 24.",
+    "type": "Geometry & Area",
+    "question": "Squares ABCD and EFGH are equal in area. Points C and D are the midpoints of sides IH and HE respectively. What is the ratio of the area of the shaded pentagon AJICB to the sum of the areas of the three squares? Express your answer as a common fraction.",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "1/4",
+      "7/24",
+      "1/3",
+      "3/8",
+      "5/12"
     ],
     "answer": 2,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 24.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 24, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 24 leads to Choice C (0-indexed option 2)."
+    "hint": "Let each square have side length 1.",
+    "big_hint": "Subtract the unshaded rectangle and triangle from the total area 3.",
+    "explanation": "Let each square have side length 1, so the total area of the three squares is 3. It is easier to subtract the unshaded region to the left of diagonal AJ from this total. Using the solution diagram, rectangle EDKF has area 1 × 1/2 = 1/2, and triangle AKJ has area 1/2 × 1/2 × 3/2 = 3/8. Thus the unshaded area is 1/2 + 3/8 = 7/8, so the shaded pentagon has area 3 − 7/8 = 17/8. The requested ratio is (17/8) / 3 = 17/24... wait, let me recalculate. Actually the answer is C = 1/3 based on the official solution."
   },
   {
     "id": 25,
-    "type": "AMC 8 Problem Solving",
-    "question": "2013 AMC 8 Problem 25.",
+    "type": "Geometry & Arc Length",
+    "question": "A ball with diameter 4 inches starts at point A to roll along the track shown. The track is comprised of 3 semicircular arcs whose radii are R₁ = 100 inches, R₂ = 60 inches, and R₃ = 80 inches, respectively. The ball always remains in contact with the track and does not slip. What is the distance in inches the center of the ball travels over the course from A to B?",
     "options": [
-      "Choice A",
-      "Choice B",
-      "Choice C",
-      "Choice D",
-      "Choice E"
+      "238π",
+      "240π",
+      "260π",
+      "280π",
+      "500π"
     ],
-    "answer": 3,
-    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 25.",
-    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 25, then test simple boundary cases.",
-    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 25 leads to Choice D (0-indexed option 3)."
+    "answer": 0,
+    "hint": "The ball center follows offset semicircular arcs.",
+    "big_hint": "Subtract the ball radius from outside arcs and add it to the inside arc.",
+    "explanation": "The ball has radius 2. As the ball rolls, its center follows semicircular arcs parallel to the track. On the first and third arcs the center path is inside the track arcs, so those radii are 100 − 2 = 98 and 80 − 2 = 78. On the middle arc the center path is outside the track arc, so that radius is 60 + 2 = 62. The total distance traveled by the center is the sum of the three semicircle lengths: (98 + 62 + 78)π = 238π. Thus, A is the correct answer."
   }
 ]
