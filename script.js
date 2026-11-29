@@ -33,6 +33,12 @@ let calculatorVisible = true;
 const setProblemCache = new Map();
 const selectedWrongAnswers = new Set();
 let typeLoadGeneration = 0;
+let soundEffectsEnabled = true;
+let musicEnabled = false;
+let audioContext = null;
+let musicInterval = null;
+let musicNoteIndex = 0;
+const MUSIC_NOTES = [261.63, 329.63, 392, 329.63, 293.66, 349.23, 440, 349.23];
 
 async function sha256(value) {
   const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
@@ -72,6 +78,9 @@ function saveHistorySession(session) {
 }
 
 function showScreen(id) {
+  if (id !== "quiz-screen" && musicEnabled) {
+    setMusicEnabled(false);
+  }
   document.querySelectorAll(".screen").forEach(screen => screen.classList.add("hidden"));
   document.getElementById(id).classList.remove("hidden");
 }
@@ -594,6 +603,93 @@ function renderCalculatorVisibility() {
   toggle.setAttribute("aria-expanded", String(calculatorVisible));
 }
 
+document.getElementById("sound-toggle").addEventListener("click", () => {
+  soundEffectsEnabled = !soundEffectsEnabled;
+  renderAudioControls();
+});
+
+document.getElementById("music-toggle").addEventListener("click", async () => {
+  if (musicEnabled) {
+    setMusicEnabled(false);
+    return;
+  }
+
+  try {
+    await startBackgroundMusic();
+    setMusicEnabled(true);
+  } catch (error) {
+    reportAudioError(error);
+  }
+});
+
+function getAudioContext() {
+  const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextConstructor) {
+    throw new Error("Audio is not supported by this browser.");
+  }
+  if (!audioContext) audioContext = new AudioContextConstructor();
+  return audioContext;
+}
+
+async function playTone(frequency, duration, waveform, volume) {
+  const context = getAudioContext();
+  if (context.state === "suspended") await context.resume();
+
+  const oscillator = context.createOscillator();
+  const gain = context.createGain();
+  const startTime = context.currentTime;
+  oscillator.type = waveform;
+  oscillator.frequency.setValueAtTime(frequency, startTime);
+  gain.gain.setValueAtTime(0.0001, startTime);
+  gain.gain.exponentialRampToValueAtTime(volume, startTime + 0.02);
+  gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+  oscillator.connect(gain);
+  gain.connect(context.destination);
+  oscillator.start(startTime);
+  oscillator.stop(startTime + duration);
+}
+
+function playAnswerSound(correct) {
+  if (!soundEffectsEnabled) return;
+  const frequency = correct ? 784 : 220;
+  const waveform = correct ? "sine" : "triangle";
+  void playTone(frequency, 0.2, waveform, 0.07).catch(reportAudioError);
+}
+
+async function startBackgroundMusic() {
+  const context = getAudioContext();
+  if (context.state === "suspended") await context.resume();
+  clearInterval(musicInterval);
+  musicNoteIndex = 0;
+
+  const playNextNote = () => {
+    const frequency = MUSIC_NOTES[musicNoteIndex % MUSIC_NOTES.length];
+    musicNoteIndex++;
+    void playTone(frequency, 0.42, "sine", 0.025).catch(reportAudioError);
+  };
+  playNextNote();
+  musicInterval = setInterval(playNextNote, 500);
+}
+
+function setMusicEnabled(enabled) {
+  musicEnabled = enabled;
+  if (!enabled) clearInterval(musicInterval);
+  renderAudioControls();
+}
+
+function renderAudioControls() {
+  const soundToggle = document.getElementById("sound-toggle");
+  const musicToggle = document.getElementById("music-toggle");
+  soundToggle.textContent = `Sound effects: ${soundEffectsEnabled ? "On" : "Off"}`;
+  soundToggle.setAttribute("aria-pressed", String(soundEffectsEnabled));
+  musicToggle.textContent = `Music: ${musicEnabled ? "On" : "Off"}`;
+  musicToggle.setAttribute("aria-pressed", String(musicEnabled));
+}
+
+function reportAudioError(error) {
+  document.getElementById("audio-status").textContent = `Audio unavailable: ${error.message}`;
+}
+
 function clearCalculator() {
   calculatorExpression = "";
   calculatorResultDisplayed = false;
@@ -765,6 +861,7 @@ function handleAnswer(selectedIndex, selectedButton) {
   if (buttons[selectedIndex]?.disabled) return;
 
   const correct = selectedIndex === problem.answer;
+  playAnswerSound(correct);
   attemptsForCurrentProblem++;
 
   if (!correct && attemptsForCurrentProblem === 1) {

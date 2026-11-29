@@ -34,7 +34,7 @@
   {
     "id": 3,
     "type": "Word Problems & Fractions",
-    "question": "Granny Smith has \$63. Elberta has \$2 more than Anjou and Anjou has one-third as much as Granny Smith. How many dollars does Elberta have?",
+    "question": "Granny Smith has $63. Elberta has $2 more than Anjou and Anjou has one-third as much as Granny Smith. How many dollars does Elberta have?",
     "options": [
       "17",
       "18",
@@ -43,9 +43,9 @@
       "23"
     ],
     "answer": 4,
-    "hint": "Find one-third of Granny Smith's money (\$63) first.",
-    "big_hint": "Anjou has \$63 / 3 = \$21, and Elberta has \$2 more than Anjou.",
-    "explanation": "Anjou has one-third of \$63, which is \$63 / 3 = \$21. Elberta has \$2 more than Anjou, so Elberta has \$21 + \$2 = \$23. Thus, the correct answer is E."
+    "hint": "Find one-third of Granny Smith's money ($63) first.",
+    "big_hint": "Anjou has $63 / 3 = $21, and Elberta has $2 more than Anjou.",
+    "explanation": "Anjou has one-third of $63, which is $63 / 3 = $21. Elberta has $2 more than Anjou, so Elberta has $21 + $2 = $23. Thus, the correct answer is E."
   },
   {
     "id": 4,
@@ -148,16 +148,16 @@
     "type": "Percentages & Coins",
     "question": "A coin collector buys four state quarters at a percentage above face value. What total amount does the collector pay? [Diagram/rate-dependent]",
     "options": [
-      "\$1.25",
-      "\$1.50",
-      "\$1.75",
-      "\$2.00",
-      "\$2.25"
+      "$1.25",
+      "$1.50",
+      "$1.75",
+      "$2.00",
+      "$2.25"
     ],
     "answer": 0,
-    "hint": "Four state quarters have a face value of 4 × \$0.25 = \$1.00.",
-    "big_hint": "Multiply \$1.00 by the given percentage multiplier (125% -> \$1.25).",
-    "explanation": "Four state quarters have a face value of \$1.00, and applying the collector's markup gives \$1.25. Thus, the correct answer is A."
+    "hint": "Four state quarters have a face value of 4 × $0.25 = $1.00.",
+    "big_hint": "Multiply $1.00 by the given percentage multiplier (125% -> $1.25).",
+    "explanation": "Four state quarters have a face value of $1.00, and applying the collector's markup gives $1.25. Thus, the correct answer is A."
   },
   {
     "id": 11,

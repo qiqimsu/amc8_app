@@ -123,8 +123,15 @@
         <span id="round-indicator"></span>
         <span id="timer">00:00</span>
         <span id="progress-indicator"></span>
+        <button id="sound-toggle" class="btn-secondary audio-toggle" type="button" aria-pressed="true">
+          Sound effects: On
+        </button>
+        <button id="music-toggle" class="btn-secondary audio-toggle" type="button" aria-pressed="false">
+          Music: Off
+        </button>
         <button id="calculator-toggle" class="btn-secondary" type="button"
           aria-controls="calculator-panel" aria-expanded="true">Hide calculator</button>
+        <span id="audio-status" class="audio-status" aria-live="polite"></span>
       </header>
       <div class="quiz-layout">
         <article class="card question-card">
