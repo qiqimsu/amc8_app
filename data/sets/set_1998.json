@@ -130,18 +130,18 @@
   {
     "id": 9,
     "type": "Successive Discounts",
-    "question": "For a sale, a store owner reduces the price of a \$10 scarf by 20%. Later the price is lowered again, this time by one-half the reduced price. What is the price now?",
+    "question": "For a sale, a store owner reduces the price of a $10 scarf by 20%. Later the price is lowered again, this time by one-half the reduced price. What is the price now?",
     "options": [
-      "\$2.00",
-      "\$3.75",
-      "\$4.00",
-      "\$4.90",
-      "\$6.40"
+      "$2.00",
+      "$3.75",
+      "$4.00",
+      "$4.90",
+      "$6.40"
     ],
     "answer": 2,
     "hint": "Find the price after a 20% discount first, then take half of that reduced price.",
-    "big_hint": "A 20% discount on \$10 leaves \$8; cutting \$8 in half gives \$4.",
-    "explanation": "Reducing \$10 by 20% gives \$10 × 0.80 = \$8. Lowering the price by one-half of that reduced price gives \$8 / 2 = \$4.00. Thus, the correct answer is C."
+    "big_hint": "A 20% discount on $10 leaves $8; cutting $8 in half gives $4.",
+    "explanation": "Reducing $10 by 20% gives $10 × 0.80 = $8. Lowering the price by one-half of that reduced price gives $8 / 2 = $4.00. Thus, the correct answer is C."
   },
   {
     "id": 10,
