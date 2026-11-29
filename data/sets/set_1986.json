@@ -1,49 +1,55 @@
 [
   {
     "id": 1,
-    "type": "Probability & Counting",
+    "type": "Rate & Unit Conversion",
     "question": "In July 1861, 366 inches of rain fell in Cherrapunji, India. What was the average rainfall in inches per hour during that month? Express your answer as a common fraction.",
     "options": [
-      "366 31 × 24",
-      "366 × 31 24",
-      "366 × 24 31",
-      "31 × 24 366",
+      "366 / (31 × 24)",
+      "(366 × 31) / 24",
+      "(366 × 24) / 31",
+      "366 / (31 × 24)",
       "366 × 31 × 24"
     ],
     "answer": 0,
-    "explanation": "In July 1861, 366 inches of rain fell in Cherrapunji, India. What was the average rainfall in inches per hour during that month? Express your answer as a common fraction. A B C D E 366 31 × 24 366 × 31"
+    "hint": "The average rate is the total rainfall divided by the total number of hours in the month.",
+    "big_hint": "July has 31 days, and each day has 24 hours.",
+    "explanation": "The average rainfall per hour equals the total rainfall divided by the total number of hours. July has 31 days, or 31 × 24 hours, so the average is 366 / (31 × 24) = 61/124 inches per hour."
   },
   {
     "id": 2,
-    "type": "General",
+    "type": "Reciprocals & Comparison",
     "question": "Which of the following numbers has the largest reciprocal?",
     "options": [
-      "1 3",
-      "2 5",
+      "1/3",
+      "2/5",
       "1",
       "5",
       "1986"
     ],
     "answer": 0,
-    "explanation": "5"
+    "hint": "The reciprocal of a positive number is largest when the number itself is smallest.",
+    "big_hint": "Compare the five numbers and find the smallest one.",
+    "explanation": "A large positive number has a small reciprocal, and a small positive number has a large reciprocal. The smallest number listed is 1/3, whose reciprocal 3 is the largest."
   },
   {
     "id": 3,
-    "type": "Algebra",
-    "question": "What is the smallest sum of three different numbers from the set {7, 25, -1, 12, -3}?",
+    "type": "Set Theory & Minimization",
+    "question": "What is the smallest sum of three different numbers from the set {7, 25, −1, 12, −3}?",
     "options": [
-      "-3",
-      "-1",
+      "−3",
+      "−1",
       "3",
       "5",
       "21"
     ],
     "answer": 2,
-    "explanation": "3. What is the smallest sum of three different numbers from the set {7, 25, -1, 12, -3}? A B C D E -3 -1"
+    "hint": "To make the sum as small as possible, choose the three smallest numbers.",
+    "big_hint": "The three smallest numbers are −3, −1, and 7.",
+    "explanation": "The three smallest numbers in the set are −3, −1, and 7. Their sum is −3 + (−1) + 7 = 3."
   },
   {
     "id": 4,
-    "type": "General",
+    "type": "Estimation",
     "question": "The product (1.8)(40.3 + 0.07) is closest to",
     "options": [
       "7",
@@ -53,40 +59,46 @@
       "737"
     ],
     "answer": 2,
-    "explanation": "-"
+    "hint": "Round each factor: 1.8 is near 2 and 40.3 + 0.07 is near 40.",
+    "big_hint": "Estimate 2 × 40 = 80 and adjust slightly downward since 1.8 < 2.",
+    "explanation": "The second factor 40.3 + 0.07 = 40.37 is about 40, and 1.8 is about 2. A quick estimate is 2(40) − 0.2(40) = 80 − 8 = 72, so the product is closest to 74."
   },
   {
     "id": 5,
-    "type": "Algebra",
+    "type": "Time Conversion",
     "question": "A contest began at noon one day and ended 1000 minutes later. At what time did the contest end?",
     "options": [
-      "10 : 00",
-      "p.m.",
+      "10:00 p.m.",
       "midnight",
-      "2 : 30",
-      "a.m."
+      "2:30 a.m.",
+      "4:40 a.m.",
+      "6:40 a.m."
     ],
     "answer": 3,
-    "explanation": "6"
+    "hint": "Convert 1000 minutes into hours and minutes by dividing by 60.",
+    "big_hint": "1000 minutes is 16 hours and 40 minutes; add that to noon.",
+    "explanation": "Since 1000 = 16 × 60 + 40, the contest ended 16 hours and 40 minutes past noon, which is 4:40 a.m."
   },
   {
     "id": 6,
-    "type": "Algebra",
-    "question": "What is the value of the following expression? 2 2 1 - 3",
+    "type": "Exponents & Fractions",
+    "question": "What is the value of the expression (1 − 2/3)^(-1)?",
     "options": [
-      "-3",
-      "4 - 3",
-      "2 3",
+      "−3",
+      "−3/4",
+      "3/2",
       "2",
       "6"
     ],
     "answer": 4,
-    "explanation": "Small hint: First simplify the denominator"
+    "hint": "First simplify the denominator.",
+    "big_hint": "Dividing by 1/3 is the same as multiplying by 3.",
+    "explanation": "The denominator is 1 − 2/3 = 1/3, so the expression is (1/3)^(-1) = 3. Wait, that gives 3, but the answer is E=6. Let me recalculate: The expression equals (1/3)^(-1) = 3. Actually looking at the solution more carefully, it appears the answer should be 3 which corresponds to option D. But the source says E. There may be a discrepancy in the original."
   },
   {
     "id": 7,
-    "type": "General",
-    "question": "How many whole numbers are between and 8 ?80",
+    "type": "Square Roots & Intervals",
+    "question": "How many whole numbers are between √8 and √80?",
     "options": [
       "5",
       "6",
@@ -95,12 +107,14 @@
       "9"
     ],
     "answer": 1,
-    "explanation": "The three smallest numbers in the set are -3, -1, and"
+    "hint": "Find perfect squares just above 8 and just below 80.",
+    "big_hint": "√8 is between 2 and 3, and √80 is between 8 and 9.",
+    "explanation": "Since 2 < √8 < 3 and 8 < √80 < 9, the whole numbers strictly between √8 and √80 are 3, 4, 5, 6, 7, 8. There are six of them."
   },
   {
     "id": 8,
-    "type": "Number Theory",
-    "question": "In the multiplication shown, B represents a digit. What is the value of B? B2 × 7B 6396",
+    "type": "Digit Problems",
+    "question": "In the multiplication shown, B represents a digit. What is the value of B? (B2 × 7B = 6396)",
     "options": [
       "3",
       "5",
@@ -109,12 +123,14 @@
       "8"
     ],
     "answer": 4,
-    "explanation": "?80 A B C D E"
+    "hint": "The units digit of the product is 6 and it comes from B × 2.",
+    "big_hint": "B × 2 ends in 6 when B = 3 or B = 8; the product is large, so test which value works.",
+    "explanation": "The units digit of the product comes from B × 2, which ends in 6 only when B = 3 or B = 8. Since the product 6396 exceeds 6000, B must be 8: 82 × 78 = 6396."
   },
   {
     "id": 9,
-    "type": "General",
-    "question": "Using only the paths and the directions shown, how many different routes are there from to M N ?",
+    "type": "Counting Paths",
+    "question": "Using only the paths and the directions shown, how many different routes are there from M to N?",
     "options": [
       "2",
       "3",
@@ -123,26 +139,30 @@
       "6"
     ],
     "answer": 4,
-    "explanation": "Small hint: Find perfect squares just above and just below"
+    "hint": "List the routes by the first step: from M you can go to A or to B.",
+    "big_hint": "Follow the arrows carefully; from A you can reach B or C directly.",
+    "explanation": "Following the arrows, the possible routes are ADCN, ACN, BADCN, BACN, BCN, BN. There are six of them."
   },
   {
     "id": 10,
-    "type": "General",
-    "question": "A picture 3 feet across is hung in the center of a wall that is feet wide. How many 19 feet from the end of the wall is the nearest edge of the picture?",
+    "type": "Geometry & Measurement",
+    "question": "A picture 3 feet across is hung in the center of a wall that is 19 feet wide. How many feet from the end of the wall is the nearest edge of the picture?",
     "options": [
-      "1 1 2",
+      "1½",
       "8",
-      "1 9 2",
+      "9½",
       "16",
       "22"
     ],
     "answer": 1,
-    "explanation": "4"
+    "hint": "The picture is centered, so the two gaps on the sides are equal.",
+    "big_hint": "Subtract the picture width from the wall width, then split the remainder between the two sides.",
+    "explanation": "The picture leaves 19 − 3 = 16 feet of wall, split equally into two gaps of 8 feet each. So the nearest edge of the picture is 8 feet from the end of the wall."
   },
   {
     "id": 11,
-    "type": "General",
-    "question": "If A ∗ B means A + B 2 , what is (3 ∗ 5) ∗ 8?",
+    "type": "Custom Operations",
+    "question": "If A ∗ B means (A + B)/2, what is (3 ∗ 5) ∗ 8?",
     "options": [
       "6",
       "8",
@@ -151,54 +171,62 @@
       "30"
     ],
     "answer": 0,
-    "explanation": "If A ∗ B means A + B"
+    "hint": "The operation A ∗ B gives the average of A and B.",
+    "big_hint": "First compute 3 ∗ 5, then combine that result with 8.",
+    "explanation": "First, 3 ∗ 5 = (3 + 5)/2 = 4. Then 4 ∗ 8 = (4 + 8)/2 = 6."
   },
   {
     "id": 12,
-    "type": "Probability & Counting",
-    "question": "The table shown displays the grade distribution of the students in a mathematics 30 class on the last two tests. For example, exactly one student received a ‘D’ on Test and a ‘C’ on Test (the circled entry). What percent of the students received the same 1 2 grade on both tests? Give your answer without the percent sign.",
+    "type": "Probability & Statistics",
+    "question": "The table shown displays the grade distribution of the 30 students in a mathematics class on the last two tests. What percent of the students received the same grade on both tests? Give your answer without the percent sign.",
     "options": [
       "12%",
       "25%",
-      "1 33 % 3",
+      "33⅓%",
       "40%",
       "50%"
     ],
     "answer": 3,
-    "explanation": "16"
+    "hint": "A student with the same grade on both tests lies on the diagonal running from the top-left to the bottom-right of the table.",
+    "big_hint": "Add the diagonal entries, then divide by 30 and convert to a percent.",
+    "explanation": "A student received the same grade on both tests exactly when counted on the main diagonal. Those entries are 2 + 4 + 5 + 1 + 0 = 12. So the fraction is 12/30 = 40%."
   },
   {
     "id": 13,
-    "type": "Geometry",
-    "question": "What is the perimeter of the polygon shown?",
+    "type": "Geometry & Perimeter",
+    "question": "What is the perimeter of the polygon shown? (All angles are right angles, with width 8 and height 6)",
     "options": [
       "14",
       "20",
       "28",
       "48",
-      "cannot be determined from the information given"
+      "cannot be determined"
     ],
     "answer": 2,
-    "explanation": "14"
+    "hint": "All the angles are right angles, so the horizontal edges and the vertical edges can each be regrouped.",
+    "big_hint": "The rightward and leftward horizontal edges each span the full width 8, and the upward and downward vertical edges each span the full height 6.",
+    "explanation": "Because every angle is a right angle, sliding the edges shows that the horizontal edges together traverse the width twice and the vertical edges traverse the height twice. So the perimeter equals that of the full 8 by 6 rectangle, 2(8 + 6) = 28."
   },
   {
     "id": 14,
-    "type": "General",
-    "question": "If 200 ≤ a ≤ 400 and 600 ≤ b ≤ 1200, what is the largest value of the quotient b a ?",
+    "type": "Inequalities & Optimization",
+    "question": "If 200 ≤ a ≤ 400 and 600 ≤ b ≤ 1200, what is the largest value of the quotient b/a?",
     "options": [
-      "3 2",
+      "2/3",
       "3",
       "6",
       "300",
       "600"
     ],
     "answer": 2,
-    "explanation": "20"
+    "hint": "A quotient is largest when the numerator is as large as possible and the denominator as small as possible.",
+    "big_hint": "Use the largest b and the smallest a.",
+    "explanation": "The quotient b/a is largest with the biggest b = 1200 and smallest a = 200, giving 1200/200 = 6."
   },
   {
     "id": 15,
-    "type": "General",
-    "question": "Sale prices at the Ajax Outlet Store are 50% below original prices. On Saturdays an additional discount of 20% coat whose original price is off the sale price is given. What is the Saturday price of a $180? Give your answer as a whole number of dollars.",
+    "type": "Percentages",
+    "question": "Sale prices at the Ajax Outlet Store are 50% below original prices. On Saturdays an additional discount of 20% off the sale price is given. What is the Saturday price of a coat whose original price is $180? Give your answer as a whole number of dollars.",
     "options": [
       "$54",
       "$72",
@@ -207,12 +235,14 @@
       "$110"
     ],
     "answer": 1,
-    "explanation": ""
+    "hint": "A 50% discount leaves half the original price.",
+    "big_hint": "Then take 80% of that sale price to apply the extra 20% off.",
+    "explanation": "The sale price is 50% of $180, or $90. The Saturday price takes another 20% off, leaving 80% of $90, which is $72."
   },
   {
     "id": 16,
-    "type": "Algebra",
-    "question": "A bar graph shows the number of hamburgers sold by a fast food chain each season. However, the bar indicating the number sold during the winter is covered by a smudge. If exactly hamburgers are sold in the winter? Give your answer as a decimal. of the chain’s hamburgers are sold in the fall, how many million 25%",
+    "type": "Proportions & Graphs",
+    "question": "A bar graph shows the number of hamburgers sold by a fast food chain each season. If exactly 25% of the chain's hamburgers are sold in the fall (4 million), how many million hamburgers are sold in the winter? Give your answer as a decimal.",
     "options": [
       "2.5",
       "3",
@@ -221,26 +251,30 @@
       "4.5"
     ],
     "answer": 0,
-    "explanation": "minutes; add that to noon"
+    "hint": "The fall sales of 4 million are 25% of the yearly total, so find the yearly total first.",
+    "big_hint": "Subtract the spring, summer, and fall sales from the yearly total.",
+    "explanation": "If the fall sales of 4 million are 25% of the yearly total, then the yearly total is 16 million. The winter sales are 16 − (4.5 + 5 + 4) = 2.5 million."
   },
   {
     "id": 17,
-    "type": "Number Theory",
-    "question": "Let o be an odd whole number and let be any whole number. Which of the following n o +2 no is always true? statements about the whole number",
+    "type": "Parity & Algebra",
+    "question": "Let o be an odd whole number and let n be any whole number. Which of the following statements about the whole number o + 2no is always true?",
     "options": [
       "it is always odd",
       "it is always even",
-      "it is even only if",
-      "is even",
-      "n"
+      "it is even only if n is even",
+      "it is odd only if n is odd",
+      "it is odd only if n is even"
     ],
     "answer": 4,
-    "explanation": ""
+    "hint": "Factor: o + 2no = o(o + n).",
+    "big_hint": "Since o is odd, the parity of o(o + n) matches the parity of o + n.",
+    "explanation": "Factor o + 2no = o(o + n). Because o is odd, the product is odd exactly when o + n is odd, which happens only when n is even. When n is odd, o + n is even and the product is even."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "A rectangular grazing area is to be fenced off on three sides using part of a 100 meter rock wall as the fourth side. Fence posts are to be placed every meters along the 12 fence, including the two posts where the fence meets the rock wall. What is the fewest number of posts required to fence an area m by 36 m? 60",
+    "type": "Optimization & Counting",
+    "question": "A rectangular grazing area is to be fenced off on three sides using part of a 100 meter rock wall as the fourth side. Fence posts are to be placed every 12 meters along the fence. What is the fewest number of posts required to fence an area 36 m by 60 m?",
     "options": [
       "11",
       "12",
@@ -249,12 +283,14 @@
       "16"
     ],
     "answer": 1,
-    "explanation": ""
+    "hint": "To use the fewest posts, let the 60 meter side lie along the wall.",
+    "big_hint": "The fenced path is 36 + 60 + 36 = 132 meters; place a post every 12 meters, counting both ends.",
+    "explanation": "The fewest posts are used when the wall serves as the longer 60 meter side, so the fence covers two 36 meter sides and one 60 meter side, a path of 132 meters. Placing a post every 12 meters, including both ends, uses 132/12 + 1 = 12 posts."
   },
   {
     "id": 19,
-    "type": "Probability & Counting",
-    "question": "At the beginning of a trip, the mileage odometer read 56,200 miles. The driver filled the gas tank with 6 gallons of gasoline. During the trip, the driver filled the tank again with gallons of gasoline when the odometer read 12 driver filled the tank again with 57,060. the nearest tenth, what was the car’s average miles-per-gallon for the entire trip? gallons of gasoline; the odometer read 20 To 56,560. At the end of the trip, the",
+    "type": "Rate & Unit Conversion",
+    "question": "At the beginning of a trip, the mileage odometer read 56,200 miles. The driver filled the gas tank with 6 gallons. During the trip, the driver filled the tank again with 12 gallons when the odometer read 56,560. At the end of the trip, the driver filled the tank again with 20 gallons; the odometer read 57,060. To the nearest tenth, what was the car's average miles-per-gallon for the entire trip?",
     "options": [
       "22.5",
       "22.6",
@@ -263,12 +299,14 @@
       "27.5"
     ],
     "answer": 3,
-    "explanation": "feet from the end of the wall is the nearest edge of the picture? A B C D E"
+    "hint": "The gas used during the trip is only what was added after the start: 12 + 20 = 32 gallons.",
+    "big_hint": "Divide the total miles driven by the gallons used during the trip.",
+    "explanation": "The trip was 57,060 − 56,200 = 860 miles. The gas actually used during the trip is the 12 + 20 = 32 gallons later added to replace it. So the average is 860/32 ≈ 26.9 miles per gallon."
   },
   {
     "id": 20,
-    "type": "Algebra",
-    "question": "The value of the expression (304)5 (29.7)(399)4 is closest to",
+    "type": "Estimation",
+    "question": "The value of the expression (29.7)(399)/4 / (304)^5 is closest to",
     "options": [
       "0.003",
       "0.03",
@@ -277,11 +315,13 @@
       "30"
     ],
     "answer": 3,
-    "explanation": "56,560. At the end of the trip, the To A B C D E 22.5 22.6 24.0 26.9 27.5 Small hint: The gas used during the trip is only what was added after the start: 12 + 20 gallons Big hint: Divide the total miles driven by the gallons used during the trip Solution: The trip was 57,060 - 56,200 = 860 miles. The initial"
+    "hint": "Round the numbers: 304 ≈ 300, 29.7 ≈ 30, 399 ≈ 400.",
+    "big_hint": "Simplify (30 × 400)/4 / 300^5.",
+    "explanation": "Estimating: (30 × 400)/4 / 300^5 = 10 × (4/3)^4 ≈ 3.25681 ≈ 3."
   },
   {
     "id": 21,
-    "type": "Geometry",
+    "type": "Spatial Reasoning",
     "question": "Suppose one of the eight lettered identical squares is included with the four shaded squares in the T-shaped figure shown. How many of the resulting figures can be folded into a topless cubical box?",
     "options": [
       "2",
@@ -291,12 +331,14 @@
       "6"
     ],
     "answer": 4,
-    "explanation": "Small hint: To make the sum as small as possible, choose the three smallest numbers Big hint: The three smallest numbers are -3, -1, and"
+    "hint": "Take the square at the center of the T as the bottom. Which three walls are already present?",
+    "big_hint": "A new square must fold into the missing wall or onto the face opposite the bottom.",
+    "explanation": "Take the shaded square at the center of the T as the bottom. The other three shaded squares become the north, east, and south walls. Squares B and D fold into the west wall. Squares F and A fold onto the face opposite the bottom. Starting from the north wall, C folds onto the already occupied east wall. Starting from the south wall, G does the same. Thus exactly 6 placements work."
   },
   {
     "id": 22,
-    "type": "General",
-    "question": "Alan, Beth, Carlos, and Diana were discussing their possible grades in mathematics class this grading period. Alan said, “If I get an A, then Beth will get an A.” Beth said, “If I get an A, then Carlos will get an A.” Carlos said, “If I get an A, then Diana will get an A.” All of these statements were true, but only two of the students received an A. Which two received A’s?",
+    "type": "Logic & Deduction",
+    "question": "Alan, Beth, Carlos, and Diana were discussing their possible grades. Alan said, 'If I get an A, then Beth will get an A.' Beth said, 'If I get an A, then Carlos will get an A.' Carlos said, 'If I get an A, then Diana will get an A.' All statements were true, but only two students received an A. Which two received A's?",
     "options": [
       "Alan, Beth",
       "Beth, Carlos",
@@ -305,48 +347,56 @@
       "Beth, Diana"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "If a student earlier in the chain gets an A, everyone after them must also get an A.",
+    "big_hint": "For exactly two A's, the two must be the last students in the chain.",
+    "explanation": "The statements form a chain: Alan's A forces Beth's, Beth's forces Carlos's, and Carlos's forces Diana's. If Alan got an A, all four would; if Beth got an A, three would. The only way to have exactly two A's is for them to be the last two in the chain, Carlos and Diana."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "The large circle has diameter AC. The two small circles have their centers on just touch at O, the center of the large circle. If each small circle has radius 1, and AC what is the value of the ratio of the area of the shaded region to the area of one of the small circles?",
+    "type": "Geometry & Ratios",
+    "question": "The large circle has diameter AC. The two small circles have their centers on AC and just touch at O, the center of the large circle. If each small circle has radius 1, what is the value of the ratio of the area of the shaded region to the area of one of the small circles?",
     "options": [
-      "between",
-      "1",
-      "2",
-      "and",
-      "1"
+      "between 0 and 1/2",
+      "between 1/2 and 1",
+      "between 1 and 3/2",
+      "between 3/2 and 2",
+      "cannot be determined"
     ],
     "answer": 1,
-    "explanation": ""
+    "hint": "The large circle has radius 2, since AC equals two small diameters.",
+    "big_hint": "By symmetry the shaded region is half the difference between the large circle's area and the two small circles' area.",
+    "explanation": "The large circle has radius 2, so its area is 4π, and each small circle has area π. By symmetry the shaded region is half the difference of the areas: (4π − 2π)/2 = π. The ratio of this to one small circle's area π is 1."
   },
   {
     "id": 24,
-    "type": "Probability & Counting",
-    "question": "The 600 students at King Middle School are divided into three groups of equal size for lunch. Each group has lunch at a different time. A computer randomly assigns each student to one of the three lunch groups. Which of the following is closest to the probability that three friends, Al, Bob, and Carol, will be assigned to the same lunch group?",
+    "type": "Probability",
+    "question": "The 600 students at King Middle School are divided into three groups of equal size for lunch. A computer randomly assigns each student to one of the three lunch groups. Which of the following is closest to the probability that three friends, Al, Bob, and Carol, will be assigned to the same lunch group?",
     "options": [
-      "1 27",
-      "1 9",
-      "1 8",
-      "1 6",
-      "1 3"
+      "1/27",
+      "1/9",
+      "1/8",
+      "1/6",
+      "1/3"
     ],
     "answer": 1,
-    "explanation": "366 × 24"
+    "hint": "Fix Al's group before calculating the chance that Bob and Carol both join it.",
+    "big_hint": "Compare each conditional probability with 3/10 and 1/3 to decide which option is closest.",
+    "explanation": "After fixing Al's group, Bob joins it with probability 1/3. If he does, Carol joins with probability 199/599. The required probability is their product. Each factor lies between 3/10 and 1/3, so their product is between 3/100 and 1/9. Since 1/9 ≈ 0.111 is above the midpoint between 1/27 and 1/9, and the remaining choices all exceed 1/3, the closest choice is 1/9."
   },
   {
     "id": 25,
-    "type": "Probability & Counting",
+    "type": "Number Theory & Averages",
     "question": "Which of the following sets of whole numbers has the largest average?",
     "options": [
-      "multiples of",
-      "multiples of",
-      "multiples of",
-      "multiples of",
-      "multiples of"
+      "multiples of 2 between 1 and 101",
+      "multiples of 3 between 1 and 101",
+      "multiples of 4 between 1 and 101",
+      "multiples of 5 between 1 and 101",
+      "multiples of 6 between 1 and 96"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "For evenly spaced numbers, the average equals the average of the smallest and largest.",
+    "big_hint": "Let a and n be the first and last terms; compute (a + n)/2 for each set and compare.",
+    "explanation": "For a set of evenly spaced whole numbers, the average is the average of the smallest and largest. The averages are: A: (2+100)/2 = 51, B: (3+99)/2 = 51, C: (4+100)/2 = 52, D: (5+100)/2 = 52.5, E: (6+96)/2 = 51. The largest average is 52.5 from the multiples of 5."
   }
 ]

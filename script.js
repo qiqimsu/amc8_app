@@ -1,5 +1,10 @@
 const USERS_KEY = "amc8_users";
 const SESSION_KEY = "amc8_current_user";
+const SUPPORT_FIELDS = [
+  { field: "hint", buttonId: "hint-btn" },
+  { field: "big_hint", buttonId: "big-hint-btn" },
+  { field: "explanation", buttonId: "explanation-btn" },
+];
 
 let currentUser = null;
 let availableSets = [];
@@ -268,11 +273,17 @@ function renderProblem() {
     `Problem ${currentIndex + 1}/${roundProblems.length}`;
   document.getElementById("question-type").textContent = problem.type || "Problem";
   document.getElementById("question-text").textContent = problem.question || problem.text || "";
-  document.getElementById("hint-text").textContent =
-    problem.hint || "Identify the important quantities, choose a strategy, and eliminate choices that do not fit.";
-  document.getElementById("hint-text").classList.add("hidden");
-  document.getElementById("hint-btn").textContent = "Show hint";
-  document.getElementById("hint-btn").disabled = false;
+  const supportContent = document.getElementById("support-content");
+  supportContent.textContent = "";
+  supportContent.classList.add("hidden");
+  delete supportContent.dataset.field;
+  SUPPORT_FIELDS.forEach(({ field, buttonId }) => {
+    const button = document.getElementById(buttonId);
+    const content = problem[field];
+    button.disabled = typeof content !== "string" || content.trim() === "";
+    button.classList.remove("active");
+    button.setAttribute("aria-pressed", "false");
+  });
   document.getElementById("next-btn").classList.add("hidden");
 
   const optionsList = document.getElementById("options-list");
@@ -287,11 +298,39 @@ function renderProblem() {
   });
 }
 
-document.getElementById("hint-btn").addEventListener("click", () => {
-  const hint = document.getElementById("hint-text");
-  const hidden = hint.classList.toggle("hidden");
-  document.getElementById("hint-btn").textContent = hidden ? "Show hint" : "Hide hint";
+SUPPORT_FIELDS.forEach(({ field, buttonId }) => {
+  document.getElementById(buttonId).addEventListener("click", () => toggleSupport(field));
 });
+
+function toggleSupport(field) {
+  const problem = roundProblems[currentIndex];
+  const content = problem?.[field];
+  if (typeof content !== "string" || content.trim() === "") return;
+
+  const panel = document.getElementById("support-content");
+  const isOpen = panel.dataset.field === field && !panel.classList.contains("hidden");
+  SUPPORT_FIELDS.forEach(({ buttonId }) => {
+    const button = document.getElementById(buttonId);
+    button.classList.remove("active");
+    button.setAttribute("aria-pressed", "false");
+  });
+
+  if (isOpen) {
+    panel.textContent = "";
+    panel.classList.add("hidden");
+    delete panel.dataset.field;
+    return;
+  }
+
+  panel.textContent = content.trim();
+  panel.dataset.field = field;
+  panel.classList.remove("hidden");
+  const activeButton = document.getElementById(
+    SUPPORT_FIELDS.find(item => item.field === field).buttonId
+  );
+  activeButton.classList.add("active");
+  activeButton.setAttribute("aria-pressed", "true");
+}
 
 function handleAnswer(selectedIndex, selectedButton) {
   const problem = roundProblems[currentIndex];

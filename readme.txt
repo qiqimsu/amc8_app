@@ -19,3 +19,6 @@
 Year entries are listed in data/index.json. Keep a year unavailable until its
 set_<year>.json file has been added, then set "available" to true. The app
 rejects a selected set if any problem has no options or an invalid answer index.
+Problem entries may include optional "hint" and "big_hint" strings alongside
+"explanation". The quiz disables the corresponding button when a field is empty
+or absent.

@@ -82,8 +82,12 @@
         <span id="question-type" class="badge"></span>
         <h2 id="question-text"></h2>
         <div id="options-list" class="options-list"></div>
-        <button id="hint-btn" class="btn-secondary" type="button">Show hint</button>
-        <p id="hint-text" class="hint hidden"></p>
+        <div class="support-actions">
+          <button id="hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Hint</button>
+          <button id="big-hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Big Hint</button>
+          <button id="explanation-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Explanation</button>
+        </div>
+        <div id="support-content" class="support-content hidden" aria-live="polite"></div>
       </article>
       <button id="next-btn" class="btn-primary hidden" type="button">Next problem</button>
     </section>
