@@ -2,67 +2,71 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>AMC8 Trainer Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMC 8 Trainer Pro</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#4A90E2">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
-    <div id="app">
-        <!-- Home Screen -->
-        <section id="screen-home" class="screen">
-            <div class="logo">📐</div>
-            <h1>AMC8 Trainer</h1>
-            
-            <div class="card profile-card">
-                <label>Student Name</label>
+    <div class="app-container">
+        <!-- 1. Set Selection Screen -->
+        <section id="set-screen" class="screen">
+            <h1>AMC 8 Trainer</h1>
+            <p>Select a problem set to begin</p>
+            <div id="set-list" class="grid"></div>
+        </section>
+
+        <!-- 2. Configuration Screen -->
+        <section id="setup-screen" class="screen hidden">
+            <button class="btn-back" onclick="showScreen('set-screen')">← Back</button>
+            <h1>Test Configuration</h1>
+            <div class="setup-card">
                 <div class="input-group">
-                    <input type="text" id="username" placeholder="Enter name...">
-                    <button onclick="saveProfile()">Save</button>
+                    <label>Number of Rounds</label>
+                    <input type="number" id="input-rounds" value="1" min="1" max="10">
                 </div>
+                <div class="input-group">
+                    <label>Problems per Round</label>
+                    <input type="number" id="input-per-round" value="10" min="1" max="50">
+                </div>
+                <button id="btn-start-test" class="btn-primary">Start Training</button>
             </div>
-
-            <div class="card">
-                <h3>Select Problem Sets</h3>
-                <div id="set-selection-list" class="set-list">
-                    <!-- Checkboxes injected by JS -->
-                </div>
-                <div class="quiz-options">
-                    <label>
-                        <input type="checkbox" id="shuffle-problems" checked> Shuffle Questions
-                    </label>
-                </div>
-                <button class="btn-main" onclick="prepareCombinedQuiz()">Start Custom Quiz</button>
-            </div>
-
-            <button class="btn-sec" onclick="showHistory()">View Progress</button>
         </section>
 
-        <!-- Quiz Screen -->
-        <section id="screen-quiz" class="screen hidden">
+        <!-- 3. Quiz Screen -->
+        <section id="quiz-screen" class="screen hidden">
             <div class="quiz-header">
-                <div id="timer">00:00</div>
-                <div id="progress">Question 1/20</div>
+                <span id="round-indicator">Round 1/1</span>
+                <span id="progress-indicator">Problem 1/10</span>
             </div>
-            <div class="card question-card">
-                <p id="question-text">Loading...</p>
-                <div id="options-grid"></div>
+            <div id="question-container" class="card">
+                <div id="q-type" class="badge">Type</div>
+                <div id="q-text" class="q-text">Question text goes here?</div>
+                <div id="options-list" class="options-grid"></div>
             </div>
-            <div id="explanation-box" class="card hidden">
-                <strong>Solution:</strong>
-                <p id="explanation-text"></p>
+            <div class="quiz-footer">
+                <button id="btn-next" class="btn-primary hidden">Next Problem</button>
             </div>
-            <button id="next-btn" class="btn-main hidden" onclick="nextQuestion()">Next Question →</button>
         </section>
 
-        <!-- History Screen -->
-        <section id="screen-history" class="screen hidden">
-            <h2>Your Progress</h2>
-            <div id="history-list"></div>
-            <button class="btn-sec" onclick="showScreen('home')">← Back to Home</button>
+        <!-- 4. Summary Screen -->
+        <section id="summary-screen" class="screen hidden">
+            <h1>Round Summary</h1>
+            <div class="score-circle">
+                <span id="score-text">0/10</span>
+                <small>Correct</small>
+            </div>
+            <div id="summary-stats"></div>
+            <div class="summary-actions">
+                <button id="btn-review" class="btn-secondary">Review Mistakes</button>
+                <button id="btn-next-round" class="btn-primary">Next Round</button>
+            </div>
+        </section>
+
+        <!-- 5. Review Screen -->
+        <section id="review-screen" class="screen hidden">
+            <button class="btn-back" onclick="showScreen('summary-screen')">← Back to Summary</button>
+            <h1>Detailed Review</h1>
+            <div id="review-list" class="review-list"></div>
         </section>
     </div>
     <script src="script.js"></script>

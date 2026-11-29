@@ -1,179 +1,203 @@
-let allAvailableSets = [];
-let currentProblems = [];
-let currentQuestionIndex = 0;
-let score = 0;
-let timerInterval;
-let secondsElapsed = 0;
+/**
+ * AMC 8 Trainer Pro - Core Logic
+ * Handles: Set Loading -> Test Config -> Round Management -> Summary -> Review
+ */
 
-window.onload = async () => {
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('sw.js');
-    }
-    try {
-        const response = await fetch(`data/index.json?updated=${Date.now()}`, {
-            cache: 'no-store'
-        });
-        allAvailableSets = await response.json();
-        renderSetList();
-    } catch (err) {
-        alert("Error loading problem manifest.");
-    }
-    document.getElementById('username').value = localStorage.getItem('math_user') || '';
+let state = {
+    selectedSet: null,
+    allProblems: [],
+    currentRound: 1,
+    totalRounds: 1,
+    problemsPerRound: 10,
+    roundProblems: [],
+    currentIndex: 0,
+    userAnswers: [], // Stores { problem, selectedIdx, isCorrect }
 };
 
-function showScreen(screenId) {
-    document.querySelectorAll('.screen').forEach(s => s.classList.add('hidden'));
-    document.getElementById(`screen-${screenId}`).classList.remove('hidden');
-}
+// --- 1. Initialization & Navigation ---
 
-function saveProfile() {
-    const name = document.getElementById('username').value;
-    localStorage.setItem('math_user', name);
-    alert('Profile saved!');
-}
-
-function renderSetList() {
-    const listContainer = document.getElementById('set-selection-list');
-    listContainer.innerHTML = '';
-    allAvailableSets.forEach(set => {
-        const div = document.createElement('div');
-        div.className = 'set-item';
-        div.innerHTML = `
-            <input type="checkbox" id="set-${set.setId}" value="${set.filePath}">
-            <label for="set-${set.setId}" class="set-info">
-                <strong>${set.displayName}</strong>
-                <small>${set.description}</small>
-            </label>
-        `;
-        div.onclick = (e) => {
-            if(e.target !== document.querySelector(`#set-${set.setId}`)) {
-                const cb = document.getElementById(`set-${set.setId}`);
-                cb.checked = !cb.checked;
-            }
-        };
-        listContainer.appendChild(div);
-    });
-}
-
-async function prepareCombinedQuiz() {
-    const checkboxes = document.querySelectorAll('#set-selection-list input:checked');
-    if (checkboxes.length === 0) {
-        alert("Please select at least one set!");
-        return;
+window.onload = async () => {
+    // Register Service Worker for PWA
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js').catch(err => console.log("SW failed", err));
     }
+    await initSetSelection();
+};
 
-    const paths = Array.from(checkboxes).map(cb => cb.value);
+async function initSetSelection() {
     try {
-        const results = await Promise.all(paths.map(path =>
-            fetch(`${path}?updated=${Date.now()}`, { cache: 'no-store' }).then(res => res.json())
-        ));
-        let combined = results.flat();
-
-        if (document.getElementById('shuffle-problems').checked) {
-            combined = shuffleArray(combined);
-        }
-
-        currentProblems = combined;
-        startQuiz();
-    } catch (err) {
-        alert("Error loading problem sets.");
+        const response = await fetch('data/index.json');
+        const sets = await response.json();
+        const list = document.getElementById('set-list');
+        
+        sets.forEach(set => {
+            const card = document.createElement('div');
+            card.className = 'card set-card';
+            card.style.cursor = 'pointer';
+            card.innerHTML = `<h3>${set.displayName}</h3><p>${set.description}</p>`;
+            card.onclick = () => selectSet(set);
+            list.appendChild(card);
+        });
+    } catch (e) {
+        alert("Error loading problem sets. Please check your data folder.");
     }
 }
 
-function shuffleArray(array) {
-    let shuffled = [...array];
-    for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+function showScreen(id) {
+    document.querySelectorAll('.screen').forEach(s => s.classList.add('hidden'));
+    document.getElementById(id).classList.remove('hidden');
+}
+
+async function selectSet(set) {
+    state.selectedSet = set;
+    try {
+        const resp = await fetch(set.filePath);
+        state.allProblems = await resp.json();
+        showScreen('setup-screen');
+    } catch (e) {
+        alert("Failed to load the problem file.");
     }
-    return shuffled;
 }
 
-function startQuiz() {
-    currentQuestionIndex = 0;
-    score = 0;
-    secondsElapsed = 0;
-    showScreen('quiz');
-    startTimer();
-    loadQuestion();
-}
+// --- 2. Test Configuration ---
 
-function startTimer() {
-    clearInterval(timerInterval);
-    timerInterval = setInterval(() => {
-        secondsElapsed++;
-        const mins = Math.floor(secondsElapsed / 60).toString().padStart(2, '0');
-        const secs = (secondsElapsed % 60).toString().padStart(2, '0');
-        document.getElementById('timer').innerText = `${mins}:${secs}`;
-    }, 1000);
-}
+document.getElementById('btn-start-test').onclick = () => {
+    const roundsInput = document.getElementById('input-rounds').value;
+    const perRoundInput = document.getElementById('input-per-round').value;
 
-function loadQuestion() {
-    const q = currentProblems[currentQuestionIndex];
-    document.getElementById('progress').innerText = `Question ${currentQuestionIndex + 1}/${currentProblems.length}`;
-    document.getElementById('question-text').innerText = q.question;
+    state.totalRounds = parseInt(roundsInput) || 1;
+    state.problemsPerRound = parseInt(perRoundInput) || 10;
+    state.currentRound = 1;
+
+    startRound();
+};
+
+// --- 3. Quiz Logic ---
+
+function startRound() {
+    // Shuffle all problems and pick a slice for this specific round
+    const shuffled = [...state.allProblems].sort(() => 0.5 - Math.random());
+    state.roundProblems = shuffled.slice(0, state.problemsPerRound);
+    state.currentIndex = 0;
+    state.userAnswers = []; // Reset answers for the new round
     
-    const grid = document.getElementById('options-grid');
-    grid.innerHTML = '';
-    q.options.forEach((opt, index) => {
+    showScreen('quiz-screen');
+    loadProblem();
+}
+
+function loadProblem() {
+    const prob = state.roundProblems[state.currentIndex];
+    
+    // Update Header
+    document.getElementById('round-indicator').innerText = `Round ${state.currentRound}/${state.totalRounds}`;
+    document.getElementById('progress-indicator').innerText = `Problem ${state.currentIndex + 1}/${state.roundProblems.length}`;
+    
+    // Update Question
+    document.getElementById('q-type').innerText = prob.type;
+    document.getElementById('q-text').innerText = prob.question;
+    
+    // Render Options
+    const optionsList = document.getElementById('options-list');
+    optionsList.innerHTML = '';
+    
+    prob.options.forEach((opt, idx) => {
         const btn = document.createElement('button');
         btn.className = 'option-btn';
         btn.innerText = opt;
-        btn.onclick = () => checkAnswer(index, btn);
-        grid.appendChild(btn);
+        btn.onclick = () => handleAnswer(idx, btn);
+        optionsList.appendChild(btn);
     });
 
-    document.getElementById('explanation-box').classList.add('hidden');
-    document.getElementById('next-btn').classList.add('hidden');
+    document.getElementById('btn-next').classList.add('hidden');
 }
 
-function checkAnswer(selectedIndex, btn) {
-    const q = currentProblems[currentQuestionIndex];
+function handleAnswer(selectedIdx, btn) {
+    const prob = state.roundProblems[state.currentIndex];
+    const isCorrect = selectedIdx === prob.answer;
+    
+    // Disable all buttons to prevent multiple clicks
     const allBtns = document.querySelectorAll('.option-btn');
     allBtns.forEach(b => b.disabled = true);
 
-    if (selectedIndex === q.answer) {
+    // Visual Feedback
+    if (isCorrect) {
         btn.classList.add('correct');
-        score++;
     } else {
-        btn.classList.add('wrong');
-        allBtns[q.answer].classList.add('correct');
+        btn.classList.add('incorrect');
+        // Highlight the correct one
+        allBtns[prob.answer].classList.add('correct');
     }
-    
-    document.getElementById('explanation-text').innerText = q.explanation;
-    document.getElementById('explanation-box').classList.remove('hidden');
-    document.getElementById('next-btn').classList.remove('hidden');
-}
 
-function nextQuestion() {
-    currentQuestionIndex++;
-    if (currentQuestionIndex < currentProblems.length) {
-        loadQuestion();
-    } else {
-        endQuiz();
-    }
-}
-
-function endQuiz() {
-    clearInterval(timerInterval);
-    const finalTime = document.getElementById('timer').innerText;
-    const history = JSON.parse(localStorage.getItem('math_history') || '[]');
-    history.push({
-        date: new Date().toLocaleDateString(),
-        score: `${score}/${currentProblems.length}`,
-        time: finalTime
+    // Store result for the review phase
+    state.userAnswers.push({
+        problem: prob,
+        selectedIdx: selectedIdx,
+        isCorrect: isCorrect
     });
-    localStorage.setItem('math_history', JSON.stringify(history));
-    alert(`Quiz Complete!\nScore: ${score}/${currentProblems.length}\nTime: ${finalTime}`);
-    showScreen('home');
+
+    document.getElementById('btn-next').classList.remove('hidden');
 }
 
-function showHistory() {
-    showScreen('history');
-    const list = document.getElementById('history-list');
-    const history = JSON.parse(localStorage.getItem('math_history') || '[]');
-    list.innerHTML = history.length ? '' : '<p style="text-align:center; color:gray;">No records yet.</p>';
-    history.slice().reverse().forEach(item => {
-        list.innerHTML += `<div class="history-item"><div><strong>${item.date}</strong><br><small>${item.time}</small></div><div style="color:var(--primary); font-weight:bold;">${item.score}</div></div>`;
+document.getElementById('btn-next').onclick = () => {
+    state.currentIndex++;
+    if (state.currentIndex < state.roundProblems.length) {
+        loadProblem();
+    } else {
+        showSummary();
+    }
+};
+
+// --- 4. Summary & Review ---
+
+function showSummary() {
+    showScreen('summary-screen');
+    
+    const correctCount = state.userAnswers.filter(a => a.isCorrect).length;
+    const total = state.roundProblems.length;
+    
+    document.getElementById('score-text').innerText = `${correctCount}/${total}`;
+    document.getElementById('summary-stats').innerHTML = `
+        <p>Accuracy: ${Math.round((correctCount/total)*100)}%</p>
+        <p>Round ${state.currentRound} complete!</p>
+    `;
+
+    // Configure buttons based on whether more rounds exist
+    const nextBtn = document.getElementById('btn-next-round');
+    if (state.currentRound < state.totalRounds) {
+        nextBtn.innerText = "Start Next Round";
+        nextBtn.onclick = () => {
+            state.currentRound++;
+            startRound();
+        };
+    } else {
+        nextBtn.innerText = "Finish All Training";
+        nextBtn.onclick = () => {
+            alert("Training Complete! Great job.");
+            location.reload(); // Reset app
+        };
+    }
+
+    document.getElementById('btn-review').onclick = showReview;
+}
+
+function showReview() {
+    showScreen('review-screen');
+    const list = document.getElementById('review-list');
+    list.innerHTML = '';
+
+    state.userAnswers.forEach((ans, idx) => {
+        const item = document.createElement('div');
+        item.className = `review-item ${ans.isCorrect ? 'correct' : 'incorrect'}`;
+        
+        item.innerHTML = `
+            <div class="status">${ans.isCorrect ? '✅ Correct' : '❌ Incorrect'}</div>
+            <div class="q-text">${idx + 1}. ${ans.problem.question}</div>
+            <div class="user-ans">Your answer: ${ans.problem.options[ans.selectedIdx]}</div>
+            <div class="correct-ans">Correct answer: ${ans.problem.options[ans.problem.answer]}</div>
+            <div class="explanation">
+                <strong>Explanation:</strong> ${ans.problem.explanation}
+            </div>
+        `;
+        list.appendChild(item);
     });
 }

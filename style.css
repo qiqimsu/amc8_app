@@ -1,59 +1,48 @@
 :root {
-    --primary: #4A90E2;
-    --primary-dark: #357ABD;
-    --bg: #F0F2F5;
-    --text: #2C3E50;
-    --text-light: #7F8C8D;
-    --white: #FFFFFF;
-    --success: #2ECC71;
-    --error: #E74C3C;
-    --shadow: 0 4px 12px rgba(0,0,0,0.08);
+    --primary: #2563eb;
+    --secondary: #64748b;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
 }
 
-* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: var(--bg);
-    color: var(--text);
-    margin: 0;
-    display: flex;
-    justify-content: center;
-}
-#app { width: 100%; max-width: 500px; min-height: 100vh; padding: 20px; }
-.screen { display: flex; flex-direction: column; gap: 24px; animation: fadeIn 0.3s ease; }
-@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+.app-container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+.screen { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
 .hidden { display: none !important; }
 
-.logo { font-size: 4rem; text-align: center; margin-top: 20px; }
-h1, h2, h3 { text-align: center; color: var(--primary); margin: 0; }
+/* Setup Card */
+.setup-card { background: var(--card); padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+.input-group { margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.input-group input { padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; font-size: 1rem; }
 
-.card { background: var(--white); padding: 20px; border-radius: 16px; box-shadow: var(--shadow); }
-.profile-card label { display: block; font-size: 0.9rem; color: var(--text-light); margin-bottom: 8px; }
-.input-group { display: flex; gap: 10px; }
-input[type="text"] { flex: 1; padding: 12px; border: 1px solid #DDD; border-radius: 8px; font-size: 1rem; }
+/* Quiz UI */
+.quiz-header { width: 100%; display: flex; justify-content: space-between; font-weight: 600; color: var(--secondary); }
+.card { background: var(--card); padding: 2rem; border-radius: 1rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); width: 100%; }
+.badge { display: inline-block; padding: 0.25rem 0.75rem; background: #e2e8f0; border-radius: 1rem; font-size: 0.8rem; margin-bottom: 1rem; }
+.q-text { font-size: 1.25rem; font-weight: 600; margin-bottom: 1.5rem; line-height: 1.5; }
+.options-grid { display: grid; gap: 0.75rem; }
 
-.set-list { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; max-height: 300px; overflow-y: auto; }
-.set-item { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #EEE; border-radius: 8px; cursor: pointer; }
-.set-info { display: flex; flex-direction: column; text-align: left; }
-.set-info strong { font-size: 1rem; }
-.set-info small { color: var(--text-light); font-size: 0.8rem; }
+/* Summary UI */
+.score-circle { width: 150px; height: 150px; border-radius: 50%; border: 8px solid var(--primary); display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; }
+.summary-actions { display: flex; gap: 1rem; margin-top: 2rem; }
 
-.quiz-options { margin: 15px 0; text-align: left; font-size: 0.9rem; color: var(--text-light); }
+/* Review UI */
+.review-list { width: 100%; display: flex; flex-direction: column; gap: 1rem; }
+.review-item { background: var(--card); padding: 1.5rem; border-radius: 0.75rem; border-left: 6px solid var(--secondary); box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.review-item.correct { border-left-color: var(--success); }
+.review-item.incorrect { border-left-color: var(--danger); }
+.review-item .status { font-weight: bold; font-size: 0.9rem; margin-bottom: 0.5rem; }
+.review-item .explanation { margin-top: 1rem; padding: 1rem; background: #f1f5f9; border-radius: 0.5rem; font-size: 0.9rem; }
 
-.btn-main, .btn-sec {
-    padding: 16px; font-size: 1.1rem; border: none; border-radius: 12px; cursor: pointer;
-    width: 100%; font-weight: 600; transition: all 0.2s;
-}
-.btn-main { background: var(--primary); color: white; }
-.btn-main:active { background: var(--primary-dark); transform: scale(0.98); }
-.btn-sec { background: #E0E0E0; color: var(--text); }
-
-.quiz-header { display: flex; justify-content: space-between; font-weight: bold; color: var(--text-light); }
-.question-card p { font-size: 1.2rem; font-weight: 500; margin-bottom: 20px; }
-#options-grid { display: grid; gap: 12px; }
-.option-btn { padding: 16px; border: 2px solid #EEE; border-radius: 12px; background: white; text-align: left; cursor: pointer; font-size: 1rem; }
-.option-btn.correct { background: #D4EDDA; border-color: var(--success); color: #155724; }
-.option-btn.wrong { background: #F8D7DA; border-color: var(--error); color: #721C24; }
-
-#explanation-box { background: #EBF5FB; border-left: 5px solid var(--primary); font-size: 0.95rem; }
-.history-item { background: white; padding: 15px; margin-bottom: 10px; border-radius: 12px; box-shadow: var(--shadow); display: flex; justify-content: space-between; align-items: center; }
+/* Buttons */
+.btn-primary { background: var(--primary); color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 0.5rem; cursor: pointer; font-weight: 600; }
+.btn-secondary { background: var(--secondary); color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 0.5rem; cursor: pointer; }
+.btn-back { align-self: flex-start; background: none; border: none; color: var(--primary); cursor: pointer; font-weight: 600; }
+.option-btn { padding: 1rem; border: 1px solid #ddd; border-radius: 0.5rem; background: white; cursor: pointer; text-align: left; transition: all 0.2s; }
+.option-btn:hover { background: #f1f5f9; }
+.option-btn.selected { border-color: var(--primary); background: #eff6ff; }
+.option-btn.correct { background: #dcfce7; border-color: var(--success); color: #166534; }
+.option-btn.incorrect { background: #fee2e2; border-color: var(--danger); color: #991b1b; }
