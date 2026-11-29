@@ -321,7 +321,6 @@ document.getElementById("play-again-btn").addEventListener("click", () => {
 });
 
 document.getElementById("new-training-btn").addEventListener("click", () => {
-  renderHistory();
   showScreen("setup-screen");
 });
 
