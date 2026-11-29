@@ -13,6 +13,7 @@ let roundAnswers = [];
 let elapsedSeconds = 0;
 let timerInterval = null;
 let roundStartTime = 0;
+let hintShownForCurrentProblem = false;
 
 async function sha256(value) {
   const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
@@ -225,6 +226,7 @@ function renderProblem() {
     return;
   }
 
+  hintShownForCurrentProblem = false;
   document.getElementById("round-indicator").textContent = `Round ${currentRound}/${totalRounds}`;
   document.getElementById("progress-indicator").textContent =
     `Problem ${currentIndex + 1}/${roundProblems.length}`;
@@ -252,6 +254,7 @@ function renderProblem() {
 document.getElementById("hint-btn").addEventListener("click", () => {
   const hint = document.getElementById("hint-text");
   const hidden = hint.classList.toggle("hidden");
+  if (!hidden) hintShownForCurrentProblem = true;
   document.getElementById("hint-btn").textContent = hidden ? "Show hint" : "Hide hint";
 });
 
@@ -272,6 +275,11 @@ function handleAnswer(selectedIndex, selectedButton) {
     selectedIndex,
     correct,
   });
+  if (!hintShownForCurrentProblem) {
+    document.getElementById("hint-text").classList.remove("hidden");
+    document.getElementById("hint-btn").textContent = "Hint shown";
+    hintShownForCurrentProblem = true;
+  }
   document.getElementById("next-btn").classList.remove("hidden");
   document.getElementById("hint-btn").disabled = true;
 }
@@ -321,6 +329,7 @@ document.getElementById("play-again-btn").addEventListener("click", () => {
 });
 
 document.getElementById("new-training-btn").addEventListener("click", () => {
+  clearInterval(timerInterval);
   showScreen("setup-screen");
 });
 
