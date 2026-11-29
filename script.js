@@ -1,208 +1,241 @@
-/**
- * AMC 8 Trainer Pro - Core Logic
- * Handles: Set Loading -> Test Config -> Round Management -> Summary -> Review
- */
+/* ==============================================================
+   1️⃣  AUTH & PROGRESS (LOCAL STORAGE ONLY)
+   ============================================================== */
 
-let state = {
-    selectedSet: null,
-    allProblems: [],
-    currentRound: 1,
-    totalRounds: 1,
-    problemsPerRound: 10,
-    roundProblems: [],
-    currentIndex: 0,
-    userAnswers: [], // Stores { problem, selectedIdx, isCorrect }
-};
+/* ----------  Helpers ---------- */
+const USERS_KEY = 'amc8_users';   // key in localStorage
 
-// --- 1. Initialization & Navigation ---
+// Simple SHA‑256 hash (Web Crypto API)
+async function hashPassword(password) {
+  const encoder = new TextEncoder();
+  const data = encoder.encode(password);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', data);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+}
 
-window.onload = async () => {
-    // Register Service Worker for PWA
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('sw.js').catch(err => console.log("SW failed", err));
-    }
-    await initSetSelection();
-};
+function loadUsers() {
+  const json = localStorage.getItem(USERS_KEY);
+  return json ? JSON.parse(json) : {};
+}
 
-async function initSetSelection() {
+function saveUsers(users) {
+  localStorage.setItem(USERS_KEY, JSON.stringify(users));
+}
+
+/* ----------  Sign‑Up / Sign‑In ---------- */
+async function signUp(email, password) {
+  const users = loadUsers();
+  if (users[email]) throw new Error('User already exists');
+
+  const pwdHash = await hashPassword(password);
+  users[email] = { pwdHash, progress: {} };
+  saveUsers(users);
+  return { email };
+}
+
+async function signIn(email, password) {
+  const users = loadUsers();
+  const user = users[email];
+  if (!user) throw new Error('User not found');
+
+  const pwdHash = await hashPassword(password);
+  if (pwdHash !== user.pwdHash) throw new Error('Wrong password');
+
+  return { email };
+}
+
+/* ----------  Password Reset ---------- */
+async function resetPassword(email, newPassword) {
+  const users = loadUsers();
+  const user = users[email];
+  if (!user) throw new Error('User not found');
+
+  const newHash = await hashPassword(newPassword);
+  user.pwdHash = newHash;
+  saveUsers(users);
+  return { email };
+}
+
+/* ----------  Progress ---------- */
+function loadProgress(email) {
+  const users = loadUsers();
+  return users[email]?.progress || {};
+}
+
+function saveProgress(email, progress) {
+  const users = loadUsers();
+  if (!users[email]) throw new Error('User not found');
+  users[email].progress = progress;
+  saveUsers(users);
+}
+
+/* ==============================================================
+   2️⃣  UI HANDLERS
+   ============================================================== */
+
+let currentUser = null;
+
+// Login / Sign‑up button
+document.getElementById('login-btn').onclick = async () => {
+  const email = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value;
+  try {
+    currentUser = await signIn(email, password);
+  } catch (e) {
     try {
-        const response = await fetch('data/index.json');
-        const sets = await response.json();
-        const list = document.getElementById('set-list');
-        
-        sets.forEach(set => {
-            const card = document.createElement('div');
-            card.className = 'card set-card';
-            card.style.cursor = 'pointer';
-            card.innerHTML = `<h3>${set.displayName}</h3><p>${set.description}</p>`;
-            card.onclick = () => selectSet(set);
-            list.appendChild(card);
-        });
-    } catch (e) {
-        alert("Error loading problem sets. Please check your data folder.");
+      currentUser = await signUp(email, password);
+    } catch (e2) {
+      document.getElementById('login-msg').textContent = e2.message;
+      return;
     }
-}
-
-function showScreen(id) {
-    document.querySelectorAll('.screen').forEach(s => s.classList.add('hidden'));
-    document.getElementById(id).classList.remove('hidden');
-}
-
-async function selectSet(set) {
-    state.selectedSet = set;
-    try {
-        const resp = await fetch(set.filePath);
-        state.allProblems = await resp.json();
-        showScreen('setup-screen');
-    } catch (e) {
-        alert("Failed to load the problem file.");
-    }
-}
-
-// --- 2. Test Configuration ---
-
-document.getElementById('btn-start-test').onclick = () => {
-    const roundsInput = document.getElementById('input-rounds').value;
-    const perRoundInput = document.getElementById('input-per-round').value;
-
-    const requestedRounds = Number.parseInt(roundsInput, 10);
-    const requestedProblems = Number.parseInt(perRoundInput, 10);
-    state.totalRounds = Math.min(10, Math.max(1, Number.isFinite(requestedRounds) ? requestedRounds : 1));
-    state.problemsPerRound = Math.min(
-        state.allProblems.length,
-        Math.max(1, Number.isFinite(requestedProblems) ? requestedProblems : 10)
-    );
-    state.currentRound = 1;
-
-    startRound();
+  }
+  document.getElementById('login-modal').classList.add('hidden');
+  loadUserProgress();   // start the app
 };
 
-// --- 3. Quiz Logic ---
+// Forgot‑password flow
+document.getElementById('forgot-link').onclick = async () => {
+  const email = prompt('Enter your email to reset password:');
+  if (!email) return;
 
-function startRound() {
-    // Shuffle all problems and pick a slice for this specific round
-    const shuffled = [...state.allProblems].sort(() => 0.5 - Math.random());
-    state.roundProblems = shuffled.slice(0, state.problemsPerRound);
-    state.currentIndex = 0;
-    state.userAnswers = []; // Reset answers for the new round
-    
-    showScreen('quiz-screen');
-    loadProblem();
-}
+  const users = loadUsers();
+  if (!users[email]) {
+    alert('No account found with that email.');
+    return;
+  }
 
-function loadProblem() {
-    const prob = state.roundProblems[state.currentIndex];
-    
-    // Update Header
-    document.getElementById('round-indicator').innerText = `Round ${state.currentRound}/${state.totalRounds}`;
-    document.getElementById('progress-indicator').innerText = `Problem ${state.currentIndex + 1}/${state.roundProblems.length}`;
-    
-    // Update Question
-    document.getElementById('q-type').innerText = prob.type;
-    document.getElementById('q-text').innerText = prob.question;
-    
-    // Render Options
-    const optionsList = document.getElementById('options-list');
-    optionsList.innerHTML = '';
-    
-    prob.options.forEach((opt, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'option-btn';
-        btn.innerText = opt;
-        btn.onclick = () => handleAnswer(idx, btn);
-        optionsList.appendChild(btn);
-    });
+  const newPassword = prompt('Enter a new password:');
+  if (!newPassword) return;
 
-    document.getElementById('btn-next').classList.add('hidden');
-}
+  const confirmPassword = prompt('Confirm new password:');
+  if (newPassword !== confirmPassword) {
+    alert('Passwords do not match.');
+    return;
+  }
 
-function handleAnswer(selectedIdx, btn) {
-    const prob = state.roundProblems[state.currentIndex];
-    const isCorrect = selectedIdx === prob.answer;
-    
-    // Disable all buttons to prevent multiple clicks
-    const allBtns = document.querySelectorAll('.option-btn');
-    allBtns.forEach(b => b.disabled = true);
-
-    // Visual Feedback
-    if (isCorrect) {
-        btn.classList.add('correct');
-    } else {
-        btn.classList.add('incorrect');
-        // Highlight the correct one
-        allBtns[prob.answer].classList.add('correct');
-    }
-
-    // Store result for the review phase
-    state.userAnswers.push({
-        problem: prob,
-        selectedIdx: selectedIdx,
-        isCorrect: isCorrect
-    });
-
-    document.getElementById('btn-next').classList.remove('hidden');
-}
-
-document.getElementById('btn-next').onclick = () => {
-    state.currentIndex++;
-    if (state.currentIndex < state.roundProblems.length) {
-        loadProblem();
-    } else {
-        showSummary();
-    }
+  try {
+    await resetPassword(email, newPassword);
+    alert('Password reset successful! You can now log in with the new password.');
+  } catch (e) {
+    alert('Error resetting password: ' + e.message);
+  }
 };
 
-// --- 4. Summary & Review ---
+/* ==============================================================
+   3️⃣  QUIZ LOGIC (minimal example – replace with your own)
+   ============================================================== */
 
-function showSummary() {
-    showScreen('summary-screen');
-    
-    const correctCount = state.userAnswers.filter(a => a.isCorrect).length;
-    const total = state.roundProblems.length;
-    
-    document.getElementById('score-text').innerText = `${correctCount}/${total}`;
-    document.getElementById('summary-stats').innerHTML = `
-        <p>Accuracy: ${Math.round((correctCount/total)*100)}%</p>
-        <p>Round ${state.currentRound} complete!</p>
-    `;
-
-    // Configure buttons based on whether more rounds exist
-    const nextBtn = document.getElementById('btn-next-round');
-    if (state.currentRound < state.totalRounds) {
-        nextBtn.innerText = "Start Next Round";
-        nextBtn.onclick = () => {
-            state.currentRound++;
-            startRound();
-        };
-    } else {
-        nextBtn.innerText = "Finish All Training";
-        nextBtn.onclick = () => {
-            alert("Training Complete! Great job.");
-            location.reload(); // Reset app
-        };
-    }
-
-    document.getElementById('btn-review').onclick = showReview;
+function loadUserProgress() {
+  const progress = loadProgress(currentUser.email);
+  // Example: show last set if you want to resume
+  console.log('Loaded progress:', progress);
+  // You can now call startQuiz() with the selected sets
 }
 
-function showReview() {
-    showScreen('review-screen');
-    const list = document.getElementById('review-list');
-    list.innerHTML = '';
+// Set selector
+document.getElementById('start-quiz').onclick = async () => {
+  const questions = await loadSelectedSets();
+  startQuiz(questions);
+  document.getElementById('set-selector').classList.add('hidden');
+  document.getElementById('quiz-container').classList.remove('hidden');
+};
 
-    state.userAnswers.forEach((ans, idx) => {
-        const item = document.createElement('div');
-        item.className = `review-item ${ans.isCorrect ? 'correct' : 'incorrect'}`;
-        
-        item.innerHTML = `
-            <div class="status">${ans.isCorrect ? '✅ Correct' : '❌ Incorrect'}</div>
-            <div class="q-text">${idx + 1}. ${ans.problem.question}</div>
-            <div class="user-ans">Your answer: ${ans.problem.options[ans.selectedIdx]}</div>
-            <div class="correct-ans">Correct answer: ${ans.problem.options[ans.problem.answer]}</div>
-            <div class="explanation">
-                <strong>Explanation:</strong> ${ans.problem.explanation}
-            </div>
-        `;
-        list.appendChild(item);
-    });
+// Load selected sets (shuffle)
+async function loadSelectedSets() {
+  const checkboxes = document.querySelectorAll('#set-selector input[type=checkbox]:checked');
+  const allQuestions = [];
+  for (const cb of checkboxes) {
+    const data = await fetch(`data/sets/${cb.value}`).then(r => r.json());
+    allQuestions.push(...data.questions); // adjust if your JSON structure differs
+  }
+  // shuffle
+  for (let i = allQuestions.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [allQuestions[i], allQuestions[j]] = [allQuestions[j], allQuestions[i]];
+  }
+  return allQuestions;
+}
+
+// --- Minimal quiz skeleton (replace with your real logic) ---
+let currentQuestionIndex = 0;
+let score = 0;
+let questions = [];
+
+function startQuiz(qs) {
+  questions = qs;
+  currentQuestionIndex = 0;
+  score = 0;
+  showQuestion();
+  startTimer(60); // 60‑second timer
+}
+
+function showQuestion() {
+  const q = questions[currentQuestionIndex];
+  const area = document.getElementById('question-area');
+  area.innerHTML = `
+    <p>${q.text}</p>
+    ${q.options.map((opt, i) => `<label><input type="radio" name="ans" value="${i}"> ${opt}</label>`).join('')}
+    <button class="hint-btn">Hint</button>
+    <div class="hint" style="display:none;">${q.hint || ''}</div>
+  `;
+}
+
+document.addEventListener('click', e => {
+  if (e.target.classList.contains('hint-btn')) {
+    const hintDiv = e.target.nextElementSibling;
+    hintDiv.style.display = hintDiv.style.display === 'none' ? 'block' : 'none';
+  }
+});
+
+document.getElementById('next-btn').onclick = () => {
+  const selected = document.querySelector('input[name=ans]:checked');
+  if (!selected) {
+    alert('Please select an answer.');
+    return;
+  }
+  const ans = parseInt(selected.value, 10);
+  if (ans === questions[currentQuestionIndex].answer) score++;
+  currentQuestionIndex++;
+  if (currentQuestionIndex < questions.length) {
+    showQuestion();
+  } else {
+    finishQuiz();
+  }
+};
+
+function finishQuiz() {
+  clearInterval(timerInterval);
+  document.getElementById('final-score').textContent = score;
+  document.getElementById('post-quiz').classList.remove('hidden');
+  document.getElementById('quiz-container').classList.add('hidden');
+
+  // Save progress
+  const progress = loadProgress(currentUser.email);
+  progress.lastScore = score;
+  progress.lastSet = questions.map(q => q.id || q.text); // adjust as needed
+  progress.history = progress.history || [];
+  progress.history.push({ date: Date.now(), score });
+  saveProgress(currentUser.email, progress);
+}
+
+document.getElementById('play-again').onclick = () => {
+  document.getElementById('post-quiz').classList.add('hidden');
+  document.getElementById('quiz-container').classList.remove('hidden');
+  // Optionally let user pick sets again
+  document.getElementById('set-selector').classList.remove('hidden');
+};
+
+function startTimer(duration) {
+  let time = duration;
+  document.getElementById('timer').classList.remove('hidden');
+  document.getElementById('time').textContent = time;
+  timerInterval = setInterval(() => {
+    time--;
+    document.getElementById('time').textContent = time;
+    if (time <= 0) {
+      clearInterval(timerInterval);
+      finishQuiz(); // auto‑submit
+    }
+  }, 1000);
 }

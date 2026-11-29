@@ -1,76 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2563eb">
-    <title>AMC 8 Trainer Pro</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="manifest" href="manifest.json">
+  <meta charset="UTF-8">
+  <title>AMC8 Practice App</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="app-container">
-        <!-- 1. Set Selection Screen -->
-        <section id="set-screen" class="screen">
-            <h1>AMC 8 Trainer</h1>
-            <p>Select a problem set to begin</p>
-            <div id="set-list" class="grid"></div>
-        </section>
 
-        <!-- 2. Configuration Screen -->
-        <section id="setup-screen" class="screen hidden">
-            <button class="btn-back" onclick="showScreen('set-screen')">← Back</button>
-            <h1>Test Configuration</h1>
-            <div class="setup-card">
-                <div class="input-group">
-                    <label>Number of Rounds</label>
-                    <input type="number" id="input-rounds" value="1" min="1" max="10">
-                </div>
-                <div class="input-group">
-                    <label>Problems per Round</label>
-                    <input type="number" id="input-per-round" value="10" min="1" max="50">
-                </div>
-                <button id="btn-start-test" class="btn-primary">Start Training</button>
-            </div>
-        </section>
+  <!-- ====================  LOGIN / SIGN‑UP MODAL ==================== -->
+  <div id="login-modal" class="modal">
+    <h2>Login / Sign up</h2>
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button id="login-btn">Login / Sign up</button>
+    <p id="login-msg" class="msg"></p>
+    <p id="forgot-link" style="cursor:pointer;color:blue;text-decoration:underline;">
+      Forgot password?
+    </p>
+  </div>
 
-        <!-- 3. Quiz Screen -->
-        <section id="quiz-screen" class="screen hidden">
-            <div class="quiz-header">
-                <span id="round-indicator">Round 1/1</span>
-                <span id="progress-indicator">Problem 1/10</span>
-            </div>
-            <div id="question-container" class="card">
-                <div id="q-type" class="badge">Type</div>
-                <div id="q-text" class="q-text">Question text goes here?</div>
-                <div id="options-list" class="options-grid"></div>
-            </div>
-            <div class="quiz-footer">
-                <button id="btn-next" class="btn-primary hidden">Next Problem</button>
-            </div>
-        </section>
+  <!-- ====================  SET SELECTOR (first page) ==================== -->
+  <div id="set-selector" class="hidden">
+    <h3>Select problem sets</h3>
+    <label><input type="checkbox" value="set_algebra.json"> Algebra</label>
+    <label><input type="checkbox" value="set_geometry.json"> Geometry</label>
+    <label><input type="checkbox" value="set_counting.json"> Counting</label>
+    <label><input type="checkbox" value="set_mix_50.json"> Mix 50</label>
+    <button id="start-quiz">Start Quiz</button>
+  </div>
 
-        <!-- 4. Summary Screen -->
-        <section id="summary-screen" class="screen hidden">
-            <h1>Round Summary</h1>
-            <div class="score-circle">
-                <span id="score-text">0/10</span>
-                <small>Correct</small>
-            </div>
-            <div id="summary-stats"></div>
-            <div class="summary-actions">
-                <button id="btn-review" class="btn-secondary">Review Mistakes</button>
-                <button id="btn-next-round" class="btn-primary">Next Round</button>
-            </div>
-        </section>
+  <!-- ====================  QUIZ CONTAINER ==================== -->
+  <div id="quiz-container" class="hidden">
+    <div id="timer" class="hidden">Time left: <span id="time">60</span>s</div>
+    <div id="question-area"></div>
+    <button id="next-btn">Next</button>
+  </div>
 
-        <!-- 5. Review Screen -->
-        <section id="review-screen" class="screen hidden">
-            <button class="btn-back" onclick="showScreen('summary-screen')">← Back to Summary</button>
-            <h1>Detailed Review</h1>
-            <div id="review-list" class="review-list"></div>
-        </section>
-    </div>
-    <script src="script.js"></script>
+  <!-- ====================  POST‑QUIZ ==================== -->
+  <div id="post-quiz" class="hidden">
+    <p>Your score: <span id="final-score"></span></p>
+    <button id="play-again">Play again</button>
+  </div>
+
+  <!-- ====================  SCRIPTS ==================== -->
+  <script src="script.js"></script>
 </body>
 </html>
