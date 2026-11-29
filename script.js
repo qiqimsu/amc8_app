@@ -65,8 +65,13 @@ document.getElementById('btn-start-test').onclick = () => {
     const roundsInput = document.getElementById('input-rounds').value;
     const perRoundInput = document.getElementById('input-per-round').value;
 
-    state.totalRounds = parseInt(roundsInput) || 1;
-    state.problemsPerRound = parseInt(perRoundInput) || 10;
+    const requestedRounds = Number.parseInt(roundsInput, 10);
+    const requestedProblems = Number.parseInt(perRoundInput, 10);
+    state.totalRounds = Math.min(10, Math.max(1, Number.isFinite(requestedRounds) ? requestedRounds : 1));
+    state.problemsPerRound = Math.min(
+        state.allProblems.length,
+        Math.max(1, Number.isFinite(requestedProblems) ? requestedProblems : 10)
+    );
     state.currentRound = 1;
 
     startRound();
