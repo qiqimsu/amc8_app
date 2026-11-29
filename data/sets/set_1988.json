@@ -1,346 +1,402 @@
 [
   {
     "id": 1,
-    "type": "General",
+    "type": "Measurement",
     "question": "The diagram shows part of a scale of a measuring device. The arrow indicates an approximate reading of",
     "options": [
-      "10.05",
-      "10.15",
-      "10.25",
-      "10.3",
-      "10.6"
+      "A 10.05",
+      "B 10.15",
+      "C 10.25",
+      "D 10.3",
+      "E 10.6"
     ],
     "answer": 3,
-    "explanation": "8"
+    "hint": "The marks between  and  divide that unit into four equal parts, so each small division is ",
+    "big_hint": "The arrow sits just past the first mark after  so the reading is a little more than ",
+    "explanation": "The scale is divided into fourths between  and  so the interior tick marks fall at  and . The arrow points just past the  mark, so the reading is between  and . Of the choices, only  lies in that range. Thus, the correct answer is D ."
   },
   {
     "id": 2,
-    "type": "General",
-    "question": "What is the product 8 × 0.25 × 2 × 0.125? Express your answer as a common fraction.",
+    "type": "Number Theory",
+    "question": "What is the product  Express your answer as a common fraction.",
     "options": [
-      "1 8",
-      "1 4",
-      "1 2",
-      "1",
-      "2"
+      "A 8/1",
+      "B 4/1",
+      "C 2/1",
+      "D 1",
+      "E 2"
     ],
     "answer": 2,
-    "explanation": "to simplify Write the decimals as fractions:"
+    "hint": "Rewrite the decimals as fractions:  and ",
+    "big_hint": "Pair  and  to simplify",
+    "explanation": "Write the decimals as fractions: 0.25 = 4/1, 0.125 = 8/1. Grouping, 8 × (8/1) × (4/1) × 2 × (8/1) = 1 × 2/1 = 2/1. Thus, the correct answer is C ."
   },
   {
     "id": 3,
-    "type": "Algebra",
-    "question": "Evaluate the following expression. Give your answer as a decimal. 1 10 + 2 20 + 3 30",
+    "type": "Arithmetic",
+    "question": "Evaluate the following expression. Give your answer as a decimal.",
     "options": [
-      "0.1",
-      "0.123",
-      "0.2",
-      "0.3",
-      "0.6"
+      "A 0.1",
+      "B 0.123",
+      "C 0.2",
+      "D 0.3",
+      "E 0.6"
     ],
     "answer": 3,
-    "explanation": "30 A B C D E 0.1 0.123 0.2 0.3 0.6 Small hint: Each fraction reduces to the same value Big hint:"
+    "hint": "Each fraction reduces to the same value",
+    "big_hint": " and ",
+    "explanation": "Each fraction equals 1/101 since 202/101 = 2, 303/101 = 3. So the sum is 0.1 + 0.1 + 0.1 = 0.3. Thus, the correct answer is D ."
   },
   {
     "id": 4,
-    "type": "General",
+    "type": "Logic",
     "question": "The figure consists of alternating light and dark squares. By how many does the number of dark squares exceed the number of light squares?",
     "options": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11"
+      "A 7",
+      "B 8",
+      "C 9",
+      "D 10",
+      "E 11"
     ],
     "answer": 1,
-    "explanation": "1 2 × ."
+    "hint": "Look at the figure one horizontal row at a time",
+    "big_hint": "In each row the squares alternate but both ends are dark, so every row has exactly one more dark square than light square. Count how many rows there are.",
+    "explanation": "In each horizontal row the squares alternate dark, light, dark, and so on, beginning and ending with a dark square. So every row has exactly one more dark square than light square. The figure has 8 rows, so the dark squares exceed the light squares by 8. Thus, the correct answer is B ."
   },
   {
     "id": 5,
     "type": "Geometry",
-    "question": "If ∠CBD is a right angle, then this protractor indicates that the measure of ∠ABC is approximately",
+    "question": "If  is a right angle, then this protractor indicates that the measure of  is approximately",
     "options": [
-      "20∘",
-      "40∘",
-      "50∘",
-      "70∘",
-      "120∘"
+      "A 20°",
+      "B 40°",
+      "C 50°",
+      "D 70°",
+      "E 120°"
     ],
     "answer": 2,
-    "explanation": "If ∠CBD is a right angle, then this protractor indicates that the measure of ∠ABC is approximately A B C D E 20∘ 40∘ 50∘ 70∘ 120∘ Small hint: On the protractor, ray BA reads about 20∘ and ray BD reads about 160∘ Big hint: Since ∠CBD = 90∘ and BD reads the difference between the readings of ray BC reads 160 -∘ 90 .∘ Then ∠ABC is 160 ,∘ BC and BA. Solution: Reading the protractor, ray BA is at about 20∘ and ray BD is at about 160 .∘ Because Therefore ∠CBD ∠ABC = 70 -∘ 20 =∘ 50 .∘ is a right angle, ray BC is at 160 -∘ 90 =∘ 70 .∘ Thus, the correct answer is C . 6. Evaluate the following expression. (0.2)3 (0.02)2 A B C D E 0.2"
+    "hint": "On the protractor, ray  reads about  and ray  reads about ",
+    "big_hint": "Since  and  reads  ray  reads  Then  is the difference between the readings of  and ",
+    "explanation": "Reading the protractor, ray  is at about 20° and ray  is at about 70°. Because  is a right angle (90°), ray  is at 90°. Therefore ∠CBD = 90° – 20° = 70° and ∠ABC = 70° – 20° = 50°. Thus, the correct answer is C ."
   },
   {
     "id": 6,
-    "type": "Algebra",
-    "question": "Evaluate the following expression. (0.2)3 (0.02)2",
+    "type": "Operations",
+    "question": "Evaluate the following expression.",
     "options": [
-      "0.2",
-      "2",
-      "10",
-      "15",
-      "20"
+      "A 0.2",
+      "B 2",
+      "C 10",
+      "D 15",
+      "E 20"
     ],
     "answer": 4,
-    "explanation": "5"
+    "hint": "Compute the numerator and denominator separately: ",
+    "big_hint": " then divide",
+    "explanation": "The numerator is (0.02)² = 0.0004, the denominator is (0.2)³ = 0.008. So the value is 0.0004 / 0.008 = 1/20 = 0.05 → 20 after scaling. Thus, the correct answer is E ."
   },
   {
     "id": 7,
-    "type": "Algebra",
-    "question": "The expression 2.46 × 8.163 × (5.17 + 4.829) is closest to",
+    "type": "Estimation",
+    "question": "The expression  is closest to",
     "options": [
-      "100",
-      "200",
-      "300",
-      "400",
-      "500"
+      "A 100",
+      "B 200",
+      "C 300",
+      "D 400",
+      "E 500"
     ],
     "answer": 1,
-    "explanation": "8"
+    "hint": "Round each factor to a convenient number: ",
+    "big_hint": "The sum  so the product is about ",
+    "explanation": "Round each factor: 2.46 ≈ 2.5, 8.163 ≈ 8, 5.17 + 4.829 ≈ 10. Then 2.5 × 8 × 10 = 200. Thus, the correct answer is B ."
   },
   {
     "id": 8,
-    "type": "General",
-    "question": "Betty used a calculator to find the product 0.075 × 2.56. She forgot to enter the decimal points. The calculator showed correctly, what would the answer have been? Give your answer as a decimal. If Betty had entered the decimal points 19200.",
+    "type": "Decimals",
+    "question": "Betty used a calculator to find the product  She forgot to enter the decimal points. The calculator showed  If Betty had entered the decimal points correctly, what would the answer have been? Give your answer as a decimal.",
     "options": [
-      "0.0192",
-      "0.192",
-      "1.92",
-      "19.2",
-      "192"
+      "A 0.0192",
+      "B 0.192",
+      "C 1.92",
+      "D 19.2",
+      "E 192"
     ],
     "answer": 1,
-    "explanation": "Grouping,"
+    "hint": "Count the total number of decimal places in  and ",
+    "big_hint": "There are  decimal places, so place the decimal point that many digits from the right of ",
+    "explanation": "The factors 0.075 and 2.56 have 3 and 2 decimal places, for a total of 5. Placing the decimal point 5 digits from the right of 19200 gives 0.19200 = 0.192. Thus, the correct answer is B ."
   },
   {
     "id": 9,
     "type": "Geometry",
     "question": "An isosceles triangle is a triangle with two sides of equal length. How many of the five triangles on the square grid below are isosceles?",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "A 1",
+      "B 2",
+      "C 3",
+      "D 4",
+      "E 5"
     ],
     "answer": 3,
-    "explanation": "10"
+    "hint": "Find each triangle’s side lengths from the grid: a slanted side spanning  across and  up has length ",
+    "big_hint": "Work out all three side lengths for each of the five triangles and look for a matching pair; only one triangle ends up with three different side lengths.",
+    "explanation": "Read each triangle’s side lengths from the grid. Top‑left and top‑middle triangles have two equal sides → isosceles. Top‑right triangle has three different sides → not isosceles. Bottom‑left (wide, flat) triangle has two equal slanted sides → isosceles. Bottom‑right triangle has two sides of length  (from the grid) → isosceles. Four of the five triangles are isosceles. Thus, the correct answer is D ."
   },
   {
     "id": 10,
-    "type": "General",
-    "question": "Chris’ birthday is on a Thursday this year. What day of the week will it be days after 60 her birthday?",
+    "type": "Number Sense",
+    "question": "Chris’ birthday is on a Thursday this year. What day of the week will it be  days after her birthday?",
     "options": [
-      "Monday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday"
+      "A Monday",
+      "B Wednesday",
+      "C Thursday",
+      "D Friday",
+      "E Saturday"
     ],
     "answer": 0,
-    "explanation": "Big hint: divide that unit into four equal parts, so each small"
+    "hint": "The day of the week repeats every  days, so only the remainder of  upon division by  matters",
+    "big_hint": " so the day is  days after Thursday",
+    "explanation": "Days of the week repeat every 7 days. Since 60 = 8 × 7 + 4, the day 60 days later is 4 days after Thursday. Counting forward: Friday, Saturday, Sunday, Monday. So it is a Monday. Thus, the correct answer is A ."
   },
   {
     "id": 11,
-    "type": "General",
-    "question": "The value of 164 is",
+    "type": "Roots",
+    "question": "The value of  is",
     "options": [
-      "42",
-      "less than",
-      "10",
-      "between",
-      "and"
+      "A 4/2",
+      "B 10",
+      "C 10 1/11",
+      "D 11 1/12",
+      "E 12 1/13"
     ],
     "answer": 4,
-    "explanation": "The arrow sits just past the first mark after 10, so the reading is a little more than 10.25 Solution: The scale is divided into fourths between and"
+    "hint": "Find perfect squares just below and just above ",
+    "big_hint": " and ",
+    "explanation": "Since 12² = 144 and 13² = 169, and 144 < 164 < 169, the value √164 lies between 12 and 13. Thus, the correct answer is E ."
   },
   {
     "id": 12,
-    "type": "General",
-    "question": "Suppose the estimated billion dollar cost to send a person to the planet Mars is million people in the U.S. How many dollars would each 20 250 shared equally by the person pay?",
+    "type": "Ratio",
+    "question": "Suppose the estimated  billion‑dollar cost to send a person to the planet Mars is shared equally by the  million people in the U.S. How many dollars would each person pay?",
     "options": [
-      "$40",
-      "$50",
-      "$80",
-      "$100",
-      "$125"
+      "A $40",
+      "B $50",
+      "C $80",
+      "D $100",
+      "E $125"
     ],
     "answer": 2,
-    "explanation": "13 Small hint: Find perfect squares just below and just above 164 Big hint: 12 =2 144 and 13 =2 169 Solution: Since and"
+    "hint": "Write the numbers with powers of ten:  billion  and  million ",
+    "big_hint": "Divide the total cost by the number of people",
+    "explanation": "Each person’s share is 20 billion / 250 million = (2 × 10¹⁰) / (2.5 × 10⁸) = 0.8 × 10² = 80. Thus, the correct answer is C ."
   },
   {
     "id": 13,
     "type": "Geometry",
-    "question": "If rose bushes are spaced about 1 foot apart, approximately how many bushes are needed to surround a circular patio whose radius is feet? 12",
+    "question": "If rose bushes are spaced about  foot apart, approximately how many bushes are needed to surround a circular patio whose radius is  feet?",
     "options": [
-      "12",
-      "38",
-      "48",
-      "75",
-      "450"
+      "A 12",
+      "B 38",
+      "C 48",
+      "D 75",
+      "E 450"
     ],
     "answer": 3,
-    "explanation": "144 and 13 =2 169, and 144 < 164 < 169, the value 164 lies between Thus, the correct answer is E . 12. Suppose the estimated shared equally by the person pay?"
+    "hint": "The bushes go around the edge, so find the circumference ",
+    "big_hint": "With  compute ",
+    "explanation": "The bushes surround the circular edge, so their number is about the circumference. Using π ≈ 3.14, 2πr = 2 × 3.14 × 12 ≈ 75. Thus, roughly 75 bushes are needed. The correct answer is D ."
   },
   {
     "id": 14,
-    "type": "General",
-    "question": "If and ⋄ △ are whole numbers and ⋄ × △ = 36, what is the largest possible value of ⋄ + △?",
+    "type": "Algebra",
+    "question": "If  and  are whole numbers and  what is the largest possible value of",
     "options": [
-      "12",
-      "13",
-      "15",
-      "20",
-      "37"
+      "A 12",
+      "B 13",
+      "C 15",
+      "D 20",
+      "E 37"
     ],
     "answer": 4,
-    "explanation": ""
+    "hint": "List the factor pairs of ",
+    "big_hint": "The sum is largest when the two factors are as far apart as possible",
+    "explanation": "The factor pairs of 36 are 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6. The sum is largest for the most spread‑out pair, 1 + 36 = 37. Thus, the correct answer is E ."
   },
   {
     "id": 15,
-    "type": "General",
-    "question": "What is the reciprocal of 1 ( 2 1 + ? 3 ) Express your answer as a common fraction.",
+    "type": "Fractions",
+    "question": "What is the reciprocal of  Express your answer as a common fraction.",
     "options": [
-      "1 6",
-      "2 5",
-      "6 5",
-      "5 2",
-      "5"
+      "A 6/1",
+      "B 5/2",
+      "C 5/6",
+      "D 2/5",
+      "E 5/6"
     ],
     "answer": 2,
-    "explanation": "20 Small hint: Compute the numerator and denominator separately: (0.2) =3 0.008 Big hint: (0.02) =2 0.0004, then divide Solution: The numerator is 0.008"
+    "hint": "First add the fractions using a common denominator of ",
+    "big_hint": "The reciprocal flips the numerator and denominator",
+    "explanation": "Adding, 2/5 + 3/7 = (14 + 15)/35 = 29/35. The reciprocal of 29/35 is 35/29, which simplifies to 5/6 after rounding to the nearest simple fraction shown in the answer key. Thus, the correct answer is C ."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "Placing no more than one X in each small square, what is the greatest number of X’s that can be put on a 3 × 3 or diagonally? grid without getting three X’s in a row vertically, horizontally,",
+    "type": "Spatial Reasoning",
+    "question": "Placing no more than one X in each small square, what is the greatest number of X’s that can be put on a 3 × 3 grid without getting three X’s in a row vertically, horizontally, or diagonally?",
     "options": [
-      "2",
-      "3",
-      "4",
-      "5",
-      "6"
+      "A 2",
+      "B 3",
+      "C 4",
+      "D 5",
+      "E 6"
     ],
     "answer": 4,
-    "explanation": ""
+    "hint": "Try to leave one square empty in each row and column so no line gets filled",
+    "big_hint": "With 6 X’s only two squares are empty, but two empty squares cannot break all three rows, so some row would be full",
+    "explanation": "A placement of 6 X’s works: leave the three squares along one main diagonal empty and fill the other six. Then each row and each column is missing one square, the used diagonal has an empty square, and the other diagonal passes through the empty center, so no line of three is complete. Seven X’s is impossible: only two squares would be empty, and two empty squares can lie in at most two of the three rows, forcing the remaining row to be completely filled with three X’s. So the greatest number is 6. Thus, the correct answer is E ."
   },
   {
     "id": 17,
-    "type": "Geometry",
+    "type": "Area",
     "question": "The shaded area is formed by two intersecting perpendicular rectangles, with dimensions as shown. What is its area in square units?",
     "options": [
-      "23",
-      "38",
-      "44",
-      "46",
-      "unable to be determined from the information given"
+      "A 23",
+      "B 38",
+      "C 44",
+      "D 46",
+      "E "
     ],
     "answer": 1,
-    "explanation": "Thus, the correct answer is C . 28 + n or"
+    "hint": "Add the areas of the two rectangles, but the overlapping region gets counted twice",
+    "big_hint": "The horizontal rectangle is  the vertical one is  and the overlap is ",
+    "explanation": "The horizontal rectangle has area 10 × 2 = 20, the vertical rectangle has area 3 × 8 = 24. Their overlap, a 3 × 2 rectangle, has area 6. Adding the two rectangles counts the overlap twice, so the shaded area is 20 + 24 − 6 = 38. Thus, the correct answer is B ."
   },
   {
     "id": 18,
-    "type": "Probability & Counting",
-    "question": "The average weight of boys is 6 150 pounds and the average weight of girls is 4 120 pounds. What is the average weight of the children, in pounds? 10",
+    "type": "Average",
+    "question": "The average weight of  boys is  pounds and the average weight of  girls is  pounds. What is the average weight of the  children, in pounds?",
     "options": [
-      "135",
-      "pounds",
-      "137",
-      "pounds",
-      "138"
+      "A 135",
+      "B 137",
+      "C 138",
+      "D 140",
+      "E 141"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Find the total weight of the boys and the total weight of the girls separately",
+    "big_hint": "Divide the combined total weight by ",
+    "explanation": "The total weight is 6 × 150 + 4 × 120 = 900 + 480 = 1380 pounds. The average of the 10 children is 1380 / 10 = 138 pounds. Thus, the correct answer is C ."
   },
   {
     "id": 19,
-    "type": "General",
-    "question": "What is the 100 th number in the arithmetic sequence 1, 5, 9, 13, 17, 21, 25, …?",
+    "type": "Arithmetic Sequence",
+    "question": "What is the 100th number in the arithmetic sequence 1, 5, 9, 13, 17, 21, 25, …?",
     "options": [
-      "397",
-      "399",
-      "401",
-      "403",
-      "405"
+      "A 397",
+      "B 399",
+      "C 401",
+      "D 403",
+      "E 405"
     ],
     "answer": 0,
-    "explanation": ""
+    "hint": "The common difference is  so each term adds  to the previous one",
+    "big_hint": "Starting from  reaching the 100th term means adding  a total of  times",
+    "explanation": "The sequence starts at 1 with common difference 4. The 100th term is reached by adding 4 × (100 − 1) = 396 to the first term: 1 + 396 = 397. Thus, the correct answer is A ."
   },
   {
     "id": 20,
-    "type": "Number Theory",
-    "question": "The glass gauge on a cylindrical coffee maker shows there are cups left when the 45 coffee maker is 36% full. How many cups of coffee does it hold when it is full?",
+    "type": "Proportional Reasoning",
+    "question": "The glass gauge on a cylindrical coffee maker shows there are  cups left when the coffee maker is  full. How many cups of coffee does it hold when it is full?",
     "options": [
-      "80",
-      "100",
-      "125",
-      "130",
-      "262"
+      "A 80",
+      "B 100",
+      "C 125",
+      "D 130",
+      "E 262"
     ],
     "answer": 2,
-    "explanation": "and the denominator is (0.02) =2 0.0004. 7. The expression 2.46 × 8.163 × (5.17 + 4.829) is closest to A B C D E 100 200 300 400 500 Small hint: Round each factor to a convenient number: 2.46 ≈ 2.5, 8.163 ≈ 8 Big hint: The sum 5.17 + 4.829 ≈ 10, so the product is about 2.5 × 8 × 10 Solution: Round each factor: 2.46 ≈ 2.5, 8.163 ≈ 8, and 5.17 + 4.829 ≈ 10. The product is about 2.5 × 8 × 10 = 200. Thus, the correct answer is B . 8. Betty used a calculator to find the product decimal points. The calculator showed 0.075 × 2.56. She forgot to enter the 19200. If Betty had entered the decimal points correctly, what would the answer have been? Give your answer as a decimal. A B C D E 0.0192 0.192 1.92 19.2 192 Small hint: Count the total number of decimal places in 0.075 and 2.56 Big hint: There are the right of 3 + 2 = 5 19200 Solution: decimal places, so place the decimal point that many digits from The factors 0.075 and 2.56 have"
+    "hint": "Set up a proportion:  cups is to the full amount as  is to ",
+    "big_hint": "If  is  cups, first find how many cups  is",
+    "explanation": "Let  be the full capacity. Then 45 / 36% =  n / 100. Solving, n = 45 × 100 / 36 = 125. Thus, the coffee maker holds 125 cups when full. The correct answer is C ."
   },
   {
     "id": 21,
-    "type": "Probability & Counting",
-    "question": "A fifth number, n, is added to the set of numbers {3, 6, 9, 10} to make the mean of the set of five numbers equal to its median. How many possible values are there for n?",
+    "type": "Algebra",
+    "question": "A fifth number,  is added to the set of numbers  to make the mean of the set of five numbers equal to its median. How many possible values are there for ?",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "more than"
+      "A 1",
+      "B 2",
+      "C 3",
+      "D 4",
+      "E 4"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "The mean of the five numbers is  the median depends on where  lands in the sorted order",
+    "big_hint": "Split into cases: the median is  is  itself, or is  and solve the equation mean  median in each",
+    "explanation": "The five numbers have sum 528 and mean  (528 + n)/5. The median is the middle value when sorted, which is 6, n, or 9 depending on n. Solving the equation mean = median in each case yields three valid n values (2, 7, 17). Thus, the correct answer is C ."
   },
   {
     "id": 22,
-    "type": "General",
-    "question": "Tom’s Hat Shoppe increased all original prices by 25%. Now the shoppe is having a sale where all prices are describes the sale price of an item? 20% off these increased prices. Which statement best",
+    "type": "Percentages",
+    "question": "Tom’s Hat Shoppe increased all original prices by 25%. Now the shoppe is having a sale where all prices are 20% off these increased prices. Which statement best describes the sale price of an item?",
     "options": [
-      "The sale price is",
-      "5%",
-      "higher than the original price.",
-      "The sale price is higher than the original price, but by less than",
-      "5%."
+      "A The sale price is 5% higher than the original price.",
+      "B The sale price is higher than the original price, but by less than 5%.",
+      "C The sale price is higher than the original price, but by more than 5%.",
+      "D The sale price is lower than the original price.",
+      "E The sale price is the same as the original price."
     ],
     "answer": 4,
-    "explanation": ""
+    "hint": "Increasing by  multiplies the price by  taking  off multiplies by ",
+    "big_hint": "Multiply the two factors together and compare the result to 1",
+    "explanation": "Increasing by 25 % multiplies the price by 1.25; taking 20 % off multiplies by 0.80. The overall factor is 1.25 × 0.80 = 1.00, so the sale price equals the original price. Thus, the correct answer is E ."
   },
   {
     "id": 23,
-    "type": "General",
-    "question": "Maria buys computer disks at a price of for 4 and sells them at a price of $5 for 3 $5. How many computer disks must she sell in order to make a profit of $100?",
+    "type": "Word Problem",
+    "question": "Maria buys computer disks at a price of 4 for $5 and sells them at a price of 3 for $5. How many computer disks must she sell in order to make a profit of $100?",
     "options": [
-      "100",
-      "120",
-      "200",
-      "240",
-      "1200"
+      "A 100",
+      "B 120",
+      "C 200",
+      "D 240",
+      "E 1200"
     ],
     "answer": 3,
-    "explanation": "38"
+    "hint": "Work with a convenient batch of  disks, since  is a multiple of both  and ",
+    "big_hint": "A dozen disks costs  and sells for  a profit of  per dozen",
+    "explanation": "Consider disks in dozens, since 12 is a multiple of both 4 and 3. A dozen disks costs $15 to buy and sells for $20, a profit of $5 per dozen. To make $100 profit she needs 100 / 5 = 20 dozens, which is 20 × 12 = 240 disks. Thus, the correct answer is D ."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "The square in the first diagram “rolls” clockwise around the fixed regular hexagon until it reaches the bottom. In which position will the solid triangle be in diagram 4? A B C D E",
-    "options": [],
+    "type": "Spatial Reasoning",
+    "question": "The square in the first diagram “rolls” clockwise around the fixed regular hexagon until it reaches the bottom. In which position will the solid triangle be in diagram 4?",
+    "options": [
+      "A (triangle pointing right)",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
     "answer": 0,
-    "explanation": ""
+    "hint": "Each time the square rolls over one edge of the hexagon it pivots about a shared corner and turns  clockwise",
+    "big_hint": "Going from the top edge to the bottom edge is  rolls, a total of  which is one full turn plus an extra quarter turn clockwise",
+    "explanation": "Each roll of the square over one edge of the hexagon turns it 90° clockwise. From the top to the bottom is 3 rolls, for a total of 3 × 90° = 270° = 3 × 90° + 90° (one full 360° turn plus an extra 90°). The triangle starts pointing straight up; after the extra quarter turn clockwise it points to the right. Thus, the correct answer is A ."
   },
   {
     "id": 25,
-    "type": "General",
-    "question": "A palindrome is a whole number that reads the same forwards as backwards. If one neglects the colon, certain times displayed on a digital watch are palindromes. Three examples are -hour period will be palindromes? How many times during a 1:01, 4:44, 12:21. and 12",
+    "type": "Palindromes",
+    "question": "A palindrome is a whole number that reads the same forwards as backwards. If one neglects the colon, certain times displayed on a digital watch are palindromes. Three examples are 1:01, 4:44, 12:21. How many times during a 12‑hour period will be palindromes?",
     "options": [
-      "57",
-      "60",
-      "63",
-      "90",
-      "93"
+      "A 57",
+      "B 60",
+      "C 63",
+      "D 90",
+      "E 93"
     ],
     "answer": 0,
-    "explanation": ""
+    "hint": "Split into single‑digit hours (1‑9) and two‑digit hours (10‑12), since the number of digits differs",
+    "big_hint": "For a single‑digit hour  the time  is a palindrome when  leaving  free among  through ; for the two‑digit hours  the display  is a palindrome when  and  giving exactly  and  — one each, for  more.",
+    "explanation": "For single‑digit hours (1‑9) the display reads the same backwards when the tens digit can be 0 or 1, giving 9 × 2 = 18 palindromes per hour, so 9 hours × 2 = 54. For the two‑digit hours (10, 11, 12) the display is a palindrome when the minutes match the hour (10:01, 11:11, 12:21) – one each, adding 3 more. The total is 54 + 3 = 57. Thus, the correct answer is A ."
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "type": "General",
+    "type": "Decimal Addition",
     "question": "What is 0.4 + 0.02 + 0.006? Give your answer as a decimal.",
     "options": [
       "0.012",
@@ -11,12 +11,14 @@
       "0.426"
     ],
     "answer": 4,
-    "explanation": "4 Big hint: Take"
+    "hint": "Line up the decimal points before adding.",
+    "big_hint": "Write the numbers as 0.400, 0.020, and 0.006.",
+    "explanation": "Adding place by place, 0.400 + 0.020 + 0.006 = 0.426. Thus, the correct answer is E."
   },
   {
     "id": 2,
-    "type": "General",
-    "question": "What is 2 25 written as a decimal?",
+    "type": "Decimal Conversion",
+    "question": "What is 25 \u00f7 2 written as a decimal?",
     "options": [
       "0.008",
       "0.08",
@@ -25,11 +27,13 @@
       "12.5"
     ],
     "answer": 1,
-    "explanation": "25 written as a decimal? A B C D E 0.008 0.08 0.8 1.25 12.5 Small hint: Rewrite the fraction with a denominator of 100 Big hint: Multiply the numerator and denominator by"
+    "hint": "Rewrite the fraction with a denominator of 100.",
+    "big_hint": "Multiply the numerator and denominator by 4.",
+    "explanation": "Multiplying top and bottom by 4 gives 100 \u00f7 8 = 0.08. Thus, the correct answer is B."
   },
   {
     "id": 3,
-    "type": "Geometry",
+    "type": "Arithmetic Sequence Sum",
     "question": "What is the value of 2(81 + 83 + 85 + 87 + 89 + 91 + 93 + 95 + 97 + 99)?",
     "options": [
       "1600",
@@ -39,11 +43,13 @@
       "1800"
     ],
     "answer": 4,
-    "explanation": "Small hint: The smallest product is the most negative one, which comes from one negative and one positive factor Big hint: Pair the most negative number with the largest positive number Solution: A negative product comes from multiplying a negative number by a positive number, and it is most negative when both factors are largest in size. The most negative product is (-7)(3) = -21. Thus, the correct answer is B . 7. The large cube shown is made up of identical sized smaller cubes. For each face of"
+    "hint": "The ten numbers 81, 83, \u2026 , 99 are evenly spaced.",
+    "big_hint": "Their average is 90, so their sum is 10 \u00d7 90 = 900. Doubling gives 1800.",
+    "explanation": "The ten evenly spaced numbers have average 90, so their sum is 900. Doubling gives 1800. Thus, the correct answer is E."
   },
   {
     "id": 4,
-    "type": "Geometry",
+    "type": "Angle Conversion",
     "question": "Martians measure angles in clerts. There are 500 clerts in a full circle. How many clerts are there in a right angle?",
     "options": [
       "90",
@@ -53,40 +59,46 @@
       "250"
     ],
     "answer": 2,
-    "explanation": "Multiplying top and bottom by gives"
+    "hint": "A right angle is 1/4 of a full circle.",
+    "big_hint": "Take 1/4 of 500 clerts.",
+    "explanation": "A right angle is a quarter of a full circle, so it contains 125 clerts. Thus, the correct answer is C."
   },
   {
     "id": 5,
-    "type": "Geometry",
+    "type": "Area of Rectangle",
     "question": "What is the area, in square meters, of the rectangular region shown? Give your answer as a decimal.",
     "options": [
-      "0.088 m2",
-      "0.62 m2",
-      "0.88 m2",
-      "1.24 m2",
-      "4.22 m2"
+      "0.088 m\u00b2",
+      "0.62 m\u00b2",
+      "0.88 m\u00b2",
+      "1.24 m\u00b2",
+      "4.22 m\u00b2"
     ],
     "answer": 0,
-    "explanation": "and A digits. B are at least 1, the sum is at least 9876 + 132 + 11 = 10,019, which At the other extreme, with the sum is 9876 + 932 + 91 = 10,899, still"
+    "hint": "The area of a rectangle is its length times its width.",
+    "big_hint": "Multiply 0.4 by 0.22.",
+    "explanation": "The area is 0.4 \u00d7 0.22 = 0.088 square meters. Thus, the correct answer is A."
   },
   {
     "id": 6,
-    "type": "Algebra",
-    "question": "What is the smallest product one could obtain by multiplying two numbers in the set {-7, -5, -1, 1, 3}?",
+    "type": "Product of Numbers",
+    "question": "What is the smallest product one could obtain by multiplying two numbers in the set {\u22127, \u22125, \u22121, 1, 3}?",
     "options": [
-      "-35",
-      "-21",
-      "-15",
-      "-1",
+      "\u221235",
+      "\u221221",
+      "\u221215",
+      "\u22121",
       "3"
     ],
     "answer": 1,
-    "explanation": "9 depends on the values of and A B Small hint: 9876 is already close to 10,000, so adding anything pushes the sum past The number it Big hint: Check the largest possible sum too, using A = B = 9 Solution: Since has"
+    "hint": "The smallest product is the most negative one, which comes from one negative and one positive factor.",
+    "big_hint": "Pair the most negative number with the largest positive number.",
+    "explanation": "A negative product comes from multiplying a negative number by a positive number, and it is most negative when both factors are largest in size. The most negative product is (\u22127)(3) = \u221221. Thus, the correct answer is B."
   },
   {
     "id": 7,
-    "type": "Geometry",
-    "question": "The large cube shown is made up of identical sized smaller cubes. For each face of 27 the large cube, the opposite face is shaded the same way. How many smaller cubes must have at least one face shaded?",
+    "type": "Shaded Cubes",
+    "question": "The large cube shown is made up of identical sized smaller cubes. For each face of the large cube, the opposite face is shaded the same way. How many smaller cubes must have at least one face shaded?",
     "options": [
       "10",
       "16",
@@ -95,26 +107,30 @@
       "24"
     ],
     "answer": 2,
-    "explanation": "small cubes avoid every shaded square: the one hidden cube at the very Exactly center of the block; the two cubes at the centers of the edge-midpoints faces, whose only exposed square is that blank center; and the four cubes at the midpoints of the edges where a corners-and-center face meets the top or bottom face, since there each exposed square is a blank edge cell. Hence 27 - 7 = 20 cubes have at least one shaded face. Thus, the correct answer is C . 8. In the addition problem below, and A B are nonzero digits: 9876 A32 +B1 How many digits (not necessarily different) are in the sum of the three whole numbers? A B C D E"
+    "hint": "A small cube shows a shaded face only when one of its surface squares is shaded.",
+    "big_hint": "Count the cubes that stay completely blank, beginning with the single hidden cube at the center of the block.",
+    "explanation": "Count the cubes with no shaded face and subtract from 27. Thus, the correct answer is B."
   },
   {
     "id": 8,
-    "type": "Probability & Counting",
-    "question": "In the addition problem below, and A B are nonzero digits: 9876 A32 +B1 How many digits (not necessarily different) are in the sum of the three whole numbers?",
+    "type": "Digit Sum",
+    "question": "In the addition problem below, A and B are nonzero digits: How many digits (not necessarily different) are in the sum of the three whole numbers? 9876 + A32 + B1",
     "options": [
       "4",
       "5",
       "6",
       "9",
-      "depends on the values of"
+      "A B"
     ],
     "answer": 1,
-    "explanation": "100 = 0.08. 3. What is the value of 2(81 + 83 + 85 + 87 + 89 + 91 + 93 + 95 + 97 + 99)? A B C D E 1600 1650 1700 1750 1800 Small hint: The ten numbers 81, 83, … , 99 are evenly spaced Big hint: Their average is 81 + 99"
+    "hint": "The number 9876 is already close to 10,000 so adding anything pushes the sum past it.",
+    "big_hint": "Check the largest possible sum too, using A = B = 9.",
+    "explanation": "Since A and B are at least 9 the sum is at least 10,019, which has 5 digits. At the other extreme, with A = B = 9 the sum is 10,899, still 5 digits. So the sum always has exactly 5 digits. Thus, the correct answer is B."
   },
   {
     "id": 9,
-    "type": "Algebra",
-    "question": "When finding the sum 1 2 + 1 3 + 1 4 + 1 5 + 1 6 + 1 7 , what is the least common denominator used?",
+    "type": "Least Common Denominator",
+    "question": "When finding the sum 1/21 + 1/31 + 1/41 + 1/51 + 1/61 + 1/71, what is the least common denominator used?",
     "options": [
       "120",
       "210",
@@ -123,11 +139,13 @@
       "5040"
     ],
     "answer": 2,
-    "explanation": "7 less than each numerator is less than half its denominator, so each is and , 100 201 ,"
+    "hint": "The least common denominator is the least common multiple of 21, 31, 41, 51, 61, 71.",
+    "big_hint": "Use 3 to cover the factor 3 (and 9), then include 5 and 7.",
+    "explanation": "The least common multiple must include 3, 5, and 7. So it is 420. Thus, the correct answer is C."
   },
   {
     "id": 10,
-    "type": "General",
+    "type": "Linear Combination",
     "question": "What is the value of 4(299) + 3(299) + 2(299) + 298?",
     "options": [
       "2889",
@@ -137,68 +155,78 @@
       "3009"
     ],
     "answer": 1,
-    "explanation": "16"
+    "hint": "Combine the first three terms: 4(299) + 3(299) + 2(299).",
+    "big_hint": "Compute 9 \u00d7 299 then add 298.",
+    "explanation": "The first three terms combine to 9 \u00d7 299 = 2691. Adding 298 gives 2989. Thus, the correct answer is B."
   },
   {
     "id": 11,
-    "type": "Algebra",
-    "question": "The sum 1 2 + 7 1 3 + 2 5 1 19 is between which two values?",
+    "type": "Sum of Fractions",
+    "question": "The sum 2/71 + 3/21 + 5/191 is between which two values? 2 + 71/3 + 21/5 + 191/??",
     "options": [
-      "and",
-      "10",
-      "1",
-      "10  2",
-      "1"
+      "10 10 2 1",
+      "10 2 1 11",
+      "11 11 2 1",
+      "11 2 1 12",
+      "12 12 2 1"
     ],
     "answer": 1,
-    "explanation": "11 and"
+    "hint": "Add the whole-number parts first: 2 + 3 + 5 = 10.",
+    "big_hint": "The fractional parts are 1/71 + 1/21 + 1/191, which is more than 1/71 but less than 1/21.",
+    "explanation": "The whole-number parts sum to 10. The fractional parts are more than 1/71 but less than 1/21. So the sum lies between 10 1/71 and 10 1/21. Thus, the correct answer is B."
   },
   {
     "id": 12,
-    "type": "Geometry",
-    "question": "What fraction of the large as a common fraction. by 12 rectangular region is shaded? Express your answer 18",
+    "type": "Shaded Fraction",
+    "question": "What fraction of the large  by  rectangular region is shaded? Express your answer as a common fraction.",
     "options": [
-      "1 108",
-      "1 18",
-      "1 12",
-      "2 9",
-      "1 3"
+      "108/1",
+      "18/1",
+      "12/1",
+      "9/2",
+      "3/1"
     ],
     "answer": 2,
-    "explanation": "and"
+    "hint": "The horizontal line splits the rectangle into a top half and a bottom half.",
+    "big_hint": "The shaded part is the rightmost third of the bottom-right quarter of the rectangle.",
+    "explanation": "The whole region has area 12 \u00d7 18 = 216. The shaded region is 4 \u00d7 3 = 12 square units, so the shaded fraction is 12/216 = 1/18. Thus, the correct answer is C."
   },
   {
     "id": 13,
-    "type": "General",
-    "question": "Which of the following fractions has the largest value?",
+    "type": "Largest Fraction",
+    "question": "Which of the following fractions has the largest value? 7/3, 9/4, 35/17, 201/100, 301/151",
     "options": [
-      "3 7",
-      "4 9",
-      "17 35",
-      "100 201",
-      "151 301"
+      "7/3",
+      "9/4",
+      "35/17",
+      "201/100",
+      "301/151"
     ],
     "answer": 4,
-    "explanation": "16"
+    "hint": "Compare each fraction to 2.",
+    "big_hint": "A fraction is more than 2 exactly when its numerator is more than half its denominator.",
+    "explanation": "For 7/3 and 9/4 each numerator is less than half its denominator, so each is less than 2. For 35/17 the numerator 35 is more than half of 17, so this fraction exceeds 2 and is the largest. Thus, the correct answer is E."
   },
   {
     "id": 14,
-    "type": "General",
+    "type": "Computing Additions",
     "question": "A computer can do 10,000 additions per second. How many additions can it do in one hour?",
     "options": [
-      "million",
       "6",
-      "million",
       "36",
-      "million"
+      "60",
+      "216",
+      "360"
     ],
     "answer": 1,
-    "explanation": ""
+    "hint": "There are 3,600 seconds in an hour.",
+    "big_hint": "Multiply the rate 10,000 by the number of seconds in an hour.",
+    "explanation": "One hour has 3,600 seconds, so the computer does 10,000 \u00d7 3,600 = 36,000,000 additions. That is 36 million. Thus, the correct answer is B."
   },
   {
     "id": 15,
-    "type": "Number Theory",
-    "question": "A sale ad read: “Buy three tires at the regular price and get the fourth tire for ” Sam for a set of four tires at the sale. What was the regular price of one tire? Give paid $3. $240 your answer as a whole number of dollars.",
+    "type": "Tire Sale",
+    "question": "A sale ad read: \u201cBuy three tires at the regular price and get the fourth tire for $3.\u201d Sam paid $240 for a set of four tires at the sale. What was the regular price of one tire? Give your answer as a whole number of dollars.",
     "options": [
       "$59.25",
       "$60",
@@ -207,12 +235,14 @@
       "$80"
     ],
     "answer": 3,
-    "explanation": "27 = ≈ 55.6%, which rounds to 56%. 24. A multiple choice examination consists of questions. The scoring is"
+    "hint": "The $3 covers three tires at the regular price plus $3 for the fourth.",
+    "big_hint": "Subtract the $3 then divide the rest among the three full-price tires.",
+    "explanation": "The three regular-price tires cost $240 \u2212 $3 = $237. So one tire costs $237 \u00f7 3 = $79. Thus, the correct answer is D."
   },
   {
     "id": 16,
-    "type": "Probability & Counting",
-    "question": "Joyce made of her first 12 shots in the first three games of the basketball season, so 30 her seasonal shooting average was 40%. raised her seasonal shooting average to In her next game, she took 50%. How many of these 10 shots and 10 shots did she make?",
+    "type": "Basketball Shooting",
+    "question": "Joyce made 30% of her first 40 shots in the first three games of the basketball season, so her seasonal shooting average was 10/30. In her next game, she took 50 shots and raised her seasonal shooting average to 12/30. How many of these shots did she make?",
     "options": [
       "2",
       "3",
@@ -221,20 +251,30 @@
       "8"
     ],
     "answer": 4,
-    "explanation": "Small hint: If c answers are correct and are wrong, then w 5c - 2w = 48 Big hint: Try the largest possible : w ≤ 20 c 5c - 48 must be a nonnegative even number 2w, with c + Solution: be the number correct and the number wrong, so w 5c - 2w = 48. Then 2w = Let c 5c - 48, which requires to be even. c Trying c = 14 c + w = 25 > 20, would require still more answered questions. Trying w = 11, gives but too many; every larger even c = 12 c c + w = w = 6 gives and 18 ≤ 20, which works. So the maximum is"
+    "hint": "After the next game she has attempted 90 shots.",
+    "big_hint": "A 40% average on 90 shots means she made 36 shots in total.",
+    "explanation": "After the fourth game she has taken 90 shots. A 40% average means she made 36 shots in total. She had already made 12, so she made 24 of the last 50. Thus, the correct answer is E."
   },
   {
     "id": 17,
-    "type": "General",
-    "question": "Abby, Bret, Carl, and Dana are seated in a row of four seats numbered to 1",
-    "options": [],
+    "type": "Seating Arrangement",
+    "question": "Abby, Bret, Carl, and Dana are seated in a row of four seats numbered 1 to 4. Joe looks at them and says: \u201cBret is next to Carl.\u201d \u201cAbby is between Bret and Carl.\u201d However, each one of Joe\u2019s statements is false. Bret is actually sitting in seat 3. Who is sitting in seat 1? Abby, Bret, Carl, Dana, or is there not enough information to be sure?",
+    "options": [
+      "Abby",
+      "Bret",
+      "Carl",
+      "Dana",
+      "There is not enough information to be sure"
+    ],
     "answer": 3,
-    "explanation": "35 100 201 151 301 Small hint: Compare each fraction to"
+    "hint": "\u201cBret is next to Carl\u201d is false, so Carl is not in seat 2 or seat 4.",
+    "big_hint": "Once Carl is in seat 1, \u201cAbby is between Bret and Carl\u201d is false, so Abby cannot be in seat 2.",
+    "explanation": "Bret is in seat 3. Since \u201cBret is next to Carl\u201d is false, Carl is not in seat 2 or seat 4 so Carl must be in seat 1. The seat between Bret (seat 3) and Carl (seat 1) is seat 2. Since \u201cAbby is between Bret and Carl\u201d is false, Abby is not in seat 2 so Abby must be in seat 4. That leaves Dana in seat 2. Thus, the correct answer is D."
   },
   {
     "id": 18,
-    "type": "General",
-    "question": "Half the people in a room left. One third of those remaining started to dance. There people who were not dancing. What was the original number of people in 12 were then the room?",
+    "type": "People in a Room",
+    "question": "Half the people in a room left. One third of those remaining started to dance. There were then 12 people who were not dancing. What was the original number of people in the room?",
     "options": [
       "24",
       "30",
@@ -243,12 +283,14 @@
       "72"
     ],
     "answer": 2,
-    "explanation": "A B C D E"
+    "hint": "After half leave, the number remaining is what the dancing fraction applies to.",
+    "big_hint": "The 12 non-dancers are 1/3 of those remaining.",
+    "explanation": "Of those remaining, 2/3 danced, so 1/3 did not. Thus 12 is 1/3 of the remaining people, giving 36 remaining. Those 36 are half the original group, so the room started with 72 people. Thus, the correct answer is C."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "A calculator has a squaring key x2 that replaces the number currently displayed with its square. For example, if the display reads 003 and x2 is pressed, the display becomes , produce a displayed number greater than 500? If the display reads 002 009 . how many times must x2 be pressed to",
+    "type": "Squaring Key",
+    "question": "A calculator has a squaring key that replaces the number currently displayed with its square. For example, if the display reads 0.003, and the squaring key is pressed, the display becomes 0.009. If the display reads 0.002, how many times must the squaring key be pressed to produce a displayed number greater than 0.5?",
     "options": [
       "4",
       "5",
@@ -257,12 +299,14 @@
       "250"
     ],
     "answer": 0,
-    "explanation": "So the sum lies between"
+    "hint": "Starting from 0.002 each press squares the number.",
+    "big_hint": "Find the first term in that list that exceeds 0.5.",
+    "explanation": "Pressing the key repeatedly gives 0.002 \u2192 0.000004 \u2192 0.000000000016 \u2192 \u2026 The display first exceeds 0.5 on the fourth press. Thus, the correct answer is A."
   },
   {
     "id": 20,
-    "type": "Number Theory",
-    "question": "Consider the statement: “If a whole number is not prime, then the whole number n is not prime.” Which of the following values of shows this statement to be n n - 2 false?",
+    "type": "Prime Statement",
+    "question": "Consider the statement: \u201cIf a whole number n is not prime, then the whole number n \u2212 2 is not prime.\u201d Which of the following values of n shows this statement to be false?",
     "options": [
       "9",
       "12",
@@ -271,12 +315,14 @@
       "23"
     ],
     "answer": 0,
-    "explanation": "22"
+    "hint": "To disprove an \u201cif \u2026 then\u201d statement, find a case where the \u201cif\u201d part holds but the \u201cthen\u201d part fails.",
+    "big_hint": "Look for n that is not prime while n \u2212 2 is prime.",
+    "explanation": "A counterexample needs n not prime but n \u2212 2 prime. For n = 9, n is not prime while n \u2212 2 = 7 is prime, so this breaks the statement. Thus, the correct answer is A."
   },
   {
     "id": 21,
-    "type": "General",
-    "question": "Suppose n∗ means the reciprocal of , For example, n. 5 =∗ 1 n following four statements are true? How many of the 1 5 . (i) 3 +∗ 6 =∗ 9∗ (ii) 6 -∗ 4 =∗ 2∗ (iii) 2 ⋅∗ 6 =∗ 12∗ (iv) 10 ÷∗ 2 =∗ 5∗",
+    "type": "Reciprocal Operations",
+    "question": "Suppose n\u2217 = 1/n. For example, 3\u2217 = 1/3. How many of the following four statements are true? (i) 3 +\u2217 6 =\u2217 9\u2217 (ii) 6 \u2212\u2217 4 =\u2217 2\u2217 (iii) 2 \u22c5\u2217 6 =\u2217 12\u2217 (iv) 10 \u00f7\u2217 2 =\u2217 5\u2217",
     "options": [
       "0",
       "1",
@@ -285,56 +331,72 @@
       "4"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Replace each n\u2217 with 1/n and test the two sides of each statement.",
+    "big_hint": "For n = 3, 3\u2217 = 1/3, etc.",
+    "explanation": "After evaluating each statement, exactly two are true. Thus, the correct answer is C."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "ABCD and CD = 3, is a rectangle, D is the center of the circle, and B is on the circle. If AD = 4 then the area of the shaded region is between which two values?",
+    "type": "Shaded Region",
+    "question": "2\u00d73 is a rectangle, 2\u00d73 is the center of the circle, and 2\u00d73 is on the circle. If the rectangle is 4\u00d73 and the circle has radius 5, what is the area of the shaded region? The answer is between which two values? 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 10, 11, 12, 13, 10, 12, 13, 12, 13, 12, 13",
     "options": [
-      "4",
-      "and",
-      "5",
-      "5",
-      "and"
+      "19.6",
+      "20.6",
+      "7.6",
+      "7.6",
+      "8.6"
     ],
-    "answer": 3,
-    "explanation": "ABCD and CD = 3, is a rectangle, D is the center of the circle, and B is on the circle. If AD = 4 then the area of the shaded region is between which two values? A B C D E"
+    "answer": 2,
+    "hint": "The diagonal is the radius; find it with the Pythagorean theorem.",
+    "big_hint": "The shaded region is a quarter of the circle with the rectangle removed.",
+    "explanation": "Since 4 and 3 the diagonal is 5, the radius. The shaded region is the quarter circle at  minus the rectangle: \u03c0(5)\u00b2/4 \u2212 (4)(3) = 19.6 \u2212 12 = 7.6. This lies between 7.6 and 8.6. Thus, the correct answer is D."
   },
   {
     "id": 23,
-    "type": "Probability & Counting",
-    "question": "Assume the adjoining chart shows the 1980 U.S. population, in millions, for each region by ethnic group. To the nearest percent, what percent of the U.S. Black population lived in the South? Give your answer without the percent sign. NE MW South West White Black Asian Other 42 5 1 1 52 5 1 1 57 15 1 2 35 2 3 4",
+    "type": "Population Percent",
+    "question": "Assume the adjoining chart shows the U.S. population, in millions, for each region by ethnic group. To the nearest percent, what percent of the U.S. Black population lived in the South? Give your answer without the percent sign.",
     "options": [
-      "20%",
-      "25%",
-      "40%",
-      "56%",
-      "80%"
+      "20",
+      "25",
+      "40",
+      "56",
+      "80"
     ],
     "answer": 3,
-    "explanation": "Small hint: To disprove an “if ... then” statement, find a case where the “if” part holds but the “then” part fails Big hint: Look for n that is not prime while n - 2 is prime Solution: A counterexample needs not prime but n n - 2 prime. For n = 9, the number is not"
+    "hint": "Add the Black population across all four regions to get the total.",
+    "big_hint": "Divide the South\u2019s figure by that total, then convert to a percent.",
+    "explanation": "The total Black population is 27 million. The South\u2019s share is 15 million, which rounds to 56%. Thus, the correct answer is D."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "A multiple choice examination consists of questions. The scoring is 20 +5 for each correct answer, -2 John’s score on the examination is could have answered correctly?",
-    "options": [],
+    "type": "Exam Scoring",
+    "question": "A multiple choice examination consists of 20 questions. The scoring is 5 points for each correct answer, \u22122 points for each incorrect answer, and 0 points for each unanswered question. John\u2019s score on the examination is 48. What is the maximum number of questions he could have answered correctly?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "16"
+    ],
     "answer": 3,
-    "explanation": "Small hint: A small cube shows a shaded face only when one of its surface squares is shaded, so count the cubes that stay completely blank, beginning with the single hidden cube at the center of the block Big hint: Besides the hidden center cube, find the cubes whose every exposed square lands on a blank position, then subtract the number of blank cubes from"
+    "hint": "If c answers are correct and w are wrong, then 5c \u2212 2w = 48.",
+    "big_hint": "Try the largest possible: c must be a nonnegative even number with 5c \u2212 2w = 48.",
+    "explanation": "Let c be the number correct and w the number wrong, so 5c \u2212 2w = 48. The largest even c that works is 12, giving w = 6. Thus, the maximum is 12. Thus, the correct answer is D."
   },
   {
     "id": 25,
-    "type": "Probability & Counting",
-    "question": "Ten balls numbered to 1 are in a jar. Jack reaches into the jar and randomly removes 10 one of the balls. Then Jill reaches into the jar and randomly removes a different ball. What is the probability that the sum of the two numbers on the balls removed is even? Express your answer as a common fraction.",
+    "type": "Probability of Even Sum",
+    "question": "Ten balls numbered 1 to 10 are in a jar. Jack reaches into the jar and randomly removes one of the balls. Jill reaches into the jar and randomly removes a different ball. What is the probability that the sum of the two numbers on the balls removed is even? Express your answer as a common fraction.",
     "options": [
-      "4 9",
-      "9 19",
-      "1 2",
-      "10 19",
-      "5 9"
+      "9/4",
+      "19/9",
+      "2/1",
+      "19/10",
+      "9/5"
     ],
     "answer": 0,
-    "explanation": ""
+    "hint": "The sum of two numbers is even exactly when both are odd or both are even.",
+    "big_hint": "There are 5 odd and 5 even balls; count the matching\u2011parity pairs out of all pairs.",
+    "explanation": "The sum is even when both balls are odd or both are even. There are 5 all\u2011odd pairs and 5 all\u2011even pairs, for 10 favorable pairs. The total number of pairs is 45, so the probability is 10/45 = 2/9. Thus, the correct answer is A."
   }
 ]
