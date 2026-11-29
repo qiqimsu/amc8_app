@@ -1,9 +1,657 @@
 [
   {
     "id": 1,
-    "question": "If 3x + 5 = 20, what is x?",
-    "options": ["3", "5", "7", "15"],
+    "type": "Algebra",
+    "question": "If 2x + 7 = 15, what is x?",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
     "answer": 1,
-    "explanation": "3x = 15, so x = 5."
+    "explanation": "2x=8, x=4."
+  },
+  {
+    "id": 2,
+    "type": "Number Theory",
+    "question": "What is the GCD of 48 and 60?",
+    "options": [
+      "6",
+      "4",
+      "24",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "12 is the largest common divisor."
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "Solve for x: x^2 - 5x + 6 = 0. What is the sum of the roots?",
+    "options": [
+      "1",
+      "5",
+      "-5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Roots are 2 and 3. Sum = 5."
+  },
+  {
+    "id": 4,
+    "type": "Number Theory",
+    "question": "What is the smallest prime number greater than 50?",
+    "options": [
+      "59",
+      "53",
+      "61",
+      "57"
+    ],
+    "answer": 1,
+    "explanation": "53 is prime; 57=3*19."
+  },
+  {
+    "id": 5,
+    "type": "Algebra",
+    "question": "If f(x) = 3x - 2, what is f(f(2))?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "f(2)=4, f(4)=3(4)-2=10. Wait, 3(4)-2=10. Option 2 is 4, Option 3 is 10. Answer is 10 (Index 2)."
+  },
+  {
+    "id": 6,
+    "type": "Number Theory",
+    "question": "What is the remainder when 10^5 is divided by 3?",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "10 ≡ 1 (mod 3), so 10^5 ≡ 1^5 = 1."
+  },
+  {
+    "id": 7,
+    "type": "Algebra",
+    "question": "If a+b=5 and ab=6, what is a^2 + b^2?",
+    "options": [
+      "12",
+      "25",
+      "13",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "(a+b)^2 - 2ab = 25 - 12 = 13."
+  },
+  {
+    "id": 8,
+    "type": "Number Theory",
+    "question": "How many positive integers n < 100 have exactly 3 divisors?",
+    "options": [
+      "4",
+      "10",
+      "25",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Numbers with 3 divisors are squares of primes: 2^2, 3^2, 5^2, 7^2. Total = 4."
+  },
+  {
+    "id": 9,
+    "type": "Algebra",
+    "question": "What is the value of (2^3)^2 / 2^4?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "2^6 / 2^4 = 2^2 = 4."
+  },
+  {
+    "id": 10,
+    "type": "Number Theory",
+    "question": "What is the LCM of 12, 15, and 20?",
+    "options": [
+      "300",
+      "180",
+      "120",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "LCM(12,15,20) = 60."
+  },
+  {
+    "id": 11,
+    "type": "Algebra",
+    "question": "If 1/x + 1/y = 1/2 and x=4, what is y?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "1/4 + 1/y = 1/2 => 1/y = 1/4 => y=4."
+  },
+  {
+    "id": 12,
+    "type": "Number Theory",
+    "question": "What is the units digit of 7^2024?",
+    "options": [
+      "1",
+      "9",
+      "7",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Cycle: 7, 9, 3, 1. 2024 mod 4 = 0, so ends in 1."
+  },
+  {
+    "id": 13,
+    "type": "Algebra",
+    "question": "Solve for x: 3(x-2) = 2(x+1).",
+    "options": [
+      "10",
+      "8",
+      "6",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "3x-6 = 2x+2 => x=8."
+  },
+  {
+    "id": 14,
+    "type": "Number Theory",
+    "question": "Which of these is a multiple of 11?",
+    "options": [
+      "131",
+      "151",
+      "141",
+      "121"
+    ],
+    "answer": 3,
+    "explanation": "11*11 = 121."
+  },
+  {
+    "id": 15,
+    "type": "Algebra",
+    "question": "If x + y = 10 and x - y = 4, what is x?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "2x = 14, x=7."
+  },
+  {
+    "id": 16,
+    "type": "Number Theory",
+    "question": "What is the sum of the first 5 prime numbers?",
+    "options": [
+      "28",
+      "31",
+      "26",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "2+3+5+7+11 = 28."
+  },
+  {
+    "id": 17,
+    "type": "Algebra",
+    "question": "What is the value of sqrt(144) + sqrt(81)?",
+    "options": [
+      "21",
+      "25",
+      "15",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "12 + 9 = 21."
+  },
+  {
+    "id": 18,
+    "type": "Number Theory",
+    "question": "How many zeros are at the end of 10! ?",
+    "options": [
+      "4",
+      "5",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "10/5 = 2 zeros."
+  },
+  {
+    "id": 19,
+    "type": "Algebra",
+    "question": "If 2^x = 32, what is x^2?",
+    "options": [
+      "16",
+      "49",
+      "9",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "x=5, x^2=25."
+  },
+  {
+    "id": 20,
+    "type": "Number Theory",
+    "question": "What is the remainder when 123,456 is divided by 4?",
+    "options": [
+      "2",
+      "0",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "56 is divisible by 4, so remainder is 0."
+  },
+  {
+    "id": 21,
+    "type": "Algebra",
+    "question": "Simplify: (x^2y^3)^2 / (xy)^2.",
+    "options": [
+      "x^2y^4",
+      "xy^4",
+      "x^4y^4",
+      "x^2y^2"
+    ],
+    "answer": 0,
+    "explanation": "x^4y^6 / x^2y^2 = x^2y^4."
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "What is the largest prime factor of 100?",
+    "options": [
+      "25",
+      "10",
+      "5",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "100 = 2^2 * 5^2. Largest prime is 5."
+  },
+  {
+    "id": 23,
+    "type": "Algebra",
+    "question": "If 5x - 3 = 2x + 12, what is x?",
+    "options": [
+      "4",
+      "7",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "3x = 15, x=5."
+  },
+  {
+    "id": 24,
+    "type": "Number Theory",
+    "question": "What is the sum of all divisors of 12?",
+    "options": [
+      "16",
+      "28",
+      "24",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "1+2+3+4+6+12 = 28."
+  },
+  {
+    "id": 25,
+    "type": "Algebra",
+    "question": "What is the value of 10% of 20% of 500?",
+    "options": [
+      "20",
+      "5",
+      "10",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "0.10 * (0.20 * 500) = 0.10 * 100 = 10."
+  },
+  {
+    "id": 26,
+    "type": "Number Theory",
+    "question": "If n is an even integer, which of these must be odd?",
+    "options": [
+      "n/2",
+      "n+1",
+      "n^2",
+      "2n"
+    ],
+    "answer": 1,
+    "explanation": "Even + 1 = Odd."
+  },
+  {
+    "id": 27,
+    "type": "Algebra",
+    "question": "Solve for x: 2^(x+1) = 16.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "x+1=4, x=3."
+  },
+  {
+    "id": 28,
+    "type": "Number Theory",
+    "question": "What is the GCD of 105 and 140?",
+    "options": [
+      "15",
+      "5",
+      "25",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "35*3=105, 35*4=140."
+  },
+  {
+    "id": 29,
+    "type": "Algebra",
+    "question": "What is the average of 12, 15, 18, and 21?",
+    "options": [
+      "18",
+      "15.5",
+      "17",
+      "16.5"
+    ],
+    "answer": 3,
+    "explanation": "(12+15+18+21)/4 = 66/4 = 16.5."
+  },
+  {
+    "id": 30,
+    "type": "Number Theory",
+    "question": "What is the remainder when 7^3 is divided by 5?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "343 / 5 = 68 R 3."
+  },
+  {
+    "id": 31,
+    "type": "Algebra",
+    "question": "If x/3 = 7, what is x - 5?",
+    "options": [
+      "11",
+      "15",
+      "21",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "x=21, 21-5=16."
+  },
+  {
+    "id": 32,
+    "type": "Number Theory",
+    "question": "How many prime numbers are between 1 and 20?",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "2,3,5,7,11,13,17,19 = 8."
+  },
+  {
+    "id": 33,
+    "type": "Algebra",
+    "question": "What is the value of 3^0 + 3^1 + 3^2?",
+    "options": [
+      "9",
+      "13",
+      "11",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "1 + 3 + 9 = 13."
+  },
+  {
+    "id": 34,
+    "type": "Number Theory",
+    "question": "What is the smallest positive integer divisible by 2, 3, and 5?",
+    "options": [
+      "15",
+      "30",
+      "10",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "LCM(2,3,5) = 30."
+  },
+  {
+    "id": 35,
+    "type": "Algebra",
+    "question": "If 4x - 2 = 10, what is 2x?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "4x=12, x=3, 2x=6."
+  },
+  {
+    "id": 36,
+    "type": "Number Theory",
+    "question": "What is the units digit of 3^10?",
+    "options": [
+      "1",
+      "7",
+      "9",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Cycle: 3, 9, 7, 1. 10 mod 4 = 2, so ends in 9."
+  },
+  {
+    "id": 37,
+    "type": "Algebra",
+    "question": "Simplify: (2x^2)(3x^3).",
+    "options": [
+      "5x^5",
+      "5x^6",
+      "6x^6",
+      "6x^5"
+    ],
+    "answer": 3,
+    "explanation": "2*3 * x^(2+3) = 6x^5."
+  },
+  {
+    "id": 38,
+    "type": "Number Theory",
+    "question": "What is the sum of the first 4 odd numbers?",
+    "options": [
+      "14",
+      "16",
+      "12",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "1+3+5+7 = 16."
+  },
+  {
+    "id": 39,
+    "type": "Algebra",
+    "question": "If x + y = 7 and x = 2y, what is y?",
+    "options": [
+      "7/3",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "2y+y=7, 3y=7, y=7/3."
+  },
+  {
+    "id": 40,
+    "type": "Number Theory",
+    "question": "Which of these is a perfect square?",
+    "options": [
+      "120",
+      "144",
+      "150",
+      "160"
+    ],
+    "answer": 1,
+    "explanation": "12^2 = 144."
+  },
+  {
+    "id": 41,
+    "type": "Algebra",
+    "question": "What is 1/2 of 1/4 of 80?",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "0.5 * (0.25 * 80) = 0.5 * 20 = 10."
+  },
+  {
+    "id": 42,
+    "type": "Number Theory",
+    "question": "What is the remainder when 101 is divided by 9?",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "1+0+1 = 2."
+  },
+  {
+    "id": 43,
+    "type": "Algebra",
+    "question": "If 3^x = 81, what is x?",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "3^4 = 81."
+  },
+  {
+    "id": 44,
+    "type": "Number Theory",
+    "question": "What is the GCD of 18 and 24?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "6 is the largest common divisor."
+  },
+  {
+    "id": 45,
+    "type": "Algebra",
+    "question": "Solve for x: 5(x-1) = 20.",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "x-1=4, x=5."
+  },
+  {
+    "id": 46,
+    "type": "Number Theory",
+    "question": "What is the smallest prime number?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "5",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "2 is the smallest prime."
+  },
+  {
+    "id": 47,
+    "type": "Algebra",
+    "question": "What is the value of | -10 + 4 |?",
+    "options": [
+      "-14",
+      "14",
+      "6",
+      "-6"
+    ],
+    "answer": 2,
+    "explanation": "|-6| = 6."
+  },
+  {
+    "id": 48,
+    "type": "Number Theory",
+    "question": "Is 121 a prime number?",
+    "options": [
+      "Not enough info",
+      "Yes",
+      "No",
+      "Maybe"
+    ],
+    "answer": 2,
+    "explanation": "11*11 = 121."
+  },
+  {
+    "id": 49,
+    "type": "Algebra",
+    "question": "If x = -2, what is x^3?",
+    "options": [
+      "6",
+      "-6",
+      "8",
+      "-8"
+    ],
+    "answer": 3,
+    "explanation": "(-2)^3 = -8."
+  },
+  {
+    "id": 50,
+    "type": "Number Theory",
+    "question": "What is the sum of the first 3 primes?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "2+3+5 = 10."
   }
 ]

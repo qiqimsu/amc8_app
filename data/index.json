@@ -1,14 +1,26 @@
 [
   {
-    "setId": "algebra_1",
-    "displayName": "Algebra Basics",
-    "description": "Fundamental algebra problems",
+    "setId": "mix_50",
+    "displayName": "50 Mixed Problems",
+    "description": "The 50 problems from the original HTML set",
+    "filePath": "data/sets/set_mix_50.json"
+  },
+  {
+    "setId": "algebra_nt",
+    "displayName": "Algebra & Number Theory",
+    "description": "50 problems on equations, primes, and modular arithmetic",
     "filePath": "data/sets/set_algebra.json"
   },
   {
-    "setId": "geometry_1",
-    "displayName": "Geometry Basics",
-    "description": "Shapes, areas, and angles",
+    "setId": "geometry",
+    "displayName": "Geometry Mastery",
+    "description": "50 problems on areas, angles, and 3D shapes",
     "filePath": "data/sets/set_geometry.json"
+  },
+  {
+    "setId": "counting_prob",
+    "displayName": "Counting & Probability",
+    "description": "50 problems on combinatorics and chance",
+    "filePath": "data/sets/set_counting.json"
   }
 ]

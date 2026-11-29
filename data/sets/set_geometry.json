@@ -1,9 +1,652 @@
 [
   {
     "id": 1,
-    "question": "A square has a perimeter of 24. What is its area?",
-    "options": ["24", "36", "48", "64"],
+    "type": "Geometry",
+    "question": "What is the area of a circle with radius 5?",
+    "options": [
+      "100π",
+      "25π",
+      "50π",
+      "10π"
+    ],
     "answer": 1,
-    "explanation": "Side = 24/4 = 6. Area = 6^2 = 36."
+    "explanation": "Area = πr^2 = 25π."
+  },
+  {
+    "id": 2,
+    "type": "Geometry",
+    "question": "A triangle has base 10 and height 6. What is its area?",
+    "options": [
+      "60",
+      "45",
+      "20",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "0.5 * 10 * 6 = 30."
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "What is the sum of interior angles of a hexagon?",
+    "options": [
+      "1080°",
+      "720°",
+      "900°",
+      "540°"
+    ],
+    "answer": 1,
+    "explanation": "(6-2)*180 = 720°."
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "A square has area 64. What is its perimeter?",
+    "options": [
+      "64",
+      "32",
+      "24",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "s=8, P=4*8=32."
+  },
+  {
+    "id": 5,
+    "type": "Geometry",
+    "question": "What is the hypotenuse of a right triangle with legs 3 and 4?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "sqrt(3^2+4^2)=5."
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "A cube has side 3. What is its volume?",
+    "options": [
+      "81",
+      "54",
+      "9",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "3^3 = 27."
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "What is the measure of an interior angle of a regular pentagon?",
+    "options": [
+      "135°",
+      "120°",
+      "108°",
+      "90°"
+    ],
+    "answer": 2,
+    "explanation": "(5-2)*180/5 = 108°."
+  },
+  {
+    "id": 8,
+    "type": "Geometry",
+    "question": "A rectangle has length 8 and width 5. What is its diagonal?",
+    "options": [
+      "sqrt(89)",
+      "sqrt(100)",
+      "13",
+      "sqrt(64)"
+    ],
+    "answer": 0,
+    "explanation": "sqrt(8^2+5^2) = sqrt(89)."
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "What is the area of a triangle with sides 3, 4, 5?",
+    "options": [
+      "6",
+      "12",
+      "10",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Right triangle: 0.5*3*4 = 6."
+  },
+  {
+    "id": 10,
+    "type": "Geometry",
+    "question": "A circle has diameter 14. What is its circumference? (pi=22/7)",
+    "options": [
+      "154",
+      "88",
+      "22",
+      "44"
+    ],
+    "answer": 3,
+    "explanation": "C = pi*d = (22/7)*14 = 44."
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "What is the volume of a cylinder with radius 2 and height 5?",
+    "options": [
+      "20π",
+      "10π",
+      "40π",
+      "50π"
+    ],
+    "answer": 0,
+    "explanation": "V = pi*r^2*h = pi*4*5 = 20π."
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "A rhombus has diagonals 6 and 8. What is its area?",
+    "options": [
+      "24",
+      "14",
+      "48",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Area = 0.5 * d1 * d2 = 0.5 * 6 * 8 = 24."
+  },
+  {
+    "id": 13,
+    "type": "Geometry",
+    "question": "What is the area of a trapezoid with bases 4 and 6 and height 5?",
+    "options": [
+      "20",
+      "25",
+      "50",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "0.5 * (4+6) * 5 = 25."
+  },
+  {
+    "id": 14,
+    "type": "Geometry",
+    "question": "A cube has surface area 54. What is its side length?",
+    "options": [
+      "9",
+      "4",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "6s^2 = 54 => s^2=9 => s=3."
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "What is the angle between the hands of a clock at 3:00?",
+    "options": [
+      "45°",
+      "120°",
+      "90°",
+      "60°"
+    ],
+    "answer": 2,
+    "explanation": "3 * 30° = 90°."
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "A rectangle has area 40 and width 5. What is its perimeter?",
+    "options": [
+      "26",
+      "40",
+      "20",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "l=8, P=2(8+5)=26."
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "What is the area of a square inscribed in a circle of radius 2?",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "4sqrt(2)"
+    ],
+    "answer": 0,
+    "explanation": "Diagonal = 4. Area = (d^2)/2 = 16/2 = 8."
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "A triangle has angles 50° and 60°. What is the third angle?",
+    "options": [
+      "60°",
+      "90°",
+      "70°",
+      "80°"
+    ],
+    "answer": 2,
+    "explanation": "180 - (50+60) = 70°."
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "What is the volume of a sphere with radius 3?",
+    "options": [
+      "12π",
+      "27π",
+      "108π",
+      "36π"
+    ],
+    "answer": 3,
+    "explanation": "V = 4/3 * pi * 3^3 = 36π."
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "A regular octagon has how many diagonals?",
+    "options": [
+      "16",
+      "20",
+      "24",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "8(8-3)/2 = 20."
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "What is the area of a parallelogram with base 7 and height 4?",
+    "options": [
+      "28",
+      "35",
+      "21",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "7 * 4 = 28."
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "A right triangle has hypotenuse 10 and one leg 6. What is the other leg?",
+    "options": [
+      "4",
+      "9",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "sqrt(10^2 - 6^2) = 8."
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "What is the sum of the exterior angles of any convex polygon?",
+    "options": [
+      "180°",
+      "720°",
+      "360°",
+      "540°"
+    ],
+    "answer": 2,
+    "explanation": "Always 360°."
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "A circle is inscribed in a square of side 10. What is the area of the circle?",
+    "options": [
+      "100π",
+      "25π",
+      "50π",
+      "10π"
+    ],
+    "answer": 1,
+    "explanation": "r=5, Area = 25π."
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "What is the volume of a cone with radius 3 and height 4?",
+    "options": [
+      "36π",
+      "48π",
+      "12π",
+      "18π"
+    ],
+    "answer": 2,
+    "explanation": "V = 1/3 * pi * 3^2 * 4 = 12π."
+  },
+  {
+    "id": 26,
+    "type": "Geometry",
+    "question": "A triangle has sides 7, 24, 25. What is its area?",
+    "options": [
+      "100",
+      "84",
+      "120",
+      "168"
+    ],
+    "answer": 1,
+    "explanation": "Right triangle: 0.5 * 7 * 24 = 84."
+  },
+  {
+    "id": 27,
+    "type": "Geometry",
+    "question": "What is the distance between points (1,2) and (4,6)?",
+    "options": [
+      "5",
+      "7",
+      "sqrt(20)",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "sqrt((4-1)^2 + (6-2)^2) = 5."
+  },
+  {
+    "id": 28,
+    "type": "Geometry",
+    "question": "A regular hexagon has side 4. What is its perimeter?",
+    "options": [
+      "16",
+      "20",
+      "32",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "6 * 4 = 24."
+  },
+  {
+    "id": 29,
+    "type": "Geometry",
+    "question": "What is the area of a sector with radius 6 and angle 60°?",
+    "options": [
+      "18π",
+      "3π",
+      "12π",
+      "6π"
+    ],
+    "answer": 3,
+    "explanation": "(60/360) * pi * 6^2 = 6π."
+  },
+  {
+    "id": 30,
+    "type": "Geometry",
+    "question": "A cube has volume 125. What is its surface area?",
+    "options": [
+      "125",
+      "150",
+      "250",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "s=5, SA = 6 * 5^2 = 150."
+  },
+  {
+    "id": 31,
+    "type": "Geometry",
+    "question": "What is the slope of the line passing through (2,3) and (5,9)?",
+    "options": [
+      "1",
+      "1.5",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "(9-3)/(5-2) = 6/3 = 2."
+  },
+  {
+    "id": 32,
+    "type": "Geometry",
+    "question": "A triangle has angles in ratio 1:2:3. What is the largest angle?",
+    "options": [
+      "60°",
+      "120°",
+      "100°",
+      "90°"
+    ],
+    "answer": 3,
+    "explanation": "x+2x+3x=180 => 6x=180 => x=30. 3*30=90°."
+  },
+  {
+    "id": 33,
+    "type": "Geometry",
+    "question": "What is the area of a circle with diameter 10?",
+    "options": [
+      "10π",
+      "25π",
+      "50π",
+      "100π"
+    ],
+    "answer": 1,
+    "explanation": "r=5, Area = 25π."
+  },
+  {
+    "id": 34,
+    "type": "Geometry",
+    "question": "A rectangle has perimeter 20 and length 6. What is its area?",
+    "options": [
+      "30",
+      "24",
+      "18",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "w=4, Area = 6*4 = 24."
+  },
+  {
+    "id": 35,
+    "type": "Geometry",
+    "question": "What is the volume of a rectangular prism with dimensions 2, 3, 4?",
+    "options": [
+      "36",
+      "12",
+      "24",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "2 * 3 * 4 = 24."
+  },
+  {
+    "id": 36,
+    "type": "Geometry",
+    "question": "A regular polygon has interior angle 144°. How many sides does it have?",
+    "options": [
+      "8",
+      "15",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "180(n-2)/n = 144 => 180n - 360 = 144n => 36n = 360 => n=10."
+  },
+  {
+    "id": 37,
+    "type": "Geometry",
+    "question": "What is the area of an equilateral triangle with side 2?",
+    "options": [
+      "2sqrt(3)",
+      "sqrt(2)",
+      "4sqrt(3)",
+      "sqrt(3)"
+    ],
+    "answer": 3,
+    "explanation": "(s^2 * sqrt(3))/4 = (4 * sqrt(3))/4 = sqrt(3)."
+  },
+  {
+    "id": 38,
+    "type": "Geometry",
+    "question": "A circle has area 16π. What is its circumference?",
+    "options": [
+      "4π",
+      "8π",
+      "16π",
+      "32π"
+    ],
+    "answer": 1,
+    "explanation": "r=4, C = 2*pi*4 = 8π."
+  },
+  {
+    "id": 39,
+    "type": "Geometry",
+    "question": "What is the distance from the center of a square of side 4 to its vertex?",
+    "options": [
+      "2sqrt(2)",
+      "4",
+      "sqrt(8)",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Half diagonal = 0.5 * 4*sqrt(2) = 2sqrt(2)."
+  },
+  {
+    "id": 40,
+    "type": "Geometry",
+    "question": "A cylinder has radius 3 and volume 27π. What is its height?",
+    "options": [
+      "9",
+      "3",
+      "1",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "pi*3^2*h = 27pi => 9h=27 => h=3."
+  },
+  {
+    "id": 41,
+    "type": "Geometry",
+    "question": "What is the area of a triangle with vertices (0,0), (4,0), and (0,3)?",
+    "options": [
+      "10",
+      "6",
+      "12",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "0.5 * 4 * 3 = 6."
+  },
+  {
+    "id": 42,
+    "type": "Geometry",
+    "question": "A regular dodecagon has how many sides?",
+    "options": [
+      "14",
+      "10",
+      "16",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Dodeca = 12."
+  },
+  {
+    "id": 43,
+    "type": "Geometry",
+    "question": "What is the volume of a pyramid with square base side 4 and height 6?",
+    "options": [
+      "96",
+      "48",
+      "64",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "1/3 * 4^2 * 6 = 32."
+  },
+  {
+    "id": 44,
+    "type": "Geometry",
+    "question": "A circle is inscribed in a triangle with area 20 and perimeter 20. What is the radius?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Area = rs => 20 = r * (20/2) => 20 = 10r => r=2."
+  },
+  {
+    "id": 45,
+    "type": "Geometry",
+    "question": "What is the angle of a regular hexagon's exterior angle?",
+    "options": [
+      "60°",
+      "90°",
+      "120°",
+      "45°"
+    ],
+    "answer": 0,
+    "explanation": "360/6 = 60°."
+  },
+  {
+    "id": 46,
+    "type": "Geometry",
+    "question": "A rectangle has length 10 and diagonal 26. What is its width?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "sqrt(26^2 - 10^2) = 24."
+  },
+  {
+    "id": 47,
+    "type": "Geometry",
+    "question": "What is the area of a rhombus with diagonals 10 and 12?",
+    "options": [
+      "70",
+      "120",
+      "60",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "0.5 * 10 * 12 = 60."
+  },
+  {
+    "id": 48,
+    "type": "Geometry",
+    "question": "A sphere has surface area 36π. What is its volume?",
+    "options": [
+      "48π",
+      "36π",
+      "36π/3",
+      "12π"
+    ],
+    "answer": 1,
+    "explanation": "4pi*r^2=36pi => r=3. V = 4/3*pi*3^3 = 36pi. Wait, 36pi is Option 1. Answer is 36pi (Index 1)."
+  },
+  {
+    "id": 49,
+    "type": "Geometry",
+    "question": "What is the area of a circle with circumference 10π?",
+    "options": [
+      "20π",
+      "50π",
+      "100π",
+      "25π"
+    ],
+    "answer": 3,
+    "explanation": "r=5, Area = 25π."
+  },
+  {
+    "id": 50,
+    "type": "Geometry",
+    "question": "A triangle has sides 8, 15, 17. What is its area?",
+    "options": [
+      "60",
+      "80",
+      "120",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Right triangle: 0.5 * 8 * 15 = 60."
   }
 ]

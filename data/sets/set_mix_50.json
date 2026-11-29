@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "type": "Number Theory",
+    "question": "What is the remainder when 2^2023 is divided by 7?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "Powers of 2 mod 7 repeat every 3: 2, 4, 1. 2023 mod 3 = 1, so 2^2023 ≡ 2^1 = 2."
+  },
+  {
+    "id": 2,
+    "type": "Counting",
+    "question": "How many positive integers less than 1000 are divisible by 7 but not by 3?",
+    "options": [
+      "47",
+      "142",
+      "100",
+      "88",
+      "95"
+    ],
+    "answer": 4,
+    "explanation": "⌊999/7⌋ = 142; ⌊999/21⌋ = 47. 142 − 47 = 95."
+  },
+  {
+    "id": 3,
+    "type": "Combinatorics",
+    "question": "How many rectangles (any size) can be formed using the lines of a 6×6 grid?",
+    "options": [
+      "441",
+      "196",
+      "210",
+      "504",
+      "36"
+    ],
+    "answer": 0,
+    "explanation": "C(7,2)·C(7,2) = 21·21 = 441."
+  },
+  {
+    "id": 4,
+    "type": "Probability",
+    "question": "A 3-digit number is chosen at random. What is the probability all its digits are distinct?",
+    "options": [
+      "9/25",
+      "4/5",
+      "18/25",
+      "16/25",
+      "1/2"
+    ],
+    "answer": 2,
+    "explanation": "9·9·8 = 648 distinct-digit numbers out of 900 total → 648/900 = 18/25."
+  },
+  {
+    "id": 5,
+    "type": "Number Theory",
+    "question": "How many positive divisors does 720 have?",
+    "options": [
+      "30",
+      "24",
+      "20",
+      "36",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "720 = 2⁴·3²·5¹, so (4+1)(2+1)(1+1) = 30."
+  },
+  {
+    "id": 6,
+    "type": "Probability",
+    "question": "A fair die is rolled twice. What is the probability the sum is 7 or 11?",
+    "options": [
+      "5/18",
+      "1/9",
+      "1/6",
+      "2/9",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": "6 ways to make 7, 2 ways to make 11 → 8/36 = 2/9."
+  },
+  {
+    "id": 7,
+    "type": "Counting",
+    "question": "How many 3-digit numbers have digits that sum to 10?",
+    "options": [
+      "44",
+      "54",
+      "64",
+      "55",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "a+b+c=10 with a∈1..9. C(11,2)=55, minus 1 where a=10 → 54."
+  },
+  {
+    "id": 8,
+    "type": "Combinatorics",
+    "question": "In how many ways can 5 different books be arranged so that 2 specific books are adjacent?",
+    "options": [
+      "96",
+      "48",
+      "72",
+      "120",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Bundle the two books (2 orders) and arrange 4 units: 2·4! = 48."
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "What is the area of a triangle with sides 13, 14, and 15?",
+    "options": [
+      "98",
+      "84",
+      "70",
+      "90",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "s = 21. Area = √(21·8·7·6) = 84."
+  },
+  {
+    "id": 10,
+    "type": "Counting",
+    "question": "How many integers from 1 to 1000 are divisible by 2 or 3 but not by 5?",
+    "options": [
+      "500",
+      "400",
+      "667",
+      "534",
+      "567"
+    ],
+    "answer": 3,
+    "explanation": "|2∪3| = 667. Those also divisible by 5: 133. 667 − 133 = 534."
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "A 3×3×3 cube is painted on all faces and cut into 27 unit cubes. How many have exactly 2 painted faces?",
+    "options": [
+      "6",
+      "12",
+      "8",
+      "18",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Edge cubes (not corners). 12 edges, 1 per edge = 12."
+  },
+  {
+    "id": 12,
+    "type": "Probability",
+    "question": "A 2-digit number is chosen at random. What is the probability it is a multiple of 3 or 4?",
+    "options": [
+      "22/45",
+      "1/2",
+      "4/9",
+      "11/45",
+      "2/5"
+    ],
+    "answer": 0,
+    "explanation": "30 + 22 − 8 = 44 out of 90 → 22/45."
+  },
+  {
+    "id": 13,
+    "type": "Combinatorics",
+    "question": "How many ways to choose 3 numbers from 1–10 so that no two are consecutive?",
+    "options": [
+      "120",
+      "56",
+      "42",
+      "70",
+      "84"
+    ],
+    "answer": 1,
+    "explanation": "C(10−3+1, 3) = C(8,3) = 56."
+  },
+  {
+    "id": 14,
+    "type": "Algebra",
+    "question": "What is 1/(1·2) + 1/(2·3) + … + 1/(9·10)?",
+    "options": [
+      "1",
+      "5/6",
+      "11/12",
+      "1/2",
+      "9/10"
+    ],
+    "answer": 4,
+    "explanation": "Telescoping sum: 1 - 1/10 = 9/10."
+  },
+  {
+    "id": 15,
+    "type": "Number Theory",
+    "question": "How many 4-digit numbers are divisible by 4?",
+    "options": [
+      "2000",
+      "2248",
+      "2500",
+      "2249",
+      "2250"
+    ],
+    "answer": 3,
+    "explanation": "(9996−1000)/4 + 1 = 2249."
+  },
+  {
+    "id": 16,
+    "type": "Probability",
+    "question": "A bag has 5 red and 3 blue balls. What is the probability of drawing 2 red balls without replacement?",
+    "options": [
+      "5/14",
+      "10/28",
+      "25/64",
+      "5/8",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": "(5/8)(4/7) = 20/56 = 5/14."
+  },
+  {
+    "id": 17,
+    "type": "Counting",
+    "question": "How many positive integers less than 100 are perfect squares or perfect cubes?",
+    "options": [
+      "11",
+      "9",
+      "12",
+      "10",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "9 squares + 3 cubes − 1 overlap (1) = 11."
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "What is the sum of the interior angles of a nonagon (9-gon)?",
+    "options": [
+      "900°",
+      "1620°",
+      "1440°",
+      "1260°",
+      "1080°"
+    ],
+    "answer": 3,
+    "explanation": "(9−2)·180 = 1260°."
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "How many diagonals does a decagon have?",
+    "options": [
+      "20",
+      "30",
+      "45",
+      "50",
+      "35"
+    ],
+    "answer": 4,
+    "explanation": "10(10−3)/2 = 35."
+  },
+  {
+    "id": 20,
+    "type": "Number Theory",
+    "question": "A number from 1–100 is chosen at random. What is the probability it is relatively prime to 10?",
+    "options": [
+      "3/5",
+      "2/5",
+      "1/3",
+      "4/10",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "Not divisible by 2 or 5: 100 − 50 − 20 + 10 = 40 → 40/100 = 2/5."
+  },
+  {
+    "id": 21,
+    "type": "Combinatorics",
+    "question": "How many distinct arrangements are there of the letters in MISSISSIPPI?",
+    "options": [
+      "34650",
+      "17325",
+      "39916800",
+      "3991680",
+      "1663200"
+    ],
+    "answer": 0,
+    "explanation": "11!/(4!·4!·2!) = 34650."
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "A rectangle has integer sides and area 36. How many different perimeters are possible?",
+    "options": [
+      "6",
+      "3",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Pairs: (1,36),(2,18),(3,12),(4,9),(6,6) = 5."
+  },
+  {
+    "id": 23,
+    "type": "Number Theory",
+    "question": "What is the remainder when 3^100 is divided by 7?",
+    "options": [
+      "5",
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "3^6 ≡ 1 (mod 7). 100 mod 6 = 4, so 3^100 ≡ 3⁴ = 81 ≡ 4."
+  },
+  {
+    "id": 24,
+    "type": "Number Theory",
+    "question": "How many 3-digit numbers are divisible by 9?",
+    "options": [
+      "108",
+      "111",
+      "100",
+      "99",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": "(999−108)/9 + 1 = 100."
+  },
+  {
+    "id": 25,
+    "type": "Rates",
+    "question": "A takes 6 hours and B takes 3 hours to finish a job. Working together, how long does it take?",
+    "options": [
+      "4.5 h",
+      "3 h",
+      "4 h",
+      "2 h",
+      "1.5 h"
+    ],
+    "answer": 3,
+    "explanation": "1/6 + 1/3 = 1/2, so 2 hours."
+  },
+  {
+    "id": 26,
+    "type": "Combinatorics",
+    "question": "How many ways to place 2 non-attacking rooks on a 4×4 board?",
+    "options": [
+      "48",
+      "72",
+      "96",
+      "60",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "C(16,2) - 4·C(4,2)·2 = 120 - 48 = 72."
+  },
+  {
+    "id": 27,
+    "type": "Probability",
+    "question": "A 3-digit number is chosen at random. What is the probability it is divisible by 7?",
+    "options": [
+      "1/5",
+      "32/225",
+      "1/7",
+      "1/6",
+      "16/225"
+    ],
+    "answer": 1,
+    "explanation": "(994−105)/7 + 1 = 128 → 128/900 = 32/225."
+  },
+  {
+    "id": 28,
+    "type": "Counting",
+    "question": "How many positive integers less than 100 are divisible by 4 or 6?",
+    "options": [
+      "36",
+      "24",
+      "28",
+      "40",
+      "32"
+    ],
+    "answer": 4,
+    "explanation": "24 + 16 − 8 = 32."
+  },
+  {
+    "id": 29,
+    "type": "Arithmetic",
+    "question": "What is the sum of all 2-digit multiples of 5?",
+    "options": [
+      "855",
+      "990",
+      "900",
+      "945",
+      "1000"
+    ],
+    "answer": 3,
+    "explanation": "18 terms, avg 52.5 → 18·52.5 = 945."
+  },
+  {
+    "id": 30,
+    "type": "Combinatorics",
+    "question": "How many ways to choose 2 items from 6?",
+    "options": [
+      "30",
+      "15",
+      "20",
+      "6",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "C(6,2) = 15."
+  },
+  {
+    "id": 31,
+    "type": "Number Theory",
+    "question": "What is the units digit of 9^99?",
+    "options": [
+      "7",
+      "1",
+      "5",
+      "3",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "9^odd ends in 9."
+  },
+  {
+    "id": 32,
+    "type": "Geometry",
+    "question": "A square has side 10. What is the area of its inscribed circle?",
+    "options": [
+      "100π",
+      "10π",
+      "15π",
+      "50π",
+      "25π"
+    ],
+    "answer": 4,
+    "explanation": "r=5, Area = 25π."
+  },
+  {
+    "id": 33,
+    "type": "Combinatorics",
+    "question": "How many 5-digit numbers have strictly increasing digits?",
+    "options": [
+      "63",
+      "126",
+      "504",
+      "252",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "C(9,5) = 126."
+  },
+  {
+    "id": 34,
+    "type": "Probability",
+    "question": "A fair coin is flipped 4 times. What is the probability of exactly 3 heads?",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "3/8",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": "C(4,3)/16 = 4/16 = 1/4."
+  },
+  {
+    "id": 35,
+    "type": "Geometry",
+    "question": "How many squares of all sizes are on a 4×4 chessboard?",
+    "options": [
+      "25",
+      "16",
+      "30",
+      "20",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "4²+3²+2²+1² = 30."
+  },
+  {
+    "id": 36,
+    "type": "Number Theory",
+    "question": "What is 2^10 mod 7?",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "2^3 ≡ 1, 10 mod 3 = 1, so 2^10 ≡ 2."
+  },
+  {
+    "id": 37,
+    "type": "Number Theory",
+    "question": "How many positive divisors does 100 have?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "100 = 2²·5² → 3·3 = 9."
+  },
+  {
+    "id": 38,
+    "type": "Geometry",
+    "question": "A triangle has sides 5, 12, 13. What is its area?",
+    "options": [
+      "60",
+      "30",
+      "15",
+      "25",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Right triangle: 0.5·5·12 = 30."
+  },
+  {
+    "id": 39,
+    "type": "Combinatorics",
+    "question": "How many ways to arrange 6 people in a circle?",
+    "options": [
+      "360",
+      "120",
+      "24",
+      "60",
+      "720"
+    ],
+    "answer": 1,
+    "explanation": "(6-1)! = 120."
+  },
+  {
+    "id": 40,
+    "type": "Probability",
+    "question": "A digit from 1–9 is chosen at random. What is the probability it is a multiple of 3?",
+    "options": [
+      "2/9",
+      "1/2",
+      "3/9",
+      "1/3",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": "3,6,9 → 3/9 = 1/3."
+  },
+  {
+    "id": 41,
+    "type": "Counting",
+    "question": "How many 2-digit numbers have a tens digit greater than the units digit?",
+    "options": [
+      "45",
+      "30",
+      "36",
+      "27",
+      "54"
+    ],
+    "answer": 2,
+    "explanation": "9+8+...+1 = 36."
+  },
+  {
+    "id": 42,
+    "type": "Arithmetic",
+    "question": "What is the sum of the first 20 positive even numbers?",
+    "options": [
+      "440",
+      "200",
+      "400",
+      "380",
+      "420"
+    ],
+    "answer": 4,
+    "explanation": "2(1+2+...+20) = 2·210 = 420."
+  },
+  {
+    "id": 43,
+    "type": "Probability",
+    "question": "A bag has 4 red, 3 blue, 2 green balls. What is the probability of drawing a non-red ball?",
+    "options": [
+      "4/9",
+      "5/10",
+      "2/9",
+      "1/3",
+      "5/9"
+    ],
+    "answer": 4,
+    "explanation": "5 non-red / 9 total = 5/9."
+  },
+  {
+    "id": 44,
+    "type": "Arithmetic",
+    "question": "What is 3^4 − 4^3?",
+    "options": [
+      "27",
+      "7",
+      "19",
+      "17",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "81 - 64 = 17."
+  },
+  {
+    "id": 45,
+    "type": "Counting",
+    "question": "How many positive integers less than 100 are divisible by 3 but not by 2?",
+    "options": [
+      "16",
+      "14",
+      "17",
+      "18",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Odd multiples of 3: 3, 9...99 = 16."
+  },
+  {
+    "id": 46,
+    "type": "Probability",
+    "question": "A 2-digit number is chosen at random. What is the probability it is divisible by 5?",
+    "options": [
+      "1/4",
+      "1/6",
+      "1/3",
+      "2/9",
+      "1/5"
+    ],
+    "answer": 4,
+    "explanation": "18 multiples of 5 out of 90 = 1/5."
+  },
+  {
+    "id": 47,
+    "type": "Counting",
+    "question": "How many 3-digit numbers have all three digits the same?",
+    "options": [
+      "11",
+      "7",
+      "10",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "111, 222...999 = 9."
+  },
+  {
+    "id": 48,
+    "type": "Geometry",
+    "question": "What is the area of a circle with radius 7?",
+    "options": [
+      "21π",
+      "14π",
+      "49π",
+      "98π",
+      "35π"
+    ],
+    "answer": 2,
+    "explanation": "π·7² = 49π."
+  },
+  {
+    "id": 49,
+    "type": "Combinatorics",
+    "question": "How many ways to choose 3 items from 8?",
+    "options": [
+      "84",
+      "48",
+      "336",
+      "28",
+      "56"
+    ],
+    "answer": 4,
+    "explanation": "C(8,3) = 56."
+  },
+  {
+    "id": 50,
+    "type": "Number Theory",
+    "question": "What is the units digit of 6^100?",
+    "options": [
+      "0",
+      "6",
+      "4",
+      "2",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "6^n always ends in 6."
+  }
+]
