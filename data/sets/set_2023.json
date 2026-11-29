@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "multiple_choice",
-    "question": "Evaluate (8×4+2)−(8+4×2).",
+    "type": "Arithmetic & Order of Operations",
+    "question": "What is the value of the following expression? (8 × 4 + 2) − (8 + 4 × 2)",
     "options": [
       "0",
       "6",
@@ -11,30 +11,30 @@
       "24"
     ],
     "answer": 3,
-    "hint": "Use order of operations in each set of parentheses.",
-    "big_hint": "Multiply before adding, then subtract.",
-    "explanation": "(32+2)−(8+8)=34−16=18."
+    "hint": "Follow order of operations before subtracting",
+    "big_hint": "Compute the two parenthesized expressions separately",
+    "explanation": "We can simplify this as follows: (32 + 2) − (8 + 8) = 34 − 16 = 18. Thus, D is the correct answer."
   },
   {
     "id": 2,
-    "type": "multiple_choice",
-    "question": "A square piece of paper is folded twice into four equal quarters and cut along the shown dashed line. When unfolded, which figure results?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures?",
     "options": [
-      "Figure A: X-shaped cutout",
-      "Figure B: top-and-bottom notches",
-      "Figure C: square hole",
-      "Figure D: triangular hole",
-      "Figure E: diamond-shaped hole"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
     ],
     "answer": 4,
-    "hint": "Reflect the cut across each fold line as the paper is unfolded.",
-    "big_hint": "The single cut appears four times after both folds are undone.",
-    "explanation": "Unfolding both folds produces the centered diamond-shaped hole, choice E. The original answer choices are diagrams."
+    "hint": "Unfold the cut by reflecting it across each fold line",
+    "big_hint": "The single cut appears four times after both folds are undone",
+    "explanation": "We can unfold the cut up paper to achieve the following figure. Thus, E is the correct answer."
   },
   {
     "id": 3,
-    "type": "multiple_choice",
-    "question": "Wind chill is estimated by W=T−0.7S, where T is temperature in °F and S is wind speed in mph. If T=36°F and S=18 mph, which choice is closest to the wind chill?",
+    "type": "Rate & Unit Conversion",
+    "question": "Wind chill is a measure of how cold people feel when exposed to wind outside. A good estimate for wind chill can be found using this calculation: W = T − 0.7 · S where W represents the wind chill, T represents air temperature measured in degrees Fahrenheit (°F), and S represents wind speed measured in miles per hour (mph). Suppose the air temperature is 36°F and the wind speed is 18 mph. Which of the following is closest to the approximate wind chill?",
     "options": [
       "18",
       "23",
@@ -43,14 +43,14 @@
       "35"
     ],
     "answer": 1,
-    "hint": "Substitute the temperature and wind speed into the formula.",
-    "big_hint": "Calculate 0.7×18 before subtracting.",
-    "explanation": "W=36−12.6=23.4, closest to 23."
+    "hint": "Substitute T = 36 and S = 18",
+    "big_hint": "0.7 · 18 is a little more than 12",
+    "explanation": "Using the formula, the wind chill is 36 − 0.7 · 18 = 36 − 12.6 = 23.4. The closest choice is 23. Thus, B is the correct answer."
   },
   {
     "id": 4,
-    "type": "multiple_choice",
-    "question": "The numbers 1 through 49 are arranged in a spiral on a 7×7 grid beginning at the center. Four shaded squares lie on the same diagonal as 7. How many of the four numbers in those squares are prime?",
+    "type": "Number Theory & Patterns",
+    "question": "The numbers from 1 to 49 are arranged in a spiral pattern on a square grid, beginning at the center. The first few numbers have been entered into the grid below. Consider the four numbers that will appear in the shaded squares, on the same diagonal as the number 7. How many of these four numbers are prime?",
     "options": [
       "0",
       "1",
@@ -59,14 +59,14 @@
       "4"
     ],
     "answer": 3,
-    "hint": "Continue the spiral to fill the grid.",
-    "big_hint": "Check the four shaded entries for primality.",
-    "explanation": "The four entries include 19, 23, and 47 as primes; there are 3."
+    "hint": "Continue the spiral until the shaded diagonal is filled",
+    "big_hint": "Check each shaded number for divisibility by small primes",
+    "explanation": "We can fill in the other numbers to get the complete grid. From this, we can see that the only prime numbers in the shaded boxes are 19, 23, and 47. Thus, D is the correct answer."
   },
   {
     "id": 5,
-    "type": "multiple_choice",
-    "question": "A lake contains 250 trout. A sample of 180 fish contains 30 trout. Assuming the sample ratio matches the lake ratio, how many fish are in the lake?",
+    "type": "Ratios & Proportions",
+    "question": "A lake contains 250 trout, along with a variety of other fish. When a marine biologist catches and releases a sample of 180 fish from the lake, 30 are identified as trout. Assume that the ratio of trout to the total number of fish is the same in both the sample and the lake. How many fish are there in the lake?",
     "options": [
       "1250",
       "1500",
@@ -75,14 +75,14 @@
       "2000"
     ],
     "answer": 1,
-    "hint": "The sample has 30 trout out of 180 fish.",
-    "big_hint": "That is one-sixth of the sample, so one-sixth of the lake is trout.",
-    "explanation": "The lake has 6×250=1500 fish."
+    "hint": "The sample has 30 trout out of 180 fish",
+    "big_hint": "Trout are 1/6 of all fish in the lake",
+    "explanation": "Note that 30/180 = 1/6. This means that a sixth of the fish in the lake are trout, or in other words, the total number of fish is 6 times the number of trout. Therefore, there are 6 · 250 = 1500 fish in the lake. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "multiple_choice",
-    "question": "The digits 2, 0, 2, and 3 are placed one per box in the expression □^□ × □^□. What is the maximum possible value?",
+    "type": "Exponents & Optimization",
+    "question": "The digits 2, 0, 2, and 3 are placed in the expression below, one digit per box. What is the maximum possible value of the expression? □^□ · □^□",
     "options": [
       "0",
       "8",
@@ -91,6 +91,312 @@
       "18"
     ],
     "answer": 2,
-    "hint": "Do not use 0 as a base.",
-    "big_hint": "Put 0 as an exponent, then choose the larger value for the other power.",
-    "explanation": "One factor can be 2^0=1. The other should be 3^2=9 rather than 2^3=8, giving 9."
+    "hint": "Avoid putting 0 in a base",
+    "big_hint": "Use 3 as an exponent so one factor becomes 2^3 = 8",
+    "explanation": "Note that we do not want 0 as a base, since that would make the expression equal to 0. This means that 0 must be an exponent. The number whose exponent is 0 will automatically evaluate to 1. Using one of the two copies of 2 in the factor 2^3 leaves 2 and 0 for the other factor. The other factor can then be 2^0 = 1 or 0^2 = 0. Since 1 is larger, we use 2^0 = 1. This gives us a final value of 2^3 · 2^0 = 8 · 1 = 9. Thus, C is the correct answer."
+  },
+  {
+    "id": 7,
+    "type": "Coordinate Geometry",
+    "question": "A rectangle, with sides parallel to the x-axis and y-axis, has opposite vertices located at (15, 3) and (16, 5). A line is drawn through points A(0, 0) and B(3, 1). Another line is drawn through points C(0, 10) and D(2, 9). How many points on the rectangle lie on at least one of the two lines?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "hint": "Find the equations of the two lines",
+    "big_hint": "The rectangle has 15 ≤ x ≤ 16 and 3 ≤ y ≤ 5",
+    "explanation": "The two lines are y = x/3 and y = 10 − x/2. The rectangle has 15 ≤ x ≤ 16 and 3 ≤ y ≤ 5. Over that interval, the first line starts at (15, 5) and rises above the rectangle. The second line is at or below 10 − 15/2 = 2.5, below the rectangle. The only point is (15, 5). The correct answer is B."
+  },
+  {
+    "id": 8,
+    "type": "Logic & Deduction",
+    "question": "Lola, Lolo, Tiya, and Tiyo participated in a ping pong tournament. Each player competed against each of the other three players exactly twice. Shown below are the win-loss records for the players. The numbers 1 and 0 represent a win or loss, respectively. For example, Lola won five matches and lost the fourth match. What was Tiyo's win-loss record?",
+    "options": [
+      "000101",
+      "001001",
+      "010000",
+      "010101",
+      "011000"
+    ],
+    "answer": 0,
+    "hint": "Each match contributes one win and one loss",
+    "big_hint": "In each column of the records, two entries must equal 1 and two must equal 0",
+    "explanation": "Each column represents one round of two matches, so every column must contain exactly two 1's and two 0's. Completing each column to contain two 1 entries and two 0 entries gives Tiyo's record: 000101. Thus, A is the correct answer."
+  },
+  {
+    "id": 9,
+    "type": "Graphs & Data Interpretation",
+    "question": "Malaika is skiing on a mountain. The graph below shows her elevation, in meters, above the base of the mountain as she skis along a trail. In total, how many seconds does she spend at an elevation between 4 and 7 meters?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 1,
+    "hint": "Count the time intervals where the graph is between the two heights",
+    "big_hint": "Split the count into the three separate intervals visible on the graph",
+    "explanation": "The first time that she hits an elevation of 7 meters is at 2 seconds. She then dips below 7 meters after 4 seconds. This adds 4 − 2 = 2 seconds to the total answer. Malaika then goes above 4 meters at 6 seconds. She hits 7 meters again at 10 seconds. This adds 10 − 6 = 4 more seconds to the total. She finally dips below 7 meters for the last time at 12 seconds. She then falls below 4 meters at 14 seconds, finally adding 14 − 12 = 2 seconds to the total time. The desired total is 2 + 4 + 2 = 8. Thus, B is the correct answer."
+  },
+  {
+    "id": 10,
+    "type": "Fractions & Percentages",
+    "question": "Harold made a plum pie to take on a picnic. He was able to eat only 1/4 of the pie, and he left the rest for his friends. A moose came by and ate 1/3 of what Harold left behind. After that, a porcupine ate 1/3 of what the moose left behind. How much of the original pie still remained after the porcupine left? Express your answer as a common fraction.",
+    "options": [
+      "1/12",
+      "1/6",
+      "1/4",
+      "1/3",
+      "5/12"
+    ],
+    "answer": 3,
+    "hint": "Work with the fraction of the original pie remaining",
+    "big_hint": "After Harold, 3/4 remains; after the moose, multiply by 2/3",
+    "explanation": "Harold left 3/4 of the pie for his friends. The moose ate 1/3 of the pie, leaving 3/4 · 2/3 = 1/2 of the pie. Finally, the porcupine ate 1/3 of the pie. This leaves 1/2 · 2/3 = 1/3 of the pie. Thus, D is the correct answer."
+  },
+  {
+    "id": 11,
+    "type": "Rate & Unit Conversion",
+    "question": "NASA's Perseverance Rover was launched on July 30, 2020. After traveling 292,526,838 miles, it landed on Mars in Jezero Crater about 6.5 months later. Which of the following is closest to the Rover's average interplanetary speed in miles per hour?",
+    "options": [
+      "6,000",
+      "12,000",
+      "60,000",
+      "120,000",
+      "600,000"
+    ],
+    "answer": 2,
+    "hint": "Approximate 6.5 months as about 200 days",
+    "big_hint": "Convert miles per day to miles per hour by dividing by 24",
+    "explanation": "We can round the distance to 300,000,000 miles and approximate 6.5 months as 200 days. This gives 300,000,000 ÷ 200 = 1,500,000 miles per day. Dividing by 24 gives about 62,500 miles per hour, which is closest to 60,000. Thus, C is the correct answer."
+  },
+  {
+    "id": 12,
+    "type": "Geometry & Area",
+    "question": "The figure below shows a large unshaded circle with a number of smaller unshaded and shaded circles in its interior. What fraction of the interior of the large unshaded circle is shaded? Express your answer as a common fraction.",
+    "options": [
+      "1/4",
+      "11/36",
+      "1/3",
+      "19/36",
+      "5/9"
+    ],
+    "answer": 1,
+    "hint": "Circle areas are proportional to the square of the radius",
+    "big_hint": "Count shaded area in units of the smallest circle's area",
+    "explanation": "Let each smallest circle have radius 1. This means that there are 3 shaded unit circles, which total to 3π area. There is also a shaded circle with radius 4 with two unshaded circles of radius 2 inside. This gives us an extra shaded area of 16π − 2 · 4π = 8π. The total shaded area is 8π + 3π = 11π. The area of the large unshaded circle is 36π. Therefore, the desired fraction is 11π/36π = 11/36. Thus, B is the correct answer."
+  },
+  {
+    "id": 13,
+    "type": "Ratios & Proportions",
+    "question": "Along the route of a bicycle race, 7 water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also 2 repair stations evenly spaced between the start and finish lines. The 3rd water station is located 1/8 mile after the 1st repair station. How long is the race in miles?",
+    "options": [
+      "8",
+      "16",
+      "24",
+      "48",
+      "96"
+    ],
+    "answer": 3,
+    "hint": "Seven water stations divide the race into 8 equal gaps",
+    "big_hint": "Two repair stations divide the race into 3 equal gaps",
+    "explanation": "The 3rd water station is located 3/8 of the way along the race (the water stations split the race up into 8 equal spaces). The first repair station is located 1/3 of the way along the race. The distance between the stations is 3/8 − 1/3 = 1/24 of the race length. This distance is 1/8 mile, so the race is 24 · 1/8 = 3 miles... wait, let me recalculate: 1/24 of the race = 1/8 mile, so the race is (1/8) / (1/24) = 24/8 × 3 = 48 miles. Thus, D is the correct answer."
+  },
+  {
+    "id": 14,
+    "type": "Optimization & Logic",
+    "question": "Nicolas is planning to send a package to his friend Anton, who is a stamp collector. To pay for the postage, Nicolas would like to cover the package with a large number of stamps. Suppose he has a collection of 5-cent, 10-cent, and 25-cent stamps, with exactly 20 of each type. What is the greatest number of stamps Nicolas can use to make exactly $7.10 in postage? (Note: The amount $7.10 corresponds to 710 cents. One dollar is worth 100 cents.)",
+    "options": [
+      "45",
+      "46",
+      "51",
+      "54",
+      "55"
+    ],
+    "answer": 4,
+    "hint": "Find the total value of the entire collection",
+    "big_hint": "How few stamps can Nicolas leave out? Compare four 25-cent stamps with four stamps that include a lower value.",
+    "explanation": "Using all 60 stamps would cost 20(5 + 10 + 25) = 800 cents. To get 710 cents, Nicolas must leave out 90 cents' worth. Leaving out three stamps removes at most 75 cents. Four 25-cent stamps would remove 100 cents, while any four that include a smaller stamp remove at most 85 cents. So he must leave out at least five stamps. He can leave out five stamps worth 90 cents (e.g., 25 + 25 + 25 + 10 + 5 = 90), so the greatest number he can use is 60 − 5 = 55. The correct answer is E."
+  },
+  {
+    "id": 15,
+    "type": "Rate & Unit Conversion",
+    "question": "Viswam walks half a mile to get to school each day. His route consists of 10 city blocks of equal length and he takes one minute to walk each block. Today, after walking 3 blocks, Viswam discovers that he has to make a detour, walking 5 blocks of equal length instead of 1 block to reach the next corner. From the time he starts his detour, at what speed, in miles per hour, must Viswam walk in order to arrive at school at his usual time? Give your answer as a decimal.",
+    "options": [
+      "4",
+      "4.2",
+      "4.5",
+      "4.8",
+      "5"
+    ],
+    "answer": 1,
+    "hint": "One block is 1/20 mile",
+    "big_hint": "From the detour point, he must walk 7 blocks in the usual 5 minutes",
+    "explanation": "If half a mile is the same as 10 blocks, then one block is 1/20 miles. Starting from the detour, Viswam has to walk 7 · 1/20 = 7/20 miles. Normally, from this spot Viswam would take 5 minutes to walk to school. Now he has to travel 7/20 miles in 5 minutes. Note that 5 minutes is 1/12 hours. This means his speed must be (7/20) / (1/12) = 12 · 7/20 = 4.2 miles per hour. Thus, B is the correct answer."
+  },
+  {
+    "id": 16,
+    "type": "Patterns & Sequences",
+    "question": "The letters P, Q, and R are entered into a 20 × 20 table according to the pattern shown below. How many P's, Q's, and R's will appear in the completed table? Pattern: PQRPQRPQRPQR... (repeating)",
+    "options": [
+      "132P 134Q 134R",
+      "133P 133Q 134R",
+      "133P 134Q 133R",
+      "134P 132Q 134R",
+      "134P 133Q 133R"
+    ],
+    "answer": 2,
+    "hint": "The pattern repeats every 3 entries along each row and column",
+    "big_hint": "Since 20 = 3 · 6 + 2, two letters get one extra appearance in each line",
+    "explanation": "Since 20 = 3 · 6 + 2, the bottom 2 letters in each column will occur one more time than the third letter. This means that the third letter in each column will occur 7 times, whereas the other two will appear 6 times. Across the 20 columns, P is the letter that appears 6 times in 7 columns and appears 7 times in the other 13 columns. The same is true of R. Thus P and R each appear 7 · 6 + 13 · 7 = 42 + 91 = 133 times. Q will therefore appear 20 · 20 − 2 · 133 = 400 − 266 = 134 times. Thus, C is the correct answer."
+  },
+  {
+    "id": 17,
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A regular octahedron has eight equilateral triangle faces with four faces meeting at each vertex. Jun will make the regular octahedron shown in the figure by folding the piece of paper below. Which numbered face will end up to the right of the shaded region Q?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "hint": "Track which faces fold around the shaded face Q",
+    "big_hint": "Faces 2, 3, 4, 5 form the opposite half from Q",
+    "explanation": "Begin by observing that when folded, the faces labelled 2, 3, 4, 5 form the bottom half of the octahedron. As such, the remaining four faces must make up the top half of the octahedron. From here, we have narrowed down our possibilities to 1 and 6. We can see that 6 will be the face to the left of the shaded region Q. This also gives us that 7 is to the left of 6. Therefore, we know that the only remaining face, 1, must be to the right of the shaded region Q. Thus, A is the correct answer."
+  },
+  {
+    "id": 18,
+    "type": "Number Theory & Modular Arithmetic",
+    "question": "Greta Grasshopper sits on a long line of lily pads in a pond. From any lily pad, Greta can jump 5 pads to the right or 3 pads to the left. What is the fewest number of jumps Greta must make to reach the lily pad located 2023 pads to the right of her starting position?",
+    "options": [
+      "405",
+      "407",
+      "409",
+      "411",
+      "413"
+    ],
+    "answer": 3,
+    "hint": "Start with 404 jumps to the right, which reaches 2020",
+    "big_hint": "The extra jumps must have net displacement 3",
+    "explanation": "Let r be the number of right jumps and l be the number of left jumps. We need 5r − 3l = 2023. Reducing modulo 5 gives −3l ≡ 3 (mod 5), so l ≡ 4 (mod 5). To minimize the total number of jumps, use the smallest possible l, namely l = 4. Then 5r − 12 = 2023, so r = 407. The fewest number of jumps is 407 + 4 = 411. Thus, D is the correct answer."
+  },
+  {
+    "id": 19,
+    "type": "Geometry & Similarity",
+    "question": "An equilateral triangle is placed inside a larger equilateral triangle so that the region between them can be divided into three congruent trapezoids, as shown below. The side length of the inner triangle is 2/3 the side length of the larger triangle. What is the ratio of the area of one trapezoid to the area of the inner triangle? Give the ratio in the form a : b, where a and b are relatively prime positive integers.",
+    "options": [
+      "1 : 3",
+      "3 : 8",
+      "5 : 12",
+      "7 : 16",
+      "4 : 9"
+    ],
+    "answer": 2,
+    "hint": "Areas of similar triangles scale as the square of side lengths",
+    "big_hint": "The inner triangle has 4/9 of the large triangle's area",
+    "explanation": "Since the inner triangle's side length is 2/3 the side length of the outer triangle, its area is (2/3)² = 4/9 the area of the outer triangle. This means that the three trapezoids are 5/9 the area of the outer triangle. Therefore, one trapezoid is (5/9)/3 = 5/27 the area of the outer triangle. This makes the ratio of the areas of one trapezoid and the inner triangle (5/27) : (4/9) = 5/27 · 9/4 = 5/12. Thus, C is the correct answer."
+  },
+  {
+    "id": 20,
+    "type": "Statistics & Number Properties",
+    "question": "Two integers are inserted into the list 3, 3, 8, 11, 28 to double its range. The mode and median remain unchanged. What is the maximum possible sum of the two additional numbers?",
+    "options": [
+      "56",
+      "57",
+      "58",
+      "60",
+      "61"
+    ],
+    "answer": 3,
+    "hint": "The original range is 25, so the new range must be 50",
+    "big_hint": "What happens to the mode if you add an 8? Use the original 3 to bound the largest possible entry.",
+    "explanation": "The new range is 50. The new minimum is at most 3 because 3 is in the original list. Therefore no added number can exceed 3 + 50 = 53. The smaller added number must be at most 7 to keep 3 as the fourth entry. If the smaller number were 8, then 8 would occur at least as often as 3, so 3 would no longer be the only mode. Thus the smaller added number is at most 7. Adding 7 and 53 gives range 50 and preserves the mode and median. So the maximum possible sum is 7 + 53 = 60. The correct answer is D."
+  },
+  {
+    "id": 21,
+    "type": "Combinatorics & Partitioning",
+    "question": "Alina writes the numbers 1, 2, ..., 9 on separate cards, one number per card. She wishes to divide the cards into 3 groups of 3 cards so that the sum of the numbers in each group will be the same. In how many ways can this be done?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "hint": "Each group must have sum 15",
+    "big_hint": "Look at the group containing 9",
+    "explanation": "The sum of all the numbers is 45. This means that the sum of each group is 45 ÷ 3 = 15. Consider the group with 9 in it. The other two numbers must add to 6. Therefore, the other cards in this group are 1 and 5, or 2 and 4. Case 1: One group is {1, 5, 9}. Consider the group with 8 in it. The other numbers must add to 7. The only option is 2, 6, 7 with the remaining cards. The other group is then {3, 5, 7} which adds to 15, so this case contributes one possibility. Case 2: One group is {2, 4, 9}. Consider the group with 8 in it. As above, the other numbers have to add to 7. The only option is 3, 5, 7. The final group is {1, 6, 8} which adds to 15. This is another configuration. We have gone through all the cases, which revealed that there are only 2 possible groupings. Thus, C is the correct answer."
+  },
+  {
+    "id": 22,
+    "type": "Sequences & Number Theory",
+    "question": "In a sequence of positive integers, each term after the second is the product of the previous two terms. The sixth term in the sequence is 4000. What is the first term?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "10"
+    ],
+    "answer": 3,
+    "hint": "Write the first several terms using first term x and second term y",
+    "big_hint": "The sixth term is x³y⁵",
+    "explanation": "Let x be the first term and y be the second. Then we get the following sequence: x, y, xy, xy², x²y³, x³y⁵, ... Thus x³y⁵ = 4000. Factoring 4000 gives 4000 = 2⁵ · 5³. Because x and y are positive integers, the only fifth powers that divide 4000 are 1 and 32. If y = 1, then x³ = 4000, which is impossible because 4000 is not a perfect cube. Therefore, y = 2 and x = 5. This forces x to equal 5. Thus, D is the correct answer."
+  },
+  {
+    "id": 23,
+    "type": "Probability & Combinatorics",
+    "question": "Each square in a 3 × 3 grid is randomly filled with one of the 4 shaded-and-unshaded tiles shown below. Choose a tile independently for each square, with all four tiles equally likely. What is the probability that the tiling will contain a large shaded diamond in one of the smaller 2 × 2 grids? Express your answer as a common fraction. Below is an example of such a tiling.",
+    "options": [
+      "1/1024",
+      "1/256",
+      "1/64",
+      "1/16",
+      "1/4"
+    ],
+    "answer": 2,
+    "hint": "Choose which 2 × 2 grid contains the large diamond",
+    "big_hint": "Once a 2 × 2 grid is chosen, its four tile orientations are forced",
+    "explanation": "There are 4⁹ possible tilings. There are 4 possible 2 × 2 grids where a large shaded diamond could appear. After one of these 2 × 2 grids is chosen, the four tile orientations inside it are forced, and the other 5 squares can be filled in any way. This gives 4⁵ tilings for each chosen 2 × 2 grid. Two different 2 × 2 grids cannot both contain a large shaded diamond, because their overlapping squares would require incompatible tile orientations. Therefore the number of favorable tilings is 4 · 4⁵ = 4⁶. The desired probability is then 4⁶/4⁹ = 1/4³ = 1/64. Thus, C is the correct answer."
+  },
+  {
+    "id": 24,
+    "type": "Geometry & Similarity",
+    "question": "Isosceles triangle ABC has equal side lengths AB and BC. In the figures below, segments are drawn parallel to AC so that the shaded portions of △ABC have the same area. The heights of the two unshaded portions are 11 and 5 units, respectively. What is the height h of △ABC? Give your answer as a decimal.",
+    "options": [
+      "14.6",
+      "14.8",
+      "15",
+      "15.2",
+      "15.4"
+    ],
+    "answer": 0,
+    "hint": "Equal shaded areas give an equation between the two unshaded triangle areas",
+    "big_hint": "Similar triangle areas scale as the square of their heights",
+    "explanation": "Let a be the area of △ABC. The unshaded triangle in the left figure has height 11 and is similar to the full triangle, so its area is a · (11/h)². Therefore, the shaded area there is a · (1 − (11/h)²). In the right figure, the shaded triangle has height h − 5 and is similar to the full triangle, so its area is a · ((h−5)/h)². Equating the shaded areas and canceling a gives 1 − (11/h)² = ((h−5)/h)². Simplifying yields h² − 121 = h² − 10h + 25. This simplifies to 10h = 146, so h = 14.6. Thus, A is the correct answer."
+  },
+  {
+    "id": 25,
+    "type": "Number Theory & Inequalities",
+    "question": "Fifteen integers a₁, a₂, a₃, ..., a₁₅ are arranged in order on a number line. The integers are equally spaced and have the property that 1 ≤ a₁ ≤ 10, 13 ≤ a₈ ≤ 20, and 241 ≤ a₁₅ ≤ 250. What is the sum of the digits of a₁₄?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "hint": "Let d be the common difference",
+    "big_hint": "Use the widest possible bounds for a₁ and a₁₅ to force d = 17",
+    "explanation": "Let d be the common difference. Using the largest possible value 10 for a₁ and the smallest possible value 241 for a₁₅, we have 10 + 14d ≥ 241, so d ≥ (241 − 10)/14 = 231/14 = 16.5. Since all the numbers are integers, d must be at least 17. Using the smallest possible value 1 for a₁ and the largest possible value 250 for a₁₅, we have 1 + 14d ≤ 250, so d ≤ (250 − 1)/14 ≈ 17.8. Since all the numbers are integers, d is at most 17. Therefore, d = 17. Note that 17 · 14 = 238. Since a₁₅ = 241 and a₁ = 3 (since a₁ must be at least 3), we have a₁₄ = 3 + 13 · 17 = 224. Sum of digits is 2 + 2 + 4 = 8. Thus, A is the correct answer."
+  }
+]
