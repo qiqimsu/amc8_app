@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "question": "If 3x + 5 = 20, what is x?",
+    "options": ["3", "5", "7", "15"],
+    "answer": 1,
+    "explanation": "3x = 15, so x = 5."
+  }
+]

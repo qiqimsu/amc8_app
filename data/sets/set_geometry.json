@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "question": "A square has a perimeter of 24. What is its area?",
+    "options": ["24", "36", "48", "64"],
+    "answer": 1,
+    "explanation": "Side = 24/4 = 6. Area = 6^2 = 36."
+  }
+]

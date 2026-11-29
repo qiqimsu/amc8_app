@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AMC8 Trainer Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4A90E2">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <div id="app">
+        <!-- Home Screen -->
+        <section id="screen-home" class="screen">
+            <div class="logo">📐</div>
+            <h1>AMC8 Trainer</h1>
+
+            <div class="card profile-card">
+                <label>Student Name</label>
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="Enter name...">
+                    <button onclick="saveProfile()">Save</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Select Problem Sets</h3>
+                <div id="set-selection-list" class="set-list">
+                    <!-- Checkboxes injected by JS -->
+                </div>
+                <div class="quiz-options">
+                    <label>
+                        <input type="checkbox" id="shuffle-problems" checked> Shuffle Questions
+                    </label>
+                </div>
+                <button class="btn-main" onclick="prepareCombinedQuiz()">Start Custom Quiz</button>
+            </div>
+
+            <button class="btn-sec" onclick="showHistory()">View Progress</button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="screen-quiz" class="screen hidden">
+            <div class="quiz-header">
+                <div id="timer">00:00</div>
+                <div id="progress">Question 1/20</div>
+            </div>
+            <div class="card question-card">
+                <p id="question-text">Loading...</p>
+                <div id="options-grid"></div>
+            </div>
+            <div id="explanation-box" class="card hidden">
+                <strong>Solution:</strong>
+                <p id="explanation-text"></p>
+            </div>
+            <button id="next-btn" class="btn-main hidden" onclick="nextQuestion()">Next Question →</button>
+        </section>
+
+        <!-- History Screen -->
+        <section id="screen-history" class="screen hidden">
+            <h2>Your Progress</h2>
+            <div id="history-list"></div>
+            <button class="btn-sec" onclick="showScreen('home')">← Back to Home</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

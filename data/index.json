@@ -1,0 +1,14 @@
+[
+  {
+    "setId": "algebra_1",
+    "displayName": "Algebra Basics",
+    "description": "Fundamental algebra problems",
+    "filePath": "data/sets/set_algebra.json"
+  },
+  {
+    "setId": "geometry_1",
+    "displayName": "Geometry Basics",
+    "description": "Shapes, areas, and angles",
+    "filePath": "data/sets/set_geometry.json"
+  }
+]
