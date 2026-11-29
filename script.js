@@ -33,6 +33,7 @@ let calculatorVisible = true;
 const setProblemCache = new Map();
 const selectedWrongAnswers = new Set();
 let typeLoadGeneration = 0;
+let historyDetailReturnScreen = "setup-screen";
 let soundEffectsEnabled = true;
 let musicEnabled = false;
 let audioContext = null;
@@ -979,7 +980,9 @@ document.getElementById("review-btn").addEventListener("click", () => {
 });
 
 document.getElementById("back-summary-btn").addEventListener("click", () => showScreen("summary-screen"));
-document.getElementById("back-history-btn").addEventListener("click", () => showScreen("setup-screen"));
+document.getElementById("back-history-btn").addEventListener("click", () => {
+  showScreen(historyDetailReturnScreen);
+});
 document.getElementById("back-error-summary-btn").addEventListener("click", () => {
   showScreen("setup-screen");
 });
@@ -992,7 +995,7 @@ function renderReview(container, answers) {
     item.className = `review-item ${answer.correct ? "correct" : "incorrect"}`;
     item.innerHTML = `
       <div class="status">${answer.correct ? "Correct" : "Incorrect"}</div>
-      <h3>${index + 1}. ${problem.question || problem.text || ""}</h3>
+      <h3>${answer.problemId ?? index + 1}. ${problem.question || problem.text || ""}</h3>
       <p><strong>Your answer:</strong> ${problem.options?.[answer.selectedIndex] ?? "No answer"}</p>
       <p><strong>Correct answer:</strong> ${problem.options?.[problem.answer] ?? "Unavailable"}</p>
       <div class="explanation"><strong>Explanation:</strong> ${problem.explanation || "No explanation provided."}</div>
@@ -1188,21 +1191,31 @@ function renderErrorSummary(container, wrongAnswers) {
   wrongAnswers.forEach(({ session, sessionIndex, answer, answerIndex }) => {
     const item = document.createElement("div");
     item.className = "error-summary-item";
-    const label = document.createElement("label");
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.className = "wrong-answer-checkbox";
     checkbox.value = `${sessionIndex}:${answerIndex}`;
+    const setName = answer.problemSetName || answer.problemSetId || "Problem set unavailable";
+    const problemId = answer.problemId ?? "ID unavailable";
+    const date = new Date(session.date).toLocaleString();
+    checkbox.setAttribute(
+      "aria-label",
+      `Select ${setName} problem ${problemId} from ${date}`
+    );
     checkbox.addEventListener("change", () => {
       if (checkbox.checked) selectedWrongAnswers.add(checkbox.value);
       else selectedWrongAnswers.delete(checkbox.value);
       updateDeleteSelectedButton(container);
     });
-    const text = document.createElement("span");
-    const setName = answer.problemSetName || answer.problemSetId || "Problem set unavailable";
-    const problemId = answer.problemId ?? "ID unavailable";
-    text.textContent = `${new Date(session.date).toLocaleString()} · ${setName} · Problem ${problemId}`;
-    label.append(checkbox, text);
+    const openButton = document.createElement("button");
+    openButton.type = "button";
+    openButton.className = "error-summary-open";
+    const details = document.createElement("span");
+    details.textContent = `${date} · ${setName} · Problem ${problemId}`;
+    const question = document.createElement("small");
+    question.textContent = answer.question || "Question text unavailable";
+    openButton.append(details, question);
+    openButton.addEventListener("click", () => showHistoryAnswer(answer));
     const deleteButton = document.createElement("button");
     deleteButton.type = "button";
     deleteButton.className = "delete-button";
@@ -1210,7 +1223,7 @@ function renderErrorSummary(container, wrongAnswers) {
     deleteButton.addEventListener("click", () =>
       deleteWrongAnswers([{ session, sessionIndex, answer, answerIndex }])
     );
-    item.append(label, deleteButton);
+    item.append(checkbox, openButton, deleteButton);
     items.appendChild(item);
   });
   container.appendChild(items);
@@ -1258,6 +1271,9 @@ function deleteHistorySession(index) {
 
 function showHistoryDetail(history, index) {
   const session = history[index];
+  historyDetailReturnScreen = "setup-screen";
+  document.getElementById("back-history-btn").textContent = "Back to setup";
+  document.getElementById("history-detail-heading").textContent = "Saved test review";
   const answers = (session.answers || []).map(answer => ({
     problem: {
       question: answer.question,
@@ -1267,9 +1283,28 @@ function showHistoryDetail(history, index) {
     },
     selectedIndex: answer.selectedIndex,
     correct: answer.correct,
+    problemId: answer.problemId,
   }));
   showScreen("history-detail-screen");
   renderReview(document.getElementById("history-detail-list"), answers);
+}
+
+function showHistoryAnswer(answer) {
+  historyDetailReturnScreen = "error-summary-screen";
+  document.getElementById("back-history-btn").textContent = "Back to error summary";
+  document.getElementById("history-detail-heading").textContent = "Incorrect problem review";
+  showScreen("history-detail-screen");
+  renderReview(document.getElementById("history-detail-list"), [{
+    problem: {
+      question: answer.question,
+      options: answer.options,
+      answer: answer.correctIndex,
+      explanation: answer.explanation,
+    },
+    selectedIndex: answer.selectedIndex,
+    correct: answer.correct,
+    problemId: answer.problemId,
+  }]);
 }
 
 window.addEventListener("DOMContentLoaded", () => {

@@ -337,10 +337,25 @@ button {
   padding: 12px;
 }
 
-.error-summary-item label {
+.error-summary-open {
   display: flex;
-  align-items: flex-start;
-  gap: 10px;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  padding: 0;
+  text-align: left;
+}
+
+.error-summary-open:hover {
+  color: var(--primary-dark);
+}
+
+.error-summary-open small {
+  color: var(--secondary);
+  font-size: 0.9rem;
   font-weight: 400;
 }
 
