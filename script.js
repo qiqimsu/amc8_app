@@ -10,7 +10,9 @@ window.onload = async () => {
         navigator.serviceWorker.register('sw.js');
     }
     try {
-        const response = await fetch('data/index.json');
+        const response = await fetch(`data/index.json?updated=${Date.now()}`, {
+            cache: 'no-store'
+        });
         allAvailableSets = await response.json();
         renderSetList();
     } catch (err) {
@@ -62,7 +64,9 @@ async function prepareCombinedQuiz() {
 
     const paths = Array.from(checkboxes).map(cb => cb.value);
     try {
-        const results = await Promise.all(paths.map(path => fetch(path).then(res => res.json())));
+        const results = await Promise.all(paths.map(path =>
+            fetch(`${path}?updated=${Date.now()}`, { cache: 'no-store' }).then(res => res.json())
+        ));
         let combined = results.flat();
 
         if (document.getElementById('shuffle-problems').checked) {

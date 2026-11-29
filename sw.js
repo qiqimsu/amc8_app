@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v1';
+const CACHE_NAME = 'amc8-pro-v2';
 const ASSETS = [
   'index.html',
   'style.css',
@@ -11,21 +11,48 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
   );
+  self.skipWaiting();
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(
+        keys
+          .filter((key) => key !== CACHE_NAME)
+          .map((key) => caches.delete(key))
+      ))
+      .then(() => self.clients.claim())
+  );
 });
 
 self.addEventListener('fetch', (event) => {
+  const requestUrl = new URL(event.request.url);
+  const isAppData =
+    requestUrl.pathname.endsWith('/data/index.json') ||
+    requestUrl.pathname.includes('/data/sets/');
+  const isAppAsset =
+    requestUrl.pathname.endsWith('/') ||
+    requestUrl.pathname.endsWith('/index.html') ||
+    requestUrl.pathname.endsWith('/style.css') ||
+    requestUrl.pathname.endsWith('/script.js');
+
+  if (isAppData || isAppAsset) {
+    event.respondWith(
+      fetch(event.request, { cache: 'no-store' })
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
   event.respondWith(
-    caches.match(event.request).then((response) => {
-      return response || fetch(event.request).then(res => {
-        // Dynamically cache any problem set files fetched
-        if (event.request.url.includes('/data/sets/')) {
-            return caches.open(CACHE_NAME).then(cache => {
-                cache.put(event.request, res.clone());
-                return res;
-            });
-        }
-        return res;
-      });
-    })
+    caches.match(event.request).then((response) => response || fetch(event.request, { cache: 'no-store' }))
   );
 });
