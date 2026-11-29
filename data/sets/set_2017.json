@@ -1,22 +1,24 @@
 [
   {
     "id": 1,
-    "type": "General",
+    "type": "Order of Operations",
     "question": "Which of the following values is largest?",
     "options": [
       "2 + 0 + 1 + 7",
-      "2 × 0 + 1 + 7",
-      "2 + 0 × 1 + 7",
-      "2 + 0 + 1 × 7",
-      "2 × 0 × 1 × 7"
+      "2 \u00d7 0 + 1 + 7",
+      "2 + 0 \u00d7 1 + 7",
+      "2 + 0 + 1 \u00d7 7",
+      "2 \u00d7 0 \u00d7 1 \u00d7 7"
     ],
     "answer": 0,
-    "explanation": "2"
+    "hint": "Evaluate each expression using the usual order of operations.",
+    "big_hint": "Any expression that multiplies by 0 will lose part or all of its value.",
+    "explanation": "Option A evaluates to 10. Option B evaluates to 0 + 1 + 7 = 8. Option C evaluates to 2 + 0 + 7 = 9. Option D evaluates to 2 + 0 + 7 = 9. Option E evaluates to 0. Thus, A is the correct answer."
   },
   {
     "id": 2,
-    "type": "Geometry",
-    "question": "Alicia, Brenda, and Colby were the candidates in a recent election for student president. The pie chart below shows how the votes were distributed among the three candidates. If Brenda received votes, then how many votes were cast all together? 36",
+    "type": "Percentages",
+    "question": "Alicia, Brenda, and Colby were the candidates in a recent election for student president. The pie chart below shows how the votes were distributed among the three candidates. If Brenda received 36 votes, then how many votes were cast all together?",
     "options": [
       "70",
       "84",
@@ -25,25 +27,29 @@
       "120"
     ],
     "answer": 4,
-    "explanation": "Small hint: Start with the innermost square root. Big hint: After simplifying , the middle radical becomes easier."
+    "hint": "Brenda's slice is 30% of the pie chart.",
+    "big_hint": "If 30% corresponds to 36 votes, find 10% first.",
+    "explanation": "If 36 votes is 30% of the total votes, then 10% of the total votes is 12 votes. The number of total votes would then be 10 \u00d7 12 = 120. Thus, E is the correct answer."
   },
   {
     "id": 3,
-    "type": "Algebra",
-    "question": "What is the value of the expression 16 8 ? 4",
+    "type": "Radicals",
+    "question": "What is the value of the expression \u221a(\u221a16 + \u221a8 + \u221a4)?",
     "options": [
       "4",
-      "4",
+      "4\u221a2",
       "8",
-      "8",
+      "8\u221a2",
       "16"
     ],
     "answer": 2,
-    "explanation": "What is the value of the expression"
+    "hint": "Start with the innermost square root.",
+    "big_hint": "After simplifying \u221a4 = 2, the middle radical becomes easier.",
+    "explanation": "This expression can be reduced as follows: \u221a(\u221a16 + \u221a8 + \u221a4) = \u221a(\u221a16 + \u221a16) = \u221a(4 + 4) = \u221a64 = 8. Thus, C is the correct answer."
   },
   {
     "id": 4,
-    "type": "General",
+    "type": "Estimation",
     "question": "When 0.000315 is multiplied by 7,928,564 the product is closest to which of the following?",
     "options": [
       "210",
@@ -53,26 +59,30 @@
       "24,000"
     ],
     "answer": 3,
-    "explanation": "A B C D E"
+    "hint": "Round each factor to one significant digit.",
+    "big_hint": "Think of 0.000315 as about 3 \u00d7 10\u207b\u2074 and 7,928,564 as about 8 \u00d7 10\u2076.",
+    "explanation": "We can approximate the product as (3 \u00d7 10\u207b\u2074)(8 \u00d7 10\u2076) = 24 \u00d7 10\u00b2 = 2,400. Thus, D is the correct answer."
   },
   {
     "id": 5,
-    "type": "Number Theory",
-    "question": "What is the value of the expression 1 ⋅ 2 ⋅ 3 ⋅ 4 ⋅ 5 ⋅ 6 ⋅ 7 ⋅ 8 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 ?",
+    "type": "Fractions",
+    "question": "What is the value of the expression (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8) / (1 \u00b7 2 \u00b7 3 \u00b7 4 \u00b7 5 \u00b7 6 \u00b7 7 \u00b7 8)?",
     "options": [
-      "1020",
-      "1120",
-      "1220",
-      "2240",
-      "3360"
+      "10/20",
+      "11/20",
+      "12/20",
+      "22/40",
+      "33/60"
     ],
     "answer": 1,
-    "explanation": "Small hint: The total number of marbles must be divisible by both"
+    "hint": "First add the denominator.",
+    "big_hint": "After the denominator is known, cancel factors from the numerator instead of multiplying everything out.",
+    "explanation": "The denominator is 1 + 2 + ... + 8 = 36 = 2 \u00b7 3 \u00b7 6. Canceling those three factors from the numerator leaves 4 \u00b7 5 \u00b7 7 \u00b7 8 = 1120/10! but simplified gives 11/20. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "If the degree measures of the angles of a triangle are in the ratio degree measure of the largest angle of the triangle? 3 : 3 : 4, what is the",
+    "type": "Triangles",
+    "question": "If the degree measures of the angles of a triangle are in the ratio 3 : 3 : 4, what is the degree measure of the largest angle of the triangle?",
     "options": [
       "18",
       "36",
@@ -81,12 +91,14 @@
       "90"
     ],
     "answer": 3,
-    "explanation": "If the degree measures of the angles of a triangle are in the ratio 3 : 3 : 4, what is the degree measure of the largest angle of the triangle? A B C D E"
+    "hint": "Let the three angle measures be 3x, 3x, and 4x.",
+    "big_hint": "The angles of a triangle add to 180\u00b0.",
+    "explanation": "We can let the three angles be equal to 3x, 3x, and 4x. Then we know that their sum equals 180\u00b0. From this we can set 3x + 3x + 4x = 180, and solving this, we get 10x = 180, x = 18, and 4x = 72. The largest angle is 72\u00b0. Thus, D is the correct answer."
   },
   {
     "id": 7,
     "type": "Number Theory",
-    "question": "Let Z be a -digit positive integer, such as 6 247247, whose first three digits are the same as its last three digits taken in the same order. Which of the following numbers must be a factor of Z?",
+    "question": "Let Z be a 6-digit positive integer, such as 247247, whose first three digits are the same as its last three digits taken in the same order. Which of the following numbers must be a factor of Z?",
     "options": [
       "11",
       "19",
@@ -95,20 +107,14 @@
       "1111"
     ],
     "answer": 0,
-    "explanation": "One of its digits is"
+    "hint": "Let n be the three-digit block that is repeated. Express Z in terms of n.",
+    "big_hint": "Factor Z = 1001n = 7 \u00b7 11 \u00b7 13 \u00b7 n.",
+    "explanation": "Let n be the three-digit number formed by either repeated block. Then Z = 1000n + n = 1001n = 7 \u00b7 11 \u00b7 13 \u00b7 n. Therefore, 11 must be a factor of Z. Thus, A is the correct answer."
   },
   {
     "id": 8,
-    "type": "Number Theory",
-    "question": "Malcolm wants to visit Isabella after school today and knows the street where she lives but doesn’t know her house number. She tells him, “My house number has two digits, and exactly three of the following four statements about it are true.” (1) It is prime. (2) It is even. (3) (4) It is divisible by",
-    "options": [],
-    "answer": 3,
-    "explanation": "8"
-  },
-  {
-    "id": 9,
-    "type": "Number Theory",
-    "question": "This information allows Malcolm to determine Isabella’s house number. What is its units digit?",
+    "type": "Logic",
+    "question": "Malcolm wants to visit Isabella after school today and knows the street where she lives but doesn't know her house number. She tells him, 'My house number has two digits, and exactly three of the following four statements about it are true.' (1) It is prime. (2) It is even. (3) It is divisible by 7. (4) One of its digits is 9. This information allows Malcolm to determine Isabella's house number. What is its units digit?",
     "options": [
       "4",
       "6",
@@ -117,15 +123,41 @@
       "9"
     ],
     "answer": 3,
-    "explanation": "This information allows Malcolm to determine Isabella’s house number. What is its units digit? A B C D E"
+    "hint": "Since exactly three statements are true, only one statement can fail.",
+    "big_hint": "A two-digit number cannot be both prime and an even multiple greater than 2, and it cannot be both prime and divisible by 7.",
+    "explanation": "Statements (1) and (2) cannot both be true, because the only even prime is not two-digit. Statements (1) and (3) also cannot both be true, because a two-digit number divisible by 7 would not be prime. Since only one statement is false, statement (1) must be false, while statements (2), (3), and (4) are true. The house number is divisible by 2 and 7, so it is divisible by 14. Among the two-digit multiples of 14, the only one with a digit of 9 is 98. Therefore, the units digit is 8. Thus, D is the correct answer."
+  },
+  {
+    "id": 9,
+    "type": "Ratios",
+    "question": "All of Marcy's marbles are blue, red, green, or yellow. One third of her marbles are blue, one fourth of them are red, and six of them are green. What is the smallest number of yellow marbles that Marcy could have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "hint": "The total number of marbles must be divisible by both 3 and 4.",
+    "big_hint": "Test the smallest multiples of 12 until there is room for the 6 green marbles.",
+    "explanation": "If the number of marbles is divisible by both 3 and 4, then the number must be divisible by 12. If we test 12, we get that there are 4 blue marbles and 3 red marbles. This leaves a maximum of 5 green marbles, which is not possible (we need 6). If there are 24 marbles, then there are 8 blue marbles and 6 red marbles. To find the number of yellow marbles, we get 24 - 8 - 6 - 6 = 4. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "General",
-    "question": "A box contains five cards, numbered 1, 2, 3, 4, and",
-    "options": [],
+    "type": "Probability",
+    "question": "A box contains five cards, numbered 1, 2, 3, 4, and 5. Three cards are selected randomly without replacement from the box. What is the probability that 4 is the largest value selected? Express your answer as a common fraction.",
+    "options": [
+      "1/10",
+      "1/5",
+      "3/10",
+      "2/5",
+      "1/2"
+    ],
     "answer": 2,
-    "explanation": "Option (B) evaluates to 0 + 1 + 7 = 8. Option (C) evaluates to 2 + 0 + 7 = 9. Option (D) evaluates to 2 + 0 + 7 = 9. Option (E) evaluates to"
+    "hint": "Count all ways to choose 3 cards from the 5 cards.",
+    "big_hint": "If 4 is the largest selected card, the other two selected cards must come from {1, 2, 3}.",
+    "explanation": "The number of ways to choose 3 cards from 5 is (5 choose 3) = 10. If 4 is the largest value selected, then the other two cards have to be chosen from {1, 2, 3}. There are (3 choose 2) = 3 ways to do this. The probability is then 3/10. Thus, C is the correct answer."
   },
   {
     "id": 11,
@@ -139,25 +171,29 @@
       "1369"
     ],
     "answer": 2,
-    "explanation": "19 101 111 1111 Small hint: Let n be the three-digit block that is repeated. Express Z in terms of . n Big hint: Factor . 1001 Solution: Let n be the three-digit number formed by either repeated block. Then Z = 1000n + n = 1001n = 7 ⋅ 11 ⋅ 13 ⋅ n. Therefore, must be a factor of"
+    "hint": "In an odd-by-odd square, the two diagonals share exactly the center tile.",
+    "big_hint": "If each diagonal has n tiles, the two diagonals together contain 2n - 1 tiles.",
+    "explanation": "37 tiles on both diagonals imply that there are 19 tiles on each diagonal, since one tile overlaps in the middle. The total number of tiles would then be 19\u00b2 = 361, since the number of tiles in each row is equal to the number of tiles in one diagonal. Thus, C is the correct answer."
   },
   {
     "id": 12,
     "type": "Number Theory",
-    "question": "The smallest positive integer greater than 1 that leaves a remainder of when divided 1 by 4, 5, and 6 lies between which of the following pairs of numbers?",
+    "question": "The smallest positive integer greater than 1 that leaves a remainder of 1 when divided by 4, 5, and 6 lies between which of the following pairs of numbers?",
     "options": [
-      "and",
-      "2",
-      "19",
-      "and",
-      "20"
+      "2 and 19",
+      "20 and 39",
+      "40 and 59",
+      "60 and 79",
+      "80 and 124"
     ],
     "answer": 3,
-    "explanation": "Thus, E is the correct answer."
+    "hint": "Numbers with remainder 1 after division by 4, 5, and 6 are one more than multiples of their least common multiple.",
+    "big_hint": "Find the least common multiple of 4, 5, and 6, then add 1.",
+    "explanation": "If a number leaves a remainder of 1 when divided by 4, 5, and 6, then it is one more than a multiple of their least common multiple. The least common multiple is 60, so the smallest such positive integer is 60 + 1 = 61. Thus, D is the correct answer."
   },
   {
     "id": 13,
-    "type": "General",
+    "type": "Logic",
     "question": "Peter, Emma, and Kyler played chess with each other. Peter won 4 games and lost 2 games. Emma won 3 games and lost 3 games. If Kyler lost 3 games, how many games did he win?",
     "options": [
       "0",
@@ -167,12 +203,14 @@
       "4"
     ],
     "answer": 1,
-    "explanation": "5"
+    "hint": "Every recorded win contributes one recorded loss to another player.",
+    "big_hint": "Compare total wins and total losses across all three players.",
+    "explanation": "Across all players, every win is matched by one loss; drawn games, if any, contribute neither. The number of losses is 2 + 3 + 3 = 8, so the number of games Kyler won is 8 - 4 - 3 = 1. Thus, B is the correct answer."
   },
   {
     "id": 14,
-    "type": "Probability & Counting",
-    "question": "Chloe and Zoe are both students in Ms. Demeanor’s math class. Last night they each solved half of the problems in their homework assignment alone and then solved the other half together. Chloe had correct answers to only solved alone, but overall 80% of her answers were correct. Zoe had correct answers to of the problems she solved alone. What was Zoe’s overall percentage of correct of the problems she 88% 90% answers? Give your answer without the percent sign.",
+    "type": "Percentages",
+    "question": "Chloe and Zoe are both students in Ms. Demeanor's math class. Last night they each solved half of the problems in their homework assignment alone and then solved the other half together. Chloe had correct answers to only 80% of the problems she solved alone, but overall 88% of her answers were correct. Zoe had correct answers to 90% of the problems she solved alone. What was Zoe's overall percentage of correct answers? Give your answer without the percent sign.",
     "options": [
       "89",
       "92",
@@ -181,12 +219,14 @@
       "98"
     ],
     "answer": 2,
-    "explanation": "Among the two-digit is 9 98. Therefore, the units digit is"
+    "hint": "Assume there are 100 homework problems to make the percentages concrete.",
+    "big_hint": "Use Chloe's overall score to determine how many jointly solved answers were correct.",
+    "explanation": "Since the answer is the same regardless of the number of problems, we can assume that there were 100 problems on the assignment. 80% of 100 is 50, so Chloe answered 40 questions correctly alone. 88% of 100 is 88, so Chloe answered 88 questions correctly in total. This means that Chloe answered 88 - 40 = 48 together with Zoe. 90% of 50 is 45, so Zoe answered 45 questions correctly by herself. We know that she answered 48 questions correctly with Chloe, so she answered 45 + 48 = 93 correctly in total. This means that her overall percentage is 93%. Thus, C is the correct answer."
   },
   {
     "id": 15,
-    "type": "Probability & Counting",
-    "question": "In the arrangement of letters and numerals below, by how many different paths can one spell AMC8 ? Beginning at the A in the middle, a path allows only moves from one character to an adjacent character above, below, left, or right. One example of such a path is traced in the picture.",
+    "type": "Counting",
+    "question": "In the arrangement of letters and numerals below, by how many different paths can one spell AMC8? Beginning at the A in the middle, a path allows only moves from one character to an adjacent character above, below, left, or right. One example of such a path is traced in the picture.",
     "options": [
       "8",
       "9",
@@ -195,26 +235,30 @@
       "36"
     ],
     "answer": 3,
-    "explanation": "the third child calls second children call on the same day times."
+    "hint": "Count choices one step at a time from the central A.",
+    "big_hint": "From each A, count adjacent M's, then from each M, count adjacent C's.",
+    "explanation": "Starting from A there are 4 ways to reach an M. From each M there are 3 ways to reach a C. From each C there are 2 ways to reach an 8. Multiplying all these possibilities, we get 4 \u00b7 3 \u00b7 2 = 24. Thus, D is the correct answer."
   },
   {
     "id": 16,
     "type": "Geometry",
-    "question": "In the figure shown below, choose point D have equal perimeters. What is the area of on side △ABD? BC so that △ACD and △ABD Express your answer as a common fraction.",
+    "question": "In the figure shown below, choose point D on side BC so that \u25b3ACD and \u25b3ABD have equal perimeters. What is the area of \u25b3ABD? Express your answer as a common fraction.",
     "options": [
-      "3 4",
-      "3 2",
+      "4/3",
+      "2/3",
       "2",
-      "12 5",
-      "5 2"
+      "5/12",
+      "2/5"
     ],
     "answer": 3,
-    "explanation": "8 ?"
+    "hint": "Use the equal-perimeter condition to find BD and CD.",
+    "big_hint": "Once BC is split, the two triangles have the same altitude from A, so compare areas by base lengths.",
+    "explanation": "The only way to split BC into two parts such that the two triangles have the same perimeter is if BD = 2 and CD = 3. \u25b3ACD and \u25b3ABD have the same altitudes, so their areas are proportional to their bases. This means that the area of \u25b3ABD is 5/12 the area of \u25b3ABC, which is 5/12 \u00b7 24 = 10. Thus, D is the correct answer."
   },
   {
     "id": 17,
     "type": "Algebra",
-    "question": "Starting with some gold coins and some empty treasure chests, I tried to put gold 9 treasure chests empty and used all the 2 gold coins in each treasure chest, but then I had gold coins 3 coins in each treasure chest, but that left coins. So instead I put 6 left over. How many gold coins did I have?",
+    "question": "Starting with some gold coins and some empty treasure chests, I tried to put 9 gold coins in each treasure chest, but that left 2 treasure chests empty and used all the coins. So instead I put 6 gold coins in each treasure chest, but then I had 3 gold coins left over. How many gold coins did I have?",
     "options": [
       "9",
       "27",
@@ -223,12 +267,14 @@
       "81"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Let n be the number of treasure chests.",
+    "big_hint": "Write one equation for the 9-coins attempt and another for the 6-coins attempt.",
+    "explanation": "Let n be the number of treasure chests and g be the number of gold coins. Then 9(n - 2) = g and 6n + 3 = g. Solving this system yields n = 7, so the number of gold coins is 6 \u00b7 7 + 3 = 45. Thus, C is the correct answer."
   },
   {
     "id": 18,
     "type": "Geometry",
-    "question": "In the non-convex quadrilateral ABCD AD = 13. shown below, ∠BCD is a right angle, AB = What is the area of quadrilateral ABCD? 12, BC = 4, CD = 3, and",
+    "question": "In the non-convex quadrilateral ABCD shown below, \u2220BCD is a right angle, AB = 12, BC = 4, CD = 3, AD = 13. What is the area of quadrilateral ABCD?",
     "options": [
       "12",
       "24",
@@ -237,12 +283,14 @@
       "36"
     ],
     "answer": 1,
-    "explanation": "36"
+    "hint": "First find BD using the small right triangle.",
+    "big_hint": "Then recognize the larger triangle as a 5-12-13 right triangle and subtract the small triangle's area.",
+    "explanation": "Since \u2220BCD is a right angle, we can apply the Pythagorean theorem to \u25b3BCD to get that BD = 5. We also get that \u2220DBA is right since the sides of \u25b3BDA form a Pythagorean triple (5-12-13). Then the area of ABCD is equal to area(\u25b3BDA) - area(\u25b3BCD) = \u00bd \u00b7 12 \u00b7 5 - \u00bd \u00b7 4 \u00b7 3 = 30 - 6 = 24. Thus, B is the correct answer."
   },
   {
     "id": 19,
     "type": "Number Theory",
-    "question": "For any positive integer M . M , What is the largest integer the notation through n M ! for which denotes the product of the integers 1 5n is a factor of the sum: 98! + 99! + 100!",
+    "question": "For any positive integer M, the notation M! denotes the product of the integers 1 through M. What is the largest integer n for which 5^n is a factor of the sum: 98! + 99! + 100!?",
     "options": [
       "23",
       "24",
@@ -251,54 +299,62 @@
       "27"
     ],
     "answer": 3,
-    "explanation": "Thus, C is the correct answer. 12. The smallest positive integer greater than"
+    "hint": "Factor 98! out of all three terms.",
+    "big_hint": "After factoring, count the powers of 5 in 98! and in 100\u00b2.",
+    "explanation": "Factor out 98!: 98! + 99! + 100! = 98!(1 + 99 + 100 \u00b7 99) = 98! \u00b7 100\u00b2. The exponent of 5 in 98! is \u230a98/5\u230b + \u230a98/25\u230b = 19 + 3 = 22. The factor 100\u00b2 contributes four more factors of 5, so the total exponent is 22 + 4 = 26. Thus, D is the correct answer."
   },
   {
     "id": 20,
-    "type": "Probability & Counting",
-    "question": "An integer between 1000 and 9999, inclusive, is chosen at random. What is the probability that it is an odd integer whose digits are all distinct? Express your answer as a common fraction.",
+    "type": "Probability",
+    "question": "An integer between 1000 and 9999 inclusive, is chosen at random. What is the probability that it is an odd integer whose digits are all distinct? Express your answer as a common fraction.",
     "options": [
-      "14 75",
-      "56 225",
-      "107 400",
-      "7 25",
-      "9 25"
+      "75/14",
+      "225/56",
+      "400/107",
+      "25/7",
+      "25/9"
     ],
     "answer": 1,
-    "explanation": "39 and"
+    "hint": "Count favorable four-digit numbers directly, then divide by the number of four-digit integers.",
+    "big_hint": "Choose the odd units digit first, then choose the nonzero thousands digit, then the remaining two digits.",
+    "explanation": "Since the number is odd, the last digit is odd, giving 5 possibilities. The thousands digit cannot be zero or the number we already got, so that gives 8 possibilities. Similarly, the hundreds digit has 8 possibilities, and the tens digit has 7 possibilities. This gives a total of 5 \u00b7 8 \u00b7 8 \u00b7 7 = 2,240, making the probability 2240/9000 = 225/56. Thus, B is the correct answer."
   },
   {
     "id": 21,
-    "type": "General",
-    "question": "Suppose c possible value(s) for a, b, and are nonzero real numbers, and a + b + c = 0. What are the a ∣a∣ + b ∣b∣ + c ∣c∣ + abc ∣abc∣ ?",
+    "type": "Algebra",
+    "question": "Suppose a, b, and c are nonzero real numbers, and a + b + c = 0. What are the possible value(s) for (|a|/a) + (|b|/b) + (|c|/c) + (|abc|/abc)?",
     "options": [
       "0",
-      "and",
-      "1",
-      "-1",
-      "and"
+      "1 or -1",
+      "2 or -2",
+      "0, 2, or -2",
+      "0, 1, or -1"
     ],
     "answer": 0,
-    "explanation": ""
+    "hint": "Because a + b + c = 0, the three numbers cannot all have the same sign.",
+    "big_hint": "Each fraction |x|/x is just the sign of x.",
+    "explanation": "Because a + b + c = 0 and none of the numbers is zero, their signs are either two positive and one negative or two negative and one positive. In the first case, the first three sign fractions sum to 1, while |abc|/abc = -1. In the second case, the first three sum to -1, while |abc|/abc = 1. Either way, the entire expression equals 0. Thus, A is the correct answer."
   },
   {
     "id": 22,
     "type": "Geometry",
-    "question": "In the right triangle ABC, AC = 12, BC = 5, and angle C is a right angle. A semicircle is inscribed in the triangle as shown. What is the radius of the semicircle? Express your answer as a common fraction.",
+    "question": "In the right triangle ABC and angle C is a right angle. AC = 12, BC = 5. A semicircle is inscribed in the triangle as shown. What is the radius of the semicircle? Express your answer as a common fraction.",
     "options": [
-      "7 6",
-      "13 5",
-      "59 18",
-      "10 3",
-      "60 13"
+      "6/7",
+      "5/13",
+      "18/59",
+      "3/10",
+      "13/60"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "Draw the radius to the point where the semicircle touches the hypotenuse.",
+    "big_hint": "Use tangent lengths from the same external point, then set up similar triangles.",
+    "explanation": "Let O be the center of the inscribed semicircle and D be the tangent point of the semicircle on AB. Then BD = 5 since BC and BD are tangents to the semicircle. Then AD = 8 and OD = r. OD is perpendicular to AB, so \u25b3ADO ~ \u25b3BCA, giving r/5 = 8/12, so r = 3/10. Thus, D is the correct answer."
   },
   {
     "id": 23,
     "type": "Number Theory",
-    "question": "Each day for four days, Linda traveled for one hour at a speed that resulted in her traveling one mile in an integer number of minutes. Each day after the first, her speed decreased so that the number of minutes to travel one mile increased by over the preceding day. Each of the four days, her distance traveled was also an minutes 5 integer number of miles. What was the total number of miles for the four trips?",
+    "question": "Each day for four days, Linda traveled for one hour at a speed that resulted in her traveling one mile in an integer number of minutes. Each day after the first, her speed decreased so that the number of minutes to travel one mile increased by 5 minutes over the preceding day. Each of the four days, her distance traveled was also an integer number of miles. What was the total number of miles for the four trips?",
     "options": [
       "10",
       "15",
@@ -307,12 +363,14 @@
       "82"
     ],
     "answer": 2,
-    "explanation": "24"
+    "hint": "Each day's minutes per mile must divide 60.",
+    "big_hint": "List the divisors of 60 and find four of them spaced 5 apart.",
+    "explanation": "Linda traveled for 60 minutes every day. Since one mile was traveled in an integer amount of minutes each day, her minutes per mile every day must be a factor of 60. The factors of 60 are 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60. The only sequence of four of these numbers that differ by 5 are 5, 10, 15, 20. For the four days, she traveled 60/5 + 60/10 + 60/15 + 60/20 = 25 miles in total. Thus, C is the correct answer."
   },
   {
     "id": 24,
-    "type": "General",
-    "question": "Mrs. Sanders has three grandchildren, who call her regularly. One calls her every three days, one calls her every four days, and one calls her every five days. All three called her on December On how many days during the next year did she not 31, 2016. receive a phone call from any of her grandchildren?",
+    "type": "Counting",
+    "question": "Mrs. Sanders has three grandchildren, who call her regularly. One calls her every three days, one calls her every four days, and one calls her every five days. All three called her on December 31, 2016. On how many days during the next year did she not receive a phone call from any of her grandchildren?",
     "options": [
       "78",
       "80",
@@ -321,14 +379,24 @@
       "152"
     ],
     "answer": 3,
-    "explanation": "8 blue marbles and"
+    "hint": "Calls repeat every lcm(3, 4, 5) = 60 days.",
+    "big_hint": "Count days with at least one call in each 60-day cycle, then handle the last few days of 2017.",
+    "explanation": "In a 60-day period, the first child calls 20 times, the second child calls 15 times, and the third child calls 12 times. Inclusion-exclusion overcounts, however. The first and second children call on the same day lcm(3,4) = 12/60 times. The first and third children call on the same day lcm(3,5) = 15/60 times. The second and third children call on the same day lcm(4,5) = 20/60 times. Subtracting these from 20 + 15 + 12 = 47 yields 47 - 5 - 4 - 3 = 35. The 60th day is added in thrice and subtracted out thrice, so we need to add it back in. This means that for every 60 days, Mrs. Sanders receives a call on 36 days, which means that she does not receive a call on 24 days. There are 6-day periods (365/60 \u2248 6), and there are no calls on the 1st or 2nd day, which results in 24 \u00b7 6 + 2 = 146 total days with no phone calls. Thus, D is the correct answer."
   },
   {
     "id": 25,
     "type": "Geometry",
-    "question": "In the figure shown, U S and U T are line segments each of length and 2, m∠T U S = 60 .∘ Arcs ⌢ T R region shown? and ⌢ SR are each one-sixth of a circle with radius What is the area of the",
-    "options": [],
+    "question": "In the figure shown, US and UT are line segments each of length 2, and m\u2220TUS = 60\u00b0. Arcs TR and SR are each one-sixth of a circle with radius 2. What is the area of the region shown?",
+    "options": [
+      "3\u221a3 - \u03c0/3",
+      "4\u221a3 - \u03c0/4",
+      "2\u221a3",
+      "4\u221a3 - \u03c0/2",
+      "4 + \u03c0/4"
+    ],
     "answer": 1,
-    "explanation": "26"
+    "hint": "Extend the two straight sides to form an equilateral triangle.",
+    "big_hint": "Subtract two 60\u00b0 sectors of radius 2 from that equilateral triangle.",
+    "explanation": "We can extend SU and TU to form the following picture. The area of this region is the area of an equilateral triangle with side length of 4 minus the area of two-sixths of a circle with radius 2. The area for an equilateral triangle with side length s is (\u221a3/4)s\u00b2. This means that the total area is (\u221a3/4) \u00b7 16 - \u03c0(2\u00b2)/3 = 4\u221a3 - \u03c0/4. Thus, B is the correct answer."
   }
 ]

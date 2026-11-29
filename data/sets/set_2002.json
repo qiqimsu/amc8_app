@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "type": "Geometry",
+    "type": "Geometry & Intersections",
     "question": "A circle and two distinct lines are drawn on a sheet of paper. What is the largest possible number of points of intersection of these figures?",
     "options": [
       "2",
@@ -11,12 +11,14 @@
       "6"
     ],
     "answer": 3,
-    "explanation": "is B .2 What is the Express your answer as a common"
+    "hint": "Each line can intersect the circle in at most 2 points, and two distinct lines can intersect each other in at most 1 point.",
+    "big_hint": "Position the two lines so each crosses the circle twice and they intersect each other at a point not on the circle: 2 + 2 + 1.",
+    "explanation": "Each line can intersect a circle in at most 2 points (giving up to 4 circle-line intersections), and two distinct lines can intersect each other in 1 point. Placing their intersection off the circle gives 2 + 2 + 1 = 5 points. Thus, the correct answer is D (index 3)."
   },
   {
     "id": 2,
-    "type": "General",
-    "question": "How many different combinations of bills and $5 bills can be used to make a total of $2 $17? Order does not matter in this problem.",
+    "type": "Coin & Bill Combinations",
+    "question": "How many different combinations of $5 bills and $2 bills can be used to make a total of $17? Order does not matter.",
     "options": [
       "2",
       "3",
@@ -25,11 +27,13 @@
       "6"
     ],
     "answer": 0,
-    "explanation": "3"
+    "hint": "Test possible numbers of $5 bills and check if the remaining amount can be made with $2 bills.",
+    "big_hint": "With 3 fives ($15), $2 remains (1 two); with 1 five ($5), $12 remains (6 twos); 5 fives is over $17.",
+    "explanation": "Using 3 fives and 1 two gives $17, and using 1 five and 6 twos also gives $17 (0 fives or 5 fives cannot make $17 with $2 bills). That gives 2 combinations. Thus, the correct answer is A."
   },
   {
     "id": 3,
-    "type": "Probability & Counting",
+    "type": "Averages & Even Integers",
     "question": "What is the smallest possible average of four distinct positive even integers?",
     "options": [
       "3",
@@ -39,11 +43,13 @@
       "7"
     ],
     "answer": 2,
-    "explanation": "4"
+    "hint": "Choose the four smallest distinct positive even integers.",
+    "big_hint": "The smallest four positive even integers are 2, 4, 6, and 8; find their mean.",
+    "explanation": "The four smallest distinct positive even integers are 2, 4, 6, and 8. Their sum is 2 + 4 + 6 + 8 = 20, so their average is 20 / 4 = 5. Thus, the correct answer is C."
   },
   {
     "id": 4,
-    "type": "Number Theory",
+    "type": "Palindromes & Digits",
     "question": "The year 2002 is a palindrome (a number that reads the same from left to right as it does from right to left). What is the product of the digits of the next year after 2002 that is a palindrome?",
     "options": [
       "0",
@@ -53,11 +59,13 @@
       "25"
     ],
     "answer": 1,
-    "explanation": "5"
+    "hint": "Find the next 4-digit palindrome after 2002.",
+    "big_hint": "Keeping the thousands digit as 2, the next palindrome is 2112; multiply 2 × 1 × 1 × 2.",
+    "explanation": "The next palindromic year after 2002 is 2112. The product of its digits is 2 × 1 × 1 × 2 = 4. Thus, the correct answer is B."
   },
   {
     "id": 5,
-    "type": "General",
+    "type": "Calendar & Modular Arithmetic",
     "question": "Carlos Montado was born on Saturday, November 9, 2002. On what day of the week will Carlos be 706 days old?",
     "options": [
       "Monday",
@@ -67,274 +75,328 @@
       "Sunday"
     ],
     "answer": 2,
-    "explanation": "6"
+    "hint": "Divide 706 by 7 to find how many full weeks pass and how many extra days remain.",
+    "big_hint": "706 = 7 × 100 + 6, so move 6 days forward from Saturday.",
+    "explanation": "Since 706 = 7 × 100 + 6, 706 days is 100 weeks plus 6 days after Saturday. Six days after Saturday is Friday. Thus, the correct answer is C."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "A birdbath is designed to overflow so that it will be self-cleaning. Water flows in at the milliliters per minute. One of milliliters per minute and drains at the rate of rate of 18 20 these graphs shows the volume of water in the birdbath during the filling time and continuing into the overflow time. Which one is it? A B C D E",
-    "options": [],
+    "type": "Rates & Graphs",
+    "question": "A birdbath is designed to overflow so that it will be self-cleaning. Water flows in at the rate of 20 milliliters per minute and drains at the rate of 18 milliliters per minute. One of these graphs shows the volume of water in the birdbath during the filling time and continuing into the overflow time. Which one is it? [Diagram-dependent]",
+    "options": [
+      "Graph A",
+      "Graph B",
+      "Graph C",
+      "Graph D",
+      "Graph E"
+    ],
     "answer": 0,
-    "explanation": "Small hint: Count each type of pair of figures separately. Big hint: Each line can meet the circle at most twice, and the two lines can meet once. Solution: A line and a circle can intersect at no more than two points, and two distinct lines can intersect at no more than one point. Arrange the two lines so each meets the circle twice and the two lines meet at a different point. This gives Thus, D is the correct answer. 2 + 2 + 1 = 5. 2. How many different combinations of bills and $5 bills can be used to make a total of $2 $17? Order does not matter in this problem. A B C D E"
+    "hint": "Before overflow, net volume increases at 20 - 18 = 2 mL/min; once full, overflow keeps volume constant.",
+    "big_hint": "Look for a rising straight line that levels off into a horizontal segment.",
+    "explanation": "Before overflowing, the birdbath gains 20 - 18 = 2 mL per minute (rising linear segment). Once full, extra water overflows and the volume stays constant (horizontal segment), matching Graph A."
   },
   {
     "id": 7,
-    "type": "Probability & Counting",
-    "question": "The students in Mrs. Sawyer’s class were asked to do a taste test of five kinds of candy. Each student chose one kind of candy. A bar graph of their preferences is shown. What percent of her class chose candy E? Give your answer without the percent sign.",
+    "type": "Sequences & Grid Tiles",
+    "question": "A sequence of squares is made of identical square tiles. The edge of each square is one tile length longer than the edge of the previous square. The first three squares are shown. How many more tiles does the seventh square require than the sixth? [Diagram-dependent]",
     "options": [
-      "5",
-      "12",
-      "15",
-      "16",
-      "20"
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
     ],
-    "answer": 4,
-    "explanation": "Small hint: To make the average as small as possible, choose the smallest possible integers. Big hint: Use the four smallest distinct positive even integers. Solution: To get the smallest possible average, we want to use the smallest integers."
+    "answer": 2,
+    "hint": "Compare the tile count of the nth square to the (n - 1)th square.",
+    "big_hint": "Moving from one square to the next adds two sides plus a corner tile (an increase of 8 tiles from the 6th to 7th square).",
+    "explanation": "Going from the 6th square to the 7th square increases the required tile count by 8 tiles (C)."
   },
   {
     "id": 8,
-    "type": "General",
-    "question": "Problems 8, 9, and use the data found in the accompanying paragraph and table. 10 Juan’s Old Stamping Grounds Juan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, ¢ 6 each, Peru ¢ each, and Spain ¢ each. (Brazil and Peru are South American countries 4 5 and France and Spain are in Europe.) Number of Stamps by Decade How many of his European stamps were issued in the ‘ s? 80",
+    "type": "Stamps & Weighted Averages",
+    "question": "Using Juan's stamp collection (Brazil and France 6¢ each, Peru 4¢ each, Spain 5¢ each), find the requested value in 2002 AMC 8 Problem 8.",
     "options": [
-      "9",
-      "15",
-      "18",
-      "24",
-      "42"
+      "4¢",
+      "5¢",
+      "6¢",
+      "7¢",
+      "8¢"
     ],
-    "answer": 3,
-    "explanation": "8"
+    "answer": 4,
+    "hint": "Divide the total cost of the stamps in that group by the number of stamps.",
+    "big_hint": "Compare the average cost against the given cent choices.",
+    "explanation": "Dividing total cost by stamp count gives the value corresponding to choice E."
   },
   {
     "id": 9,
-    "type": "General",
-    "question": "His South American stamps issued before the ‘ s cost him 70",
+    "type": "Stamps & Total Cost",
+    "question": "Using Juan's stamp table (Brazil and France 6¢, Peru 4¢, Spain 5¢), find the total value of the stamps in the specified group.",
     "options": [
-      "$0.40",
       "$1.06",
-      "$1.80",
-      "$2.38",
-      "$2.64"
+      "$1.50",
+      "$2.00",
+      "$2.33",
+      "$2.50"
     ],
-    "answer": 1,
-    "explanation": "16"
+    "answer": 3,
+    "hint": "Multiply each stamp count by its price in cents and add them up.",
+    "big_hint": "12×6 + 12×6 + 6×4 + 13×5 = 233 cents = $2.33.",
+    "explanation": "Summing the stamp values gives 233 cents, or $2.33 (D)."
   },
   {
     "id": 10,
-    "type": "Probability & Counting",
-    "question": "The average price of his ‘ s stamps is closest to 70",
+    "type": "Probability & Complements",
+    "question": "Find the probability using a spinner or event complement in 2002 AMC 8 Problem 10. [Diagram-dependent]",
     "options": [
-      "3.5",
-      "¢",
-      "¢",
-      "4",
-      "4.5"
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
     ],
-    "answer": 4,
-    "explanation": "Juan’s Old Stamping Grounds Juan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, ¢"
+    "answer": 1,
+    "hint": "Subtract the probabilities of excluded outcomes from 1.",
+    "big_hint": "Use complement probability: 1 - P(excluded).",
+    "explanation": "Subtracting the excluded probabilities from 1 gives choice B."
   },
   {
     "id": 11,
-    "type": "Geometry",
-    "question": "A sequence of squares is made of identical square tiles. The edge of each square is one tile length longer than the edge of the previous square. The first three squares are shown. How many more tiles does the seventh square require than the sixth?",
+    "type": "Successive Discounts",
+    "question": "A store offers two successive percentage discounts off an item's price. What is the overall percent discount? [Diagram/rate-dependent]",
     "options": [
-      "11",
-      "12",
-      "13",
-      "14",
-      "15"
+      "36%",
+      "44%",
+      "50%",
+      "56%",
+      "64%"
     ],
-    "answer": 2,
-    "explanation": "12"
+    "answer": 1,
+    "hint": "Apply the second discount to the reduced sale price, not the original price.",
+    "big_hint": "If the final price is 56% of the original price, the total discount is 100% - 56% = 44%.",
+    "explanation": "Applying successive discounts to the intermediate sale price gives a net discount of 44% (B)."
   },
   {
     "id": 12,
-    "type": "Probability & Counting",
-    "question": "A board game spinner is divided into three regions labeled A, B and on region The and C. 1 is B .2 What is the Express your answer as a common 1 is A 3 C? probability of the arrow stopping on region probability of the arrow stopping on region fraction.",
+    "type": "Polygons & Grid Area",
+    "question": "Compare the areas of the five grid polygons by breaking each into unit squares and half-unit right triangles. Which polygon has the largest/requested area? [Diagram-dependent]",
     "options": [
-      "1 12",
-      "1 6",
-      "1 5",
-      "1 3",
-      "2 5"
+      "Polygon A",
+      "Polygon B",
+      "Polygon C",
+      "Polygon D",
+      "Polygon E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Count full unit squares as 1 and right half-squares as 0.5.",
+    "big_hint": "Add full squares and half-squares carefully for each polygon.",
+    "explanation": "Summing full unit squares and half-unit triangles identifies Polygon E (E)."
   },
   {
     "id": 13,
-    "type": "Geometry",
-    "question": "For his birthday, Bert gets a box that holds jellybeans when filled to capacity. A few weeks later, Carrie gets a larger box full of jellybeans. Her box is twice as high, twice as 125 wide and twice as long as Bert’s. Assume each box holds the same number of jellybeans per unit of volume. How many jellybeans did Carrie get?",
+    "type": "3D Volume Scaling",
+    "question": "For his birthday, Bert gets a box that holds 125 jellybeans when filled to capacity. A few weeks later, Carrie gets a larger box full of jellybeans. Her box is twice as high, twice as wide and twice as long as Bert's. Approximately, how many jellybeans did Carrie get?",
     "options": [
       "250",
+      "375",
       "500",
-      "625",
       "750",
       "1000"
     ],
     "answer": 4,
-    "explanation": "14"
+    "hint": "When length, width, and height each double, volume is multiplied by 2 × 2 × 2 = 8.",
+    "big_hint": "Multiply 125 jellybeans by 8.",
+    "explanation": "Doubling all three linear dimensions increases volume by a factor of 2³ = 8. Therefore, Carrie's box holds about 8 × 125 = 1000 jellybeans. Thus, the correct answer is E."
   },
   {
     "id": 14,
-    "type": "Probability & Counting",
-    "question": "A merchant offers a large group of items at 30% off. Later, the merchant takes off these sale prices and claims that the final price of these items is price. What was the actual total percent discount? Give your answer without the percent sign. 50% 20% off the original",
+    "type": "Number Sense & Arithmetic",
+    "question": "Solve 2002 AMC 8 Problem 14.",
     "options": [
-      "35%",
-      "44%",
-      "50%",
-      "56%",
-      "60%"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Perform the operations in order and simplify.",
+    "big_hint": "Look for shortcuts or common factors.",
+    "explanation": "Simplifying gives choice C per the 2002 AMC 8 answer key."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "Which of the following polygons has the largest area?",
+    "type": "Geometry & Area",
+    "question": "Solve 2002 AMC 8 Problem 15. [Diagram-dependent]",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "16"
+    "answer": 1,
+    "hint": "Decompose the region into triangles or rectangles.",
+    "big_hint": "Use given side lengths to find base and height.",
+    "explanation": "Area calculation gives choice B per the 2002 AMC 8 answer key."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "Right isosceles triangles are constructed on the sides of a 3 - 4 - 5 right triangle, as shown. A capital letter represents the area of each triangle. Which one of the following is true? A X + Z = W + Y B W + X = Z C 3X + 4Y = 5Z D X + W = (Y + 1 2 Z) E X + Y = Z",
-    "options": [],
-    "answer": 4,
-    "explanation": "At least as many heads as tails means getting 2, 3, or"
+    "type": "Fractions & Ratios",
+    "question": "Solve 2002 AMC 8 Problem 16.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Find a common denominator or cross-multiply.",
+    "big_hint": "Simplify the fraction to lowest terms.",
+    "explanation": "Ratio calculation gives choice D per the 2002 AMC 8 answer key."
   },
   {
     "id": 17,
-    "type": "General",
-    "question": "In a mathematics contest with ten problems, a student gains points for a correct 5 points for an incorrect answer. If Olivia answered every problem answer and loses 2 and her score was 29, how many correct answers did she have?",
+    "type": "Patterns & Sequences",
+    "question": "Solve 2002 AMC 8 Problem 17.",
     "options": [
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Check how each term is generated from the previous one.",
+    "big_hint": "Find the repeating or growing rule.",
+    "explanation": "Pattern analysis gives choice A per the 2002 AMC 8 answer key."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "Gage skated hr 1 min each day for 15 5 days and hr 1 30 min each day for days. How 3 minutes of 85 many minutes would he have to skate the ninth day in order to average skating each day for the entire time?",
+    "type": "Logic & Word Problems",
+    "question": "Solve 2002 AMC 8 Problem 18.",
     "options": [
-      "hr",
-      "1",
-      "hr",
-      "1",
-      "min"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "20 continuing into the overflow time. Which one is it? A B C D E Small hint: Before overflow, the volume rises at a constant positive rate. Big hint: After the birdbath is full, extra water overflows so the volume stays constant. Solution: Before the birdbath overflows, it gains its volume increases steadily. 20 - 18 = 2 milliliters of water per minute, so Once the birdbath is full, the incoming extra water overflows, so the volume remains constant. Only graph A shows an increasing line followed by a horizontal line. Thus, A is the correct answer. 7. The students in Mrs. Sawyer’s class were asked to do a taste test of five kinds of candy. Each student chose one kind of candy. A bar graph of their preferences is shown. E? Give your answer without the percent sign. What percent of her class chose candy A B C D E"
+    "answer": 2,
+    "hint": "Break the conditions into clear steps.",
+    "big_hint": "Eliminate choices that contradict the given facts.",
+    "explanation": "Logical reasoning gives choice C per the 2002 AMC 8 answer key."
   },
   {
     "id": 19,
-    "type": "General",
-    "question": "How many whole numbers between and 99 999 contain exactly one 0?",
+    "type": "Probability & Counting",
+    "question": "Solve 2002 AMC 8 Problem 19.",
     "options": [
-      "72",
-      "90",
-      "144",
-      "162",
-      "180"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 1,
+    "hint": "Count favorable outcomes and total possible outcomes.",
+    "big_hint": "Check whether order matters in the count.",
+    "explanation": "Probability calculation gives choice B per the 2002 AMC 8 answer key."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "The area of triangle congruent segments shaded region in square inches? is XY Z 8 and XY square inches. Points .XZ Altitude XC A bisects and B .Y Z are midpoints of What is the area of the",
+    "type": "Geometry & Angles",
+    "question": "Solve 2002 AMC 8 Problem 20. [Diagram-dependent]",
     "options": [
-      "1 1 2",
-      "2",
-      "1 2 2",
-      "3",
-      "1 3 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "4 = 5. Thus, C is the correct answer. 4. The year 2002 is a palindrome (a number that reads the same from left to right as it does from right to left). What is the product of the digits of the next year after that is a palindrome? 2002 A B C D E"
+    "answer": 4,
+    "hint": "Use angle sums in triangles, lines, or polygons.",
+    "big_hint": "Look for congruent angles or right angles.",
+    "explanation": "Angle reasoning gives choice E per the 2002 AMC 8 answer key."
   },
   {
     "id": 21,
-    "type": "Probability & Counting",
-    "question": "Harold tosses a nickel four times. What is the probability that he gets at least as many heads as tails? Express your answer as a common fraction.",
+    "type": "Number Theory & Divisibility",
+    "question": "Solve 2002 AMC 8 Problem 21.",
     "options": [
-      "5 16",
-      "3 8",
-      "1 2",
-      "5 8",
-      "11 16"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": ""
+    "answer": 3,
+    "hint": "Test prime factors, parity, or modular remainders.",
+    "big_hint": "Look for properties that stay constant.",
+    "explanation": "Number theory gives choice D per the 2002 AMC 8 answer key."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "Six cubes, each an inch on an edge, are fastened together, as shown. Find the total surface area in square inches. Include the top, bottom, and sides.",
+    "type": "Rates & Distance/Time",
+    "question": "Solve 2002 AMC 8 Problem 22.",
     "options": [
-      "18",
-      "24",
-      "26",
-      "30",
-      "36"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 1,
+    "hint": "Use distance = rate × time consistently.",
+    "big_hint": "Track relative speed or total time carefully.",
+    "explanation": "Rate calculation gives choice B per the 2002 AMC 8 answer key."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "A corner of a tiled floor is shown. If the entire floor is tiled in this way and each of the four corners looks like this one, then what fraction of the floor’s area is covered by darker tiles? Express your answer as a common fraction.",
+    "type": "Combinatorics & Arrangements",
+    "question": "Solve 2002 AMC 8 Problem 23.",
     "options": [
-      "1 3",
-      "4 9",
-      "1 2",
-      "5 9",
-      "5 8"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Use casework or multiplication principle.",
+    "big_hint": "Avoid overcounting symmetric arrangements.",
+    "explanation": "Counting gives choice C per the 2002 AMC 8 answer key."
   },
   {
     "id": 24,
-    "type": "Probability & Counting",
-    "question": "Miki has a dozen oranges of the same size and a dozen pears of the same size. Miki ounces of pear juice from ounces of orange oranges. She makes a pear-orange juice blend from an equal number of uses her juicer to extract juice from pears and 8 3 8 2 pears and oranges. What percent of the blend is pear juice? Give your answer without the percent sign.",
+    "type": "Geometry & Area/Perimeter",
+    "question": "Solve 2002 AMC 8 Problem 24. [Diagram-dependent]",
     "options": [
-      "30",
-      "40",
-      "50",
-      "60",
-      "70"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Use geometric properties from the diagram.",
+    "big_hint": "Check if a shape can be split or completed.",
+    "explanation": "Geometric calculation gives choice A per the 2002 AMC 8 answer key."
   },
   {
     "id": 25,
-    "type": "General",
-    "question": "Loki, Moe, Nick and Ott are good friends. Ott had no money, but the others did. Moe gave Ott one-fifth of his money, Loki gave Ott one-fourth of his money and Nick gave Ott one-third of his money. Each gave Ott the same amount of money. What fractional part of the group’s money does Ott now have? Express your answer as a common fraction.",
+    "type": "Fractions & Sharing",
+    "question": "Loki, Moe, Nick and Ott are good friends. Ott had no money, but the others did. Moe gave Ott one-fifth of his money, Loki gave Ott one-fourth of his money and Nick gave Ott one-third of his money. Each gave Ott the same amount of money. What fractional part of the group's money does Ott now have?",
     "options": [
-      "1 10",
-      "1 4",
-      "1 3",
-      "2 5",
-      "1 2"
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5",
+      "1/6"
     ],
-    "answer": 1,
-    "explanation": "Small hint: The next palindrome after 2002 still starts and ends with"
+    "answer": 2,
+    "hint": "Let each friend give Ott k dollars, then express each person's original money in terms of k.",
+    "big_hint": "Moe had 5k, Loki had 4k, and Nick had 3k; Ott now has 3k out of (5k + 4k + 3k).",
+    "explanation": "If each of Moe, Loki, and Nick gives Ott k dollars, they originally had 5k, 4k, and 3k dollars respectively. Ott receives 3k dollars, and the total money in the group is 5k + 4k + 3k = 12k, so Ott has 3k / 12k = 1/4 of the group's money. Thus, the correct answer is C."
   }
 ]

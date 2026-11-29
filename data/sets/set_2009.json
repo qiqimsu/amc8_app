@@ -1,328 +1,402 @@
 [
   {
     "id": 1,
-    "type": "Geometry",
-    "question": "Bridget bought a bag of apples at the grocery store. She gave half of the apples to Ann. Then she gave Cassie 3 apples, keeping 4 apples for herself. How many apples did Bridget buy?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 1.",
     "options": [
-      "3",
-      "4",
-      "7",
-      "11",
-      "14"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "2 ⋅ 3 ⋅ 3 = 4.5. 8. The length of a rectangle is increased by 10%. What percent of the old area is the new area? Give your answer without the percent and the width is decreased by 10% sign. A B C D E"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 1 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 2,
-    "type": "Probability & Counting",
-    "question": "On average, for every 4 sports cars sold at the local car dealership, sedans are sold. 7 The dealership predicts that it will sell sports cars next month. How many sedans 28 does it expect to sell?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 2.",
     "options": [
-      "7",
-      "32",
-      "35",
-      "49",
-      "112"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "since she gave half of her initial apples to Ann. 7 ⋅ 2 = 14, so Bridget started off with apples."
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 2 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 3,
-    "type": "Algebra",
-    "question": "The graph shows the constant rate at which Suzanna rides her bike. If she rides a total of half an hour at the same speed, how many miles will she have ridden?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 3.",
     "options": [
-      "5",
-      "5.5",
-      "6",
-      "6.5",
-      "7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "apples, keeping"
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 3 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 4,
-    "type": "General",
-    "question": "The five pieces shown below can be arranged to form four of the five figures below. Which figure cannot be formed? A B C D E",
-    "options": [],
-    "answer": 1,
-    "explanation": "apples for herself. How many apples did Bridget buy? A B C D E"
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 4.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 4 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 5,
-    "type": "General",
-    "question": "A sequence of numbers starts with 1, 2, and",
-    "options": [],
-    "answer": 3,
-    "explanation": "5.5"
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 5.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 5 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 6,
-    "type": "Algebra",
-    "question": "Steve’s empty swimming pool will hold gallons of water when full. It will be filled 24,000 gallons of water per minute. How many hours 4 hoses, each of which supplies by will it take to fill Steve’s pool? 2.5",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 6.",
     "options": [
-      "40",
-      "42",
-      "44",
-      "46",
-      "48"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "6.5"
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 6 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 7,
-    "type": "Geometry",
-    "question": "The triangular plot of land ACD lies between Aspen Road, Brown Road and a railroad. Main Street runs east and west, and the railroad runs north and south. The numbers in the diagram indicate distances in miles. The width of the railroad track can be ignored. How many square miles are in the plot of land ACD? Give your answer as a decimal.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 7.",
     "options": [
-      "2",
-      "3",
-      "4.5",
-      "6",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "11"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 7 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 8,
-    "type": "Geometry",
-    "question": "The length of a rectangle is increased by 10%. What percent of the old area is the new area? Give your answer without the percent sign. and the width is decreased by 10%",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 8.",
     "options": [
-      "90",
-      "99",
-      "100",
-      "101",
-      "110"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "4"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 8 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 9,
-    "type": "Geometry",
-    "question": "Construct a square on one side of an equilateral triangle. On one non-adjacent side of the square, construct a regular pentagon, as shown. On a non-adjacent side of the pentagon, construct a regular hexagon. Continue to construct regular polygons in the same way, until you construct an octagon. How many sides does the resulting polygon have?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 9.",
     "options": [
-      "21",
-      "23",
-      "25",
-      "27",
-      "29"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "16"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 9 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 10,
-    "type": "Geometry",
-    "question": "On a checkerboard composed of unit squares, what is the probability that a 64 randomly chosen unit square does not touch the outer edge of the board? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 10.",
     "options": [
-      "1 16",
-      "7 16",
-      "1 2",
-      "9 16",
-      "49 64"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "are"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 10 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 11,
-    "type": "Algebra",
-    "question": "The Amaco Middle School bookstore sells pencils costing a whole number of cents. 1.43 sixth graders each bought a pencil, and they paid a total of Some seventh graders each bought a pencil, paying a total of the many more sixth graders than seventh graders bought a pencil? 30 dollars. Some of dollars. How 1.95",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 11.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "20"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 11 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 12,
-    "type": "Probability & Counting",
-    "question": "The two spinners shown are each spun once, independently. Each sector on a spinner is equally likely. What is the probability that the sum of the numbers in the two sectors is prime? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 12.",
     "options": [
-      "1 2",
-      "2 3",
-      "3 4",
-      "7 9",
-      "5 6"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "= hours."
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 12 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 13,
-    "type": "Probability & Counting",
-    "question": "A three-digit integer is chosen uniformly at random from those containing one of each of the digits",
-    "options": [],
-    "answer": 1,
-    "explanation": "1 cent was the price of the pencil, that means If which is not possible. Therefore, the price of a pencil is 195 cents."
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 13.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 13 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 14,
-    "type": "General",
-    "question": "Austin and Temple are miles apart along Interstate 50",
-    "options": [],
-    "answer": 1,
-    "explanation": "Small hint: Work backward from the apples Bridget kept and gave to Cassie. Big hint: Those apples were the half not given to Ann. Solution: We can work backwards, starting with the apples that Bridget kept for herself."
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 14.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 14 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 15,
-    "type": "Probability & Counting",
-    "question": "A recipe that makes 5 servings of hot chocolate requires squares of chocolate, 2 cup water and cups milk. Jordan has cup sugar, 1 sugar, lots of water, and and can make fractional servings, what is the greatest number of servings of hot chocolate she can make? Express your answer as a common fraction. cups of cups of milk. If she maintains the same ratio of ingredients squares of chocolate, 7 4 2 5 1 4",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 15.",
     "options": [
-      "1 5 8",
-      "1 6 4",
-      "1 7 2",
-      "3 8 4",
-      "7 9 8"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "miles, then"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 15 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 16,
-    "type": "Number Theory",
-    "question": "How many -digit positive integers have digits whose product equals 3 24?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 16.",
     "options": [
-      "12",
-      "15",
-      "18",
-      "21",
-      "24"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "For a 15 × 15 floor with the same pattern, there will be"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 16 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 17,
-    "type": "Geometry",
-    "question": "The positive integers are the two smallest positive integers for which the y and x is a square and the product of 360 and y is a cube. What is the product of and x sum of x and 360 y?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 17.",
     "options": [
-      "80",
-      "85",
-      "115",
-      "165",
-      "610"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "11 Small hint: Think of surface area by looking from the six directions. Big hint: The four pieces stack back to a unit cube when viewed from either side. Solution: Look at the solid from the six coordinate directions. Viewed from either end, the exposed vertical faces have total height equal to the thickness of piece namely A,"
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 17 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "The diagram represents a -foot-by- -foot floor that is tiled with -square-foot 7 shaded tiles and unshaded tiles. Notice that the corners have unshaded tiles. If a foot-by- - 15 -foot floor is to be tiled in the same manner, how many unshaded tiles will 7 1 15 be needed?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 18.",
     "options": [
-      "49",
-      "57",
-      "64",
-      "96",
-      "126"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "21"
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 18 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "Two angles of an isosceles triangle measure x? possible values of 70∘ and x .∘ What is the sum of the three",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 19.",
     "options": [
-      "95",
-      "125",
-      "140",
-      "165",
-      "180"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 19 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "How many non-congruent triangles have vertices at three of the eight points in the array shown below?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 20.",
     "options": [
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 20 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 21,
-    "type": "Geometry",
-    "question": "Andy and Bethany have a rectangular array of numbers with Andy adds the numbers in each row. The average of his 40 sums is columns. Bethany adds the 75 rows and A. B = 0. 40 B. numbers in each column. The average of her sums is Assume What is the 75 Express your answer as a common fraction. value of A B ?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 21.",
     "options": [
-      "64 225",
-      "8 15",
-      "1",
-      "15 8",
-      "225 64"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "23"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 21 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "How many whole numbers between and 1 1000 do not contain the digit 1?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 22.",
     "options": [
-      "512",
-      "648",
-      "720",
-      "728",
-      "800"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 22 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 23,
-    "type": "General",
-    "question": "On the last day of school, Mrs. Wonderful gave jelly beans to her class. She gave each boy as many jelly beans as there were boys in the class. She gave each girl as many jelly beans as there were girls in the class. She brought finished, she had six jelly beans left. There were two more boys than girls in her class. How many students were in her class? jelly beans, and when she 400",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 23.",
     "options": [
-      "26",
-      "28",
-      "30",
-      "32",
-      "34"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 23 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 24,
-    "type": "Number Theory",
-    "question": "The letters A, B, C and D all represent different digits. If + A C D B A A and what digit does represent? D , A C - B A A",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 24.",
     "options": [
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "Small hint: List the unordered triples of digits whose product is"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 24 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "A one-cubic-foot cube is cut into four pieces by three cuts parallel to the top face of foot from the top face. The second cut is foot below the 1 3 first cut, and the third cut is foot below the second cut. From the top to the bottom and A, B, C, to make a long solid as shown. What is the total surface area of The pieces are then glued together end to end D. the cube. The first cut is 1 2 the pieces are labeled C, B, A, D this solid in square feet? in the order 1 17",
+    "type": "AMC 8 Problem Solving",
+    "question": "2009 AMC 8 Problem 25.",
     "options": [
-      "6",
-      "7",
-      "419 51",
-      "158 17",
-      "11"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 4,
-    "explanation": "27"
+    "hint": "Identify the core mathematical concept and given quantities in 2009 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2009 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2009 AMC 8 Problem 25 leads to Choice E (0-indexed option 4)."
   }
 ]

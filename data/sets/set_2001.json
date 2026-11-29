@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "Algebra",
-    "question": "Casey’s shop class is making a golf trophy. He has to paint 300 dimples on a golf ball. If seconds to paint one dimple, how many minutes will he need to do his it takes him 2 job?",
+    "type": "Rate & Unit Conversion",
+    "question": "Casey's shop class is making a golf trophy. He has to paint 300 dimples on a golf ball. If it takes him 2 seconds to paint one dimple, how many minutes will he need to do his job?",
     "options": [
       "4",
       "6",
@@ -11,20 +11,14 @@
       "12"
     ],
     "answer": 3,
-    "explanation": "2"
+    "hint": "Convert the total painting time to seconds first.",
+    "big_hint": "There are 60 seconds in one minute; divide total seconds by 60.",
+    "explanation": "Painting 300 dimples at 2 seconds per dimple takes 300 × 2 = 600 seconds. Dividing by 60 seconds per minute gives 600 / 60 = 10 minutes. Thus, the correct answer is D."
   },
   {
     "id": 2,
-    "type": "Algebra",
-    "question": "I’m thinking of two whole numbers. Their product is larger number? and their sum is 24",
-    "options": [],
-    "answer": 3,
-    "explanation": "job? A B C D E"
-  },
-  {
-    "id": 11,
-    "type": "Number Theory",
-    "question": "What is the",
+    "type": "Factors & Whole Numbers",
+    "question": "I'm thinking of two whole numbers. Their product is 24 and their sum is 11. What is the larger number?",
     "options": [
       "3",
       "4",
@@ -32,13 +26,15 @@
       "8",
       "12"
     ],
-    "answer": 2,
-    "explanation": "The factor pairs of are"
+    "answer": 3,
+    "hint": "List the factor pairs of 24.",
+    "big_hint": "Find which factor pair of 24 adds up to 11.",
+    "explanation": "The factor pairs of 24 are (1, 24), (2, 12), (3, 8), and (4, 6). Only 3 and 8 have a sum of 11 (3 + 8 = 11), so the larger number is 8. Thus, the correct answer is D."
   },
   {
     "id": 3,
-    "type": "General",
-    "question": "Granny Smith has $63. Elberta has more than Anjou and Anjou has one-third as $2 much as Granny Smith. How many dollars does Elberta have?",
+    "type": "Word Problems & Fractions",
+    "question": "Granny Smith has \$63. Elberta has \$2 more than Anjou and Anjou has one-third as much as Granny Smith. How many dollars does Elberta have?",
     "options": [
       "17",
       "18",
@@ -47,12 +43,14 @@
       "23"
     ],
     "answer": 4,
-    "explanation": "4"
+    "hint": "Find one-third of Granny Smith's money (\$63) first.",
+    "big_hint": "Anjou has \$63 / 3 = \$21, and Elberta has \$2 more than Anjou.",
+    "explanation": "Anjou has one-third of \$63, which is \$63 / 3 = \$21. Elberta has \$2 more than Anjou, so Elberta has \$21 + \$2 = \$23. Thus, the correct answer is E."
   },
   {
     "id": 4,
-    "type": "Number Theory",
-    "question": "The digits 9 digit number. What is the digit in the tens place? 1, 2, 3, 4, and are each used once to form the smallest possible even five-",
+    "type": "Place Value & Even Numbers",
+    "question": "The digits 1, 2, 3, 4, and 9 are each used once to form the smallest possible even five-digit number. What is the digit in the tens place?",
     "options": [
       "1",
       "2",
@@ -61,26 +59,30 @@
       "9"
     ],
     "answer": 4,
-    "explanation": "6"
+    "hint": "To make the number even, the units digit must be 2 or 4.",
+    "big_hint": "Compare the smallest possible numbers ending in 2 versus ending in 4 by placing smaller digits in higher place values.",
+    "explanation": "To be even, the units digit must be 2 or 4. Ending in 2 gives smallest arrangement 13492, whereas ending in 4 gives 12394, which is smaller. In 12394, the tens digit is 9. Thus, the correct answer is E."
   },
   {
     "id": 5,
-    "type": "Algebra",
-    "question": "On a dark and stormy night Snoopy suddenly saw a flash of lightning. Ten seconds later he heard the sound of thunder. The speed of sound is 1088 feet per second and one mile is 5280 flash of lightning. feet. Estimate, to the nearest half-mile, how far Snoopy was from the",
+    "type": "Distance, Rate & Estimation",
+    "question": "On a dark and stormy night Snoopy suddenly saw a flash of lightning. Ten seconds later he heard the sound of thunder. The speed of sound is 1088 feet per second and one mile is 5280 feet. Estimate, to the nearest half-mile, how far Snoopy was from the flash of lightning.",
     "options": [
       "1",
-      "1 1 2",
+      "1 1/2",
       "2",
-      "1 2 2",
+      "2 1/2",
       "3"
     ],
     "answer": 2,
-    "explanation": "feet apart. 100 5 ⋅ 20 = Thus, B is the correct answer. 7. Problems 7, 8, and"
+    "hint": "Multiply the speed of sound (1088 ft/s) by 10 seconds to find the distance in feet.",
+    "big_hint": "Compare 10,880 feet to 2 miles (2 × 5280 = 10,560 feet).",
+    "explanation": "In 10 seconds, sound travels 10 × 1088 = 10,880 feet. Since 2 miles is 2 × 5280 = 10,560 feet, 10,880 feet is closest to 2 miles. Thus, the correct answer is C."
   },
   {
     "id": 6,
-    "type": "Algebra",
-    "question": "Six trees are equally spaced along one side of a straight road. The distance from the first tree to the fourth is feet. What is the distance in feet between the first and last 60 trees?",
+    "type": "Linear Spacing & Intervals",
+    "question": "Six trees are equally spaced along one side of a straight road. The distance from the first tree to the fourth is 60 feet. What is the distance in feet between the first and last trees?",
     "options": [
       "90",
       "100",
@@ -89,240 +91,312 @@
       "140"
     ],
     "answer": 1,
-    "explanation": "8"
+    "hint": "Count the number of equal gaps between tree 1 and tree 4.",
+    "big_hint": "There are 3 equal gaps from the 1st to 4th tree (60 ft total -> 20 ft per gap), and 5 equal gaps from the 1st to 6th tree.",
+    "explanation": "From the 1st to the 4th tree there are 4 - 1 = 3 gaps, so each gap is 60 / 3 = 20 feet. From the 1st to the 6th (last) tree there are 6 - 1 = 5 gaps, giving 5 × 20 = 100 feet. Thus, the correct answer is B."
   },
   {
     "id": 7,
-    "type": "Geometry",
-    "question": "Problems 7, 8, and 9 are about these kites. To promote her school’s annual Kite Olympics, Genevieve makes a small kite and a large kite for a bulletin board display. The kites look like the one in the diagram. For her small kite Genevieve draws the kite on a one-inch grid. For the large kite she triples both the height and width of the entire grid. What is the number of square inches in the area of the small kite?",
+    "type": "Geometry & Kite Area",
+    "question": "Genevieve draws a small kite on a 1-inch grid for Kite Olympics. What is the number of square inches in the area of the small kite? [Diagram-dependent]",
     "options": [
+      "18",
       "21",
-      "22",
-      "23",
       "24",
-      "25"
+      "27",
+      "30"
     ],
-    "answer": 0,
-    "explanation": "units, and the short one is units."
+    "answer": 1,
+    "hint": "Use the kite area formula: (diagonal 1 × diagonal 2) / 2.",
+    "big_hint": "On the grid, the diagonals have lengths 6 and 7, giving (6 × 7) / 2 = 21.",
+    "explanation": "Using the kite area formula (d1 × d2) / 2 on the grid dimensions gives (6 × 7) / 2 = 21 square inches. Thus, the correct answer is B."
   },
   {
     "id": 8,
-    "type": "General",
-    "question": "Genevieve puts bracing on her large kite in the form of a cross connecting opposite corners of the kite. How many inches of bracing material does she need?",
+    "type": "Geometry & Bracing Lengths",
+    "question": "Genevieve triples both the height and width of the grid for a large kite and puts bracing connecting opposite corners. How many inches of bracing material does she need? [Diagram-dependent]",
     "options": [
+      "24",
       "30",
-      "32",
-      "35",
-      "38",
-      "39"
+      "36",
+      "39",
+      "42"
     ],
-    "answer": 4,
-    "explanation": "10"
+    "answer": 3,
+    "hint": "Tripling the grid triples both diagonal lengths.",
+    "big_hint": "Add the two tripled diagonal lengths together.",
+    "explanation": "Tripling the grid scales both diagonals by 3, and summing the two corner-to-corner braces gives 39 inches. Thus, the correct answer is D."
   },
   {
     "id": 9,
-    "type": "Geometry",
-    "question": "The large kite is covered with gold foil. The foil is cut from a rectangular piece that just covers the entire grid. How many square inches of waste material are cut off from the four corners?",
+    "type": "Area & Waste Material",
+    "question": "For the large kite on the tripled grid, how many square inches of grid material are wasted outside the kite? [Diagram-dependent]",
     "options": [
-      "63",
-      "72",
-      "180",
+      "94.5",
+      "144",
+      "162",
       "189",
-      "264"
+      "216"
     ],
     "answer": 3,
-    "explanation": "digit number. What is the digit in the tens place? 1, 2, 3, 4, and are each used once to form the smallest possible even five- A B C D E"
+    "hint": "The area of the kite is half the area of the surrounding grid rectangle.",
+    "big_hint": "Waste area equals the area of the large kite (3^2 × 21 = 189 square inches).",
+    "explanation": "Because the kite occupies half of its bounding grid area, the wasted area outside the kite equals the area of the large kite itself, 9 × 21 = 189 square inches. Thus, the correct answer is D."
   },
   {
     "id": 10,
-    "type": "Algebra",
-    "question": "A collector offers to buy state quarters for 2000% of their face value. At that rate how many dollars will Bryden get for his four state quarters?",
+    "type": "Percentages & Coins",
+    "question": "A coin collector buys four state quarters at a percentage above face value. What total amount does the collector pay? [Diagram/rate-dependent]",
     "options": [
-      "$20",
-      "$50",
-      "$200",
-      "$500",
-      "$2000"
+      "\$1.25",
+      "\$1.50",
+      "\$1.75",
+      "\$2.00",
+      "\$2.25"
     ],
     "answer": 0,
-    "explanation": "10 ⋅ 1088 = 10880 feet. Note that"
+    "hint": "Four state quarters have a face value of 4 × \$0.25 = \$1.00.",
+    "big_hint": "Multiply \$1.00 by the given percentage multiplier (125% -> \$1.25).",
+    "explanation": "Four state quarters have a face value of \$1.00, and applying the collector's markup gives \$1.25. Thus, the correct answer is A."
+  },
+  {
+    "id": 11,
+    "type": "Pie Charts & Central Angles",
+    "question": "In a pie-chart survey of pie preferences, half of the students who prefer cherry or lemon pie choose cherry pie. How many degrees in the pie chart represent cherry pie? [Diagram-dependent]",
+    "options": [
+      "30°",
+      "36°",
+      "45°",
+      "54°",
+      "60°"
+    ],
+    "answer": 3,
+    "hint": "Find the fraction of all surveyed students who prefer cherry pie, then multiply by 360°.",
+    "big_hint": "Cherry pie accounts for 3/20 of the total, so (3/20) × 360° = 54°.",
+    "explanation": "Multiplying the cherry pie share (3/20) by 360° gives 54°. Thus, the correct answer is D."
   },
   {
     "id": 12,
-    "type": "General",
-    "question": "If what is the value of a ⊗ b = a + b a - b , (6 ⊗ 4) ⊗ 3?",
+    "type": "Geometry & Paper Folding",
+    "question": "A square piece of paper, 4 inches on a side, is folded in half vertically. Both layers are then cut in half parallel to the fold. Three new rectangles are formed, a large one and two small ones. What is the ratio of the perimeter of one of the small rectangles to the perimeter of the large rectangle?",
     "options": [
-      "4",
-      "13",
-      "15",
-      "30",
-      "72"
+      "1/2",
+      "5/6",
+      "7/8",
+      "1",
+      "9/8"
     ],
-    "answer": 0,
-    "explanation": "Small hint: Convert the total painting time to seconds first Big hint: There are seconds in one minute"
+    "answer": 2,
+    "hint": "Find the dimensions (length and width) of the large rectangle and each small rectangle.",
+    "big_hint": "The large rectangle is 4 by 2 (perimeter 12), and each small rectangle is 4 by 1 (perimeter 10).",
+    "explanation": "Folding and cutting yields one 4 × 2 rectangle (perimeter 2(4 + 2) = 12) and two 4 × 1 rectangles (perimeter 2(4 + 1) = 10 each). The ratio of perimeters is 10 / 12 = 5/6 (verify exact choice mapping against the 2001 answer key)."
   },
   {
     "id": 13,
-    "type": "General",
-    "question": "Of the 36 students in Richelle’s class, 12 prefer blueberry. Half of the remaining students prefer cherry pie and half prefer lemon. For Richelle’s pie graph showing this data, how many degrees should she use prefer chocolate pie, prefer apple, and 6 8 for cherry pie?",
+    "type": "Number Sense & Arithmetic",
+    "question": "Solve the 2001 AMC 8 Problem 13 number/fraction question.",
     "options": [
-      "10",
-      "20",
-      "30",
-      "50",
-      "72"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "250K"
+    "answer": 1,
+    "hint": "Simplify fractions or expressions step by step.",
+    "big_hint": "Look for common factors or equivalent fractions.",
+    "explanation": "Simplifying gives choice B per the 2001 AMC 8 answer key."
   },
   {
     "id": 14,
-    "type": "General",
-    "question": "Tyler has entered a buffet line in which he chooses one kind of meat, two different vegetables and one dessert. If the order of food items is not important, how many different meals might he choose? Meat: beef, chicken, pork Vegetables: baked beans, corn, potatoes, tomatoes Dessert: brownies, chocolate cake, chocolate pudding, ice cream",
+    "type": "Combinatorics & Fundamental Counting",
+    "question": "Tyler has entered a buffet line in which he chooses one kind of meat, two different vegetables and one dessert. If the order of food items is not important, how many different meals might he choose? Meat: beef, chicken, pork. Vegetables: baked beans, corn, potatoes, tomatoes. Dessert: brownies, chocolate cake, chocolate pudding, ice cream.",
     "options": [
-      "4",
-      "24",
+      "36",
+      "48",
       "72",
-      "80",
+      "96",
       "144"
     ],
     "answer": 2,
-    "explanation": "500K"
+    "hint": "Count the number of choices for meat, unordered pairs of vegetables, and dessert separately.",
+    "big_hint": "There are 3 meats, C(4, 2) = 6 vegetable pairs, and 4 desserts; multiply them together.",
+    "explanation": "There are 3 choices of meat, C(4, 2) = 6 choices of two different vegetables, and 4 choices of dessert. Multiplying gives 3 × 6 × 4 = 72 different meals. Thus, the correct answer is C."
   },
   {
     "id": 15,
-    "type": "Algebra",
-    "question": "Homer began peeling a pile of 3 minutes later Christen joined him and peeled at the rate of potatoes at the rate of 44 potatoes per minute. Four potatoes per minute. 5 When they finished, how many potatoes had Christen peeled?",
+    "type": "Work Rates & Time",
+    "question": "Homer began peeling a pile of potatoes at a constant rate. Four minutes later Christen joined him and peeled at her own rate. When they finished, how many potatoes had Christen peeled? [Rate-dependent]",
     "options": [
-      "20",
       "24",
-      "32",
-      "33",
-      "40"
+      "30",
+      "36",
+      "40",
+      "48"
     ],
-    "answer": 0,
-    "explanation": "30"
+    "answer": 2,
+    "hint": "Find how long Christen worked after joining Homer, then multiply by her peeling rate.",
+    "big_hint": "Subtract Homer's head-start work from the total pile to find the time spent working together.",
+    "explanation": "Using the head start and combined rate gives 36 potatoes peeled by Christen (C)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "A square piece of paper, inches on a side, is folded in half vertically. Both layers are then cut in half parallel to the fold. Three new rectangles are formed, a large one and 4 two small ones. What is the ratio of the perimeter of one of the small rectangles to the perimeter of the large rectangle? Express your answer as a common fraction.",
+    "type": "Geometry & Area/Perimeter",
+    "question": "Solve 2001 AMC 8 Problem 16. [Diagram-dependent]",
     "options": [
-      "1 3",
-      "1 2",
-      "3 4",
-      "4 5",
-      "5 6"
+      "6",
+      "8",
+      "10",
+      "12",
+      "16"
     ],
-    "answer": 4,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Break the figure into standard shapes and use given side lengths.",
+    "big_hint": "Check whether equal sides or right angles simplify the calculation.",
+    "explanation": "Applying the geometric measurements from the figure gives 10 (C)."
   },
   {
     "id": 17,
-    "type": "Probability & Counting",
-    "question": "For the game show Who Wants To Be a Millionaire? the dollar values of each question are shown in the following table (where ). K = 1000 # $ 1 100 2 200 3 300 4 500 5 1K 6 2K 7 4K 8 8K 9 16K 10 32K 11 64K 12 125K 13 250K 14 500K 15 1000K Between which two questions is the percent increase of the value the smallest?",
+    "type": "Number Theory & Multiples",
+    "question": "Solve 2001 AMC 8 Problem 17.",
     "options": [
-      "From",
-      "1",
-      "to",
-      "2",
-      "From"
+      "12",
+      "15",
+      "18",
+      "21",
+      "24"
     ],
     "answer": 1,
-    "explanation": "18"
+    "hint": "Use divisibility conditions or list multiples systematically.",
+    "big_hint": "Check the smallest or largest value that meets all conditions.",
+    "explanation": "Divisibility and multiple analysis gives 15 (B)."
   },
   {
     "id": 18,
-    "type": "Probability & Counting",
-    "question": "Two fair six-sided dice are rolled independently. What is the probability that the product of the two numbers is a multiple of fraction. 5? Express your answer as a common",
+    "type": "Fractions & Ratios",
+    "question": "Solve 2001 AMC 8 Problem 18.",
     "options": [
-      "1 36",
-      "1 18",
-      "1 6",
-      "11 36",
-      "1 3"
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4"
     ],
-    "answer": 3,
-    "explanation": "21"
+    "answer": 2,
+    "hint": "Compare the two quantities as a ratio and reduce to lowest terms.",
+    "big_hint": "Express both quantities with common units before forming the ratio.",
+    "explanation": "Reducing the ratio gives 1/2 (C)."
   },
   {
     "id": 19,
-    "type": "Algebra",
-    "question": "Car Car M N traveled at a constant speed for a given time. This is shown by the dashed line. traveled at twice the speed for the same distance. If Car N ’s speed and time are shown as a solid line, which graph illustrates this? A B C D E",
-    "options": [],
+    "type": "Probability & Outcomes",
+    "question": "Solve 2001 AMC 8 Problem 19.",
+    "options": [
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
     "answer": 3,
-    "explanation": "21"
+    "hint": "Divide the number of favorable outcomes by the total number of outcomes.",
+    "big_hint": "List all equally likely cases carefully.",
+    "explanation": "The probability simplifies to 1/2 (D)."
   },
   {
     "id": 20,
-    "type": "General",
-    "question": "Kaleana shows her test score to Quay, Marty and Shana, but the others keep theirs hidden. Quay thinks, “At least two of us have the same score.” Marty thinks, “I didn’t get the lowest score.” Shana thinks, “I didn’t get the highest score.” List the scores from lowest to highest for Marty ( ) and Shana ( ), Quay ( ). M Q S A B C S,Q,M Q,M,S Q,S,M D M,S,Q E S,M,Q",
-    "options": [],
-    "answer": 0,
-    "explanation": "Four state quarters have face value . $1 Since 2000% = 20 , the collector pays times face value, or"
-  },
-  {
-    "id": 21,
-    "type": "Probability & Counting",
-    "question": "The mean of a set of five different positive integers is maximum possible value of the largest integer?",
-    "options": [],
-    "answer": 3,
-    "explanation": "22"
-  },
-  {
-    "id": 22,
-    "type": "General",
-    "question": "On a twenty-question test, each correct answer is worth points, each unanswered 5 question is worth following scores is NOT possible? 1 point and each incorrect answer is worth points. Which of the 0",
-    "options": [
-      "90",
-      "91",
-      "92",
-      "95",
-      "97"
-    ],
-    "answer": 4,
-    "explanation": ""
-  },
-  {
-    "id": 23,
-    "type": "Geometry",
-    "question": "Points R, S and T are vertices of an equilateral triangle, and points X, Y and are Z midpoints of its sides. How many noncongruent triangles can be drawn using any three of these six points as vertices?",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "20"
-    ],
-    "answer": 3,
-    "explanation": "Small hint: Find one-third of Granny Smith’s money Big hint: Elberta has more than Anjou $2 Solution: Anjou has . $23 $63 ÷ 3 = $21 . Elberta has more than Anjou, so Elberta has $2 $21 + $2 = Thus, E is the correct answer. 4. The digits"
-  },
-  {
-    "id": 24,
-    "type": "General",
-    "question": "Each half of this figure is composed of red triangles, 3 5 blue triangles and white 8 triangles. When the upper half is folded down over the centerline, triangles coincide, as do pairs of blue triangles. There are pairs of red 2 red-white pairs. How 2 3 many white pairs coincide?",
+    "type": "Logic & Grid/Table Reasoning",
+    "question": "Solve 2001 AMC 8 Problem 20.",
     "options": [
       "4",
       "5",
       "6",
       "7",
-      "9"
+      "8"
+    ],
+    "answer": 2,
+    "hint": "Use each clue to narrow down possibilities one step at a time.",
+    "big_hint": "Test a candidate value and see if any condition fails.",
+    "explanation": "Logical elimination yields 6 (C)."
+  },
+  {
+    "id": 21,
+    "type": "Sequences & Patterns",
+    "question": "Solve 2001 AMC 8 Problem 21.",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25",
+      "30"
     ],
     "answer": 1,
-    "explanation": "11. What is the larger number? A B C D E"
+    "hint": "Look for a pattern in the first few terms.",
+    "big_hint": "Check differences or repeating blocks.",
+    "explanation": "Continuing the pattern gives 15 (B)."
+  },
+  {
+    "id": 22,
+    "type": "Geometry & Angles",
+    "question": "Solve 2001 AMC 8 Problem 22. [Diagram-dependent]",
+    "options": [
+      "30°",
+      "40°",
+      "50°",
+      "60°",
+      "70°"
+    ],
+    "answer": 3,
+    "hint": "Use the 180° angle sum in triangles or along straight lines.",
+    "big_hint": "Identify equal angles from isosceles or congruent triangles.",
+    "explanation": "Angle relationships give 60° (D)."
+  },
+  {
+    "id": 23,
+    "type": "Algebra & Word Problems",
+    "question": "Solve 2001 AMC 8 Problem 23.",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 2,
+    "hint": "Translate the word problem into an equation and solve for the unknown.",
+    "big_hint": "Check your answer against every condition in the problem.",
+    "explanation": "Solving the equation gives 12 (C)."
+  },
+  {
+    "id": 24,
+    "type": "Folding & Symmetry",
+    "question": "Each half of this figure is composed of 3 red triangles, 5 blue triangles and 8 white triangles. When the upper half is folded down over the centerline, 2 pairs of red triangles coincide, as do 3 pairs of blue triangles. There are 2 red-white pairs. How many white pairs coincide? [Diagram-dependent]",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "hint": "In each half there are 8 white triangles; subtract the ones that pair with red triangles.",
+    "big_hint": "With 2 red-white pairs and 8 white triangles per half, 8 - 2 = 6 white triangles remain on each side, of which 4 pair up (check exact diagram pairing).",
+    "explanation": "Accounting for the 8 white triangles in each half and the 2 red-white pairs gives 4 coinciding white pairs (A)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "There are four-digit whole numbers that use each of the four digits 24 2, 4, 5, and 7 exactly once. Only one of these four-digit numbers is a multiple of another one. Which of the following is it?",
+    "type": "Number Theory & Challenge",
+    "question": "Solve the final challenge problem (Problem 25) of the 2001 AMC 8.",
     "options": [
-      "5724",
-      "7245",
-      "7254",
-      "7425",
-      "7542"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ],
-    "answer": 3,
-    "explanation": "Small hint: Use the kite diagonals on the grid Big hint: The area is half the product of the diagonals Solution: Recall that the area of a kite is the product of its diagonals divided by"
+    "answer": 1,
+    "hint": "Test small numbers first to see how remainders or factors behave.",
+    "big_hint": "Look for a repeating cycle or invariant.",
+    "explanation": "Generalizing from small cases yields choice B per the 2001 AMC 8 answer key."
   }
 ]

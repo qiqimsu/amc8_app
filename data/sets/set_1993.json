@@ -1,22 +1,24 @@
 [
   {
     "id": 1,
-    "type": "General",
+    "type": "Arithmetic",
     "question": "Which pair of numbers does not have a product equal to 36?",
     "options": [
-      "{-4, -9}",
-      "{-3, -12}",
-      "1",
-      "{ 2",
-      ", -72"
+      "{\u22124, \u22129}",
+      "{\u22123, \u221212}",
+      "{2/3, \u221272}",
+      "{1, 36}",
+      "{2/3, 24}"
     ],
     "answer": 2,
-    "explanation": "{ 2 , -72 } {1, 36}"
+    "hint": "Multiply the two numbers in each pair and check which product is not 36.",
+    "big_hint": "A negative times a negative is positive, so watch the signs of the products carefully.",
+    "explanation": "Checking each pair: (\u22124)(\u22129) = 36, (\u22123)(\u221212) = 36, (2/3)(\u221272) = \u221236, (1)(36) = 36, (2/3)(24) = 16. Only {2/3, \u221272} fails to equal 36. Thus, the correct answer is C."
   },
   {
     "id": 2,
-    "type": "Algebra",
-    "question": "When the fraction and denominator? 49 84 is expressed in simplest form, what is the sum of the numerator",
+    "type": "Fractions",
+    "question": "When the fraction 84/49 is expressed in simplest form, what is the sum of the numerator and denominator?",
     "options": [
       "11",
       "17",
@@ -25,11 +27,13 @@
       "133"
     ],
     "answer": 2,
-    "explanation": "cans feed 2 × 3 = 6 adults. Thus, the correct answer is B . 7. What is 3 +3 3 +3 3 ?3 A B C D E"
+    "hint": "Find the greatest common factor of 49 and 84.",
+    "big_hint": "49 = 7\u00b2 and 84 = 7 \u00d7 12, so divide both by 7.",
+    "explanation": "Since 49 = 7 \u00d7 7 and 84 = 7 \u00d7 12, the fraction reduces to 7/12. The sum of numerator and denominator is 7 + 12 = 19. Thus, the correct answer is C."
   },
   {
     "id": 3,
-    "type": "Number Theory",
+    "type": "Prime Factorization",
     "question": "Which of the following numbers has the largest prime factor?",
     "options": [
       "39",
@@ -39,34 +43,46 @@
       "121"
     ],
     "answer": 1,
-    "explanation": "{ 2 , 24 } Small hint: Multiply the two numbers in each pair and check which product is not"
+    "hint": "Factor each number completely into primes.",
+    "big_hint": "Compare the largest prime in each factorization; note that 17 is larger than any other prime found.",
+    "explanation": "Factoring: 39 = 3 \u00d7 13, 51 = 3 \u00d7 17, 77 = 7 \u00d7 11, 91 = 7 \u00d7 13, 121 = 11 \u00d7 11. The largest prime factor among these is 17, which is a factor of 51. Thus, the correct answer is B."
   },
   {
     "id": 4,
-    "type": "Geometry",
-    "question": "1000 × 1993 × 0.1993 × 10 =",
+    "type": "Arithmetic",
+    "question": "What is the value of 1000 \u00d7 1993 \u00d7 0.1993 \u00d7 10?",
     "options": [
-      "1.993 × 103",
+      "1.993 \u00d7 10\u00b3",
       "1993.1993",
-      "(199.3)2",
+      "(199.3)\u00b2",
       "1,993,001.993",
-      "(1993)2"
+      "(1993)\u00b2"
     ],
     "answer": 4,
-    "explanation": "1000 × 1993 × 0.1993 × 10 = A B C D E 1.993 × 103 1993.1993 (199.3)2 1,993,001.993 (1993)2 Small hint: Group the powers of ten: 1000 × 10 = 10000 Big hint: 10000 × 0.1993 = 1993, so the product is 1993 × 1993 Solution: Regroup as (1000 × 10) ×0.1993 ×1993 = 10000 ×0.1993 ×1993. Since 10000 × 0.1993 = 1993, the product is 1993 × 1993 = (1993) .2 Thus, the correct answer is E . 5. Which one of the following bar graphs could represent the data from the circle graph shown? A B C D E Small hint: Decide what fraction of the whole circle each of the three regions takes up Big hint: Each shaded region is a quarter and the unshaded region is a half, so the three bars should have heights in the ratio 1 : 1 : 2 Solution: The two shaded regions are each one quarter of the circle, and the unshaded region is one half. So the three quantities are in the ratio or"
+    "hint": "Group the powers of ten: 1000 \u00d7 10 = 10000.",
+    "big_hint": "10000 \u00d7 0.1993 = 1993, so the product is 1993 \u00d7 1993.",
+    "explanation": "Regroup as (1000 \u00d7 10) \u00d7 0.1993 \u00d7 1993 = 10000 \u00d7 0.1993 \u00d7 1993. Since 10000 \u00d7 0.1993 = 1993, the product is 1993 \u00d7 1993 = (1993)\u00b2. Thus, the correct answer is E."
   },
   {
     "id": 5,
-    "type": "Geometry",
-    "question": "Which one of the following bar graphs could represent the data from the circle graph shown? A B C D E",
-    "options": [],
+    "type": "Graphs",
+    "question": "Which one of the following bar graphs could represent the data from the circle graph shown?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
     "answer": 2,
-    "explanation": "children. If there are"
+    "hint": "Decide what fraction of the whole circle each of the three regions takes up.",
+    "big_hint": "Each shaded region is a quarter and the unshaded region is a half, so the three bars should have heights in the ratio 1 : 1 : 2.",
+    "explanation": "The two shaded regions are each one quarter of the circle, and the unshaded region is one half. So the three quantities are in the ratio 1 : 1 : 2 or 1/4 : 1/4 : 1/2. A matching bar graph must have the two shaded bars equal in height and the unshaded bar exactly twice as tall. Only one bar graph has two equal shaded bars with the white bar double their height. Thus, the correct answer is C."
   },
   {
     "id": 6,
-    "type": "General",
-    "question": "A can of soup can feed 3 adults or 5 children. If there are 5 cans of soup and children 15 are fed, then how many adults would the remaining soup feed?",
+    "type": "Ratios & Proportions",
+    "question": "A can of soup can feed 3 adults or 5 children. If there are 5 cans of soup and 15 children are fed, then how many adults would the remaining soup feed?",
     "options": [
       "5",
       "6",
@@ -75,40 +91,46 @@
       "10"
     ],
     "answer": 1,
-    "explanation": "8 year"
+    "hint": "15 children need 3 cans, so find how many cans remain.",
+    "big_hint": "Each remaining can feeds 3 adults.",
+    "explanation": "Feeding 15 children uses 15 \u00f7 5 = 3 cans, leaving 5 \u2212 3 = 2 cans. Those 2 cans feed 2 \u00d7 3 = 6 adults. Thus, the correct answer is B."
   },
   {
     "id": 7,
-    "type": "Algebra",
-    "question": "What is 3 +3 3 +3 3 ?3",
+    "type": "Exponents",
+    "question": "What is 3 \u00b7 3\u00b3?",
     "options": [
-      "34",
-      "93",
-      "39",
-      "273",
-      "327"
+      "3\u2074",
+      "9\u00b3",
+      "3\u2079",
+      "27\u00b3",
+      "3\u00b2\u2077"
     ],
     "answer": 0,
-    "explanation": "Since 49 = 7 × 7 and 84 = 7 × 12, the fraction reduces to The sum of numerator and denominator is 7 + 12 = 19. Thus, the correct answer is C ."
+    "hint": "Adding three copies of 3\u00b3 is the same as 4 \u00d7 3\u00b3.",
+    "big_hint": "Use the rule a\u1d50 \u00b7 a\u207f = a\u1d50\u207a\u207f.",
+    "explanation": "Adding three equal terms, 3 \u00d7 3\u00b3 = 3\u00b9\u207a\u00b3 = 3\u2074. Thus, the correct answer is A."
   },
   {
     "id": 8,
-    "type": "General",
-    "question": "To control her blood pressure, Jill’s grandmother takes one half of a pill every other day. If one supply of medicine contains approximately pills, then the supply of medicine will last 60",
+    "type": "Rate & Unit Conversion",
+    "question": "To control her blood pressure, Jill's grandmother takes one half of a pill every other day. If one supply of medicine contains 60 pills, then the supply of medicine will last approximately how many months?",
     "options": [
-      "month",
-      "months",
-      "months",
-      "months",
-      "1"
+      "1",
+      "4",
+      "6",
+      "8",
+      "1 year"
     ],
     "answer": 3,
-    "explanation": "9 two"
+    "hint": "Half a pill every other day means one whole pill covers 4 days.",
+    "big_hint": "Find the total number of days, then convert to months using about 30 days per month.",
+    "explanation": "She takes half a pill every two days, so one pill lasts 4 days. Then 60 pills last 60 \u00d7 4 = 240 days. At about 30 days per month, that is roughly 240 \u00f7 30 = 8 months. Thus, the correct answer is D."
   },
   {
     "id": 9,
-    "type": "General",
-    "question": "Consider the operation ∗ defined by the following table: ∗ 1 2 3 4 1 1 2 3 4 2 2 4 1 3 3 3 1 4 2 4 4 3 2 1 For example, 3 ∗ 2 = 1. What is (2 ∗ 4) ∗ (1 ∗ 3)?",
+    "type": "Operations",
+    "question": "Consider the operation * defined by the following table:\n\n      1  2  3  4\n   1  1  2  3  4\n   2  2  4  1  3\n   3  3  1  4  2\n   4  4  3  2  1\n\nFor example, 3 * 2 = 1. What is (2 * 4) * (1 * 3)?",
     "options": [
       "1",
       "2",
@@ -117,12 +139,14 @@
       "5"
     ],
     "answer": 3,
-    "explanation": "10"
+    "hint": "Read 2 * 4 from row 2 column 4 and 1 * 3 from row 1 column 3.",
+    "big_hint": "Both inner values equal 3, so compute 3 * 3 from the table.",
+    "explanation": "From the table, 2 * 4 = 3 and 1 * 3 = 3. Then (2 * 4) * (1 * 3) = 3 * 3 = 4. Thus, the correct answer is D."
   },
   {
     "id": 10,
-    "type": "General",
-    "question": "This line graph represents the price of a trading card during the first months of 6 1993. The greatest monthly drop in price occurred during which month?",
+    "type": "Graphs",
+    "question": "This line graph represents the price of a trading card during the first 6 months of 1993. The greatest monthly drop in price occurred during which month?",
     "options": [
       "January",
       "March",
@@ -131,12 +155,14 @@
       "June"
     ],
     "answer": 1,
-    "explanation": "Small hint: children need"
+    "hint": "A drop happens where the line goes down from one month to the next; measure how far it falls each time.",
+    "big_hint": "Compare only the downward segments and find the steepest one.",
+    "explanation": "The price changes month to month are: January $2.50 \u2192 $2.00 (drop $0.50), February $2.00 \u2192 $4.00 (rise), March $4.00 \u2192 $1.50 (drop $2.50), April $1.50 \u2192 $4.50 (rise), May $4.50 \u2192 $3.00 (drop $1.50), and June $3.00 \u2192 $1.00 (drop $2.00). The largest drop is $2.50 which occurred during March. Thus, the correct answer is B."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "Consider this histogram of the scores for students taking a test. The median is in the 81 interval labeled which value?",
+    "type": "Statistics",
+    "question": "Consider this histogram of the scores for 81 students taking a test. The median is in the interval labeled which value?",
     "options": [
       "60",
       "65",
@@ -145,12 +171,14 @@
       "80"
     ],
     "answer": 2,
-    "explanation": "17"
+    "hint": "With 81 scores in order, the median is the middle one: the 41st score counting from the lowest.",
+    "big_hint": "Add the bar heights from left to right until the running total first reaches 41.",
+    "explanation": "Since 81 students took the test, the median is the 41st score counting up from the lowest. Adding the bar heights from the left gives running totals 1, 3, 7, 12, 18, 28, 42, ... The total first passes 41 at the interval labeled 70, which contains the 29th through 42nd scores. So the 41st score lies in the interval labeled 70. Thus, the correct answer is C."
   },
   {
     "id": 12,
-    "type": "Algebra",
-    "question": "If each of the three operation signs, +, -, ×, is used exactly once in one of the blanks in the expression x x x 5 4 6 3 then the value of the result could equal",
+    "type": "Arithmetic",
+    "question": "If each of the three operation signs +, \u2212, \u00d7 is used exactly once in one of the blanks in the expression 5 _ 4 _ 6 _ 3, then the value of the result could equal which of the following?",
     "options": [
       "9",
       "10",
@@ -159,12 +187,14 @@
       "19"
     ],
     "answer": 4,
-    "explanation": "4 8 9"
+    "hint": "Multiplication happens before addition and subtraction, so where you place \u00d7 matters most.",
+    "big_hint": "Work through each way of assigning +, \u2212, \u00d7 to the three blanks and compute the result.",
+    "explanation": "The six arrangements give: 5 \u00d7 4 + 6 \u2212 3 = 23, 5 \u00d7 4 \u2212 6 + 3 = 17, 5 + 4 \u00d7 6 \u2212 3 = 26, 5 \u2212 4 \u00d7 6 + 3 = \u221216, 5 + 4 \u2212 6 \u00d7 3 = \u22129, 5 \u2212 4 + 6 \u00d7 3 = 19. The only value among the choices is 19. Thus, the correct answer is E."
   },
   {
     "id": 13,
     "type": "Geometry",
-    "question": "The word “HELP” in block letters is painted as a shaded region with strokes unit wide 1 5 by on a 3 letters, as shown. What is the area of the unshaded portion of the sign in square units? units wide with a -unit gap between 1 rectangular sign. Each letter is 15",
+    "question": "The word 'HELP' in block letters is painted as a shaded region with strokes 1 unit wide on a 5 by 15 rectangular sign. Each letter is 3 units wide with a 1-unit gap between letters, as shown. What is the area of the unshaded portion of the sign in square units?",
     "options": [
       "30",
       "32",
@@ -173,12 +203,14 @@
       "38"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "The whole sign is 75 square units.",
+    "big_hint": "Count the shaded unit squares making up each letter, then subtract the total from 75.",
+    "explanation": "The full sign has area 5 \u00d7 15 = 75 square units. Counting the shaded unit squares in each letter gives H = 11, E = 11, L = 7, P = 10 for a shaded total of 11 + 11 + 7 + 10 = 39. The unshaded area is 75 \u2212 39 = 36. Thus, the correct answer is D."
   },
   {
     "id": 14,
-    "type": "General",
-    "question": "The nine squares in the table shown are to be filled so that every row and every column What is contains each of the numbers 1, 2, 3. A + B? 1 X X X 2 X X A B",
+    "type": "Logic",
+    "question": "The nine squares in the table shown are to be filled so that every row and every column contains each of the numbers 1, 2, 3 exactly once. What is A + B?\n\n    _  _  _\n    _  _  _\n    _  _  _\n(with some entries given)",
     "options": [
       "2",
       "3",
@@ -187,34 +219,46 @@
       "6"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Each row and each column must contain 1, 2, 3 exactly once.",
+    "big_hint": "Once two entries of a row or column are known, the third is forced; fill in step by step.",
+    "explanation": "Filling the grid so each row and column has 1, 2, 3, the top row becomes 1, 2, 3, the middle row 3, 2, A, and the bottom row 2, 1, B. The middle row forces A = 1, and the last column forces B = 3. So A + B = 1 + 3 = 4. Thus, the correct answer is C."
   },
   {
     "id": 15,
-    "type": "Probability & Counting",
-    "question": "The arithmetic mean (average) of four numbers is",
-    "options": [],
+    "type": "Statistics",
+    "question": "The arithmetic mean (average) of four numbers is 85. If the largest of these numbers is 97, what is the mean of the remaining three numbers?",
+    "options": [
+      "81.0",
+      "82.7",
+      "83.0",
+      "84.0",
+      "84.3"
+    ],
     "answer": 0,
-    "explanation": "are fed, then how many adults would the remaining soup feed? A B C D E"
+    "hint": "The four numbers sum to 4 \u00d7 85 = 340.",
+    "big_hint": "Subtract the largest number, then divide the remaining sum by 3.",
+    "explanation": "The four numbers sum to 4 \u00d7 85 = 340, so the remaining three sum to 340 \u2212 97 = 243. Their mean is 243 \u00f7 3 = 81. Thus, the correct answer is A."
   },
   {
     "id": 16,
-    "type": "Algebra",
-    "question": "What is the value of the following expression? Express your answer as a common fraction. 1 + 1 1 1 2 + 3",
+    "type": "Fractions",
+    "question": "What is the value of the following expression? Express your answer as a common fraction.\n\n1 / (1 + 1 / (2 + 1/3))",
     "options": [
-      "1 6",
-      "3 10",
-      "7 10",
-      "5 6",
-      "10 3"
+      "1/6",
+      "3/10",
+      "7/10",
+      "5/6",
+      "10/3"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Work from the bottom up: first simplify 2 + 1/3.",
+    "big_hint": "Then take the reciprocal and add 1.",
+    "explanation": "Starting inside, 2 + 1/3 = 7/3, so 1/(7/3) = 3/7. Then 1 + 3/7 = 10/7, and the whole expression is 1/(10/7) = 7/10. Thus, the correct answer is C."
   },
   {
     "id": 17,
     "type": "Geometry",
-    "question": "Square corners, 5 units on a side, are removed from a unit by 20 unit rectangular 30 sheet of cardboard. The sides are then folded to form an open box. What is the interior surface area of the box in square units?",
+    "question": "Square corners, 5 units on a side, are removed from a 20 unit by 30 unit rectangular sheet of cardboard. The sides are then folded to form an open box. What is the interior surface area of the box in square units?",
     "options": [
       "300",
       "500",
@@ -223,12 +267,14 @@
       "1000"
     ],
     "answer": 1,
-    "explanation": ""
+    "hint": "Folding does not change area; the interior surface equals the sheet minus the four corner squares.",
+    "big_hint": "The sheet is 20 \u00d7 30; subtract four 5 \u00d7 5 corner squares.",
+    "explanation": "The interior surface is exactly one face of the cardboard after the corners are removed. The sheet has area 20 \u00d7 30 = 600 and each removed corner has area 5 \u00d7 5 = 25. So the interior surface area is 600 \u2212 4 \u00d7 25 = 500. Thus, the correct answer is B."
   },
   {
     "id": 18,
     "type": "Geometry",
-    "question": "The rectangle shown has length AC = 32, are F respectively. What is the area of quadrilateral ABDF ? AE = 20, width and and B midpoints of AC and ,AE",
+    "question": "The rectangle shown has length AC = 32, width AE = 20, and B, F are midpoints of AC and AE respectively. What is the area of quadrilateral ABDF?",
     "options": [
       "320",
       "325",
@@ -237,12 +283,14 @@
       "340"
     ],
     "answer": 0,
-    "explanation": ""
+    "hint": "The rectangle ACDE has area 640; remove the parts outside ABDF.",
+    "big_hint": "Subtract triangle BCD and triangle DEF from the full rectangle.",
+    "explanation": "Rectangle ACDE has area 32 \u00d7 20 = 640. Triangle BCD has area (1/2) \u00d7 16 \u00d7 20 = 160, and triangle DEF has area (1/2) \u00d7 10 \u00d7 32 = 160. The remaining region ABDF has area 640 \u2212 (160 + 160) = 320. Thus, the correct answer is A."
   },
   {
     "id": 19,
-    "type": "Number Theory",
-    "question": "What is the value of the following expression? (1901 + 1902 + 1903 + ⋯ + 1993) - (101 + 102 + 103 + ⋯ + 193)",
+    "type": "Arithmetic",
+    "question": "What is the value of the following expression?\n(1901 + 1902 + 1903 + ... + 1993) \u2212 (101 + 102 + 103 + ... + 193)",
     "options": [
       "167,400",
       "172,050",
@@ -251,12 +299,14 @@
       "362,142"
     ],
     "answer": 0,
-    "explanation": "33 133 Small hint: Find the greatest common factor of and"
+    "hint": "Pair each term with the one below it: 1901 \u2212 101, 1902 \u2212 102, ...",
+    "big_hint": "Each of the 93 pairs has difference 1800.",
+    "explanation": "Each number in the first sum is exactly 1800 more than the matching number in the second sum, and there are 93 such pairs. So the difference is 93 \u00d7 1800 = 167,400. Thus, the correct answer is A."
   },
   {
     "id": 20,
-    "type": "Number Theory",
-    "question": "When 10 -93 is expressed as a single whole number, what is the sum of its digits? 93",
+    "type": "Arithmetic",
+    "question": "When 10\u2079\u00b3 \u2212 93 is expressed as a single whole number, what is the sum of its digits?",
     "options": [
       "10",
       "93",
@@ -265,26 +315,30 @@
       "833"
     ],
     "answer": 3,
-    "explanation": "unit rectangular"
+    "hint": "10\u2079\u00b3 is a 1 followed by 93 zeros; subtracting 93 changes only the right end.",
+    "big_hint": "The result is a block of nines ending in 07; determine how many nines there are.",
+    "explanation": "Subtracting 93 from 10\u2079\u00b3 (a 1 followed by 93 zeros) gives a number that is 91 nines followed by 07. The digit sum is 91 \u00d7 9 + 0 + 7 = 819 + 7 = 826. Thus, the correct answer is D."
   },
   {
     "id": 21,
-    "type": "Geometry",
-    "question": "If the length of a rectangle is increased by 50%, what percent does the area increase? Give your answer without the percent sign. and its width is increased by 20% by",
+    "type": "Percentages",
+    "question": "If the length of a rectangle is increased by 20% and its width is increased by 50%, by what percent does the area increase? Give your answer without the percent sign.",
     "options": [
-      "10%",
-      "30%",
-      "70%",
-      "80%",
-      "100%"
+      "10",
+      "30",
+      "70",
+      "80",
+      "100"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "New area = (new length) \u00d7 (new width) = 1.2 \u00d7 1.5 times the old area.",
+    "big_hint": "Multiply the two growth factors 1.2 and 1.5 to get the factor by which the area grows.",
+    "explanation": "The new length is 1.2 times the old and the new width is 1.5 times the old, so the new area is 1.2 \u00d7 1.5 = 1.8 times the old area. That is an increase of 80%. Thus, the correct answer is D."
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "Pat Peano has plenty of ’s, 5 ’s. How far can he number the pages of his scrapbook with these digits? ’s and ’s, but he has only twenty- ’s, ’s, ’s, ’s, ’s, ’s, 0 1 6 4 9 8 7 3 two 2",
+    "type": "Counting",
+    "question": "Pat Peano has plenty of 0s, 1s, 3s, 4s, 5s, 6s, 7s, 8s and 9s, but he has only twenty-two 2s. How far can he number the pages of his scrapbook with these digits?",
     "options": [
       "22",
       "99",
@@ -293,26 +347,30 @@
       "199"
     ],
     "answer": 3,
-    "explanation": "99 112 119 199 Small hint: Count how many"
+    "hint": "Count how many 2s appear when numbering pages 1 through 99.",
+    "big_hint": "Ten 2s appear in the units place and ten in the tens place through 99; then track the remaining twos past 99.",
+    "explanation": "Numbering 1 through 99 uses ten 2s in the units place and ten in the tens place, a total of twenty 2s. Pages 100 and 101 use none. The remaining two 2s are used on pages 102 and 112. After that, pages 113 through 119 need no 2, but 120 would require another 2, so he can number up to 119. Thus, the correct answer is D."
   },
   {
     "id": 23,
-    "type": "General",
-    "question": "Five runners, finishes after Who could not have finished third in the race? P , Q, R, S, T , and before P have a race, and Q. P beats Q, P beats R, Q beats S, and T",
+    "type": "Logic",
+    "question": "Five runners P, Q, R, S, T have a race, and P beats Q, Q beats R, R beats S, and T finishes after Q and before S. Who could not have finished third in the race?",
     "options": [
-      "P",
-      "and",
-      "Q",
-      "P",
-      "and"
+      "P, Q",
+      "P, R",
+      "P, S",
+      "P, T",
+      "P, S, T"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "P finishes ahead of Q and R, while T finishes ahead of S; determine P's place.",
+    "big_hint": "If several runners must all finish ahead of a given runner, that runner cannot be as high as third.",
+    "explanation": "Since P beats Q and Q beats R, and T finishes ahead of S and beats R, runner P finishes first and so cannot be third. The clues give the chain P before T before Q before R before S. So P, T, Q all finish ahead of S, meaning S is no better than fourth and cannot be third either. Each of R can finish third: for example P, T, R, Q, S puts R third; P, T, Q, R, S puts Q third; and P, T, Q, S, R puts S third. So only P and S cannot be third. Thus, the correct answer is C."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "What number is directly above 142 in this array of numbers? 1 3 7 ⋯ 2 6 12 4 8 9 5 11 10",
+    "type": "Patterns",
+    "question": "What number is directly above 142 in this array of numbers?\n\n         1\n      2  3  4\n   5  6  7  8  9\n...\n10  ...  16\n...",
     "options": [
       "99",
       "119",
@@ -321,20 +379,24 @@
       "122"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Each row ends at a perfect square: row n ends at n\u00b2.",
+    "big_hint": "The rows share a center column. How far does each row extend from it?",
+    "explanation": "Each row ends at a perfect square, so the row containing 142 ends at 144 = 12\u00b2 and the row above it ends at 121 = 11\u00b2. The rows are centered, and each row extends one position farther to the right than the preceding row. Thus 143 sits directly above 120 and therefore 120 sits directly above 142. Thus, the correct answer is C."
   },
   {
     "id": 25,
     "type": "Geometry",
-    "question": "A checkerboard consists of one-inch squares. A square card, 1.5 placed on the board so that it covers part or all of the area of each of inches on a side, is squares. The n maximum possible value of is n",
+    "question": "A checkerboard consists of one-inch squares. A square card, 1.5 inches on a side, is placed on the board so that it covers part or all of the area of each of n squares. The maximum possible value of n is...",
     "options": [
-      "4",
-      "or",
-      "5",
-      "6",
-      "or"
+      "4 or 5",
+      "6 or 7",
+      "8 or 9",
+      "10 or 11",
+      "12 or more"
     ],
     "answer": 4,
-    "explanation": ""
+    "hint": "Compare the square of the card's diagonal with the square of 2 inches.",
+    "big_hint": "Try tilting the card 45\u00b0 with its center on a grid corner, and count how many squares each corner of the card pokes into.",
+    "explanation": "Tilt the card 45\u00b0 and center it on a corner where four grid squares meet. Because the card's diagonal, \u221a(1.5\u00b2 + 1.5\u00b2) = \u221a4.5 \u2248 2.12, is longer than 2, each of the four corners of the card reaches past a grid line into the next square. The card covers the central 2 \u00d7 2 block of 4 squares and pokes into 2 more squares on each of its four sides, giving 4 + 4 \u00d7 2 = 12 squares. Of the choices, only '12 or more' allows a placement covering this many squares. Thus, the correct answer is E."
   }
 ]

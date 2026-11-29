@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "Geometry",
-    "question": "The Math Team designed a logo shaped like a multiplication symbol, shown below on a grid of -inch squares. What is the area of the logo in square inches? 1",
+    "type": "multiple_choice",
+    "question": "The Math Team designed a logo shaped like a multiplication symbol on a grid of 1-inch squares. What is the area of the logo in square inches?",
     "options": [
       "10",
       "12",
@@ -11,26 +11,30 @@
       "15"
     ],
     "answer": 0,
-    "explanation": "A B C D E"
+    "hint": "Break the logo into congruent tilted squares.",
+    "big_hint": "Each tilted square has diagonals of length 2.",
+    "explanation": "There are five tilted squares. Each has area (2×2)/2=2, so the total area is 5×2=10."
   },
   {
     "id": 2,
-    "type": "General",
-    "question": "Consider these two operations: Compute the value:",
+    "type": "multiple_choice",
+    "question": "Define a ◊ b = a² − b² and a ★ b = (a − b)². Compute (5 ◊ 3) ★ 6.",
     "options": [
-      "-20",
+      "−20",
       "4",
       "16",
       "100",
       "220"
     ],
     "answer": 3,
-    "explanation": "by"
+    "hint": "Evaluate the operation inside the parentheses first.",
+    "big_hint": "Substitute 5²−3² into the ★ operation.",
+    "explanation": "5 ◊ 3=25−9=16. Then 16 ★ 6=(16−6)²=100."
   },
   {
     "id": 3,
-    "type": "Probability & Counting",
-    "question": "When three positive integers a, b, and c are multiplied together, their product is 100. Suppose a < b < c. In how many ways can the numbers be chosen?",
+    "type": "multiple_choice",
+    "question": "Three positive integers a, b, and c have product 100, with a < b < c. In how many ways can the numbers be chosen?",
     "options": [
       "0",
       "1",
@@ -39,20 +43,30 @@
       "4"
     ],
     "answer": 4,
-    "explanation": "4"
+    "hint": "The smallest number a must satisfy a³<100 and divide 100.",
+    "big_hint": "Check a=1, 2, and 4.",
+    "explanation": "For a=1 there are (2,50), (4,25), and (5,20); for a=2 there is (5,10); a=4 gives no valid pair. There are 4 triples."
   },
   {
     "id": 4,
-    "type": "General",
-    "question": "The letter M in the figure below is first reflected over the line and then reflected over q the line p. What is the resulting image? A B C D E",
-    "options": [],
+    "type": "multiple_choice",
+    "question": "The letter M in a diagram is first reflected over diagonal line q and then reflected over horizontal line p. Which resulting image is correct?",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D",
+      "Diagram E"
+    ],
     "answer": 4,
-    "explanation": "16 100 220 Small hint: Evaluate 5 ⧫ 3 first Big hint: Substitute the value from the first operation into ⋆6 Solution: Using the definitions, (5 ⧫ 3) ⋆ 6 = (5 - 3 ) ⋆ 6"
+    "hint": "Reflect the letter across q first.",
+    "big_hint": "Then reflect that new image across p; track both position and orientation.",
+    "explanation": "After the two reflections, the letter is in the position and orientation shown in choice E. The original problem uses diagrams for the five choices."
   },
   {
     "id": 5,
-    "type": "Algebra",
-    "question": "Anna and Bella are celebrating their birthdays together. Five years ago, when Bella years old, she received a newborn kitten as a birthday present. Today the sum turned of the ages of the two children and the kitten is 6 years. How many years older than 30 Bella is Anna?",
+    "type": "multiple_choice",
+    "question": "Five years ago, when Bella turned 6, she received a newborn kitten. Today the sum of the ages of Anna, Bella, and the kitten is 30. How many years older than Bella is Anna?",
     "options": [
       "1",
       "2",
@@ -61,12 +75,14 @@
       "5"
     ],
     "answer": 2,
-    "explanation": "2 2⋅2 =2"
+    "hint": "Find Bella's and the kitten's current ages first.",
+    "big_hint": "Bella is now 11 and the kitten is 5.",
+    "explanation": "Anna is 30−11−5=14, so Anna is 14−11=3 years older."
   },
   {
     "id": 6,
-    "type": "Number Theory",
-    "question": "Three positive integers are equally spaced on a number line. The middle number is 15 times the smallest number. What is the smallest of these and the largest number is three numbers? 4",
+    "type": "multiple_choice",
+    "question": "Three positive integers are equally spaced on a number line. The middle number is 15 and the largest is 4 times the smallest. What is the smallest number?",
     "options": [
       "4",
       "5",
@@ -75,12 +91,14 @@
       "8"
     ],
     "answer": 2,
-    "explanation": "years. How many years older than"
+    "hint": "The middle of three equally spaced numbers is the average of the endpoints.",
+    "big_hint": "Let the smallest number be x and the largest be 4x.",
+    "explanation": "(x+4x)/2=15, so 5x=30 and x=6."
   },
   {
     "id": 7,
-    "type": "Algebra",
-    "question": "When the World Wide Web first became popular in the 1990s, download speeds reached a maximum of about minutes would it take to download a 56 kilobits per second. Using that speed, how many 4.2 -megabyte song? (Note that there are 8000 kilobits in a megabyte.)",
+    "type": "multiple_choice",
+    "question": "In the 1990s, download speeds reached about 56 kilobits per second. At that speed, how many minutes would it take to download a 4.2-megabyte song? There are 8000 kilobits in a megabyte.",
     "options": [
       "0.6",
       "10",
@@ -89,48 +107,62 @@
       "36000"
     ],
     "answer": 1,
-    "explanation": "there must be at least"
+    "hint": "Convert the file size to kilobits.",
+    "big_hint": "Divide 4.2×8000 kilobits by 56 kilobits per second, then convert seconds to minutes.",
+    "explanation": "4.2×8000/56=600 seconds, which is 10 minutes."
   },
   {
     "id": 8,
-    "type": "Probability & Counting",
-    "question": "What is the value of the following product? Express your answer as a common fraction. 1 3 ⋅ 2 4 ⋅ 3 5 ⋯ ⋅ 18 20 19 21 ⋅ 20 22",
+    "type": "multiple_choice",
+    "question": "Evaluate the product (1/3)×(2/4)×(3/5)×…×(18/20)×(19/21)×(20/22). Express the answer as a common fraction.",
     "options": [
-      "1 462",
-      "1 231",
-      "1 132",
-      "2 213",
-      "1 22"
+      "1/462",
+      "1/231",
+      "1/132",
+      "2/213",
+      "1/22"
     ],
     "answer": 1,
-    "explanation": "Small hint: The middle of three equally spaced numbers is their average Big hint: If the smallest is x , then the largest is 4x Solution: Let the smallest number be . Then the largest is x 4x . Since the three numbers are equally spaced, the middle number is the average of the smallest and largest: x + 4x"
+    "hint": "Look for factors that appear once in a numerator and once in a denominator.",
+    "big_hint": "Cancel the integers from 3 through 20.",
+    "explanation": "After cancellation, the product is (1×2)/(21×22)=2/462=1/231."
   },
   {
     "id": 9,
-    "type": "Algebra",
-    "question": "A cup of boiling water ( 212∘ F) is placed to cool in a room whose temperature remains constant at 68∘ F. Suppose the difference between the water temperature and the room temperature is halved every 5 minutes. What is the water temperature, in degrees Fahrenheit, after minutes? 15",
+    "type": "multiple_choice",
+    "question": "A cup of boiling water at 212°F cools in a room held at 68°F. The difference between the water temperature and room temperature is halved every 5 minutes. What is the water temperature after 15 minutes?",
     "options": [
-      "77",
-      "86",
-      "92",
-      "98",
-      "104"
+      "77°F",
+      "86°F",
+      "92°F",
+      "98°F",
+      "104°F"
     ],
     "answer": 1,
-    "explanation": "Since there are have"
+    "hint": "Track the difference from room temperature, not the water temperature itself.",
+    "big_hint": "The initial difference is 212−68=144°F; halve it three times.",
+    "explanation": "After 15 minutes the difference is 144/8=18°F, so the water is 68+18=86°F."
   },
   {
     "id": 10,
-    "type": "Algebra",
-    "question": "One sunny day, Ling decided to take a hike in the mountains. She left her house at 8 miles per hour, and arrived at the hiking trail at a.m., drove at a constant speed of a.m. After hiking for 45 3 hours, Ling drove home at a constant speed of 10 miles per hour. 60 Which of the following graphs best illustrates the distance between Ling’s car and her house over the course of her trip? A B C D E",
-    "options": [],
+    "type": "multiple_choice",
+    "question": "Ling leaves home at 8 a.m., drives at 45 mph for 2 hours to a hiking trail, hikes for 3 hours, and drives home at 60 mph. Which graph best shows the distance between her car and her house over the trip?",
+    "options": [
+      "Graph A",
+      "Graph B",
+      "Graph C",
+      "Graph D",
+      "Graph E"
+    ],
     "answer": 4,
-    "explanation": "12"
+    "hint": "The trail is 90 miles from home.",
+    "big_hint": "The graph rises from 0 to 90 by 10 a.m., stays level for 3 hours, then returns to 0 by 2:30 p.m.",
+    "explanation": "The return trip takes 90/60=1.5 hours, so the correct graph is E. The original answer choices are graphs."
   },
   {
     "id": 11,
-    "type": "General",
-    "question": "Henry the donkey has a very long piece of pasta. He takes a number of bites of pasta, each time eating 3 pieces of pasta whose total length is pasta he started with? 17 inches of pasta from the middle of one piece. In the end, he has 10 inches. How long, in inches, was the piece of",
+    "type": "multiple_choice",
+    "question": "Henry the donkey takes bites from a long piece of pasta, each time eating 3 inches from the middle of one piece. At the end he has 10 pieces totaling 17 inches. How long was the original piece?",
     "options": [
       "34",
       "38",
@@ -139,26 +171,30 @@
       "47"
     ],
     "answer": 3,
-    "explanation": "If the kitten was a newborn five years ago, then it is right now."
+    "hint": "Each bite increases the number of pieces by one.",
+    "big_hint": "To finish with 10 pieces, Henry must have taken 9 bites.",
+    "explanation": "He ate 9×3=27 inches. The original length was 27+17=44 inches."
   },
   {
     "id": 12,
-    "type": "Geometry",
-    "question": "The two spinners shown below are spun independently, with each sector of a spinner times the number on Spinner equally likely to be selected. Let the number equal N 10 A, added to the number on Spinner B. What is the probability that N is a perfect square number? Express your answer as a common fraction.",
+    "type": "multiple_choice",
+    "question": "Two independent spinners each have four equally likely sectors. Spinner A gives the tens digit and Spinner B gives the ones digit; N=10A+B. What is the probability that N is a perfect square?",
     "options": [
-      "1 16",
-      "1 8",
-      "1 4",
-      "3 8",
-      "1 2"
+      "1/16",
+      "1/8",
+      "1/4",
+      "3/8",
+      "1/2"
     ],
     "answer": 1,
-    "explanation": "24 120 Small hint: There are E’s and"
+    "hint": "There are 4×4=16 equally likely two-digit outcomes.",
+    "big_hint": "Check the perfect squares between 51 and 84.",
+    "explanation": "The only possible squares are 64 and 81, so the probability is 2/16=1/8."
   },
   {
     "id": 13,
-    "type": "Number Theory",
-    "question": "How many positive integers can fill the blank in the sentence below? “One positive integer is ___ more than twice another, and the sum of the two numbers is ”28",
+    "type": "multiple_choice",
+    "question": "How many positive integers can fill the blank in: “One positive integer is ___ more than twice another, and the sum of the two numbers is 28”?",
     "options": [
       "6",
       "7",
@@ -167,12 +203,14 @@
       "10"
     ],
     "answer": 3,
-    "explanation": "14"
+    "hint": "Let the smaller positive integer be x and the blank be c.",
+    "big_hint": "The other integer is 2x+c, so 3x+c=28.",
+    "explanation": "For c to be positive, x can be any integer from 1 through 9. There are 9 possible values."
   },
   {
     "id": 14,
-    "type": "Probability & Counting",
-    "question": "In how many ways can the letters in BEEKEEPER be rearranged so that two or more E’s do not appear together?",
+    "type": "multiple_choice",
+    "question": "In how many ways can the letters in BEEKEEPER be rearranged so that no two E's are adjacent?",
     "options": [
       "1",
       "4",
@@ -181,12 +219,14 @@
       "120"
     ],
     "answer": 3,
-    "explanation": "11, she is"
+    "hint": "There are five E's and four other letters.",
+    "big_hint": "The four non-E letters must occupy the four gaps between the E's.",
+    "explanation": "The pattern must be E _ E _ E _ E _ E. Arrange B, K, P, R in the four gaps in 4!=24 ways."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "Laszlo went online to shop for black pepper and found thirty different black pepper options varying in weight and price, shown in the scatter plot below. In ounces, what is the weight of the pepper that offers the lowest price per ounce?",
+    "type": "multiple_choice",
+    "question": "Thirty black-pepper options are plotted by weight and price. At which weight, in ounces, is the price per ounce lowest?",
     "options": [
       "1",
       "2",
@@ -195,20 +235,30 @@
       "5"
     ],
     "answer": 2,
-    "explanation": "Small hint: Break the logo into congruent tilted squares Big hint: Each tilted square is half of a"
+    "hint": "For each weight, compare the lowest plotted price at that weight.",
+    "big_hint": "Divide the lowest price by the weight.",
+    "explanation": "The 3-ounce option has the smallest price-to-weight ratio (about $2.50/3 ounce), lower than the ratios for the other weights."
   },
   {
     "id": 16,
-    "type": "Probability & Counting",
-    "question": "Four numbers are written in a row. The average of the first two is middle two is and last of the numbers? 26, and the average of the last two is",
-    "options": [],
+    "type": "multiple_choice",
+    "question": "Four numbers are written in a row. The average of the first two is 21, the average of the middle two is 26, and the average of the last two is 30. What is the average of the first and last numbers?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
     "answer": 1,
-    "explanation": ""
+    "hint": "Turn each average into a sum of two numbers.",
+    "big_hint": "The sum of all four numbers is 42+60=102; the middle pair sums to 52.",
+    "explanation": "The first and last numbers sum to 102−52=50, so their average is 25."
   },
   {
     "id": 17,
-    "type": "Probability & Counting",
-    "question": "If n is an even positive integer, the double factorial notation to 2 n. of all the even integers from For example: n!! represents the product 8!! = 2 × 4 × 6 × 8 What is the units digit of the following sum? 2!! + 4!! + 6!! + ⋯ + 2018!! + 2020!! + 2022!!",
+    "type": "multiple_choice",
+    "question": "For an even positive integer n, n!! is the product of all even integers from 2 through n. What is the units digit of 2!!+4!!+6!!+…+2020!!+2022!!?",
     "options": [
       "0",
       "2",
@@ -217,12 +267,14 @@
       "8"
     ],
     "answer": 1,
-    "explanation": "inches of pasta from the middle of one piece. In the end, he has"
+    "hint": "Every even double factorial from 10!! onward has a factor of 10.",
+    "big_hint": "Only 2!!, 4!!, 6!!, and 8!! affect the units digit.",
+    "explanation": "These four terms are 2, 8, 48, and 384; their sum is 442, so the units digit is 2."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "The midpoints of the four sides of a rectangle are (-3, 0), (2, 0), (5, 4), and (0, 4). What is the area of the rectangle?",
+    "type": "multiple_choice",
+    "question": "The midpoints of the four sides of a rectangle are (−3,0), (2,0), (5,4), and (0,4). What is the area of the rectangle?",
     "options": [
       "20",
       "25",
@@ -231,34 +283,46 @@
       "80"
     ],
     "answer": 2,
-    "explanation": "20"
+    "hint": "The four midpoints form a parallelogram.",
+    "big_hint": "Its base is 5 and its height is 4; this midpoint parallelogram has half the rectangle's area.",
+    "explanation": "The parallelogram area is 5×4=20, so the rectangle area is 40."
   },
   {
     "id": 19,
-    "type": "Probability & Counting",
-    "question": "Mr. Ramos gave a test to his class of students. The dot plot below shows the 20 distribution of test scores. Later Mr. Ramos discovered that there was a scoring error on one of the questions. He extra points, which increased the regraded the tests, awarding some of the students What is the minimum number of students who received extra median test score to 5",
-    "options": [],
+    "type": "multiple_choice",
+    "question": "A dot plot shows the scores of 20 students. Some students receive 5 extra points after a scoring error is corrected, and the median rises to 85. What is the minimum number of students who must receive extra points?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
     "answer": 2,
-    "explanation": "21 ⋅"
+    "hint": "The median is the average of the 10th and 11th scores.",
+    "big_hint": "The plot has seven original scores of at least 85; both middle scores must become 85.",
+    "explanation": "At least four scores of 80 must be raised to 85 to make the 10th and 11th scores both 85. The minimum is 4. The original problem includes a dot plot."
   },
   {
     "id": 20,
-    "type": "Number Theory",
-    "question": "The grid below is to be filled with integers in such a way that the sum of the numbers in each row and the sum of the numbers in each column are the same. Four numbers are missing. The number in the lower left corner is larger than the other three missing x numbers. What is the smallest possible value of x?",
+    "type": "multiple_choice",
+    "question": "A grid has four missing integers. Every row sum and every column sum must be equal, and the lower-left missing entry x must be larger than the other three missing entries. What is the smallest possible x?",
     "options": [
-      "-1",
+      "−1",
       "5",
       "6",
       "8",
       "9"
     ],
     "answer": 3,
-    "explanation": "22 A B C D E"
+    "hint": "The completed row and column sums equal the known top-row sum, 12.",
+    "big_hint": "Express the other missing entries in terms of x.",
+    "explanation": "The other three entries are 14−x, 4−x, and x−1. Requiring x to be greater than all of them gives x>7, so the least integer is 8. The original problem includes the grid."
   },
   {
     "id": 21,
-    "type": "General",
-    "question": "Steph scored baskets out of 15 attempts in the first half of a game, and 20 baskets 10 out of attempts in the second half. Candace took 10 attempts in the first half and 12 attempts in the second. In each half, Steph scored a higher percentage of baskets 18 than Candace. Surprisingly they ended with the same overall percentage of baskets scored. How many more baskets did Candace score in the second half than in the first?",
+    "type": "multiple_choice",
+    "question": "Steph makes 15 of 20 baskets in the first half and 10 of 10 in the second half. Candace takes 12 attempts in the first half and 18 in the second. Steph has a higher success percentage in each half, but both have the same overall percentage. How many more baskets does Candace make in the second half than the first?",
     "options": [
       "7",
       "8",
@@ -267,26 +331,30 @@
       "11"
     ],
     "answer": 2,
-    "explanation": "left as denominators."
+    "hint": "Steph makes 25 baskets in 30 attempts overall.",
+    "big_hint": "Candace also makes 25 baskets total. Her first-half percentage is below 75%, and her second-half percentage is below 100%.",
+    "explanation": "Candace must make at most 8 in the first half and at most 17 in the second. Since the total is 25, the counts are 8 and 17; the difference is 9."
   },
   {
     "id": 22,
-    "type": "Algebra",
-    "question": "A bus takes 2 stop to let passengers board. Zia takes 5 minutes to drive from one stop to the next, and waits minute at each minutes to walk from one bus stop to the 1 next. As Zia reaches a bus stop, if the bus is at the previous stop or has already left the previous stop, then she will wait for the bus. Otherwise she will start walking toward the next stop. Suppose the bus and Zia leave their respective stops at the same time stops behind Zia. After how many minutes will Zia toward the library, with the bus 3 board the bus?",
+    "type": "multiple_choice",
+    "question": "A bus takes 2 minutes to travel between stops and waits 1 minute at each stop. Zia walks between stops in 5 minutes. The bus starts 3 stops behind Zia, and both head toward the library. When will Zia board the bus?",
     "options": [
-      "17",
-      "19",
-      "20",
-      "21",
-      "23"
+      "17 minutes",
+      "19 minutes",
+      "20 minutes",
+      "21 minutes",
+      "23 minutes"
     ],
     "answer": 0,
-    "explanation": "The remaining fraction is 1 ⋅ 2 21 ⋅ 22 . This simplifies to"
+    "hint": "Check where Zia and the bus are when Zia reaches a stop.",
+    "big_hint": "Zia reaches successive stops at 5, 10, and 15 minutes.",
+    "explanation": "At 15 minutes Zia is at stop 6 and the bus is at stop 5, so she waits. The bus arrives 2 minutes later: 17 minutes."
   },
   {
     "id": 23,
-    "type": "Algebra",
-    "question": "A or △ ◯ is placed in each of the nine squares in a 3 × 3 grid. Shown below is a sample configuration with three ’s in a line. △ How many configurations will have three △ ’s in a line and three ’s in a line? ◯",
+    "type": "multiple_choice",
+    "question": "Each square in a 3×3 grid contains either a triangle or a circle. How many configurations have three triangles in a line and three circles in a line?",
     "options": [
       "39",
       "42",
@@ -295,12 +363,14 @@
       "96"
     ],
     "answer": 3,
-    "explanation": "Small hint: Check Zia’s decision only when she reaches a stop Big hint: Compare positions at , 5 10 , and minutes"
+    "hint": "Separate the cases by the number of triangles, from 3 through 6.",
+    "big_hint": "Use symmetry between triangles and circles.",
+    "explanation": "There are 6 configurations with 3 triangles, 36 with 4, 36 with 5, and 6 with 6. Total = 84."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "The figure below shows a polygon ABCDEF GH, triangles. When cut out and folded on the dotted lines, the polygon forms a triangular prism. Suppose that: consisting of rectangles and right AH = EF = 8 GH = 14. and What is the volume of the prism?",
+    "type": "multiple_choice",
+    "question": "A polygon made of rectangles and right triangles is folded along dotted lines to form a triangular prism. Given AH=EF=8 and GH=14, what is the volume of the prism?",
     "options": [
       "112",
       "128",
@@ -309,20 +379,24 @@
       "288"
     ],
     "answer": 2,
-    "explanation": "25"
+    "hint": "Find the right-triangle base of the prism.",
+    "big_hint": "The base is a right triangle with legs 6 and 8; the prism length is 8.",
+    "explanation": "The base area is (6×8)/2=24. The volume is 24×8=192. The original question includes a net diagram."
   },
   {
     "id": 25,
-    "type": "Probability & Counting",
-    "question": "A cricket randomly hops between 4 leaves with equal probability. After 4 returned to the leaf where it started? Express your answer as a common fraction. 3 hops, what is the probability that the cricket has leaves, on each turn hopping to one of the other",
+    "type": "multiple_choice",
+    "question": "A cricket hops among four leaves, each time moving to one of the other three leaves with equal probability. After four hops, what is the probability that it has returned to its starting leaf?",
     "options": [
-      "2 9",
-      "19 80",
-      "20 81",
-      "1 4",
-      "7 27"
+      "2/9",
+      "19/80",
+      "20/81",
+      "1/4",
+      "7/27"
     ],
     "answer": 4,
-    "explanation": "Thus, the correct answer is B. 17. If n is an even positive integer, the double factorial notation to 2 n. of all the even integers from For example: n!! represents the product 8!! = 2 × 4 × 6 × 8 What is the units digit of the following sum? 2!! + 4!! + 6!! + ⋯ + 2018!! + 2020!! + 2022!! A B C D E"
+    "hint": "Track only whether the cricket is on its starting leaf.",
+    "big_hint": "If it is away from the start, the next hop returns with probability 1/3.",
+    "explanation": "The return probabilities are p0=1, p1=0, p2=1/3, p3=2/9, and p4=(1−2/9)/3=7/27."
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "Probability & Counting",
-    "question": "An amusement park has a collection of scale models, with a ratio of 1 : 20, of buildings and other sights from around the country. The height of the United States Capitol is feet. What is the height in feet of its replica at this park, rounded to the nearest 289 whole number?",
+    "type": "Ratio & Proportion",
+    "question": "An amusement park has a collection of scale models, with a ratio of 1:20, of buildings and other sights from around the country. The height of the United States Capitol is 289 feet. What is the height in feet of its replica at this park, rounded to the nearest whole number?",
     "options": [
       "14",
       "15",
@@ -11,26 +11,30 @@
       "20"
     ],
     "answer": 0,
-    "explanation": "1 +"
+    "hint": "A 1:20 scale means the replica height is the real height divided by 20.",
+    "big_hint": "Divide 289 by 20, then round to the nearest whole foot.",
+    "explanation": "The model's height is 289 ÷ 20 = 14.45 feet. Rounded to the nearest whole number, this is 14 feet, so the answer is A."
   },
   {
     "id": 2,
-    "type": "General",
-    "question": "What is the value of the product 1 1 + 1 1 ⋅ 1 + 2 ) ) ( 1 ⋅ 1 + ( 3 1 ⋅ 1 + 5 ( ) ( ) 1 ⋅ 1 + 4 1 6 ⋅ 1 + ? ) ) ( (",
+    "type": "Fractions & Telescoping Products",
+    "question": "What is the value of the product (1 + 1/1) × (1 + 1/2) × (1 + 1/3) × (1 + 1/4) × (1 + 1/5) × (1 + 1/6)?",
     "options": [
-      "7 6",
-      "4 3",
-      "7 2",
+      "7/6",
+      "4/3",
+      "7/2",
       "7",
       "8"
     ],
     "answer": 3,
-    "explanation": ") ) ("
+    "hint": "Rewrite each factor 1 + 1/n as (n + 1)/n.",
+    "big_hint": "After rewriting, consecutive numerators and denominators cancel in a telescoping product.",
+    "explanation": "Rewrite the product as (2/1)(3/2)(4/3)(5/4)(6/5)(7/6). All intermediate factors cancel, leaving 7. Thus the correct answer is D."
   },
   {
     "id": 3,
-    "type": "Geometry",
-    "question": "Students Arn, Bob, Cyd, Dan, Eve, and Fon are arranged in that order in a circle. They start counting: Arn first, then Bob, and so forth. When the number contains a ) or is a multiple of digit (such as continues. Who is the last one present in the circle? as a that person leaves the circle and the counting 47 7 7",
+    "type": "Divisibility & Simulation",
+    "question": "Students Arn, Bob, Cyd, Dan, Eve, and Fon are arranged in that order in a circle. They start counting: Arn first, then Bob, and so forth. When the number contains a 7 as a digit (such as 47) or is a multiple of 7, that person leaves the circle and the counting continues. Who is the last one present in the circle?",
     "options": [
       "Arn",
       "Bob",
@@ -39,12 +43,14 @@
       "Eve"
     ],
     "answer": 3,
-    "explanation": "1 ⋅ 1 +"
+    "hint": "Simulate only the numbers that cause someone to leave.",
+    "big_hint": "Keep the counting order after each person leaves; the next number goes to the next person still in the circle.",
+    "explanation": "The first five removal numbers are 7, 14, 17, 21, and 27. Tracking those turns gives: Arn says 7, Cyd says 14, Fon says 17, Bob says 21, and Eve says 27. Dan is the only student remaining, so D is correct."
   },
   {
     "id": 4,
-    "type": "Geometry",
-    "question": "The twelve-sided figure shown has been drawn on 1 cm × 1 cm graph paper. What is the area of the figure in cm ?2",
+    "type": "Geometry & Area",
+    "question": "The twelve-sided figure shown is drawn on 1 cm × 1 cm graph paper. What is the area of the figure in square centimeters?",
     "options": [
       "12",
       "12.5",
@@ -53,12 +59,14 @@
       "14"
     ],
     "answer": 2,
-    "explanation": "1"
+    "hint": "Enclose the figure in an easy rectangle or split it into a central square and small triangles.",
+    "big_hint": "The slanted parts form four congruent right triangles, each with area 1 square centimeter.",
+    "explanation": "Decompose the figure into a central 3 × 3 square and four surrounding right triangles. The square has area 9. Each triangle has base 2 and height 1, so its area is (2 × 1)/2 = 1. The four triangles contribute 4, giving total area 9 + 4 = 13 square centimeters. Answer C."
   },
   {
     "id": 5,
-    "type": "General",
-    "question": "What is the value of 1 + 3 + 5 + ⋯ + 2017 + 2019 2 - 4 - 6 - ⋯ - 2016 - 2018? -",
+    "type": "Arithmetic Series & Pairing",
+    "question": "What is the value of 1 + 3 + 5 + ⋯ + 2017 + 2019 − 2 − 4 − 6 − ⋯ − 2016 − 2018?",
     "options": [
       "-1010",
       "-1009",
@@ -67,12 +75,14 @@
       "1010"
     ],
     "answer": 4,
-    "explanation": "( ) ( )"
+    "hint": "Pair each positive odd number after 1 with the even number just before it.",
+    "big_hint": "Count how many 1s remain after pairing.",
+    "explanation": "Regroup the expression as 1 + (3 − 2) + (5 − 4) + ⋯ + (2017 − 2016) + (2019 − 2018). Every parenthesized pair equals 1, and there are 1010 terms including the initial 1. The sum is 1010, so E is correct."
   },
   {
     "id": 6,
-    "type": "Algebra",
-    "question": "On a trip to the beach, Anh traveled miles on the highway and 50 miles on a coastal 10 access road. He drove three times as fast on the highway as on the coastal road. If Anh minutes driving on the coastal road, how many minutes did his entire trip 30 spent take?",
+    "type": "Rate, Distance & Time",
+    "question": "On a trip to the beach, Anh traveled 50 miles on the highway and 10 miles on a coastal access road. He drove three times as fast on the highway as on the coastal road. If Anh spent 30 minutes driving on the coastal road, how many minutes did his entire trip take?",
     "options": [
       "50",
       "70",
@@ -81,20 +91,14 @@
       "100"
     ],
     "answer": 2,
-    "explanation": "⋅ 1 + ? ) ) ( ( A B C D E"
+    "hint": "Use the coastal-road information to find Anh’s coastal-road speed.",
+    "big_hint": "The highway speed is three times the coastal-road speed, so use the 50 highway miles to find the highway travel time.",
+    "explanation": "Anh's coastal speed is 10/30 = 1/3 mile per minute. His highway speed is three times that, or 1 mile per minute, so driving 50 highway miles takes 50 minutes. Adding the 30 minutes on the coastal road gives 80 minutes. Answer C."
   },
   {
     "id": 7,
-    "type": "Number Theory",
-    "question": "The -digit number 5 2 0 1 8 U is divisible by",
-    "options": [],
-    "answer": 1,
-    "explanation": "6"
-  },
-  {
-    "id": 9,
-    "type": "Number Theory",
-    "question": "What is the remainder when this number is divided by 8?",
+    "type": "Divisibility & Modular Arithmetic",
+    "question": "The 5-digit number 2018U is divisible by 9. What is the remainder when this number is divided by 8?",
     "options": [
       "1",
       "3",
@@ -103,12 +107,14 @@
       "7"
     ],
     "answer": 1,
-    "explanation": "What is the remainder when this number is divided by 8? A B C D E"
+    "hint": "Use the divisibility-by-9 rule to determine U.",
+    "big_hint": "Because 1000 is divisible by 8, only the last three digits matter when dividing by 8.",
+    "explanation": "The digit sum is 2 + 0 + 1 + 8 + U = 11 + U. The only multiple of 9 from 11 through 20 is 18, so U = 7. Since 1000 is divisible by 8, the remainder is determined by 187. As 187 = 8 × 23 + 3, the remainder is 3. Answer B."
   },
   {
     "id": 8,
-    "type": "Probability & Counting",
-    "question": "Mr. Garcia asked the members of his health class how many days last week they exercised for at least graph, where the heights of the bars represent the number of students. minutes. The results are summarized in the following bar 30 What was the mean number of days of exercise last week reported by the students in Mr. Garcia’s class? Give your answer as a decimal rounded to the nearest hundredth.",
+    "type": "Statistics & Weighted Mean",
+    "question": "Mr. Garcia asked the members of his health class how many days last week they exercised for at least 30 minutes. The bar graph gives the number of students for each number of days. The bar heights for 1 through 7 days are 1, 3, 2, 6, 8, 3, and 2 students, respectively. What was the mean number of days of exercise reported? Give your answer as a decimal rounded to the nearest hundredth.",
     "options": [
       "3.50",
       "3.57",
@@ -117,62 +123,94 @@
       "5.00"
     ],
     "answer": 2,
-    "explanation": "12"
+    "hint": "Compute the weighted average from the bar heights.",
+    "big_hint": "First find the total number of students, then find the total number of reported exercise days.",
+    "explanation": "There are 1 + 3 + 2 + 6 + 8 + 3 + 2 = 25 students. The total reported exercise days are 1×1 + 2×3 + 3×2 + 4×6 + 5×8 + 6×3 + 7×2 = 109. The mean is 109/25 = 4.36 days. Answer C."
+  },
+  {
+    "id": 9,
+    "type": "Geometry & Tiling",
+    "question": "Tyler is tiling the floor of his 12-foot by 16-foot living room. He plans to place one-foot by one-foot square tiles to form a border along the edges of the room and to fill in the rest of the floor with two-foot by two-foot square tiles. How many tiles will he use?",
+    "options": [
+      "48",
+      "87",
+      "91",
+      "96",
+      "120"
+    ],
+    "answer": 1,
+    "hint": "Count the 1-foot border tiles first, being careful not to double-count the corners.",
+    "big_hint": "After removing a 1-foot border, the remaining rectangle is 10 feet by 14 feet.",
+    "explanation": "The border uses 16 + 12 + 16 + 12 − 4 = 52 one-foot tiles; subtract 4 because the corners were counted twice. The interior is 10 × 14 = 140 square feet, which takes 140/4 = 35 two-foot tiles. Total: 52 + 35 = 87 tiles. Answer B."
   },
   {
     "id": 10,
-    "type": "Probability & Counting",
+    "type": "Means & Fractions",
     "question": "The harmonic mean of a set of non-zero numbers is the reciprocal of the average of the reciprocals of the numbers. What is the harmonic mean of 1, 2, and 4? Express your answer as a common fraction.",
     "options": [
-      "3 7",
-      "7 12",
-      "12 7",
-      "7 4",
-      "7 3"
+      "3/7",
+      "7/12",
+      "12/7",
+      "7/4",
+      "7/3"
     ],
     "answer": 2,
-    "explanation": "access road. He drove three times as fast on the highway as on the coastal road. If Anh minutes driving on the coastal road, how many minutes did his entire trip"
+    "hint": "Average the reciprocals of 1, 2, and 4.",
+    "big_hint": "The harmonic mean is the reciprocal of that average.",
+    "explanation": "The reciprocals are 1, 1/2, and 1/4. Their average is (1 + 1/2 + 1/4)/3 = (7/4)/3 = 7/12. The harmonic mean is the reciprocal, 12/7. Answer C."
   },
   {
     "id": 11,
     "type": "Probability & Counting",
-    "question": "Abby, Bridget, and four of their classmates will be seated in two rows of three for a group picture, as shown. X X X X X X If the seating positions are assigned randomly, what is the probability that Abby and Bridget are adjacent to each other in the same row or the same column? Express your answer as a common fraction.",
+    "question": "Abby, Bridget, and four of their classmates will be seated in two rows of three for a group picture. If the seating positions are assigned randomly, what is the probability that Abby and Bridget are adjacent to each other in the same row or the same column? Express your answer as a common fraction.",
     "options": [
-      "1 3",
-      "2 5",
-      "7 15",
-      "1 2",
-      "2 3"
+      "1/3",
+      "2/5",
+      "7/15",
+      "1/2",
+      "2/3"
     ],
     "answer": 2,
-    "explanation": "so 20 18, U = 7. is Since 1000 187, and is divisible by 8, 187 = 8 ⋅ 23 + 3. only the last three digits matter. The last three digits give The correct answer is B. 8. Mr. Garcia asked the members of his health class how many days last week they exercised for at least graph, where the heights of the bars represent the number of students. minutes. The results are summarized in the following bar"
+    "hint": "Consider only which pair of seats the two students occupy, regardless of which student sits where.",
+    "big_hint": "Count the adjacent pairs by row and by column.",
+    "explanation": "There are 4 horizontal adjacent pairs (two in each row) and 3 vertical adjacent pairs (one in each column), for 7 favorable pairs. The total number of unordered pairs of seats is 6×5/2 = 15. The probability is 7/15, so C is correct."
   },
   {
     "id": 12,
-    "type": "Number Theory",
-    "question": "The clock in Sri’s car, which is not accurate, gains time at a constant rate. One day as he begins shopping he notes that his car clock and his watch (which is accurate) both say noon. When he is done shopping, his watch says 12:00 Later that day, Sri loses his watch. He looks at his car clock and it says 7:00. 12:35. What is the actual time? Give the hour and two-digit minute separated by a colon. and his car clock says 12:30 Omit a.m. or p.m.",
+    "type": "Rates & Clock Problems",
+    "question": "The clock in Sri’s car gains time at a constant rate. At the start of shopping, both his car clock and accurate watch say 12:00 noon. When he finishes, his watch says 12:30 and his car clock says 12:35. Later, his car clock says 7:00. What is the actual time? Give the hour and two-digit minute separated by a colon; omit a.m. or p.m.",
     "options": [
-      "5 : 50",
-      "6 : 00",
-      "6 : 30",
-      "6 : 55",
-      "8 : 10"
+      "5:50",
+      "6:00",
+      "6:30",
+      "6:55",
+      "8:10"
     ],
     "answer": 1,
-    "explanation": "12.5"
+    "hint": "Compare how much time the car clock gains to how much real time passes.",
+    "big_hint": "The car clock’s 35 minutes correspond to 30 actual minutes.",
+    "explanation": "During 30 real minutes, the car clock advances 35 minutes. Thus, each car-clock minute represents 30/35 = 6/7 of a real minute. From 12:00 to 7:00 the car clock advances 420 minutes, corresponding to 420×6/7 = 360 real minutes, or 6 hours. The actual time is 6:00. Answer B."
   },
   {
     "id": 13,
-    "type": "Probability & Counting",
-    "question": "Laila took five math tests, each worth a maximum of 100 points. Laila’s score on each test was an integer between first four tests, and she received a higher score on the last test. Her average score on How many values are possible for Laila’s score on the last test? the five tests was inclusive. Laila received the same score on the 100, and 0",
-    "options": [],
+    "type": "Algebra & Modular Arithmetic",
+    "question": "Laila took five math tests, each worth a maximum of 100 points. Her score on each test was an integer from 0 to 100 inclusive. She received the same score on the first four tests and a higher score on the last test. Her average score was 82. How many values are possible for her score on the last test?",
+    "options": [
+      "4",
+      "5",
+      "9",
+      "10",
+      "18"
+    ],
     "answer": 0,
-    "explanation": "13.5"
+    "hint": "Let f be the repeated score on the first four tests and l be the last test score.",
+    "big_hint": "Use 4f + l = 410 and the fact that l is larger than the average.",
+    "explanation": "The total score is 5×82 = 410, so 4f + l = 410. Since l > f, the average 82 is less than l; also l ≤ 100. Because 410 leaves remainder 2 when divided by 4, l must be congruent to 2 modulo 4. The possibilities between 82 and 100 are 86, 90, 94, and 98. There are 4 values, so A is correct."
   },
   {
     "id": 14,
-    "type": "Number Theory",
-    "question": "Let N be the greatest five-digit number whose digits have a product of 120. What is the sum of the digits of N ?",
+    "type": "Number Theory & Optimization",
+    "question": "Let N be the greatest five-digit number whose digits have a product of 120. What is the sum of the digits of N?",
     "options": [
       "15",
       "16",
@@ -181,40 +219,46 @@
       "20"
     ],
     "answer": 3,
-    "explanation": "15"
+    "hint": "To maximize the five-digit number, maximize the digits from left to right.",
+    "big_hint": "Each chosen digit must divide the remaining required product.",
+    "explanation": "Maximize each digit from left to right while keeping the remaining product achievable. The largest first digit below 10 dividing 120 is 8, leaving 15. The largest next digit dividing 15 is 5, leaving 3. The next digit is 3, leaving 1 for the final two digits. Thus N = 85311 and its digit sum is 8 + 5 + 3 + 1 + 1 = 18. Answer D."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "In the diagram below, a diameter of each of the two smaller circles is a radius of the larger circle. If the two smaller circles have a combined area of square unit, then what 1 is the area of the shaded region, in square units?",
+    "type": "Circle Geometry & Area Scaling",
+    "question": "In the diagram, a diameter of each of the two smaller circles is a radius of the larger circle. If the two smaller circles have a combined area of 1 square unit, what is the area of the shaded region, in square units?",
     "options": [
-      "1 4",
-      "1 3",
-      "1 2",
+      "1/4",
+      "1/3",
+      "1/2",
       "1",
-      "π 2"
+      "π/2"
     ],
     "answer": 3,
-    "explanation": "The correct answer is C. 12. The clock in Sri’s car, which is not accurate, gains time at a constant rate. One day as he begins shopping he notes that his car clock and his watch (which is accurate) both say noon. When he is done shopping, his watch says 12:00 Later that day, Sri loses his watch. He looks at his car clock and it says 7:00. 12:35. What is the actual time? Give the hour and two-digit minute separated by a colon. Omit a.m. or p.m. and his car clock says 12:30 A B C D E 5 : 50 6 : 00 6 : 30 6 : 55 8 : 10 Small hint: Compare how much time the car clock gains to how much real time passes. Big hint: The car clock’s minutes correspond to"
+    "hint": "Compare the radius of a smaller circle to the radius of the larger circle.",
+    "big_hint": "Area scales by the square of the scale factor.",
+    "explanation": "Each smaller circle has radius half the larger circle's radius, so each smaller circle has one-fourth the large circle's area. Together, the two smaller circles have half the large circle's area. Since their combined area is 1, the large circle's area is 2. The shaded area is 2 − 1 = 1 square unit. Answer D."
   },
   {
     "id": 16,
-    "type": "Probability & Counting",
-    "question": "Professor Chang has nine different language books lined up on a bookshelf: two Arabic, three German, and four Spanish. How many ways are there to arrange the nine books on the shelf keeping the Arabic books together and keeping the Spanish books together?",
+    "type": "Combinatorics & Permutations",
+    "question": "Professor Chang has nine different language books lined up on a bookshelf: two Arabic, three German, and four Spanish. How many ways are there to arrange the nine books while keeping the Arabic books together and the Spanish books together?",
     "options": [
       "1440",
       "2880",
       "5760",
-      "182,440",
-      "362,880"
+      "182440",
+      "362880"
     ],
     "answer": 2,
-    "explanation": "18"
+    "hint": "Treat the two Arabic books as one block and the four Spanish books as one block.",
+    "big_hint": "Arrange the five objects, then arrange the books within the Arabic and Spanish blocks.",
+    "explanation": "Treat the Arabic books as one block and the Spanish books as one block. Together with the three distinct German books, there are five objects to arrange, giving 5! orders. The Arabic books can be arranged internally in 2! ways and the Spanish books in 4! ways. Total: 5!×2!×4! = 5760. Answer C."
   },
   {
     "id": 17,
-    "type": "Algebra",
-    "question": "Bella begins to walk from her house toward her friend Ella’s house. At the same time, Ella begins to ride her bicycle toward Bella’s house. They each maintain a constant speed, and Ella rides miles, which is is 5 10,560 2 times as fast as Bella walks. The distance between their houses feet, and Bella covers feet with each step. How many 1 2 2 steps will Bella take by the time she meets Ella?",
+    "type": "Rate, Ratio & Unit Conversion",
+    "question": "Bella begins to walk from her house toward her friend Ella’s house. At the same time, Ella rides her bicycle toward Bella’s house. Ella rides 5 times as fast as Bella walks. The distance between their houses is 2 miles, or 10,560 feet, and Bella covers 2 1/2 feet with each step. How many steps will Bella take by the time she meets Ella?",
     "options": [
       "704",
       "845",
@@ -223,11 +267,13 @@
       "3520"
     ],
     "answer": 0,
-    "explanation": ", and Eve says"
+    "hint": "Since Ella is 5 times as fast as Bella, split the distance in the ratio 1:5.",
+    "big_hint": "After finding Bella’s walking distance in feet, divide by 2 1/2 feet per step.",
+    "explanation": "Their distances before meeting are in the ratio 1:5, so Bella walks 1/6 of 10,560 feet, which is 1,760 feet. At 2.5 feet per step, she takes 1,760/2.5 = 704 steps. Answer A."
   },
   {
     "id": 18,
-    "type": "Probability & Counting",
+    "type": "Prime Factorization & Factor Counting",
     "question": "How many positive factors does 23,232 have?",
     "options": [
       "9",
@@ -237,12 +283,14 @@
       "42"
     ],
     "answer": 4,
-    "explanation": "Small hint: Let the repeated score be f and the last test score be . l Big hint: Use 4f + l = 410 and the fact that l is larger than the average. Solution: Since the average score on the five tests is be 5 ⋅ 82 = 410. 82, the total score of those five tests must Now, let f be the score on the first"
+    "hint": "Prime-factorize 23,232.",
+    "big_hint": "If n = p^a q^b r^c, its number of positive factors is (a + 1)(b + 1)(c + 1).",
+    "explanation": "The prime factorization is 23,232 = 2^6 × 3 × 11^2. A factor can use exponents 0 through 6 for 2, 0 through 1 for 3, and 0 through 2 for 11. The number of positive factors is (6+1)(1+1)(2+1) = 42. Answer E."
   },
   {
     "id": 19,
-    "type": "Probability & Counting",
-    "question": "In a sign pyramid a cell gets a “+” if the two cells below it have the same sign, and it gets a “-” if the two cells below it have different signs. The diagram below illustrates a sign pyramid with four levels. How many possible ways are there to fill the four cells in the bottom row to produce a “+” at the top of the pyramid?",
+    "type": "Logic & Counting",
+    "question": "In a sign pyramid, a cell gets a + if the two cells below it have the same sign, and a − if the two cells below it have different signs. How many possible ways are there to fill the four cells in the bottom row to produce a + at the top of the pyramid?",
     "options": [
       "2",
       "4",
@@ -251,26 +299,30 @@
       "16"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "If you know one lower cell and the cell above a pair, the other lower cell is forced.",
+    "big_hint": "Work downward from the top, counting how many choices appear at each new row.",
+    "explanation": "For any cell above a pair, choosing the left lower sign determines the right lower sign. Starting from the fixed + at the top, there are 2 choices for the row below, 2 choices for the third row, and 2 choices for the bottom row. Thus there are 2×2×2 = 8 possible bottom rows. Answer C."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "In △ABC, ∥DE BC CDEF a point E and point is on BC F to the area of △ABC? is on AB with AE = 1 and Point D is on AC so that so that ∥EF What is the ratio of the area of Express your answer as a common fraction. EB = 2. .AC",
+    "type": "Similar Triangles & Area Ratios",
+    "question": "In triangle ABC, point E is on AB with AE = 1 and EB = 2. Point D is on AC so that DE is parallel to BC, and point F is on BC so that EF is parallel to AC. What is the ratio of the area of quadrilateral CDEF to the area of triangle ABC? Express your answer as a common fraction.",
     "options": [
-      "4 9",
-      "1 2",
-      "5 9",
-      "3 5",
-      "2 3"
+      "4/9",
+      "1/2",
+      "5/9",
+      "3/5",
+      "2/3"
     ],
     "answer": 0,
-    "explanation": "Small hint: A 1 : 20 scale means the replica height is the real height divided by ."
+    "hint": "Use similarity from the two parallel-line conditions.",
+    "big_hint": "Compare the areas of the two small corner triangles to the area of triangle ABC.",
+    "explanation": "Let the area of triangle ABC be t. Since AE/AB = 1/3, triangle ADE is similar to ABC with area t/9. Since EB/AB = 2/3, triangle EFB is similar to ABC with area 4t/9. The quadrilateral CDEF is the remaining area: t − t/9 − 4t/9 = 4t/9. The required ratio is 4/9. Answer A."
   },
   {
     "id": 21,
-    "type": "Number Theory",
-    "question": "How many positive three-digit integers have a remainder of 2 when divided by a 6, remainder of 5 when divided by 9, and a remainder of when divided by 7 11?",
+    "type": "Number Theory & Least Common Multiple",
+    "question": "How many positive three-digit integers have a remainder of 2 when divided by 6, a remainder of 5 when divided by 9, and a remainder of 7 when divided by 11?",
     "options": [
       "1",
       "2",
@@ -279,12 +331,14 @@
       "5"
     ],
     "answer": 4,
-    "explanation": "."
+    "hint": "Each remainder condition says the number is 4 less than a multiple of the divisor.",
+    "big_hint": "Count three-digit numbers of the form 198k − 4.",
+    "explanation": "Each remainder is 4 less than its divisor, so x + 4 is divisible by 6, 9, and 11. Their least common multiple is 198, so x + 4 is a multiple of 198. For a three-digit x, 104 ≤ x+4 ≤ 1003. The multiples are 198, 396, 594, 792, and 990, giving 5 values. Answer E."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "Point F . E is the midpoint of side CD in square ABCD, and BE meets diagonal AC at The area of quadrilateral AF ED 45. is What is the area of ABCD?",
+    "type": "Geometry & Area",
+    "question": "Point E is the midpoint of side CD in square ABCD, and BE meets diagonal AC at F. The area of quadrilateral AFED is 45. What is the area of square ABCD?",
     "options": [
       "100",
       "108",
@@ -293,40 +347,46 @@
       "144"
     ],
     "answer": 1,
-    "explanation": ""
+    "hint": "Let the square have side length s.",
+    "big_hint": "Find the small triangle cut from triangle ACD, then subtract it from half the square.",
+    "explanation": "Let the side length be s. Similar triangles give FH = CH = s/3, where H is the perpendicular foot from F to BC. Triangle EFC has base EC = s/2 and height s/3, so its area is s²/12. Thus area(AFED) = area(ACD) − area(EFC) = s²/2 − s²/12 = 5s²/12. Setting this equal to 45 gives s² = 108, the area of the square. Answer B."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "From a regular octagon, a triangle is formed by connecting three randomly chosen vertices of the octagon. What is the probability that at least one of the sides of the triangle is also a side of the octagon? Express your answer as a common fraction.",
+    "type": "Combinatorics & Complementary Probability",
+    "question": "From a regular octagon, a triangle is formed by connecting three randomly chosen vertices. What is the probability that at least one side of the triangle is also a side of the octagon? Express your answer as a common fraction.",
     "options": [
-      "2 7",
-      "5 42",
-      "11 14",
-      "5 7",
-      "6 7"
+      "2/7",
+      "5/42",
+      "11/14",
+      "5/7",
+      "6/7"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "Use complementary counting: count triangles with no adjacent chosen vertices.",
+    "big_hint": "After fixing one vertex, count the positive gaps around the octagon between the chosen vertices.",
+    "explanation": "Count the complement: triangles with no two chosen vertices adjacent. Let x, y, z be the positive numbers of unchosen vertices in the three gaps. Then x+y+z=5, which has 6 positive integer solutions. There are 8 choices for a starting vertex, and each triangle is counted from each of its 3 vertices, so the complement has 8×6/3 = 16 triangles. There are C(8,3)=56 total triangles. The desired probability is 1−16/56 = 5/7. Answer D."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "In the cube midpoints of edges ABCDEF GH and F B with opposite vertices ,HD respectively. Let C R and and E, J I be the ratio of the area of the are the cross-section EJCI your answer as a common fraction. to the area of one of the faces of the cube. What is R ?2 Express",
+    "type": "3D Geometry & Pythagorean Theorem",
+    "question": "In cube ABCDEFGH with opposite vertices C and E, J and I are the midpoints of edges FB and HD, respectively. Let R be the ratio of the area of cross-section EJCI to the area of one face of the cube. What is R²? Express your answer as a common fraction.",
     "options": [
-      "5 4",
-      "4 3",
-      "3 2",
-      "25 16",
-      "9 4"
+      "5/4",
+      "4/3",
+      "3/2",
+      "25/16",
+      "9/4"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "The quadrilateral EJCI is a rhombus, so use its diagonals.",
+    "big_hint": "Express the diagonals IJ and CE in terms of the cube side length.",
+    "explanation": "Let the cube edge length be s. EJCI is a rhombus, whose area is half the product of its diagonals. The diagonals are IJ = s√2 and CE = s√3. Thus its area is (1/2)(s√2)(s√3) = s²√6/2. Dividing by a face area s² gives R = √(3/2), so R² = 3/2. Answer C."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "How many perfect cubes lie between 2 +8 1 and 2 +18 1, inclusive?",
+    "type": "Perfect Powers & Counting",
+    "question": "How many perfect cubes lie between 2^8 + 1 and 2^18 + 1, inclusive?",
     "options": [
       "4",
       "9",
@@ -335,6 +395,8 @@
       "58"
     ],
     "answer": 4,
-    "explanation": "The total number of reported exercise days is 1 ⋅ 1 + 2 ⋅ 3 + 3 ⋅ 2 + 4 ⋅ 6 + 5 ⋅ 8 + 6 ⋅ 3 + 7 ⋅ 2 = 109. The mean is 109 =25 Thus, C is the correct answer. 4.36 days. 9. Tyler is tiling the floor of his foot living room. He plans to place one-foot by one-foot square tiles to form a border along the edges of the room and to fill in the rest of the floor with two-foot by two-foot square tiles. How many tiles will he use? foot by"
+    "hint": "A perfect cube in the interval has the form n³.",
+    "big_hint": "Compare the bounds to 6³, 7³, 64³, and 65³.",
+    "explanation": "The lower bound is 2^8+1 = 257. Since 6³ = 216 < 257 < 343 = 7³, the smallest cube is 7³. The upper bound is 2^18+1; since 64³ = 2^18 and 65³ is larger, the largest cube not exceeding the bound is 64³. Thus n ranges from 7 through 64, giving 64−7+1 = 58 cubes. Answer E."
   }
 ]

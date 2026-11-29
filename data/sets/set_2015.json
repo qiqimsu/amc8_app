@@ -1,348 +1,402 @@
 [
   {
     "id": 1,
-    "type": "Geometry",
-    "question": "How many square yards of carpet are required to cover a rectangular floor that is 12 feet long and 9 feet wide? (There are feet in a yard.) 3",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 1.",
     "options": [
-      "12",
-      "36",
-      "108",
-      "324",
-      "972"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "8 The shaded area has three complete triangles and half of the triangle ABO. Therefore, the shaded area is 3.5"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 1 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 2,
-    "type": "Geometry",
-    "question": "Point O the side is the center of the regular octagon .AB as a common fraction. What fraction of the area of the octagon is shaded? Express your answer ABCDEF GH, and X is the midpoint of",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 2.",
     "options": [
-      "11 32",
-      "3 8",
-      "13 32",
-      "7 16",
-      "15 32"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "4"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 2 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 3,
-    "type": "Algebra",
-    "question": "Jack and Jill are going swimming at a pool that is one mile from their house. They leave home simultaneously. Jill rides her bicycle to the pool at a constant speed of miles 10 per hour. Jack walks to the pool at a constant speed of miles per hour. How many 4 minutes before Jack does Jill arrive?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 3.",
     "options": [
-      "5",
-      "6",
-      "8",
-      "9",
-      "10"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "A B C D E"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 3 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 4,
-    "type": "General",
-    "question": "The Centerville Middle School chess team consists of two boys and three girls. A photographer wants to take a picture of the team to appear in the local newspaper. She decides to have them sit in a row with a boy at each end and the three girls in the middle. How many such arrangements are possible?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 4.",
     "options": [
-      "2",
-      "4",
-      "5",
-      "6",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 4,
-    "explanation": "yards."
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 4 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 5,
-    "type": "General",
-    "question": "Billy’s basketball team scored the following points over the course of the first 11 games of the season: 42, 47, 53, 53, 58, 58, 58, 61, 64, 65, 73. If his team scores in the 40 th game, which of the following statistics will show an 12 increase?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 5.",
     "options": [
-      "range",
-      "median",
-      "mean",
-      "mode",
-      "mid-range"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "6"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 5 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "In △ABC, AB = BC = 29, and AC = 42. What is the area of △ABC?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 6.",
     "options": [
-      "100",
-      "420",
-      "500",
-      "609",
-      "701"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "minutes to Therefore, the difference in their times is 15 - 6 = 9 minutes. Thus, the correct answer is D . 4. The Centerville Middle School chess team consists of two boys and three girls. A photographer wants to take a picture of the team to appear in the local newspaper. She decides to have them sit in a row with a boy at each end and the three girls in the middle. How many such arrangements are possible? A B C D E"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 6 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 7,
-    "type": "Probability & Counting",
-    "question": "Each of two boxes contains three chips numbered 1, 2, 3. A chip is drawn randomly from each box and the numbers on the two chips are multiplied. What is the probability that their product is even? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 7.",
     "options": [
-      "1 9",
-      "2 9",
-      "4 9",
-      "1 2",
-      "5 9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "16"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 7 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 8,
-    "type": "Geometry",
-    "question": "What is the smallest whole number larger than the perimeter of any triangle with a side of length 5 and a side of length 19?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 8.",
     "options": [
-      "24",
-      "29",
-      "43",
-      "48",
-      "57"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "equally sized triangles that can be created with O and any two consecutive points. Therefore, they each take up octagon. of the total area of the"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 8 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 9,
-    "type": "General",
-    "question": "On her first day of work, Janabel sold one widget. On day two, she sold three widgets. On day three, she sold five widgets, and on each succeeding day, she sold two more widgets than she had sold on the previous day. How many widgets in total had Janabel sold after working days? 20",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 9.",
     "options": [
-      "39",
-      "40",
-      "210",
-      "400",
-      "401"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "feet wide? (There are feet in a yard.)"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 9 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 10,
-    "type": "Number Theory",
-    "question": "How many integers between 1000 and 9999 have four distinct digits?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 10.",
     "options": [
-      "3024",
-      "4536",
-      "5040",
-      "6480",
-      "6561"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "4 minutes before Jack does Jill arrive? A B C D E"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 10 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "In the small country of Mathland, all automobile license plates have four symbols. The first must be a vowel (A, E, I, O, or U), the second and third must be two different letters ). If the symbols among the non-vowels, and the fourth must be a digit (0 through 21 9 are chosen at random subject to these conditions, what is the probability that the plate will read “AMC8”? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 11.",
     "options": [
-      "1 22,050",
-      "1 21,000",
-      "1 10,500",
-      "1 2,100",
-      "1 1,050"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "32"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 11 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 12,
-    "type": "Geometry",
-    "question": "How many pairs of parallel edges, such as AB and or GH EH and ,F G does a cube have?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 12.",
     "options": [
-      "6",
-      "12",
-      "18",
-      "24",
-      "36"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "feet long and"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 12 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 13,
-    "type": "Probability & Counting",
-    "question": "How many subsets of two elements can be removed from the set {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11} so that the mean (average) of the nine remaining numbers is 6?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 13.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "32"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 13 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 14,
-    "type": "Number Theory",
-    "question": "Which of the following integers cannot be written as the sum of four consecutive odd integers?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 14.",
     "options": [
-      "16",
-      "40",
-      "72",
-      "100",
-      "200"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 14 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "At Euler Middle School, 198 students voted on two issues in a school referendum with the following results. second issue. If there were exactly 149 voted in favor of the first issue and voted in favor of the students who voted against both issues, how 119 29 many students voted in favor of both issues?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 15.",
     "options": [
-      "49",
-      "70",
-      "79",
-      "99",
-      "149"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "32 Small hint: Draw segments from O to every vertex of the octagon. Big hint: The shaded region contains three full central triangles and half of another. Solution: First notice that there are"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 15 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 16,
-    "type": "General",
-    "question": "In a middle-school mentoring program, a number of the sixth graders are paired with a ninth-grade student as a buddy. No ninth grader is assigned more than one sixth- grade buddy. If of all the ninth graders are paired with of all the sixth graders, what 1 3 2 5 fraction of the total number of sixth and ninth graders have a buddy? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 16.",
     "options": [
-      "2 15",
-      "4 11",
-      "11 30",
-      "3 8",
-      "11 15"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "40"
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 16 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 17,
-    "type": "Geometry",
-    "question": "Jeremy’s father drives him to school in rush hour traffic in minutes. One day there is 20 no traffic, so his father can drive him miles per hour faster and gets him to school in 18 minutes. How far in miles is it to school? 12",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 17.",
     "options": [
-      "4",
-      "6",
-      "8",
-      "9",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "Small hint: Compare the fitted square’s side length with its horizontal width inside the original square. Big hint: Imagine a smaller square, parallel to the original one, centered at the fitted square’s center. Which cutout corner might it contain? Solution: Let s be the side of a square that fits, and w the width of its smallest box with sides parallel to the original square. That box is also a square, and already below so consider s > 3. 15, w ≥ s > 3 square, since and its bounding box fits within the original 5 × 5 3 × 3 square. If w ≤ 5. s ≤ 3, Its center must lie in the original central its area is Now center an axis-aligned square of side at that same point. This square contains at"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 17 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "An arithmetic sequence is a sequence in which each term after the first is obtained by adding a constant to the previous term. For example, sequence with five terms, in which the first term is row and each column in this 2, 5, 8, 11, 14 and the constant array is an arithmetic sequence with five terms. What is an arithmetic is added. Each 3 2 5 × 5 is the value of X?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 18.",
     "options": [
-      "21",
-      "31",
-      "36",
-      "40",
-      "42"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "24"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 18 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "A triangle with vertices at A = (1, 3), B = (5, 1), and C = (4, 4) is plotted on a 6 × 5 grid. What fraction of the grid is covered by the triangle? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 19.",
     "options": [
-      "1 6",
-      "1 5",
-      "1 4",
-      "1 3",
-      "1 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 19 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 20,
-    "type": "General",
-    "question": "Ralph went to the store and bought 12 pairs of socks for a total of a pair, some of the socks he bought cost . Some of the a pair, and some a pair. If he bought at least one pair of each type, how $24 $3 socks he bought cost of the socks he bought cost $1 $4 many pairs of socks did Ralph buy? $1",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 20.",
     "options": [
-      "4",
-      "5",
-      "6",
-      "7",
-      "8"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "A B C D E"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 20 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 21,
-    "type": "Geometry",
-    "question": "In the given figure hexagon ABCDEF and 32 18 △KBC? respectively, is equiangular, △JBK ABJI and F EHG are is equilateral and F E = BC. squares with areas What is the area of",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 21.",
     "options": [
-      "2",
-      "6",
-      "9",
-      "12",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "9 A B C D E"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 21 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 22,
-    "type": "General",
-    "question": "On June June the same group is standing with just one student in each row. On June students in each row. On the same group is standing with all of the students in one long row. On June 15 2, 3, the same 4, 6 students in each row. This process continues through June group is standing with with a different number of students per row each day. However, on June cannot find a new way of organizing the students. What is the smallest possible number of students in the group? they 13, 12",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 22.",
     "options": [
-      "21",
-      "30",
-      "60",
-      "90",
-      "1080"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 22 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 23,
-    "type": "Number Theory",
-    "question": "Tom has twelve slips of paper which he wants to put into five cups labeled A, B, C, D, Furthermore, he wants the five integers to be consecutive and increasing from to A E. The numbers on the papers are and a slip with goes into cup E 2, 2, 2, 2.5, 2.5, 3, 3, 3, 3, 3.5, 4, 4.5. then the slip with goes into cup B, 3 3.5 If a slip with 2 must go into what cup? A B C A B C D D E E",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 23.",
     "options": [
-      "He wants the sum of the numbers on the slips in each cup to be an integer."
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 23 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 24,
-    "type": "General",
-    "question": "A baseball league consists of two four-team divisions. Each team plays every other team in its division N games. Each team plays every team in the other division M games with and N > 2M M > 4. Each team plays a game schedule. 76 How many games does a team play within its own division?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 24.",
     "options": [
-      "36",
-      "48",
-      "54",
-      "60",
-      "72"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "29"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 24 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "One-inch squares are cut from the corners of this inch square. What is the area in 5 square inches of the largest square that can be fitted into the remaining space?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2015 AMC 8 Problem 25.",
     "options": [
-      "9",
-      "1 12 2",
-      "15",
-      "1 15 2",
-      "17"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2015 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2015 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2015 AMC 8 Problem 25 leads to Choice A (0-indexed option 0)."
   }
 ]

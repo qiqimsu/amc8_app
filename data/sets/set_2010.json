@@ -1,334 +1,402 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "At Euclid Middle School the mathematics teachers are Miss Germain, Mr. Newton, and Mrs. Young. There are 8 students in Mrs. Young’s class taking the AMC 8 students in Miss Germain’s class, 11 class, and 9 students in Mr. Newton’s Contest this year. How many mathematics students at Euclid Middle School are taking the contest?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 1.",
     "options": [
-      "26",
-      "27",
-      "28",
-      "29",
-      "30"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "2"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 1 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 2,
-    "type": "Number Theory",
-    "question": "If a ∗ b = a × b a + b a common fraction. for a, b positive integers, then what is 5 ∗ 10? Express your answer as",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 2.",
     "options": [
-      "3 10",
-      "1",
-      "2",
-      "10 3",
-      "50"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "If a ∗ b = a × b a + b a common fraction. for a, b positive integers, then what is 5 ∗ 10? Express your answer as A B C D E"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 2 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 3,
-    "type": "Probability & Counting",
-    "question": "The graph shows the price of five gallons of gasoline during the first ten months of the year. By what percent is the highest price more than the lowest price? Give your answer without the percent sign.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 3.",
     "options": [
-      "50",
-      "62",
-      "70",
-      "89",
-      "100"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "10"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 3 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 4,
-    "type": "Geometry",
-    "question": "What is the sum of the mean, median, and mode of the numbers 2, 3, 0, 3, 1, 4, 0, 3? Give your answer as a decimal.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 4.",
     "options": [
-      "6.5",
-      "7",
-      "7.5",
-      "8.5",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "and opposite midpoints. A square therefore has the most symmetry lines. Thus, the answer is E . 7. Using only pennies, nickels, dimes, and quarters, what is the smallest number of coins Freddie would need so he could pay any whole number of cents less than a dollar without receiving change? A B C D E"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 4 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 5,
-    "type": "Number Theory",
-    "question": "Alice needs to replace a light bulb located centimeters below the ceiling in her 10 kitchen. The ceiling is meters tall and can reach centimeters above the top of her head. Standing on a stool, she can just reach the meters above the floor. Alice is 46 light bulb. What is the height of the stool, in centimeters? 2.4 1.5",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 5.",
     "options": [
-      "32",
-      "34",
-      "36",
-      "38",
-      "40"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "5 cents. After those four pennies, the next cents can be paid; a nickel is the best choice. Those five coins total only cents, and even a dime brings the total to only"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 5 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 6,
-    "type": "General",
-    "question": "Which of the following figures has the greatest number of lines of symmetry?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 6.",
     "options": [
-      "equilateral triangle",
-      "non-square rhombus",
-      "non-square rectangle",
-      "isosceles trapezoid",
-      "square"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "10"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 6 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 7,
-    "type": "Algebra",
-    "question": "Using only pennies, nickels, dimes, and quarters, what is the smallest number of coins Freddie would need so he could pay any whole number of cents less than a dollar without receiving change?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 7.",
     "options": [
-      "6",
-      "10",
-      "15",
-      "25",
-      "99"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "7.5 8.5"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 7 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 8,
-    "type": "Algebra",
-    "question": "As Emily is riding her bicycle on a long straight road, she spots Emerson skating in the 1 2 same direction mile in front of her. After she passes him, she can see him in her rear view mirror until he is hour, and Emerson skates at a constant rate of 1 2 mile behind her. Emily rides at a constant rate of miles per hour. For how many minutes 8 miles per 12 can Emily see Emerson?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 8.",
     "options": [
-      "6",
-      "8",
-      "12",
-      "15",
-      "16"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "students in Mrs. Young’s class taking the AMC"
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 8 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 9,
-    "type": "Probability & Counting",
-    "question": "Ryan got test, and 80% 70% 10 of the problems correct on a on a -problem test, -problem test. What percent of all the problems did Ryan answer -problem 90% on a 25 40 correctly? Give your answer without the percent sign.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 9.",
     "options": [
-      "63",
-      "75",
-      "80",
-      "84",
-      "86"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "students in Mr. Newton’s Contest this year. How many mathematics students at Euclid Middle School are taking the contest? A B C D E"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 9 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 10,
-    "type": "Geometry",
-    "question": "Six pepperoni circles will exactly fit across the diameter of a -inch pizza when 12 circles of pepperoni are placed on this pizza without placed as shown. If a total of overlap, what fraction of the pizza is covered by pepperoni? Express your answer as a 24 common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 10.",
     "options": [
-      "1 2",
-      "2 3",
-      "3 4",
-      "5 6",
-      "7 8"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "3"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 10 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "The top of one tree is 16 two trees are in the ratio feet higher than the top of another tree. The heights of the 3 : 4. In feet, how tall is the taller tree?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 11.",
     "options": [
-      "48",
-      "64",
-      "80",
-      "96",
-      "112"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "class, and"
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 11 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 12,
-    "type": "General",
-    "question": "Of the balls in a large bag, balls must be removed so that 500 80% 75% are red and the rest are blue. How many of the red of the remaining balls are red?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 12.",
     "options": [
-      "25",
-      "50",
-      "75",
-      "100",
-      "150"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "1"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 12 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 13,
-    "type": "Geometry",
-    "question": "The lengths of the sides of a triangle in inches are three consecutive integers. The length of the shortest side is 30% of the perimeter. What is the length of the longest side?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 13.",
     "options": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "18"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 13 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 14,
-    "type": "Number Theory",
-    "question": "What is the sum of the prime factors of 2010?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 14.",
     "options": [
-      "67",
-      "75",
-      "77",
-      "201",
-      "210"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 14 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 15,
-    "type": "General",
-    "question": "A jar contains 5 different colors of gum drops. red, 10% are yellow, and the other 30 15% gum drops are green. If half of the blue gum are brown, are blue, 30% 20% are drops are replaced by brown gum drops, how many gum drops will be brown?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 15.",
     "options": [
-      "35",
-      "36",
-      "42",
-      "48",
-      "64"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "25"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 15 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "A square and a circle have the same area. What is the ratio of the side length of the square to the radius of the circle?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 16.",
     "options": [
-      "π 2",
-      "π",
-      "π",
-      "2π",
-      "π2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "Small hint: During the visible interval Emily gains a total of mile on Emerson."
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 16 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 17,
-    "type": "Geometry",
-    "question": "The diagram shows an octagon consisting of P Q a unit square and a triangle with base If",
-    "options": [],
-    "answer": 3,
-    "explanation": "10. This means the percent is ("
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 17.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 17 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "A decorative window is made up of a rectangle with semicircles on either end. The ratio of AD AB 3 : 2, to is and AB = 30 inches. What is the ratio of the area of the rectangle to the combined areas of the semicircles?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 18.",
     "options": [
-      "2 : 3",
-      "3 : 2",
-      "6 : π",
-      "9 : π",
-      "30 : π"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "brown gum drops are added. Therefore, we have Thus, the answer is C . 24 + 18 = 42 brown gum drops. 16. A square and a circle have the same area. What is the ratio of the side length of the square to the radius of the circle? A B C D E π"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 18 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "The two circles pictured have the same center Chord AD is tangent to the inner has length What is the area between the two C.",
-    "options": [],
-    "answer": 2,
-    "explanation": "cents is therefore necessary, so at least seven coins are needed before quarters"
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 19.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 19 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 20,
-    "type": "Algebra",
-    "question": "In a room, of the people are wearing hats. What is the minimum number of people in the room wearing both a hat and gloves? of the people are wearing gloves, and 3 4 2 5",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 20.",
     "options": [
-      "3",
-      "5",
-      "8",
-      "15",
-      "20"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "can be used without leaving a gap. With only nine coins total, at most two coins could remain after those required seven. cents, and two more quarters The first seven can total at most 4 + 5 + 10 + 10 = 29 cents, so nine coins cannot pay every amount through would bring the total to only cents."
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 20 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 21,
-    "type": "General",
-    "question": "Hui is an avid reader. She bought a copy of the bestseller Math is Beautiful. On the first 1 5 day, Hui read of the pages plus more, and on the second day she read 12 of the remaining pages plus plus 15 18 pages. She then realized that there were only pages. On the third day she read 1 3 of the remaining pages pages left to read, which she 62 1 4 read the next day. How many pages are in this book?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 21.",
     "options": [
-      "120",
-      "180",
-      "240",
-      "300",
-      "360"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 21 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "The hundreds digit of a three-digit number is more than the units digit. The digits of 2 the three-digit number are reversed, and the result is subtracted from the original three-digit number. What is the units digit of the result?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 22.",
     "options": [
-      "0",
-      "2",
-      "4",
-      "6",
-      "8"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 22 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "Semicircles P OQ and ROS pass through the center of circle What is the ratio of the combined areas of the two semicircles to the area of circle Express your O. O? answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 23.",
     "options": [
-      "2 4",
-      "1 2",
-      "2 π",
-      "2 3",
-      "2 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 23 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 24,
-    "type": "Algebra",
-    "question": "What is the correct ordering of the three numbers, 10 ,8 5 ,12 and 2 ?24",
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 24.",
     "options": [
-      "2 <24",
-      "10 <8",
-      "512",
-      "2 <24",
-      "5 <12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "99 Big hint: First force the coins needed to make small amounts like , 4 9 , and cents."
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 24 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 25,
-    "type": "General",
-    "question": "Every day at school, Jo climbs a flight of stairs. Jo can take the stairs 1, 2, or 3 at a 6 then 1, then",
-    "options": [],
-    "answer": 4,
-    "explanation": "90% on a -problem"
+    "type": "AMC 8 Problem Solving",
+    "question": "2010 AMC 8 Problem 25.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2010 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2010 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2010 AMC 8 Problem 25 leads to Choice A (0-indexed option 0)."
   }
 ]

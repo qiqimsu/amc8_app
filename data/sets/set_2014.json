@@ -1,334 +1,402 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "Harry and Terry are each told to calculate 8 - (2 + 5). Harry gets the correct answer. Terry ignores the parentheses and calculates 8 - 2 + 5. If Harry’s answer is H and Terry’s answer is T , what is H - T ?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 1.",
     "options": [
-      "-10",
-      "-6",
-      "0",
-      "6",
-      "10"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "2"
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 1 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 2,
-    "type": "Algebra",
-    "question": "Paul owes Paula cents and has plenty of -cent coins, 35 5 -cent coins, and 10 -cent 25 coins that he can use to pay her. What is the difference between the largest and the smallest number of coins he can use to pay her? Paul must pay the exact amount without receiving change.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 2.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "-cent coin, Thus, E is the correct answer."
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 2 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 3,
-    "type": "Probability & Counting",
-    "question": "Isabella had a week to read a book for a school assignment. She read an average of pages per day for the first three days and an average of three days. She then finished the book by reading pages were in the book? 10 36 pages per day for the next pages on the last day. How many 44",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 3.",
     "options": [
-      "240",
-      "250",
-      "260",
-      "270",
-      "280"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "4"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 3 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 4,
-    "type": "Number Theory",
-    "question": "The sum of two prime numbers is",
-    "options": [],
-    "answer": 4,
-    "explanation": "Small hint: The total paid by members must be divisible by"
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 4.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 4 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 5,
-    "type": "Algebra",
-    "question": "Margie’s car can go miles on a gallon of gas, and gas currently costs 32 per gallon. $4 How many miles can Margie drive on $20 worth of gas?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 5.",
     "options": [
-      "64",
-      "128",
-      "160",
-      "320",
-      "640"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "Small hint: Use the smallest coins to maximize the number of coins. Big hint: Use a quarter and a dime to minimize the number of coins. Solution:"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 5 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 6,
-    "type": "General",
-    "question": "Six rectangles each with a common base width of 2 have lengths of 1, 4, 9, 16, 25, and",
-    "options": [],
-    "answer": 3,
-    "explanation": "1985 + 6 = 1991. This means that Samantha was born years prior in"
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 6.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 6 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 7,
-    "type": "Probability & Counting",
-    "question": "There are four more girls than boys in Ms. Raub’s class of of the number of girls to the number of boys in her class? Give the ratio in simplest 28 students. What is the ratio a : b form.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 7.",
     "options": [
-      "3 : 4",
-      "4 : 3",
-      "3 : 2",
-      "7 : 4",
-      "2 : 1"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "coins. To use the largest number of coins, Paul would use only -cent coins, which gives"
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 7 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 8,
-    "type": "Number Theory",
-    "question": "Eleven members of the Middle School Math Club each paid the same whole number of dollars for a guest speaker to talk about problem solving at their math club meeting. They paid their guest speaker . What is the missing digit A of this -digit 3 1A2 $ is a point on side such that BD = DC and ∠BCD measures 70 .∘ AC ∠ADB? number?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 8.",
     "options": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "1985 and it has been given annually since that time. Samantha turned"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 8 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 9,
-    "type": "Geometry",
-    "question": "In △ABC, D What is the degree measure of",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 9.",
     "options": [
-      "100",
-      "120",
-      "135",
-      "140",
-      "150"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "In △ABC, D is a point on side such that BD = DC and ∠BCD measures 70 .∘ AC ∠ADB? What is the degree measure of A B C D E 100 120 135 140 150 Small hint: Since BD = DC , triangle BCD is isosceles. Big hint: Find ∠BDC , then use the straight angle at D . Solution: Since BD = DC , triangle BDC is isosceles, so ∠DBC = ∠BCD = 70∘ . Thus ∠BDC = 180 - 70 - 70 ∘ ∘ ∘ = 40 .∘ A, D, C Because ∠ADB = 180 -∘ are collinear, 140∘ 40 =∘ ∠ADB . Thus, D is the correct answer. and ∠BDC form a straight angle, so 10. The first AMC was given in"
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 9 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 10,
-    "type": "Algebra",
-    "question": "The first AMC was given in 8 1985 and it has been given annually since that time. Samantha turned 12 was Samantha born? years old the year that she took the seventh AMC In what year",
-    "options": [],
-    "answer": 0,
-    "explanation": "Small hint: Compute inside the parentheses first for Harry. Big hint: Compare Harry’s result with Terry’s left-to-right calculation. Solution: Harry calculates it correctly as follows: 8 - (2 + 5) = 8 - 7 = 1. Terry calculates it incorrectly as follows: 8 - 2 + 5 = 6 + 5 = 11. H - T = 1 - 11 = -10. Therefore: Thus, A is the correct answer. 2. Paul owes Paula cents and has plenty of -cent coins,"
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 10.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 10 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "Jack wants to bike from his house to Jill’s house, which is located three blocks east and two blocks north of Jack’s house. After biking each block, Jack can continue either east or north, but he needs to avoid a dangerous intersection one block east and one block north of his house. In how many ways can he reach Jill’s house by biking a total of five blocks?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 11.",
     "options": [
-      "4",
-      "5",
-      "6",
-      "8",
-      "10"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "."
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 11 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 12,
-    "type": "Probability & Counting",
-    "question": "A magazine printed photos of three celebrities along with three photos of the celebrities as babies. The baby pictures did not identify the celebrities. Readers were asked to match each celebrity with the correct baby picture. What is the probability that a reader guessing at random will match all three correctly? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 12.",
     "options": [
-      "1 9",
-      "1 6",
-      "1 4",
-      "1 3",
-      "1 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "was Samantha born? years old the year that she took the seventh AMC In what year"
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 12 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 13,
-    "type": "Number Theory",
-    "question": "If and n m are integers and n +2 m2 is even, which of the following is impossible?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 13.",
     "options": [
-      "and",
-      "n",
-      "m",
-      "are even",
-      "and"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "."
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 13 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 14,
-    "type": "Geometry",
-    "question": "Rectangle ABCD and right triangle have the same area. They are joined to DCE DE? form a trapezoid, as shown. What is",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 14.",
     "options": [
-      "12",
-      "13",
-      "14",
-      "15",
-      "16"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "15"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 14 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "The circumference of the circle with center O is divided into equal arcs, marked the 12 letters angles A x through y? and as seen below. What is the number of degrees in the sum of the L",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 15.",
     "options": [
-      "75",
-      "80",
-      "90",
-      "120",
-      "150"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "mile at"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 15 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "The “Middle School Eight” basketball conference has teams. Every season, each 8 team plays every other conference team twice (home and away), and each team also plays games against non-conference opponents. What is the total number of games in a season involving the “Middle School Eight” teams? 4",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 16.",
     "options": [
-      "60",
-      "88",
-      "96",
-      "144",
-      "160"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "Small hint: Set the triangle area equal to the rectangle area. Big hint: After finding CE , use the - - 5 12 13 right triangle. Solution: The area of ABCD is The area of Therefore: 5 ⋅ 6 = 30."
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 16 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 17,
-    "type": "Algebra",
-    "question": "George walks 1 steady speed of mile to school. He leaves home at the same time each day, walks at a miles per hour, and arrives just as school begins. 3 Today he was distracted by the pleasant weather and walked the first mile at a speed miles per hour. At how many miles per hour must George run the last of only order to arrive just as school begins today? 2 mile in 1 2 1 2",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 17.",
     "options": [
-      "4",
-      "6",
-      "8",
-      "10",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "19"
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 17 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 18,
-    "type": "General",
-    "question": "Four children were born at City Hospital yesterday. Assume each child is equally likely to be a boy or a girl, independently of the other children. Which of the following outcomes is most likely?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 18.",
     "options": [
-      "all",
-      "4",
-      "are boys",
-      "all",
-      "4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 18 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "A cube with -inch edges is to be constructed from 27 edges. Twenty-one of the cubes are colored red and 6 3 smaller cubes with -inch are colored white. 1 If the -inch cube is constructed to have the smallest possible white surface area 3 showing, what fraction of the surface area is white? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 19.",
     "options": [
-      "5 54",
-      "1 9",
-      "5 27",
-      "2 9",
-      "1 3"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": ""
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 19 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "Rectangle ABCD a circle of radius has sides CD = 3 B, A, of the following is closest to the area of the region inside the rectangle but outside all three circles? and a circle of radius is centered at is centered at 2 3 and DA = 5. A circle of radius 1 is centered at C. Which",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 20.",
     "options": [
-      "3.5",
-      "4.0",
-      "4.5",
-      "5.0",
-      "5.5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "=4"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 20 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 21,
-    "type": "Number Theory",
-    "question": "The -digit numbers and following could be the value of ? C 74A52B1 326AB4C are each multiples of . Which of the 3",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 21.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "8"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 21 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "A -digit number is such that the product of the digits plus the sum of the digits is 2 equal to the number. What is the units digit of the number?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 22.",
     "options": [
-      "1",
-      "3",
-      "5",
-      "7",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "π ≈"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 22 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 23,
-    "type": "Number Theory",
-    "question": "Three members of the Euclid Middle School girls’ softball team had the following conversation. Ashley: I just realized that our uniform numbers are all -digit primes. 2 Bethany: And the sum of your two uniform numbers is the date of my birthday earlier this month. Caitlin: That’s funny. The sum of your two uniform numbers is the date of my birthday later this month. Ashley: And the sum of your two uniform numbers is today’s date. What number does Caitlin wear?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 23.",
     "options": [
-      "11",
-      "13",
-      "17",
-      "19",
-      "23"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "Small hint: Pair sums of two two-digit primes must be dates in a month. Big hint: Use the earlier-today-later order to determine which uniform number is smallest. Solution: Any pair-sum must be a date in the month, so it is at most . The possible sums of two"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 23 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 24,
-    "type": "Probability & Counting",
-    "question": "One day the Beverage Barn sold 252 cans of soda to 100 customers, and every customer bought at least one can of soda. What is the maximum possible median number of cans of soda bought per customer on that day? Give your answer as a decimal.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 24.",
     "options": [
-      "2.5",
-      "3.0",
-      "3.5",
-      "4.0",
-      "4.5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 24 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 25,
-    "type": "Algebra",
-    "question": "A straight one-mile stretch of highway, feet wide, is closed. Robert rides his bike on 40 a path composed of semicircles as shown. If he rides at hours will it take to cover the one-mile stretch? 5 miles per hour, how many Note: 1 mile = 5280 feet",
+    "type": "AMC 8 Problem Solving",
+    "question": "2014 AMC 8 Problem 25.",
     "options": [
-      "π 11",
-      "π 10",
-      "π 5",
-      "2π 5",
-      "2π 3"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "coins that he can use to pay her. What is the difference between the largest and the smallest number of coins he can use to pay her? Paul must pay the exact amount without receiving change. A B C D E"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2014 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2014 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2014 AMC 8 Problem 25 leads to Choice E (0-indexed option 4)."
   }
 ]

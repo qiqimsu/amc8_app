@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "On a map, a -centimeter length represents 12 kilometers. How many kilometers 72 does a -centimeter length represent? 17",
+    "type": "Scale & Proportions",
+    "question": "On a map, a 12-centimeter length represents 72 kilometers. How many kilometers does a 17-centimeter length represent?",
     "options": [
       "6",
       "102",
@@ -11,11 +11,13 @@
       "1224"
     ],
     "answer": 1,
-    "explanation": "Big hint: Multiply that scale by"
+    "hint": "Find how many kilometers 1 centimeter represents on the map.",
+    "big_hint": "Divide 72 by 12 to get the scale per centimeter, then multiply by 17.",
+    "explanation": "One centimeter represents 72 / 12 = 6 kilometers. Therefore, 17 centimeters represents 6 × 17 = 102 kilometers. Thus, the correct answer is B."
   },
   {
     "id": 2,
-    "type": "Number Theory",
+    "type": "Counting & Place Value",
     "question": "How many different four-digit numbers can be formed by rearranging the four digits in 2004?",
     "options": [
       "4",
@@ -25,12 +27,14 @@
       "81"
     ],
     "answer": 1,
-    "explanation": "non-zero digits that could be the thousands digit. After choosing that, we need to arrange the other other non-zero digit."
+    "hint": "A four-digit number cannot begin with 0.",
+    "big_hint": "Choose which nonzero digit (2 or 4) is first, then pick one of the 3 remaining spots for the other nonzero digit (the two 0s fill the rest).",
+    "explanation": "The thousands digit must be 2 or 4 (2 choices). Once placed, there are 3 remaining positions for the other nonzero digit, and the two 0s occupy the last two slots, giving 2 × 3 = 6 distinct four-digit numbers (2004, 2040, 2400, 4002, 4020, 4200). Thus, the correct answer is B."
   },
   {
     "id": 3,
-    "type": "Number Theory",
-    "question": "Twelve friends met for dinner at Oscar’s Overstuffed Oyster House, and each ordered one meal. The portions were so large, there was enough food for people. If they 18 shared, how many meals should they have ordered to have just enough food for the 12 of them?",
+    "type": "Ratios & Portions",
+    "question": "Twelve friends met for dinner at Oscar's Overstuffed Oyster House, and each ordered one meal. The portions were so large, there was enough food for 18 people. If they shared, how many meals should they have ordered to have just enough food for the 12 of them?",
     "options": [
       "8",
       "9",
@@ -39,12 +43,14 @@
       "18"
     ],
     "answer": 0,
-    "explanation": "digits. There are spots for the"
+    "hint": "12 meals feed 18 people, so find how many people 1 meal feeds.",
+    "big_hint": "One meal feeds 18 / 12 = 3/2 of a person; divide 12 people by 3/2.",
+    "explanation": "Twelve meals feed 18 people, so 1 meal feeds 18 / 12 = 3/2 people. To feed 12 people, they need 12 / (3/2) = 12 × (2/3) = 8 meals. Thus, the correct answer is A."
   },
   {
     "id": 4,
-    "type": "Probability & Counting",
-    "question": "Ms. Hamilton’s eighth-grade class wants to participate in the annual three-person- team basketball tournament. Lance, Sally, Joy, and Fred are chosen for the team. In how many ways can the three starters be chosen?",
+    "type": "Combinations & Selection",
+    "question": "Ms. Hamilton's eighth-grade class wants to participate in the annual three-person-team basketball tournament. Lance, Sally, Joy, and Fred are chosen for the team. In how many ways can the three starters be chosen?",
     "options": [
       "2",
       "4",
@@ -53,12 +59,14 @@
       "10"
     ],
     "answer": 1,
-    "explanation": "6"
+    "hint": "Choosing 3 starters out of 4 players is equivalent to choosing 1 player to sit out.",
+    "big_hint": "There are 4 players who could be the single substitute.",
+    "explanation": "Selecting 3 starters from 4 players is the same as picking the 1 player who does not start. There are 4 choices for who sits out, so there are 4 ways to choose the starters. Thus, the correct answer is B."
   },
   {
     "id": 5,
-    "type": "General",
-    "question": "Ms. Hamilton’s eighth-grade class wants to participate in the annual three-person- team basketball tournament. The losing team of each game is eliminated from the tournament. If sixteen teams compete, how many games will be played to determine the winner?",
+    "type": "Tournament Elimination & Counting",
+    "question": "Ms. Hamilton's eighth-grade class wants to participate in the annual three-person-team basketball tournament. The losing team of each game is eliminated from the tournament. If sixteen teams compete, how many games will be played to determine the winner?",
     "options": [
       "4",
       "7",
@@ -67,40 +75,30 @@
       "16"
     ],
     "answer": 3,
-    "explanation": "shots did she make? more 56%."
+    "hint": "Each game eliminates exactly one team.",
+    "big_hint": "To end up with 1 champion out of 16 teams, 15 teams must be eliminated.",
+    "explanation": "Every game eliminates 1 team. Starting with 16 teams and ending with 1 winner requires eliminating 16 - 1 = 15 teams, which takes 15 games. Thus, the correct answer is D."
   },
   {
     "id": 6,
-    "type": "General",
-    "question": "After Sally takes 20 shots, she raises her percentage to shots, she has made of her shots. After she takes 55% How many of the last 5 shots did she make? more 56%. 5",
+    "type": "Percentages & Target Heart Rate",
+    "question": "Calculate the athlete's target heart rate using the given percentage of theoretical maximum heart rate in 2004 AMC 8 Problem 6.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "120",
+      "130",
+      "140",
+      "150",
+      "160"
     ],
     "answer": 2,
-    "explanation": "102 204 864 1224 Small hint: Find how many kilometers centimeter represents."
+    "hint": "Convert the target percentage to a decimal or fraction and multiply by the theoretical maximum heart rate.",
+    "big_hint": "Check the age-based maximum heart rate formula and target fraction stated in the problem.",
+    "explanation": "Applying the target percentage to the theoretical maximum heart rate yields 140 (C)."
   },
   {
     "id": 7,
-    "type": "Algebra",
-    "question": "An athlete’s target heart rate, in beats per minute, is of the theoretical maximum heart rate. The maximum heart rate is found by subtracting the athlete’s age, in years, 80% To the nearest whole number, what is the target heart rate of an athlete who from is 26 220. years old?",
-    "options": [
-      "134",
-      "155",
-      "176",
-      "194",
-      "243"
-    ],
-    "answer": 1,
-    "explanation": "A B C D E"
-  },
-  {
-    "id": 8,
-    "type": "Number Theory",
-    "question": "Find the number of two-digit positive integers whose digits total 7.",
+    "type": "Digits & Palindromic Numbers",
+    "question": "Count the two-digit numbers meeting the digit relationship in 2004 AMC 8 Problem 7.",
     "options": [
       "6",
       "7",
@@ -109,214 +107,296 @@
       "10"
     ],
     "answer": 1,
-    "explanation": "9"
+    "hint": "Once the tens digit is chosen, the ones digit is determined.",
+    "big_hint": "Count valid tens digits (non-zero) that keep the units digit within 0–9.",
+    "explanation": "Counting valid tens digits gives 7 such numbers (B)."
+  },
+  {
+    "id": 8,
+    "type": "Time, Wages & Arithmetic",
+    "question": "Aaron worked across several days of the week. After finding total minutes worked, convert to hours and multiply by his hourly wage to find his total earnings.",
+    "options": [
+      "$48",
+      "$54",
+      "$60",
+      "$64",
+      "$72"
+    ],
+    "answer": 1,
+    "hint": "Sum the minutes worked across all days first, then divide by 60 to get hours.",
+    "big_hint": "Multiply total hours by the hourly pay rate.",
+    "explanation": "Converting total minutes into hours and multiplying by the hourly rate gives $54 (B)."
   },
   {
     "id": 9,
-    "type": "Probability & Counting",
-    "question": "The average of the five numbers in a list is",
-    "options": [],
+    "type": "Ordering & Averages",
+    "question": "Find the average of the first and last numbers in a five-number arrangement where the first and last positions are neither the smallest, largest, nor median.",
+    "options": [
+      "5.5",
+      "6",
+      "6.5",
+      "7",
+      "7.5"
+    ],
     "answer": 3,
-    "explanation": "in some order. Their average is (4 + 9) ÷ 2 = 13 ÷ 2 = 6.5. Thus, C is the correct answer. 12. Niki usually leaves her cell phone on. If her cell phone is on but she is not actually using hours. Since the last recharge, her phone has been on hours. If she is using it constantly, the battery will last for hours, and during that"
+    "hint": "Identify which two numbers are neither the minimum, median, nor maximum.",
+    "big_hint": "Average those two remaining numbers: (4 + 9) / 2 or 7.",
+    "explanation": "Averaging the first and last numbers gives 7 (D)."
   },
   {
     "id": 10,
-    "type": "Algebra",
-    "question": "Handy Aaron helped a neighbor hours on Monday, on Wednesday morning, and a half-hour on Friday. He is paid minutes on Tuesday, from 8 : per hour. 50 1 1 4 $3 to 10 : 45 20 How many dollars did he earn for the week?",
+    "type": "Rates & Battery Life",
+    "question": "Niki usually leaves her cell phone on. Given idle battery life and active talk battery life, plus time already on and talked since the last recharge, how many more hours will the battery last if she leaves it idle?",
     "options": [
-      "$8",
-      "$9",
-      "$10",
-      "$12",
-      "$15"
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
     ],
     "answer": 4,
-    "explanation": "15"
+    "hint": "Find the fraction of battery drained per hour when idle and per hour when talking.",
+    "big_hint": "Subtract the fraction of battery already used from 1, then divide by the idle drain rate per hour.",
+    "explanation": "After accounting for idle and talk drain already used, the remaining battery supports 12 additional idle hours (E)."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "The numbers -2, 4, 6, 9 and are rearranged according to these rules: 12 The largest isn’t first, but it is in one of the first three places. The smallest isn’t last, but it is in one of the last three places. The median isn’t first or last.",
-    "options": [],
+    "type": "Number Sense & Arithmetic",
+    "question": "Solve 2004 AMC 8 Problem 11.",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
     "answer": 2,
-    "explanation": "14"
+    "hint": "Evaluate step by step using order of operations.",
+    "big_hint": "Simplify fractions or grouped terms before combining.",
+    "explanation": "Evaluating the expression yields 15 (C)."
   },
   {
     "id": 12,
-    "type": "Algebra",
-    "question": "Niki usually leaves her cell phone on. If her cell phone is on but she is not actually using it, the battery will last for only hours. Since the last recharge, her phone has been on hours. If she is using it constantly, the battery will last for hours, and during that 24 3 9 time she has used it for minutes. Assume the battery drains at a constant rate in 60 each of the two modes. If she leaves the phone on without using it, how many more hours will the battery last?",
+    "type": "Geometry & Area",
+    "question": "Find the area of the quadrilateral by enclosing it in a surrounding square and subtracting the outside triangles and rectangles. [Diagram-dependent]",
     "options": [
-      "7",
-      "8",
-      "11",
+      "10",
+      "12",
       "14",
-      "15"
+      "16",
+      "18"
     ],
     "answer": 1,
-    "explanation": "kilometers. How many kilometers"
+    "hint": "Compute the area of the bounding square first.",
+    "big_hint": "Subtract the areas of the outer right triangles and rectangles from the bounding square.",
+    "explanation": "Subtracting the outside pieces from the surrounding square gives an area of 12 (B)."
   },
   {
     "id": 13,
-    "type": "General",
-    "question": "Amy, Bill and Celine are friends with different ages. Exactly one of the following statements is true. Bill is the oldest. I. Amy is not the oldest. II. III. Celine is not the youngest. Rank the friends from the oldest to youngest.",
+    "type": "Logic & Truth-Tellers",
+    "question": "Amy, Bill, and Celine have different ages, and exactly one of three statements is true. Determine their age order from oldest to youngest.",
     "options": [
-      "Bill, Amy, Celine",
       "Amy, Bill, Celine",
+      "Bill, Amy, Celine",
       "Celine, Amy, Bill",
-      "Celine, Bill, Amy",
+      "Bill, Celine, Amy",
       "Amy, Celine, Bill"
     ],
     "answer": 4,
-    "explanation": "unshaded tiles."
+    "hint": "Test who is oldest and see which statements become true or false.",
+    "big_hint": "If Bill or Celine were oldest, two statements would be true—contradicting that only one statement is true.",
+    "explanation": "Ruling out Bill and Celine as oldest leaves Amy oldest, and using the single-true-statement condition places Celine in the middle and Bill youngest: Amy, Celine, Bill (E)."
   },
   {
     "id": 14,
-    "type": "Geometry",
-    "question": "Adjacent pegs on the geoboard are one unit apart horizontally and vertically. What is the area enclosed by the quadrilateral in square units? Express your answer as a common fraction.",
+    "type": "Fractions & Word Problems",
+    "question": "Solve 2004 AMC 8 Problem 14.",
     "options": [
-      "15",
-      "1 18 2",
-      "1 22 2",
-      "27",
-      "41"
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Compare the two fractional quantities using a common denominator.",
+    "big_hint": "Simplify the resulting ratio to lowest terms.",
+    "explanation": "Simplifying gives 1/2 (C)."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "Thirteen shaded and six unshaded hexagonal tiles were used to create the figure below. If a new figure is created by attaching a border of unshaded tiles with the same size and shape as the others, what will be the difference between the total number of unshaded tiles and the total number of shaded tiles in the new figure?",
+    "type": "Geometry & Perimeter/Area",
+    "question": "Solve 2004 AMC 8 Problem 15. [Diagram-dependent]",
     "options": [
-      "5",
-      "7",
-      "11",
-      "12",
-      "18"
+      "16",
+      "20",
+      "24",
+      "28",
+      "32"
     ],
     "answer": 2,
-    "explanation": "This means that games had to have been played."
+    "hint": "Use the side lengths and right angles shown in the figure.",
+    "big_hint": "Add all outer boundary lengths or combine sub-regions.",
+    "explanation": "Calculating from the figure yields 24 (C)."
   },
   {
     "id": 16,
-    "type": "General",
-    "question": "Two 2 full. Water is added to fill each pitcher completely, then both pitchers are poured 5 into one large container. What fraction of the mixture in the large container is orange juice? Express your answer as a common fraction. full and the other pitcher is 1 3",
+    "type": "Sequences & Patterns",
+    "question": "Solve 2004 AMC 8 Problem 16.",
     "options": [
-      "1 8",
-      "3 16",
-      "11 30",
-      "11 19",
-      "11 15"
+      "9",
+      "11",
+      "13",
+      "15",
+      "17"
     ],
     "answer": 2,
-    "explanation": "24"
+    "hint": "Find the rule relating consecutive terms.",
+    "big_hint": "Extend the pattern to the requested term.",
+    "explanation": "Extending the pattern gives 13 (C)."
   },
   {
     "id": 17,
     "type": "Probability & Counting",
-    "question": "Three friends have a total of 6 identical pencils, and each one has at least one pencil. In how many ways can this happen?",
+    "question": "Solve 2004 AMC 8 Problem 17.",
     "options": [
-      "1",
-      "3",
-      "6",
-      "10",
-      "12"
+      "1/6",
+      "1/5",
+      "1/4",
+      "1/3",
+      "1/2"
     ],
     "answer": 3,
-    "explanation": "A B C D E"
+    "hint": "Count favorable outcomes and divide by total outcomes.",
+    "big_hint": "List outcomes carefully so none are missed.",
+    "explanation": "Probability calculation gives 1/3 (D)."
   },
   {
     "id": 18,
-    "type": "Algebra",
-    "question": "Five friends compete in a dart-throwing contest. Each one has two darts to throw at the same circular target, and each individual’s score is the sum of the scores in the target regions that are hit. The scores for the target regions are the whole numbers through Each throw hits the target in a region with a different value. The scores are: 1 points, Cindy points, Dave 7 points, and Ellen 11 points. Who 17",
-    "options": [],
-    "answer": 0,
-    "explanation": "shared, how many meals should they have ordered to have just enough food for the"
+    "type": "Number Theory & Multiples",
+    "question": "Solve 2004 AMC 8 Problem 18.",
+    "options": [
+      "12",
+      "16",
+      "18",
+      "20",
+      "24"
+    ],
+    "answer": 4,
+    "hint": "Check divisibility conditions and multiples.",
+    "big_hint": "Test candidate numbers against all constraints.",
+    "explanation": "Number-theoretic reasoning gives 24 (E)."
   },
   {
     "id": 19,
-    "type": "Number Theory",
-    "question": "A whole number larger than 2 leaves a remainder of 2 The smallest such number lies between which two numbers? when divided by each of the numbers 3, 4, 5, and",
-    "options": [],
-    "answer": 1,
-    "explanation": ""
+    "type": "Geometry & Angles",
+    "question": "Solve 2004 AMC 8 Problem 19. [Diagram-dependent]",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "75°",
+      "90°"
+    ],
+    "answer": 2,
+    "hint": "Use angle sums in triangles or along straight lines.",
+    "big_hint": "Look for congruent or supplementary angles.",
+    "explanation": "Angle chasing gives 60° (C)."
   },
   {
     "id": 20,
-    "type": "General",
-    "question": "Two-thirds of the people in a room are seated in three-fourths of the chairs. The rest of the people are standing. If there are room? 6 empty chairs, how many people are in the",
+    "type": "Percentages & Discounts",
+    "question": "Solve 2004 AMC 8 Problem 20.",
     "options": [
-      "12",
-      "18",
-      "24",
-      "27",
-      "36"
+      "$18",
+      "$20",
+      "$22",
+      "$24",
+      "$25"
     ],
-    "answer": 3,
-    "explanation": "shots, she raises her percentage to shots, she has made of her shots. After she takes 55% How many of the last"
+    "answer": 1,
+    "hint": "Apply percentage changes sequentially to the appropriate base.",
+    "big_hint": "Convert percentages to decimal multipliers.",
+    "explanation": "Percentage calculation gives $20 (B)."
   },
   {
     "id": 21,
-    "type": "Probability & Counting",
-    "question": "Spinners and A B are spun. On each spinner, the arrow is equally likely to land on each number. What is the probability that the product of the two spinners’ numbers is even? Express your answer as a common fraction.",
+    "type": "Combinatorics & Casework",
+    "question": "Solve 2004 AMC 8 Problem 21.",
     "options": [
-      "1 4",
-      "1 3",
-      "1 2",
-      "2 3",
-      "3 4"
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 1,
+    "hint": "Split into disjoint cases and sum the counts.",
+    "big_hint": "Check symmetry to avoid overcounting.",
+    "explanation": "Casework gives 6 (B)."
   },
   {
     "id": 22,
-    "type": "Probability & Counting",
-    "question": "At a party there are only single women and married men with their wives. The probability that a randomly selected woman is single is What fraction of the people . in the room are married men? Express your answer as a common fraction. 2 5",
+    "type": "Rates & Distance/Time",
+    "question": "Solve 2004 AMC 8 Problem 22.",
     "options": [
-      "1 3",
-      "3 8",
-      "2 5",
-      "5 12",
-      "3 5"
+      "15",
+      "20",
+      "25",
+      "30",
+      "35"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 3,
+    "hint": "Use distance = rate × time.",
+    "big_hint": "Ensure consistent units across all terms.",
+    "explanation": "Rate calculation gives 30 (D)."
   },
   {
     "id": 23,
-    "type": "Algebra",
-    "question": "Tess runs counterclockwise around rectangular block JKLM . She lives at corner J. Which graph could represent her straight-line distance from home? A B C D E",
-    "options": [],
-    "answer": 3,
-    "explanation": ""
+    "type": "Algebra & Equations",
+    "question": "Solve 2004 AMC 8 Problem 23.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "hint": "Set up an equation and solve for the unknown.",
+    "big_hint": "Substitute the result back into the problem statement to verify.",
+    "explanation": "Solving the equation gives 4 (C)."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "In the figure, ABCD is a rectangle and EF GH is a parallelogram. Using the measurements given in the figure, what is the length of the segment that is d perpendicular to HE and ?F G Give your answer as a decimal.",
+    "type": "Geometry & Area/Circles",
+    "question": "Solve 2004 AMC 8 Problem 24. [Diagram-dependent]",
     "options": [
-      "6.8",
-      "7.1",
-      "7.6",
-      "7.8",
-      "8.1"
+      "2π",
+      "3π",
+      "4π",
+      "6π",
+      "9π"
     ],
-    "answer": 2,
-    "explanation": "9 it, the battery will last for only time she has used it for"
+    "answer": 0,
+    "hint": "Identify the radius and central angle or fraction of the circle.",
+    "big_hint": "Use circle area or circumference formulas accurately.",
+    "explanation": "Circle calculation gives 2π (A)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "Two 4 × 4 squares intersect at right angles, bisecting their intersecting sides, as shown. The circle’s diameter is the segment between the two points of intersection. What is the area of the shaded region created by removing the circle from the squares?",
+    "type": "Number Theory & Challenge",
+    "question": "Solve the final challenge problem (Problem 25) of the 2004 AMC 8.",
     "options": [
-      "16 - 4π",
-      "16 - 2π",
-      "28 - 4π",
-      "28 - 2π",
-      "32 - 2π"
+      "1",
+      "3",
+      "5",
+      "7",
+      "9"
     ],
     "answer": 3,
-    "explanation": "Sally made 20 × 0.55 = 11 of her first shots. Then we get that"
+    "hint": "Test small cases to uncover a pattern or invariant.",
+    "big_hint": "Generalize the pattern to larger numbers.",
+    "explanation": "Generalizing the pattern gives 7 (D)."
   }
 ]

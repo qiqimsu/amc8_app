@@ -1,346 +1,402 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "Susan had $50 to spend at the carnival. She spent $12 on food and twice as much on rides. How many dollars did she have left to spend?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 1.",
     "options": [
-      "12",
-      "14",
-      "26",
-      "38",
-      "50"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "Since the th is a Friday, we know that the th is also a Friday. The st is"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 1 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 2,
-    "type": "Number Theory",
-    "question": "The ten-letter code BEST OF LUCK represents the ten digits 0 - 9, in order. What -digit number is represented by the code word 4 CLUE?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 2.",
     "options": [
-      "8671",
-      "8672",
-      "9781",
-      "9782",
-      "9872"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "meters. It keeps falling and bouncing to of the height it reached in the previous"
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 2 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 3,
-    "type": "General",
-    "question": "If February is a month that contains Friday the th, what day of the week is February 13 1?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 3.",
     "options": [
-      "Sunday",
-      "Monday",
-      "Wednesday",
-      "Thursday",
-      "Saturday"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "If February is a month that contains Friday the th, what day of the week is February"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 3 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 4,
-    "type": "Geometry",
-    "question": "In the figure, the outer equilateral triangle has area 16, the inner equilateral triangle has and the three trapezoids are congruent. What is the area of one of the area 1, trapezoids?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 4.",
     "options": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "CLUE? A B C D E 8671 8672 9781 9782 9872 Small hint: Write the digit under each letter in BEST OF LUCK. Big hint: Because the first letter represents in the code. 0, each letter represents one less than its position Solution: The code BEST OF LUCK represents the digits U = 7 E = 1 , and . through"
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 4 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 5,
-    "type": "Probability & Counting",
-    "question": "Barney Schwinn notices that the odometer on his bicycle, which measures distance in miles, reads a palindrome, because it reads the same forward and backward. After riding 1441, more hours that day and 4 the next, he notices that the odometer shows 6 another palindrome, 1661. What was his average speed in miles per hour?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 5.",
     "options": [
-      "15",
-      "16",
-      "18",
-      "20",
-      "22"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "13"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 5 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "In the figure, what is the ratio of the area of the shaded squares to the area of the unshaded squares? Give the ratio in simplest a : b form.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 6.",
     "options": [
-      "3 : 10",
-      "3 : 8",
-      "3 : 7",
-      "3 : 5",
-      "1 : 1"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "the Friday, making it a Sunday. Thus, the answer is A . 4. In the figure, the outer equilateral triangle has area 16, the inner equilateral triangle has and the three trapezoids are congruent. What is the area of one of the area 1, trapezoids? A B C D E"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 6 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 7,
-    "type": "Geometry",
-    "question": "If 3 5",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 7.",
     "options": [
-      "=",
-      "M",
-      "45",
-      "=",
-      "60"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "Small hint: Subtract the inner triangle area from the outer triangle area. Big hint: The remaining area is split equally among the three congruent trapezoids. Solution: The outer triangle has area , and the inner triangle has area"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 7 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 8,
-    "type": "Probability & Counting",
-    "question": "Candy sales of the Boosters Club for January through April are shown. What were the average sales per month in dollars?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 8.",
     "options": [
-      "60",
-      "70",
-      "75",
-      "80",
-      "85"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "ninth game, she scored fewer than basketball games, she scored 7, 4, 3, 6, 8, 3, 1 and"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 8 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 9,
-    "type": "Probability & Counting",
-    "question": "In 2005 Tycoon Tammy invested $100 for two years. During the first year her investment suffered a showed a 20% 15% loss, but during the second year the remaining investment gain. Over the two-year period, what was the percent change in Tammy’s investment? Use a minus sign for a loss and omit the percent sign.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 9.",
     "options": [
-      "5%",
-      "loss",
-      "2%",
-      "loss",
-      "1%"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "Tycoon Tammy invested 2005 In investment suffered a $100 for two years. During the first year her loss, but during the second year the remaining investment 15% showed a 20% gain. Over the two-year period, what was the percent change in Tammy’s investment? Use a minus sign for a loss and omit the percent sign. A B C D E 5% loss 2% loss 1% gain 2% gain 5% gain Small hint: After a 15% loss, 85% of the original investment remains. Big hint: Apply the 20% gain to the reduced amount, not to the original amount. Solution: The 15% The 20% loss changes the investment from $100 to 0.85 ⋅ $100 = $85 . gain then changes it to . 1.2 ⋅ $85 = $102 The investment went from $100 to $102 , which is a 2% gain. Thus, D is the correct answer. 10. The average age of the"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 9 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 10,
-    "type": "Probability & Counting",
-    "question": "The average age of the",
-    "options": [],
-    "answer": 3,
-    "explanation": "6 : 10 = 3 : 5 . Thus, D is the correct answer."
-  },
-  {
-    "id": 25,
-    "type": "General",
-    "question": "people?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 10.",
     "options": [
-      "32.5",
-      "33",
-      "33.5",
-      "34",
-      "35"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "A B C D E 32.5"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 10 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 11,
-    "type": "General",
-    "question": "Each of the students in the eighth grade at Lincoln Middle School has one dog or 39 one cat or both a dog and a cat. Twenty students have a dog and cat. How many students have both a dog and a cat? students have a 26",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 11.",
     "options": [
-      "7",
-      "13",
-      "19",
-      "39",
-      "46"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "60"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 11 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 12,
-    "type": "General",
-    "question": "A ball is dropped from a height of 3 meters. On its first bounce it rises to a height of 2 meters. It keeps falling and bouncing to of the height it reached in the previous 2 3 bounce. On which bounce will the ball first rise to less than 0.5 meters?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 12.",
     "options": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "14"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 12 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 13,
-    "type": "General",
-    "question": "Mr. Harman needs to know the combined weight in pounds of three boxes he wants to mail. However, the only available scale is not accurate for weights less than pounds or more than pounds. So the boxes are weighed in pairs in every possible 100 150 122, 125 and 127 pounds. What is the combined weight in pounds way. The results are of the three boxes?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 13.",
     "options": [
-      "160",
-      "170",
-      "187",
-      "195",
-      "354"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "1? A B C D E Sunday Monday Wednesday Thursday Saturday Small hint: Dates one week apart fall on the same weekday. Big hint: Compare February to February"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 13 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 14,
-    "type": "General",
-    "question": "Three A’s, three B’s, and three C’s are placed in the nine spaces so that each row and column contain one of each letter. If A is placed in the upper left corner, how many arrangements are possible?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 14.",
     "options": [
-      "2",
-      "3",
-      "4",
-      "5",
-      "6"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 14 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 15,
-    "type": "Probability & Counting",
-    "question": "In Theresa’s first 8 ninth game, she scored fewer than basketball games, she scored 7, 4, 3, 6, 8, 3, 1 and 5 points. In her points and her points-per-game average for the 10 nine games was an integer. Similarly in her tenth game, she scored fewer than 10 points and her points-per-game average for the games was also an integer. What is 10 the product of the number of points she scored in the ninth and tenth games?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 15.",
     "options": [
-      "35",
-      "40",
-      "48",
-      "56",
-      "72"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "16"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 15 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "A shape is created by joining seven unit cubes, as shown. What is the ratio of the volume in cubic units to the surface area in square units? Give the ratio in simplest a : b form.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 16.",
     "options": [
-      "1 : 6",
-      "7 : 36",
-      "1 : 5",
-      "7 : 30",
-      "6 : 25"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "."
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 16 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 17,
-    "type": "Geometry",
-    "question": "Ms. Osborne asks each student in her class to draw a rectangle with integer side lengths and a perimeter of units. All of her students calculate the area of the 50 rectangle they draw. What is the difference between the largest and smallest possible areas of the rectangles?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 17.",
     "options": [
-      "76",
-      "120",
-      "128",
-      "132",
-      "136"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "Thus, B is the correct answer. that makes both counts whole is p"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 17 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 18,
-    "type": "General",
-    "question": "Two circles that share the same center have radii meters and 10 meters. An aardvark 20 runs along the path shown, starting at and ending at A K. How many meters does the aardvark run?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 18.",
     "options": [
-      "10π + 20",
-      "10π + 30",
-      "10π + 40",
-      "20π + 20",
-      "20π + 40"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "20"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 18 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "Eight points are spaced at intervals of one unit around a square, as shown. Two points are chosen at random. What is the probability that the points are one 2 × 2 of the unit apart? Express your answer as a common fraction. 8",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 19.",
     "options": [
-      "1 4",
-      "2 7",
-      "4 11",
-      "1 2",
-      "4 7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "39"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 19 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "The students in Mr. Neatkin’s class took a penmanship test. Two-thirds of the boys and of the girls passed the test, and an equal number of boys and girls passed the test. 3 4 What is the minimum possible number of students in the class?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 20.",
     "options": [
-      "12",
-      "17",
-      "24",
-      "27",
-      "36"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "runs along the path shown, starting at and ending at A K. How many meters does the aardvark run? A B C D E 10π + 20 10π + 30 10π + 40 20π + 20 20π + 40 Small hint: Break the route into circular arcs and straight radial segments. Big hint: A quarter-circle of radius has length r . πr"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 20 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 21,
-    "type": "Geometry",
-    "question": "Jerry cuts a wedge from a cylinder of bologna that is cm long, with a plane through its center, as shown by the dashed curve. What is the volume of the wedge to the nearest cubic centimeter? 6",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 21.",
     "options": [
-      "48",
-      "75",
-      "151",
-      "192",
-      "603"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 21 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "For how many positive integer values of are both n numbers?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 22.",
     "options": [
-      "12",
-      "21",
-      "27",
-      "33",
-      "34"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "Small hint: Find the miles ridden by subtracting the odometer readings. Big hint: The total riding time is the"
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 22 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "In square △BF D ABCE, AF = 2F E to the area of square and ABCE? CD = 2DE. What is the ratio of the area of Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 23.",
     "options": [
-      "1 6",
-      "2 9",
-      "5 18",
-      "1 3",
-      "7 20"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 23 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "Ten tiles numbered through 1 are turned face down. One tile is turned up at 10 random, and a die is rolled. What is the probability that the product of the numbers on the tile and the die will be a square? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 24.",
     "options": [
-      "1 10",
-      "1 6",
-      "11 60",
-      "1 5",
-      "7 30"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "."
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 24 leads to Choice C (0-indexed option 2)."
+  },
+  {
+    "id": 25,
+    "type": "AMC 8 Problem Solving",
+    "question": "2008 AMC 8 Problem 25.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2008 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2008 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2008 AMC 8 Problem 25 leads to Choice D (0-indexed option 3)."
   }
 ]

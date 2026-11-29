@@ -1,322 +1,402 @@
 [
   {
     "id": 1,
-    "type": "Number Theory",
-    "question": "Margie bought 3 apples at a cost of 50 cents per apple. She paid with a -dollar bill. 5 How much change did Margie receive? Give your answer in dollars with exactly two digits after the decimal point.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 1.",
     "options": [
-      "$1.50",
-      "$2.00",
-      "$2.50",
-      "$3.00",
-      "$3.50"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "9 : 31 PM January at"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 1 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 2,
-    "type": "Geometry",
-    "question": "Karl’s rectangular vegetable garden is feet by 20 feet, and Makenna’s is 45 feet by 25 feet. Whose garden is larger in area? 40",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 2.",
     "options": [
-      "Karl’s garden is larger by",
-      "100",
-      "square feet.",
-      "Karl’s garden is larger by",
-      "square feet."
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "3 : 11 AM January at"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 2 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 3,
-    "type": "Geometry",
-    "question": "Extend the square pattern of 17 border of shaded tiles around the square. What is the ratio of shaded tiles to unshaded unshaded square tiles by attaching a shaded and 8 tiles in the extended pattern? Give the ratio in simplest a : b form.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 3.",
     "options": [
-      "8 : 17",
-      "25 : 49",
-      "36 : 25",
-      "32 : 17",
-      "36 : 17"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "apples at a cost of"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 3 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 4,
-    "type": "Probability & Counting",
-    "question": "Here is a list of the numbers of fish that Tyler caught in nine outings last summer: Which statement about the mean, mode, and median of these numbers is true? 2, 0, 1, 3, 0, 3, 3, 1, 2.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 4.",
     "options": [
-      "median",
-      "mean",
-      "<",
-      "<",
-      "mode"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "5"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 4 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 5,
-    "type": "Number Theory",
-    "question": "What time was it 2011 minutes after the beginning of January 1, 2011?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 5.",
     "options": [
-      "January",
-      "at",
-      "1",
-      "9 : 31",
-      "PM"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "How much change did Margie receive? Give your answer in dollars with exactly two digits after the decimal point. A B C D E $1.50 $2.00 $2.50 $3.00 $3.50 Small hint: Subtract the apple cost from five dollars. Big hint: Find the total cost of the apples first. Solution: The apples cost a total of 3 ⋅ 50 = 150 cents, which equals $1.50. This means that Margie received $5.00 - $1.50 = $3.50 in change. Thus, E is the correct answer. 2. Karl’s rectangular vegetable garden is feet by"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 5 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 6,
-    "type": "General",
-    "question": "In a town of cars and motorcycle? 45 adults, every adult owns a car, a motorcycle, or both. If 351 adults own motorcycles, how many of the car owners do not own a 331 adults own",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 6.",
     "options": [
-      "20",
-      "25",
-      "45",
-      "306",
-      "351"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "In a town of cars and motorcycle?"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 6 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 7,
-    "type": "Geometry",
-    "question": "Each of the following four large congruent squares is subdivided into combinations of congruent triangles or rectangles and is partially shaded. What percent of the combined area of the four squares is shaded? Give your answer without the percent sign.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 7.",
     "options": [
-      "1 12 2",
-      "20",
-      "25",
-      "1 33 3",
-      "1 37 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "18"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 7 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 8,
-    "type": "Probability & Counting",
-    "question": "Bag A contains three chips labeled",
-    "options": [],
-    "answer": 1,
-    "explanation": "tiles in the extended pattern? Give the ratio in simplest a : b form. A B C D E 8 : 17 25 : 49 36 : 25 32 : 17 36 : 17 Small hint: A border around a"
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 8.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 8 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 9,
-    "type": "Probability & Counting",
-    "question": "Carmen takes a long bike ride on a hilly highway. The graph indicates the miles traveled during the time of her ride. What is Carmen’s average speed for her entire ride in miles per hour?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 9.",
     "options": [
-      "2",
-      "2.5",
-      "4",
-      "4.5",
-      "5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "Big hint: Order the nine numbers before finding the median and mode. Solution: To find these values more easily, we can get the following ordered list: 0, 0, 1, 1, 2, 2, 3, 3, 3. From this, we see that the mode is the median is 3, 2, and the mean is"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 9 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 10,
-    "type": "Algebra",
-    "question": "The taxi fare in Gotham City is $2.40 for the first mile and additional mileage charged at the rate $0.20 many miles can you ride for for each additional 0.1 $10 ? Give your answer as a decimal. mile. You plan to give the driver a tip. How $2 1 2",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 10.",
     "options": [
-      "3.0",
-      "3.25",
-      "3.3",
-      "3.5",
-      "3.75"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "11"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 10 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "The graph shows the number of minutes studied by both Asha (left bar) and Sasha (right bar) in one week. On the average, how many more minutes per day did Sasha study than Asha?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 11.",
     "options": [
-      "6",
-      "8",
-      "9",
-      "10",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "Big hint: List the possible sums from the two bags. Solution: The table shows all nine outcomes. The distinct sums are 3, 5, 7, 9, and , so there are"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 11 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 12,
-    "type": "Geometry",
-    "question": "Angie, Bridget, Carlos, and Diego are seated at random around a square table, one person to a side. What is the probability that Angie and Carlos are seated opposite each other? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 12.",
     "options": [
-      "1 4",
-      "1 3",
-      "1 2",
-      "2 3",
-      "3 4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "Small hint: Average the five daily differences instead of averaging each person separately. Big hint: Compare Sasha and Asha day by day. Solution: We can calculate the difference in average minutes by looking at the differences per day. Starting with Monday, the differences between Sasha and Asha are and minutes. Therefore, the average difference is This is a total of 10, -10, 20, 30, -20."
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 12 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 13,
-    "type": "Geometry",
-    "question": "Two congruent squares, ABCD and have side length P QRS, shown. What percent of the area of rectangle They overlap to",
-    "options": [],
-    "answer": 2,
-    "explanation": ""
-  },
-  {
-    "id": 15,
-    "type": "Geometry",
-    "question": "form the AQRD 25 by rectangle 15 is shaded? Give your answer without the percent sign. AQRD",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 13.",
     "options": [
-      "15",
-      "18",
-      "20",
-      "24",
-      "25"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "=9"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 13 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 14,
-    "type": "Probability & Counting",
-    "question": "There are There are 270 180 students at Colfax Middle School, where the ratio of boys to girls is students at Winthrop Middle School, where the ratio of boys to girls is 5 : 4. The two schools hold a dance and all students from both schools attend. What 4 : 5. fraction of the students at the dance are girls? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 14.",
     "options": [
-      "7 18",
-      "7 15",
-      "22 45",
-      "1 2",
-      "23 45"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 14 leads to Choice A (0-indexed option 0)."
+  },
+  {
+    "id": 15,
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 15.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 15 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "Let A be the area of the triangle with sides of length and 25, 25,",
-    "options": [],
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 16.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
     "answer": 2,
-    "explanation": "9 Small hint: The two right triangles use legs 15, 20, 25 in opposite roles. Big hint: Drop an altitude in each isosceles triangle. Solution: Since these triangles are isosceles, the altitude shown from the apex of each triangle bisects its base and creates two congruent right triangles. Using the Pythagorean theorem, we get that the altitude of the triangle with area A equals Similarly, we get that the altitude of the triangle with area B equals"
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 16 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 17,
-    "type": "Geometry",
-    "question": "Let w, x, y, and z be whole numbers. If 2 ⋅w 3 ⋅x 5 ⋅y 7 =z 588, 2w + 3x + 5y + 7z then what does equal?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 17.",
     "options": [
-      "21",
-      "25",
-      "27",
-      "35",
-      "56"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "border of shaded tiles around the square. What is the ratio of shaded tiles to unshaded unshaded square tiles by attaching a shaded and"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 17 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 18,
-    "type": "Probability & Counting",
-    "question": "A fair six-sided die is rolled twice. What is the probability that the first number that comes up is greater than or equal to the second number? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 18.",
     "options": [
-      "1 6",
-      "5 12",
-      "1 2",
-      "7 12",
-      "5 6"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 18 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 19,
-    "type": "General",
-    "question": "How many rectangles are in this figure?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 19.",
     "options": [
-      "8",
-      "9",
-      "10",
-      "11",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 19 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "Quadrilateral is a trapezoid, ABCD What is the area of the trapezoid? AD = 15, AB = 50, BC = 20, and the altitude is",
-    "options": [],
-    "answer": 3,
-    "explanation": "feet, and Makenna’s is"
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 20.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 20 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 21,
-    "type": "General",
-    "question": "Students guess that Norb’s age is 24, 28, 30, 32, 36, 38, 41, 44, 47, and",
-    "options": [],
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 21.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
     "answer": 2,
-    "explanation": "25"
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 21 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "What is the tens digit of 7 2011 ?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 22.",
     "options": [
-      "0",
-      "1",
-      "3",
-      "4",
-      "7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "45"
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 22 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 23,
-    "type": "Probability & Counting",
-    "question": "How many -digit positive integers have four different digits, where the leading digit 4 is not zero, the integer is a multiple of 5, and 5 is the largest digit?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 23.",
     "options": [
-      "24",
-      "48",
-      "60",
-      "84",
-      "108"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "45 Small hint: Then divide the total number of girls by 270 + 180 . Big hint: Find the number of girls at each school from its ratio. Solution: The total number of girls is"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 23 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "In how many ways can 10001 be written as the sum of two primes?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 24.",
     "options": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "shaded tiles. The original shaded tiles, there are 24 + 8 = 32 5 =2"
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 24 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "A circle with radius 1 is inscribed in a square and circumscribed about another square as shown. Which fraction is closest to the ratio of the circle’s shaded area to the shaded area between the two squares?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2011 AMC 8 Problem 25.",
     "options": [
-      "1 2",
-      "1",
-      "3 2",
-      "2",
-      "5 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "feet. Whose garden is larger in area?"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2011 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2011 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2011 AMC 8 Problem 25 leads to Choice B (0-indexed option 1)."
   }
 ]

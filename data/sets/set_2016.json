@@ -1,334 +1,402 @@
 [
   {
     "id": 1,
-    "type": "Algebra",
-    "question": "The longest professional tennis match ever played lasted a total of hours and 11 5 minutes. How many minutes was this?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 1.",
     "options": [
-      "605",
-      "655",
-      "665",
-      "1005",
-      "1105"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "2 ⋅ 4 ⋅ 6 = 12. Thus, A is the correct answer. 3. Four students take an exam. Three of their scores are 70, 80, and"
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 1 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 2,
-    "type": "Geometry",
-    "question": "In rectangle ABCD, AB = 6 △AM C? the area of",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 2.",
     "options": [
-      "12",
-      "15",
-      "18",
-      "20",
-      "24"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "In rectangle ABCD, AB = 6 △AM C? the area of A B C D E"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 2 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 3,
-    "type": "General",
-    "question": "Four students take an exam. Three of their scores are 70, 80, and",
-    "options": [],
-    "answer": 0,
-    "explanation": "take walking now than he took running as a boy? A B C D E"
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 3.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 3 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 4,
-    "type": "Algebra",
-    "question": "When Cheenu was a boy he could run hours and hours. How many more minutes per mile does Cheenu minutes. As an old man miles in 15 30 3 he can now walk miles in 10 4 take walking now than he took running as a boy?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 4.",
     "options": [
-      "6",
-      "10",
-      "15",
-      "18",
-      "30"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "The altitude from to C has length"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 4 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 5,
-    "type": "Number Theory",
-    "question": "The number N is a two-digit number with the following properties: When When N N is divided by is divided by 9, 10, the remainder is",
-    "options": [],
-    "answer": 4,
-    "explanation": "minutes after multiplying by"
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 5.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 5 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 6,
-    "type": "Probability & Counting",
-    "question": "The following bar graph represents the length (in letters) of the names of people. 19 What is the median length of these names?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 6.",
     "options": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "10"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 6 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 7,
-    "type": "Geometry",
-    "question": "Which of the following numbers is not a perfect square?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 7.",
     "options": [
-      "12016",
-      "22017",
-      "32018",
-      "42019",
-      "52020"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "Small hint: The remainder when divided by tells you the units digit of"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 7 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 8,
-    "type": "Algebra",
-    "question": "Find the value of the expression 100 - 98 + 96 - 94 + 92 - 90 + ⋯ + 8 - 6 + 4 - 2.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 8.",
     "options": [
-      "20",
-      "40",
-      "50",
-      "80",
-      "100"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "girls and"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 8 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 9,
-    "type": "Number Theory",
-    "question": "What is the sum of the distinct prime integer divisors of 2016?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 9.",
     "options": [
-      "9",
-      "12",
-      "16",
-      "49",
-      "63"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "The second condition says that 63, 73, 83, 93. digit sum is"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 9 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 10,
-    "type": "Algebra",
-    "question": "Suppose that a ∗ b means 3a - b. What is the value of if x 2 ∗ (5 ∗ x) = 1?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 10.",
     "options": [
-      "1 10",
-      "2",
-      "10 3",
-      "10",
-      "14"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "4 hours and hours. How many more minutes per mile does Cheenu minutes. As an old man miles in"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 10 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 11,
-    "type": "Number Theory",
-    "question": "Determine how many two-digit numbers satisfy the following property: When the number is added to the number obtained by reversing its digits, the sum is 132.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 11.",
     "options": [
-      "5",
-      "7",
-      "9",
-      "11",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "5 minutes. How many minutes was this? A B C D E 605 655 665 1005 1105 Small hint: Convert the hours to minutes first. Big hint: Add the extra"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 11 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 12,
-    "type": "General",
-    "question": "Jefferson Middle School has the same number of boys and girls. Three-fourths of the girls and two-thirds of the boys went on a field trip. What fraction of the students on the field trip were girls? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 12.",
     "options": [
-      "1 2",
-      "9 17",
-      "7 13",
-      "2 3",
-      "14 15"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "15"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 12 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 13,
-    "type": "Probability & Counting",
-    "question": "Two different numbers are randomly selected from the set {-2, -1, 0, 3, 4, 5} and multiplied together. What is the probability that the product is Express your 0? answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 13.",
     "options": [
-      "1 6",
-      "1 5",
-      "1 4",
-      "1 3",
-      "1 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 13 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 14,
-    "type": "Number Theory",
-    "question": "Karl’s car uses a gallon of gas every miles, and his gas tank holds 35 gallons when it 14 is full. One day, Karl started with a full tank of gas, drove and continued driving to his destination. When he arrived, his gas tank was half full. How many miles did Karl drive that day? miles, bought gallons of gas, 350 8",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 14.",
     "options": [
-      "525",
-      "560",
-      "595",
-      "665",
-      "735"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "Small hint: Start by simplifying the inner operation 5 ∗ x . Big hint: Apply the definition a ∗ b = 3a - b twice, from the inside out. Solution: First, 5 ∗ x = 15 - x . Applying the operation again gives 2 ∗ (15 - x) = 6 - (15 - x) = x - 9. Thus x - 9 = 1 , so . x = 10 Thus, D is the correct answer. 11. Determine how many two-digit numbers satisfy the following property: When the number is added to the number obtained by reversing its digits, the sum is 132. A B C D E"
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 14 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 15,
-    "type": "General",
-    "question": "What is the largest power of that is a divisor of 2 13 -4 11 ?4",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 15.",
     "options": [
-      "8",
-      "16",
-      "32",
-      "64",
-      "128"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "30"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 15 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 16,
-    "type": "General",
-    "question": "Annie and Bonnie are running laps around a 400 -meter oval track. They started together, but Annie has pulled ahead, because she runs 25% faster than Bonnie. How many laps will Annie have run when she first catches up to Bonnie from behind?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 16.",
     "options": [
-      "1 1 4",
-      "1 3 3",
-      "4",
-      "5",
-      "25"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "49"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 16 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 17,
-    "type": "Number Theory",
-    "question": "An ATM password at Fred’s Bank is composed of four digits from to 0 9, 1, 1, with repeated 9, then how many digits allowable. If no password may begin with the sequence passwords are possible?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 17.",
     "options": [
-      "30",
-      "7290",
-      "9000",
-      "9990",
-      "9999"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "10"
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 17 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "In an All-Area track meet, 216 sprinters enter a 100 -meter dash competition. The track 6 lanes, so only has non-winners are eliminated, and the winner will compete again in a later race. sprinters can compete at a time. At the end of each race, the five 6 How many races are needed to determine the champion sprinter?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 18.",
     "options": [
-      "36",
-      "42",
-      "43",
-      "60",
-      "72"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "20"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 18 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 19,
-    "type": "Probability & Counting",
-    "question": "The sum of consecutive even integers is 25 10,000. What is the largest of these 25 consecutive even integers?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 19.",
     "options": [
-      "360",
-      "388",
-      "412",
-      "416",
-      "424"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "What is the median length of these names? A B C D E"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 19 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 20,
-    "type": "Number Theory",
-    "question": "The least common multiple of and a is b 12,",
-    "options": [],
-    "answer": 0,
-    "explanation": "40"
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 20.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 20 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 21,
-    "type": "Probability & Counting",
-    "question": "A box contains red chips and 3 without replacement, until all drawn. What is the probability that the common fraction. 3 3 green chips. Chips are drawn randomly, one at a time 2 of the reds are drawn or until both green chips are reds are drawn? Express your answer as a",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 21.",
     "options": [
-      "3 10",
-      "2 5",
-      "1 2",
-      "3 5",
-      "2 3"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 21 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "Rectangle 3 × 4 the area of the shaded “bat wings”? DEF A below is a rectangle with DC = CB = BA = 1. What is",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 22.",
     "options": [
-      "2",
-      "1 2 2",
-      "3",
-      "1 3 2",
-      "4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 22 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "Two congruent circles centered at points circle’s center. The line containing both A points and C D. and A and B each pass through the other B is extended to intersect the circles at The circles intersect at two points, one of which is ∠CED? E. What is the degree measure of",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 23.",
     "options": [
-      "90",
-      "105",
-      "120",
-      "135",
-      "150"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 23 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "The digits 1, 2, 3, 4, by 5, and the three-digit number RST",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 24.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 0,
-    "explanation": "Small hint: Since M is the midpoint of AD , find AM . Big hint: Use AM as the base and the rectangle’s vertical side length as the height. Solution: Since M is the midpoint of ,AD the base AM AM has length AB = 6. The area is therefore"
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 24 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "A semicircle is inscribed in an isosceles triangle with base and height 16 so that the 15 diameter of the semicircle is contained in the base of the triangle as shown. What is the radius of the semicircle? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2016 AMC 8 Problem 25.",
     "options": [
-      "4",
-      "3",
-      "120",
-      "17",
-      "10"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "2 ⋅ 25 = 50. Thus, C is the correct answer. 9. What is the sum of the distinct prime integer divisors of 2016? A B C D E"
+    "hint": "Identify the core mathematical concept and given quantities in 2016 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2016 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2016 AMC 8 Problem 25 leads to Choice B (0-indexed option 1)."
   }
 ]

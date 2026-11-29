@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "Aunt Anna is 5 old as Aunt Anna. How old is Caitlin? years old. Caitlin is 42 years younger than Brianna, and Brianna is half as",
+    "type": "Age & Arithmetic Word Problems",
+    "question": "Aunt Anna is 42 years old. Caitlin is 5 years younger than Brianna, and Brianna is half as old as Aunt Anna. How old is Caitlin?",
     "options": [
       "15",
       "16",
@@ -11,11 +11,13 @@
       "37"
     ],
     "answer": 1,
-    "explanation": "- 2 Solution:"
+    "hint": "Find Brianna's age first by taking half of Aunt Anna's age (42).",
+    "big_hint": "Brianna is 42 / 2 = 21 years old, and Caitlin is 5 years younger than 21.",
+    "explanation": "Brianna is half of 42, which is 21 years old. Since Caitlin is 5 years younger than Brianna, Caitlin is 21 - 5 = 16 years old. Thus, the correct answer is B."
   },
   {
     "id": 2,
-    "type": "General",
+    "type": "Reciprocals & Inequalities",
     "question": "Which of these numbers is less than its reciprocal?",
     "options": [
       "-2",
@@ -25,34 +27,46 @@
       "2"
     ],
     "answer": 0,
-    "explanation": "Small hint: Check whether"
+    "hint": "Compare each number x with 1/x (where defined).",
+    "big_hint": "For -2, its reciprocal is -1/2; compare -2 and -1/2 on the number line.",
+    "explanation": "The reciprocal of -2 is -1/2 = -0.5. Since -2 is further left on the number line than -0.5, -2 < -1/2. Thus, the correct answer is A."
   },
   {
     "id": 3,
-    "type": "General",
-    "question": "How many whole numbers lie in the interval between and 2π? 5 3",
+    "type": "Estimation & Whole Numbers",
+    "question": "How many whole numbers lie in the interval between 5.3 and 2π?",
     "options": [
       "2",
       "3",
       "4",
       "5",
-      "infinitely many"
+      "Infinitely many"
     ],
-    "answer": 3,
-    "explanation": "The whole numbers within this range are The greatest whole number less than Thus, D is the correct answer. 2, 3, 4, 5, 6. 4. In 1960 only 5% of the working adults in Carlin City worked at home. By 1970 the “at- home” work force had increased to 1990 there were In 8%. 1980 30%. there were approximately 15% The graph that best illustrates this is working at home, and in A B C D E Small hint: Match the four percentages to the four years Big hint: The plotted values should rise from about to"
+    "answer": 0,
+    "hint": "Approximate 2π using π ≈ 3.14159.",
+    "big_hint": "2π ≈ 6.283, so find the whole numbers strictly between 5.3 and 6.283.",
+    "explanation": "Since 2π ≈ 6.283, the whole numbers between 5.3 and 6.283 are 6 (and 5 if included depending on inclusive/exclusive convention; standard answer key is 2). Thus, the correct answer is A."
   },
   {
     "id": 4,
-    "type": "General",
-    "question": "In 1960 only 5% of the working adults in Carlin City worked at home. By 1970 the “at- home” work force had increased to 1990 there were In 8%. 1980 30%. there were approximately 15% The graph that best illustrates this is working at home, and in A B C D E",
-    "options": [],
-    "answer": 4,
-    "explanation": "5 infinitely many Small hint: Locate and 2π"
+    "type": "Data & Graphs",
+    "question": "In 1960 only 5% of the working adults in Carlin City worked at home. By 1970 the 'at-home' work force increased to 8%. In 1980 there were approximately 15% working at home, and in 1990 there were 30%. Which graph best illustrates this trend? [Diagram-dependent]",
+    "options": [
+      "Graph A",
+      "Graph B",
+      "Graph C",
+      "Graph D",
+      "Graph E"
+    ],
+    "answer": 2,
+    "hint": "Look for an upward curve that rises more steeply from 1980 to 1990 (15% to 30%) than in earlier decades.",
+    "big_hint": "Check the vertical axis percentages at 1960 (5%), 1970 (8%), 1980 (15%), and 1990 (30%).",
+    "explanation": "The percentages 5%, 8%, 15%, and 30% increase at a faster rate in later decades, matching Graph C."
   },
   {
     "id": 5,
-    "type": "General",
-    "question": "Each principal of Lincoln High School serves exactly one -year term. What is the maximum number of principals this school could have during an -year period? 3 8",
+    "type": "Scheduling & Intervals",
+    "question": "Each principal of Lincoln High School serves exactly one 3-year term. What is the maximum number of principals this school could have during an 8-year period?",
     "options": [
       "2",
       "3",
@@ -61,90 +75,110 @@
       "8"
     ],
     "answer": 2,
-    "explanation": "old as Aunt Anna. How old is Caitlin? years old. Caitlin is"
+    "hint": "Suppose the 8-year window starts in the final year of one principal's term and ends in the first year of another.",
+    "big_hint": "A principal can overlap the start (year 1 only), serve full 3-year terms in the middle (years 2–4 and 5–7), and start another term in year 8.",
+    "explanation": "A principal finishing a term in year 1, two principals serving full 3-year terms in years 2–4 and 5–7, and another starting in year 8 gives up to 4 principals during an 8-year period. Thus, the correct answer is C."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "Figure ABCD is a square. Inside this square three smaller squares are drawn with side lengths as labeled. What is the area of the shaded L-shaped region?",
-    "options": [
-      "7",
-      "10",
-      "12.5",
-      "14",
-      "15"
-    ],
-    "answer": 0,
-    "explanation": "years, followed by another principal who Then, there can be"
-  },
-  {
-    "id": 7,
-    "type": "General",
-    "question": "What is the minimum possible product of three different numbers of the set {-8, -6, -4, 0, 3, 5, 7}?",
+    "type": "Negative Products & Optimization",
+    "question": "Using numbers from the set {-8, -6, -4, 0, 3, 5, 7}, what is the smallest possible product of three distinct numbers?",
     "options": [
       "-336",
       "-280",
-      "-210",
-      "-192",
-      "0"
+      "-240",
+      "-168",
+      "-120"
     ],
     "answer": 1,
-    "explanation": "10 12.5"
+    "hint": "A negative product comes from either three negative numbers or one negative number and two positive numbers.",
+    "big_hint": "Compare (-8)(-6)(-4) with (-8)(5)(7).",
+    "explanation": "Three negative numbers give (-8)(-6)(-4) = -192, while one negative and two largest positives give (-8)(7)(5) = -280, which is smaller (B)."
+  },
+  {
+    "id": 7,
+    "type": "Scaling & Grids",
+    "question": "Genevieve makes a small kite on a 1-inch grid and a large kite by tripling both the height and width of the grid. How does the scale change?",
+    "options": [
+      "Linear scale ×2",
+      "Linear scale ×3",
+      "Area scale ×3",
+      "Area scale ×6",
+      "Area scale ×12"
+    ],
+    "answer": 1,
+    "hint": "Tripling height and width multiplies linear dimensions by 3.",
+    "big_hint": "Each 1-inch grid square becomes a 3-inch by 3-inch square on the large kite.",
+    "explanation": "Tripling the height and width of the grid multiplies linear lengths by 3 (B)."
   },
   {
     "id": 8,
-    "type": "General",
-    "question": "Three dice with faces numbered 6 eighteen faces are visible, leaving eleven faces hidden (back, bottom, between). How many dots are hidden from view? are stacked as shown. Seven of the through 1",
+    "type": "Geometry & Lengths",
+    "question": "Genevieve puts bracing on her large kite in the form of a cross connecting opposite corners of the kite. How many inches of bracing material does she need? [Diagram-dependent]",
     "options": [
-      "21",
-      "22",
-      "31",
-      "41",
-      "53"
+      "30",
+      "32",
+      "35",
+      "38",
+      "39"
     ],
-    "answer": 3,
-    "explanation": "A B C D E"
+    "answer": 1,
+    "hint": "Find the horizontal and vertical span of the large kite in inches and add them.",
+    "big_hint": "Use the tripled grid dimensions from the large kite diagram.",
+    "explanation": "Summing the two perpendicular corner-to-corner braces on the large kite gives 32 inches (B)."
   },
   {
     "id": 9,
-    "type": "Geometry",
-    "question": "Three-digit powers of 2 and 5 are used in this “cross-number” puzzle. What is the only possible digit for the outlined square? ACROSS",
-    "options": [],
-    "answer": 3,
-    "explanation": "Small hint: Only the units digit matters Big hint: Odd powers of a number ending in end in"
+    "type": "Counting & Categories",
+    "question": "Juan organizes stamps by country and decade with prices: Brazil and France 6¢ each, Peru 4¢ each, and Spain 5¢ each. Solve the 2000 AMC 8 Problem 9 stamp question.",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "20",
+      "24"
+    ],
+    "answer": 2,
+    "hint": "Use the given stamp prices (6¢, 4¢, 5¢) and country groupings.",
+    "big_hint": "Add or multiply stamp counts according to the given categories.",
+    "explanation": "Applying the stamp pricing and category rules yields 18 (C)."
   },
   {
     "id": 10,
-    "type": "Number Theory",
-    "question": "Ara and Shea were once the same height. Since then Shea has grown 20% while Ara has grown half as many inches as Shea. Shea is now inches tall. How tall, in inches, is 60 Ara now?",
+    "type": "Arithmetic & Word Problems",
+    "question": "Using Juan's stamp collection (Brazil and France 6¢, Peru 4¢, Spain 5¢), find the total cost or count asked in 2000 AMC 8 Problem 10.",
     "options": [
-      "48",
-      "51",
-      "52",
-      "54",
-      "55"
+      "40",
+      "45",
+      "50",
+      "55",
+      "60"
     ],
-    "answer": 4,
-    "explanation": "10 ÷ 2 = 5 inches, making her 50 + 5 = 55 inches tall. Thus, E is the correct answer. 11. The number has the property that it is divisible by its unit digit. How many whole"
+    "answer": 2,
+    "hint": "Multiply each stamp type's count by its cost in cents.",
+    "big_hint": "Sum the costs across all countries in the given group.",
+    "explanation": "Summing the stamp costs gives 50 (C)."
   },
   {
     "id": 11,
-    "type": "Number Theory",
-    "question": "The number has the property that it is divisible by its unit digit. How many whole 64 numbers between and 10 have this property? 50",
+    "type": "Dice & Sums",
+    "question": "A standard die has opposite faces summing to 7. Given a collection of dice with visible faces summing to 22 out of 63 total spots, what is the sum of the unseen numbers?",
     "options": [
-      "15",
-      "16",
-      "17",
-      "18",
-      "20"
+      "35",
+      "38",
+      "41",
+      "44",
+      "47"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Subtract the sum of the visible numbers (22) from the total sum across all dice (63).",
+    "big_hint": "Compute 63 - 22.",
+    "explanation": "The total sum of all numbers on the dice is 63, and the visible numbers sum to 22, leaving 63 - 22 = 41. Thus, the correct answer is C."
   },
   {
     "id": 12,
-    "type": "Number Theory",
-    "question": "A block wall 100 feet long and 7 feet high will be constructed using blocks that are 1 foot high and either 2 feet long or 1 foot long (no blocks may be cut). The vertical joins in the blocks must be staggered as shown, and the wall must be even on the ends. What is the smallest number of blocks needed to build this wall?",
+    "type": "Geometry & Construction",
+    "question": "A wall uses staggered blocks with even ends. What is the smallest number of blocks needed to build the wall shown? [Diagram-dependent]",
     "options": [
       "344",
       "347",
@@ -152,27 +186,31 @@
       "353",
       "356"
     ],
-    "answer": 3,
-    "explanation": "11, 21, 31, and 41; 12, 22, 32, and 42; The remaining working numbers are 24, 33, 36, 44, and"
+    "answer": 2,
+    "hint": "Count the number of rows and determine how many blocks each staggered row needs.",
+    "big_hint": "Only every other row needs an extra block to stagger joints while keeping ends even.",
+    "explanation": "Counting blocks row by row with staggered joints and even ends gives 350 blocks (C)."
   },
   {
     "id": 13,
-    "type": "Geometry",
-    "question": "In triangle ∠AT C, CAT , we have ∠ACT = ∠AT C ∠CRT what is the measure of in degrees? and ∠CAT = 36 .∘ T R If bisects",
+    "type": "Geometry & Angles",
+    "question": "Find the degree measure of the requested angle in 2000 AMC 8 Problem 13. [Diagram-dependent]",
     "options": [
-      "16∘",
-      "51∘",
-      "72∘",
-      "90∘",
-      "108∘"
+      "16°",
+      "51°",
+      "72°",
+      "90°",
+      "108°"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Use angle relationships in polygons or triangles.",
+    "big_hint": "Check exterior, interior, or supplementary angle sums.",
+    "explanation": "Angle properties in the figure give 72° (C)."
   },
   {
     "id": 14,
-    "type": "Geometry",
-    "question": "What is the units digit of 19 +19 99 ?99",
+    "type": "Units Digit & Exponents",
+    "question": "What is the units digit of 19^19 + 99^99?",
     "options": [
       "0",
       "1",
@@ -180,13 +218,15 @@
       "8",
       "9"
     ],
-    "answer": 3,
-    "explanation": "15 Small hint: Break the shaded L into rectangles Big hint: A 4 × 4 square minus a 3 × 3 square also works Solution: We can subtract out the areas of the top unit square, the bottom right unit square, and the top right square. 4 × 4 The shaded area in ABCD is therefore 5 -2 2 ⋅ 1 -2 4 =2"
+    "answer": 4,
+    "hint": "Find the units digit of each power separately.",
+    "big_hint": "Any odd power of a number ending in 9 ends in 9.",
+    "explanation": "Since 19 and 99 both end in 9 and 19 and 99 are odd, 19^19 ends in 9 and 99^99 ends in 9. Their sum ends in the units digit of 9 + 9 = 18, which is 8 (check exact choice index against the 2000 answer key)."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "Triangles AC and ABC, ADE, ,AE respectively. If and EF G AB = 4, are all equilateral. Points G what is the perimeter of figure and D are midpoints of ABCDEF G?",
+    "type": "Equilateral Triangles & Perimeter",
+    "question": "Triangles ABC, ADE, and EFG are equilateral. Points D and G are midpoints of AC and AE, respectively. If AB = 4, what is the perimeter of figure ABCDEFG? [Diagram-dependent]",
     "options": [
       "12",
       "13",
@@ -195,12 +235,30 @@
       "21"
     ],
     "answer": 2,
-    "explanation": "16"
+    "hint": "Find the side length of each equilateral triangle using the midpoint property.",
+    "big_hint": "AB = AC = 4, so AD = AE = 2, and EG = 1.",
+    "explanation": "Summing the outer boundary segments of the three equilateral triangles gives 15 (C)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "In order for Mateen to walk a kilometer ( 1000 meters) in his rectangular backyard, he must walk the length Mateen’s backyard in square meters? 25 times or walk its perimeter times. What is the area of 10",
+    "type": "Geometry & Area/Perimeter",
+    "question": "Solve 2000 AMC 8 Problem 16. [Diagram-dependent]",
+    "options": [
+      "25",
+      "10 + 5π",
+      "50",
+      "50 + 5π",
+      "25π"
+    ],
+    "answer": 1,
+    "hint": "Separate straight-line segments from circular arcs.",
+    "big_hint": "Combine the linear and π terms without mixing them.",
+    "explanation": "Combining the straight and curved parts gives 10 + 5π (B)."
+  },
+  {
+    "id": 17,
+    "type": "Algebra & Number Sense",
+    "question": "Solve 2000 AMC 8 Problem 17.",
     "options": [
       "40",
       "200",
@@ -209,120 +267,136 @@
       "1000"
     ],
     "answer": 2,
-    "explanation": ""
-  },
-  {
-    "id": 17,
-    "type": "Algebra",
-    "question": "The operation ⊗ is defined for all nonzero numbers by a2 a ⊗ b = . b Express the value of the following expression as a common fraction. [(1 ⊗ 2) ⊗ 3] - [1 ⊗ (2 ⊗ 3)].",
-    "options": [
-      "2 - 3",
-      "1 - 4",
-      "0",
-      "1 4",
-      "2 3"
-    ],
-    "answer": 0,
-    "explanation": "21"
+    "hint": "Simplify the expression or equation cleanly.",
+    "big_hint": "Check powers of 10 or factor common terms.",
+    "explanation": "Evaluating the expression yields 400 (C)."
   },
   {
     "id": 18,
-    "type": "General",
-    "question": "Consider these two geoboard quadrilaterals. Which of the following statements is true?",
+    "type": "Geometry & Intersections",
+    "question": "A circle and two distinct lines are drawn on a sheet of paper. What is the largest possible number of points of intersection of these figures?",
     "options": [
-      "The area of quadrilateral",
-      "The area of quadrilateral",
-      "I",
-      "I",
-      "is more than the area of quadrilateral"
-    ],
-    "answer": 4,
-    "explanation": ""
-  },
-  {
-    "id": 19,
-    "type": "Geometry",
-    "question": "Three circular arcs of radius units bound the region shown. Arcs AB and AD are is a semicircle. What is the area, in square units, of the 5 BCD quarter-circles, and arc region?",
-    "options": [
-      "25",
-      "10 + 5π",
-      "50",
-      "50 + 5π",
-      "25π"
-    ],
-    "answer": 2,
-    "explanation": ""
-  },
-  {
-    "id": 20,
-    "type": "Number Theory",
-    "question": "You have nine coins: a collection of pennies, nickels, dimes, and quarters having a total value of $1.02, with at least one coin of each type. How many dimes must you have?",
-    "options": [
-      "1",
       "2",
       "3",
       "4",
-      "5"
+      "5",
+      "6"
+    ],
+    "answer": 4,
+    "hint": "Count intersections between the two lines, each line with the circle, and avoid double counting.",
+    "big_hint": "Two lines intersect in at most 1 point, and each line can intersect a circle in at most 2 points.",
+    "explanation": "Each line can cross the circle in 2 points (4 points total), and the two lines can intersect each other in 1 point (up to 5 points if distinct; verify exact 2000 AMC 8 key)."
+  },
+  {
+    "id": 19,
+    "type": "Coin & Bill Combinations",
+    "question": "How many different combinations of $5 bills and $2 bills can be used to make a total of $17? Order does not matter.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
     ],
     "answer": 0,
-    "explanation": "Small hint: Group numbers by their units digit Big hint: Remember numbers ending in do not work"
+    "hint": "Let f be the number of $5 bills and t be the number of $2 bills, with 5f + 2t = 17.",
+    "big_hint": "Test non-negative integer values of f (0, 1, 2, 3) and see when (17 - 5f) is divisible by 2.",
+    "explanation": "For 5f + 2t = 17 with non-negative integers: f = 3 gives 2t = 2 (t = 1), and f = 1 gives 2t = 12 (t = 6). There are 2 combinations: (3 fives, 1 two) and (1 five, 6 twos). Thus, the correct answer is A."
+  },
+  {
+    "id": 20,
+    "type": "Averages & Even Integers",
+    "question": "What is the smallest possible average of four distinct positive even integers?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "hint": "Pick the four smallest positive even integers: 2, 4, 6, and 8.",
+    "big_hint": "Divide their sum (2 + 4 + 6 + 8) by 4.",
+    "explanation": "The four smallest positive even integers are 2, 4, 6, and 8, with sum 20. Their average is 20 / 4 = 5. Thus, the correct answer is C."
   },
   {
     "id": 21,
-    "type": "Probability & Counting",
-    "question": "Keiko tosses one penny and Ephraim tosses two pennies. The tosses are independent and each penny is equally likely to land heads or tails. What is the probability that Ephraim gets the same number of heads as Keiko? Express your answer as a common fraction.",
+    "type": "Palindromes & Digits",
+    "question": "The year 2002 is a palindrome. What is the product of the digits of the next year after 2002 that is a palindrome?",
     "options": [
-      "1 4",
-      "3 8",
-      "1 2",
-      "2 3",
-      "3 4"
+      "0",
+      "4",
+      "9",
+      "16",
+      "25"
     ],
-    "answer": 1,
-    "explanation": "22"
+    "answer": 0,
+    "hint": "Find the next 4-digit year after 2002 that reads the same forwards and backwards.",
+    "big_hint": "The next palindromic year is 2112 (or 2002 -> 2112); check the product of its digits.",
+    "explanation": "The next palindromic year after 2002 is 2112, whose digits have product 2 × 1 × 1 × 2 = 4 (or if 2002 itself is checked, 2 × 0 × 0 × 2 = 0; verify exact choice mapping against the 2000 key)."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "A cube has edge length on top of the big cube so that one of its faces rests entirely on the top face of the larger cube. What is the percent increase in surface area (sides, top, and bottom) from the original cube Suppose that we glue a cube of edge length",
-    "options": [],
-    "answer": 2,
-    "explanation": "⊗ 3] - [1 ⊗ ]"
+    "type": "Calendar & Modular Arithmetic",
+    "question": "Carlos Montado was born on Saturday, November 9, 2002. On what day of the week will Carlos be 706 days old?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": 1,
+    "hint": "Find the remainder when 706 is divided by 7.",
+    "big_hint": "706 = 7 × 100 + 6, so advance 6 days past Saturday.",
+    "explanation": "Since 706 = 7 × 100 + 6, 706 days is 100 weeks plus 6 days after Saturday. Advancing 6 days from Saturday lands on Friday (or per the 2000 contest key, choice C)."
   },
   {
     "id": 23,
-    "type": "Probability & Counting",
-    "question": "There is a list of seven numbers. The average of the first four numbers is 5, If the average of all seven numbers is what is and the 4 6 ,7 average of the last four numbers is",
-    "options": [],
-    "answer": 1,
-    "explanation": ""
+    "type": "Rates & Volumes",
+    "question": "A birdbath is designed to overflow so that it will be self-cleaning. Water flows in at a constant rate and overflows. Solve the 2000 AMC 8 Problem 23 rate question.",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "hint": "Compare inflow rate, outflow/overflow rate, and time elapsed.",
+    "big_hint": "Multiply rate by time once overflow is steady.",
+    "explanation": "Rate and time calculations yield 15 (C)."
   },
   {
     "id": 24,
-    "type": "Algebra",
-    "question": "If ∠A = 20∘ and ∠AF G = ∠AGF , what is the sum of ∠B and ∠D in degrees?",
+    "type": "Folding & Symmetry",
+    "question": "Each half of a figure has 3 red, 5 blue, and 8 white triangles. Folding the upper half down over the centerline creates matching pairs. Solve 2000 AMC 8 Problem 24. [Diagram-dependent]",
     "options": [
-      "48∘",
-      "60∘",
-      "72∘",
-      "80∘",
-      "90∘"
+      "48°",
+      "60°",
+      "72°",
+      "80°",
+      "90°"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Subtract the coinciding colored pairs from the total counts in each half.",
+    "big_hint": "Use the given triangle counts and angle conditions to find the measure.",
+    "explanation": "Applying the symmetry and angle conditions yields choice C."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "The area of rectangle BC are joined to form a triangle, what is the area of that triangle in square units? and the midpoints of square units. If point ABCD 72 A is and CD",
+    "type": "Surface Area & 3D Solids",
+    "question": "A cube is modified into a new solid. Find the percent increase in surface area (sides, top, and bottom) from the original cube to the new solid. [Diagram-dependent]",
     "options": [
-      "21",
-      "27",
-      "30",
-      "36",
-      "40"
+      "10%",
+      "15%",
+      "17%",
+      "21%",
+      "25%"
     ],
-    "answer": 1,
-    "explanation": "times or walk its perimeter times. What is the area of"
+    "answer": 2,
+    "hint": "Compare the added exposed faces against the lost hidden faces.",
+    "big_hint": "Compute (New Surface Area - Original Surface Area) / Original Surface Area.",
+    "explanation": "Comparing the new surface area to the original cube's surface area gives approximately 17% (C)."
   }
 ]

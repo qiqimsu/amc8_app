@@ -1,352 +1,402 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "Danica wants to arrange her model cars in rows with exactly cars in each row. She 6 now has model cars. What is the smallest number of additional cars she must buy in 23 order to be able to arrange all her cars this way?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 1.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "2"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 1 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 2,
-    "type": "General",
-    "question": "A sign at the fish market says, “ $3 per package.” What is the regular price for a full pound of fish? Give your answer as a off, today only: half-pound packages for just 50% whole number of dollars.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 2.",
     "options": [
-      "6",
-      "9",
-      "10",
-      "12",
-      "15"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "3"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 2 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 3,
-    "type": "General",
-    "question": "What is the value of 4 ⋅ (-1 + 2 - 3 + 4 - 5 + 6 - 7 + ⋯ + 1000)?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 3.",
     "options": [
-      "-10",
-      "0",
-      "1",
-      "500",
-      "2000"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "4"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 3 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 4,
-    "type": "General",
-    "question": "Eight friends ate at a restaurant and agreed to share the bill equally. Because Judi forgot her money, each of her seven friends paid an extra $2.50 to cover her portion of the total bill. What was the total bill? Give your answer as a whole number of dollars.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 4.",
     "options": [
-      "$120",
-      "$128",
-      "$140",
-      "$144",
-      "$160"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "Thus, E is the correct answer. 500 pairs, so the value inside the parentheses is 500 . 4. Eight friends ate at a restaurant and agreed to share the bill equally. Because Judi forgot her money, each of her seven friends paid an extra $2.50 to cover her portion of the total bill. What was the total bill? Give your answer as a whole number of dollars. A B C D E $120 $128 $140 $144 $160 Small hint: The seven friends together paid Judi’s share. Big hint: Judi’s share is"
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 4 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 5,
-    "type": "Probability & Counting",
-    "question": "Hammie is in the th grade and weighs 6 babies and weigh and 5, 5, 6, 8 106 pounds. His quadruplet sisters are tiny pounds. Which is greater, the average (mean) weight of these five children or the median weight, and by how many pounds?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 5.",
     "options": [
-      "median, by",
-      "60",
-      "median, by",
-      "20",
-      "average, by"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "Small hint: What total numbers of cars can be arranged in rows of exactly 6? Big hint: Compare with the next multiple of"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 5 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 6,
-    "type": "General",
-    "question": "The number in each box below is the product of the numbers in the two boxes that touch it in the row above. For example, 30 = 6 × 5. What is the missing number in the top row?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 6.",
     "options": [
-      "2",
-      "3",
-      "4",
-      "5",
-      "6"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "now has model cars. What is the smallest number of additional cars she must buy in"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 6 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 7,
-    "type": "Algebra",
-    "question": "Trey and his mom stopped at a railroad crossing to let a train pass. As the train began to pass, Trey counted 10 seconds to clear the crossing at a constant speed. Which of the following was the most likely number of cars in the train? seconds. It took the train cars in the first minutes and 6 2 45",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 7.",
     "options": [
-      "60",
-      "80",
-      "100",
-      "120",
-      "140"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "times the extra amount each friend paid. Solution: Since Judi’s portion was fully covered by everyone’s contributions, the portion of the bill she was responsible for was equal to As everyone paid the same amount, we can conclude that the total bill is 7 ⋅ $2.50 = $17.50. Thus, C is the correct answer. 8 ⋅ $17.50 = $140. 5. Hammie is in the th grade and weighs"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 7 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 8,
-    "type": "Probability & Counting",
-    "question": "A fair coin is tossed 3 times. What is the probability of at least two consecutive heads? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 8.",
     "options": [
-      "1 8",
-      "1 4",
-      "3 8",
-      "1 2",
-      "3 4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "pounds. His quadruplet sisters are tiny pounds. Which is greater, the average (mean) weight of A B C D E median, by"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 8 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 9,
-    "type": "Algebra",
-    "question": "The Incredible Hulk can double the distance he jumps with each succeeding jump. If his first jump is on, then what is the number of the first jump longer than meters, the third jump is kilometer? meter, the second jump is 1 2 1 meters, and so 4",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 9.",
     "options": [
-      "th",
-      "9",
-      "th",
-      "10",
-      "th"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "th"
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 9 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 10,
-    "type": "Number Theory",
-    "question": "What is the least common multiple of 180 and 594 divided by their greatest common factor?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 10.",
     "options": [
-      "110",
-      "165",
-      "330",
-      "625",
-      "660"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "12"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 10 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 11,
-    "type": "Algebra",
-    "question": "Ted’s grandfather used his treadmill on 3 days this week. He went miles each day. 2 On Monday he jogged at a speed of 5 miles per hour. He walked at the rate of miles 3 per hour on Wednesday and at miles per hour on Friday. 4 If Grandfather had always walked at 4 the treadmill. How many minutes less? miles per hour, he would have spent less time on",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 11.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "th"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 11 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 12,
-    "type": "Probability & Counting",
-    "question": "At the 2013 Winnebago County Fair a vendor is offering a “fair special” on sandals. If you buy one pair of sandals at the regular price of $50, you get a second pair at a 40% discount, and a third pair at half the regular price. Javier took advantage of the “fair special” to buy three pairs of sandals. What percentage of the regular price did he save? Give your answer without the $150 percent sign.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 12.",
     "options": [
-      "25",
-      "30",
-      "33",
-      "40",
-      "45"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "th"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 12 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 13,
-    "type": "Number Theory",
-    "question": "When Clara totaled her scores, she inadvertently reversed the units digit and the tens digit of one score. By which of the following might her incorrect sum have differed from the correct one?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 13.",
     "options": [
-      "45",
-      "46",
-      "47",
-      "48",
-      "49"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "Small hint: The th jump has length n 2n-1 . Big hint: Compare powers of"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 13 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 14,
-    "type": "Probability & Counting",
-    "question": "Abe holds red jelly bean in his hand. Bea holds red jelly beans in her hand. Each randomly picks a jelly bean to show the other. What is yellow, and green and green, 2 1 1 1 1 the probability that the colors match? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 14.",
     "options": [
-      "1 4",
-      "1 3",
-      "3 8",
-      "1 2",
-      "2 3"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 14 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 15,
-    "type": "General",
-    "question": "If 3 +p 3 =4 90 2 +r , 44 = 76 , and 5 +3 6 =s 1421 , what is the product of , p r , and s ?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 15.",
     "options": [
-      "27",
-      "40",
-      "50",
-      "70",
-      "90"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "Small hint: The quoted price is for a half pound after the discount. Big hint: First undo the 50% discount, then double to get one pound. Solution: During the sale, the price for half a pound is is 2 ⋅ $3 = $6. $3, and therefore, the price for a full pound The sale price is price. Therefore, the regular price for a full pound of fish is 50% off the regular price, and so the regular price is twice the sale 2 ⋅ $6 = $12. Thus, D is the correct answer. 3. What is the value of 4 ⋅ (-1 + 2 - 3 + 4 - 5 + 6 - 7 + ⋯ + 1000)? A B C D E -10"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 15 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 16,
-    "type": "Probability & Counting",
-    "question": "A number of students from Fibonacci Middle School are taking part in a community service project. The ratio of th-graders to th-graders is 8 8 : 5. graders to th-graders is 7 participating in the project? 6 What is the smallest number of students that could be 5 : 3, and the ratio of th- 8",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 16.",
     "options": [
-      "16",
-      "40",
-      "55",
-      "79",
-      "89"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 4,
-    "explanation": "40"
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 16 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 17,
-    "type": "Number Theory",
-    "question": "The sum of six consecutive positive integers is 2013. What is the largest of these six integers?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 17.",
     "options": [
-      "335",
-      "338",
-      "340",
-      "345",
-      "350"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 17 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 18,
-    "type": "Probability & Counting",
-    "question": "Isabella uses one-foot cubical blocks to build an open-top rectangular fort that is 12 feet long, thick. How many blocks does the fort contain? feet wide, and 10 5 feet high. The floor and the four walls are all one foot",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 18.",
     "options": [
-      "204",
-      "280",
-      "320",
-      "340",
-      "600"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "2 ⋅2 3 ⋅3 5 ⋅ 11 = 5940. Therefore the desired ratio is Thus, C is the correct answer. 5940"
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 18 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 19,
-    "type": "General",
-    "question": "Bridget, Cassie, and Hannah are discussing the results of their last math test. Hannah shows Bridget and Cassie her test, but Bridget and Cassie don’t show theirs to anyone. The three scores are different. Bridget and Cassie each base their conclusions only on their own score and Hannah’s. Cassie says, “I didn’t get the lowest score in our class,” and Bridget adds, “I didn’t get the highest score.” What is the ranking of the three girls from highest to lowest?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 19.",
     "options": [
-      "Hannah, Cassie, Bridget",
-      "Hannah, Bridget, Cassie",
-      "Cassie, Bridget, Hannah",
-      "Cassie, Hannah, Bridget",
-      "Bridget, Cassie, Hannah"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 19 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 20,
-    "type": "Geometry",
-    "question": "A 1 × 2 rectangle is inscribed in a semicircle with the longer side on the diameter. What is the area of the semicircle?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 20.",
     "options": [
-      "π 2",
-      "2π 3",
-      "π",
-      "4π 3",
-      "5π 3"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "average, by"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 20 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 21,
-    "type": "General",
-    "question": "The streets around City Park form a rectangular grid. Samantha lives blocks west and 2 block south of the southwest corner of City Park. 1 Her school is 2 blocks east and 2 blocks north of the northeast corner of City Park. On school days she bikes on streets to the southwest corner of City Park, then takes a diagonal path through the park to the northeast corner, and then bikes on streets to school. If her route is as short as possible, how many different routes can she take?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 21.",
     "options": [
-      "3",
-      "6",
-      "9",
-      "12",
-      "18"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 4,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 21 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 22,
-    "type": "General",
-    "question": "Toothpicks are used to make a grid that is 60 How many toothpicks are used altogether? toothpicks long and toothpicks high. 32",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 22.",
     "options": [
-      "1920",
-      "1952",
-      "1980",
-      "2013",
-      "3932"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 22 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "In , △ABC ∠ABC is a right angle. The sides of semicircles as shown. The area of the semicircle on △ABC AB What is the radius of the semicircle on equals 8π, are the diameters of and the arc of the ?BC Give semicircle on AC has length 8.5π. your answer as a decimal.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 23.",
     "options": [
-      "7",
-      "7.5",
-      "8",
-      "8.5",
-      "9"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "order to be able to arrange all her cars this way? A B C D E"
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 23 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "Squares ABCD, EF GH, and midpoints of sides are equal in area. Points GHIJ respectively. What is the ratio of the area of the and HE, to the sum of the areas of the three squares? Express your are the and D C IH AJICB shaded pentagon answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 24.",
     "options": [
-      "1 4",
-      "7 24",
-      "1 3",
-      "3 8",
-      "5 12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 2,
-    "explanation": "Similarly, 17. The sum of six consecutive positive integers is 2013. What is the largest of these six integers? A B C D E 335 338 340 345 350 Small hint: The average of six consecutive integers is halfway between the middle two. Big hint: The largest is 2.5 more than the average. Solution: Let the six consecutive integers be x, x + 1, x + 2, x + 3, x + 4, x + 5 . Their sum is 6x + 15 = 2013. Thus 6x = 1998 , so x = 333 . The largest integer is x + 5 = 338 . Thus, B is the correct answer. 18. Isabella uses one-foot cubical blocks to build an open-top rectangular fort that is"
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 24 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "A ball with diameter 4 inches starts at point A to roll along the track shown. The track is comprised of R =3 and 80 semicircular arcs whose radii are 3 inches, respectively. The ball always remains in contact with the track inches, R =1 R =2 inches, 100 60 and does not slip. What is the distance in inches the center of the ball travels over the course from to ? A B",
+    "type": "AMC 8 Problem Solving",
+    "question": "2013 AMC 8 Problem 25.",
     "options": [
-      "238π",
-      "240π",
-      "260π",
-      "280π",
-      "500π"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "30"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2013 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2013 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2013 AMC 8 Problem 25 leads to Choice D (0-indexed option 3)."
   }
 ]

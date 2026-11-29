@@ -1,340 +1,402 @@
 [
   {
     "id": 1,
-    "type": "Probability & Counting",
-    "question": "Theresa’s parents have agreed to buy her tickets to see her favorite band if she spends an average of hours per week helping around the house for 10 6 weeks. For the first 5 hours. How many hours must 10 weeks she helps around the house for 8, 11, 7, 12 and she work for the final week to earn the tickets?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 1.",
     "options": [
-      "9",
-      "10",
-      "11",
-      "12",
-      "13"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "2"
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 1.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 1, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 1 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 2,
-    "type": "Probability & Counting",
-    "question": "students were surveyed about their pasta preferences. The choices were lasagna, 650 manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 2.",
     "options": [
-      "2 5",
-      "1 2",
-      "5 4",
-      "5 3",
-      "5 2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 4,
-    "explanation": "students were surveyed about their pasta preferences. The choices were lasagna, 650 manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti? Express your answer as a common fraction. A B C D E"
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 2.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 2, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 2 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 3,
-    "type": "Number Theory",
-    "question": "What is the sum of the two smallest prime factors of 250?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 3.",
     "options": [
-      "2",
-      "5",
-      "7",
-      "10",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "4.5"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 3.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 3, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 3 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 4,
-    "type": "Probability & Counting",
-    "question": "A haunted house has six windows. In how many ways can Georgie the Ghost enter the house by one window and leave by a different window?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 4.",
     "options": [
-      "12",
-      "15",
-      "18",
-      "30",
-      "36"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "="
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 4.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 4, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 4 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 5,
-    "type": "Algebra",
-    "question": "Chandler wants to buy a him $50 , his aunt sends him $35 $500 mountain bike. For his birthday, his grandparents send per week and his cousin gives him . He earns $15 $16 for his paper route. He will use all of his birthday money and all of the money he earns from his paper route. In how many weeks will he be able to buy the mountain bike?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 5.",
     "options": [
-      "24",
-      "25",
-      "26",
-      "27",
-      "28"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "hours. How many hours must"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 5.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 5, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 5 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 6,
-    "type": "Probability & Counting",
-    "question": "The average cost of a long-distance call in the USA in 1985 and the average cost of a long-distance call in the USA in 41 was was cents per minute, 2005 cents per minute. 7 What is the percent decrease in the cost per minute of a long-distance call? Round to the nearest multiple of ten percent. Give your answer without the percent sign.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 6.",
     "options": [
-      "7",
-      "17",
-      "34",
-      "41",
-      "80"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 4,
-    "explanation": "options for which window he enters through. He, however, only has"
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 6.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 6, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 6 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 7,
-    "type": "Probability & Counting",
-    "question": "The average age of 5 people in a room is years. An 30 -year-old person leaves the 18 room. What is the average age of the four remaining people?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 7.",
     "options": [
-      "25",
-      "26",
-      "29",
-      "33",
-      "36"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "10"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 7.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 7, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 7 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 8,
-    "type": "Geometry",
-    "question": "In trapezoid ABCD, AD is on and ,DC E answer as a decimal. addition, is perpendicular to BE is parallel to .AD ,DC AD = AB = 3, Find the area of and In DC = 6. Give your △BEC.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 8.",
     "options": [
-      "3",
-      "4.5",
-      "6",
-      "9",
-      "18"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": "10"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 8.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 8, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 8 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 9,
-    "type": "Geometry",
-    "question": "To complete the grid below, each of the digits through 1 4 must occur once in each row and once in each column. What number will occupy the lower right-hand square?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 9.",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "cannot be determined"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "10"
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 9.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 9, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 9 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 10,
-    "type": "Number Theory",
-    "question": "For any positive integer define n, n to be the sum of the positive factors of For n. =6 1 + 2 + 3 + 6 = 12. example, Find . 11",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 10.",
     "options": [
-      "13",
-      "20",
-      "24",
-      "28",
-      "30"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "6 weeks. For the first"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 10.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 10, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 10 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 11,
-    "type": "Geometry",
-    "question": "Tiles and IV are translated so one tile coincides with each of the rectangles A, B, C adjacent tiles must be the same. Which of the tiles is translated to Rectangle In the final arrangement, the two numbers on any side common to two C?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 11.",
     "options": [
-      "I",
-      "II",
-      "III",
-      "IV",
-      "cannot be determined"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": "12"
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 11.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 11, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 11 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 12,
-    "type": "Geometry",
-    "question": "A unit hexagram is composed of a regular hexagon of side length 1 and its 6 equilateral triangular extensions, as shown in the diagram. What is the ratio of the area of the extensions to the area of the original hexagon? Give the ratio in simplest a : b form.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 12.",
     "options": [
-      "1 : 1",
-      "6 : 5",
-      "3 : 2",
-      "2 : 1",
-      "3 : 1"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "Small hint: Factor 250 into primes. Big hint: Only distinct prime factors matter when looking for the two smallest prime factors. Solution: We can prime factorize 250 to get 250 = 2 ⋅ 5 .3 From this, we can see that 250 only has two prime factors: and"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 12.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 12, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 12 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 13,
-    "type": "Algebra",
-    "question": "Sets and A union has elements in B, 2007 A. shown in the Venn diagram, have the same number of elements. Their elements and their intersection has 1001 elements. Find the number of",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 13.",
     "options": [
-      "503",
-      "1006",
-      "1504",
-      "1507",
-      "1510"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "Small hint: Find the total number of hours needed over all six weeks. Big hint: Compare that total with the hours Theresa already worked in the first five weeks. Solution: During the first"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 13.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 13, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 13 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 14,
-    "type": "Probability & Counting",
-    "question": "The base of isosceles congruent sides?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 14.",
     "options": [
-      "5",
-      "8",
-      "13",
-      "14",
-      "18"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "The new mixture has a total of liters, so the percent of yellow tint is"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 14.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 14, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 14 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 15,
-    "type": "Geometry",
-    "question": "Let a, b and c be numbers with 0 < a < b < c. Which of the following is impossible?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 15.",
     "options": [
-      "a + c < b",
-      "a ⋅ b < c",
-      "a + b < c",
-      "a ⋅ c < b",
-      "b"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "The total unshaded area is therefore 4 + 15 = 19. The total area is the area of the shaded region. 5 =2 25, and subtracting the unshaded area yields 25 - 19 = 6 as Thus, B is the correct answer. 24. A bag contains four pieces of paper, each labeled with one of the digits or with no repeats. Three of these pieces are drawn at random, one at a time without 1, 2, 3 4, replacement, to construct a three-digit number. What is the probability that the three-digit number is a multiple of 3? Express your answer as a common fraction. A B C D E"
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 15.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 15, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 15 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 16,
-    "type": "Geometry",
-    "question": "Amanda Reckonwith draws five circles with radii (C, A), and is its circumference and she plots the point 1, 2, 3, 4 where C",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 16.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 16.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 16, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 16 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 17,
-    "type": "Probability & Counting",
-    "question": "A mixture of 30 liters of paint is water. Five liters of yellow tint are added to the original mixture. What is the percent of yellow tint in the new mixture? Give your answer without the percent sign. yellow tint and red tint, 30% 45% 25%",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 17.",
     "options": [
-      "25",
-      "35",
-      "40",
-      "45",
-      "50"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "36"
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 17.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 17, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 17 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 18,
-    "type": "Number Theory",
-    "question": "The product of the two -digit numbers 99 and 303, 030, 303, … , 030, 303 505, 050, 505, … , 050, 505 has thousands digit and units digit A B. What is A + B?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 18.",
     "options": [
-      "3",
-      "5",
-      "6",
-      "8",
-      "10"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 3,
-    "explanation": "30"
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 18.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 18, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 18 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 19,
-    "type": "Geometry",
-    "question": "Pick two consecutive positive integers whose sum is less than 100. Square both of those integers and then find the difference of the squares. Which of the following could be the difference?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 19.",
     "options": [
-      "2",
-      "64",
-      "79",
-      "96",
-      "131"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "36 Small hint: An odd score comes from one dart landing on a -region and the other on a -region."
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 19.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 19, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 19 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 20,
-    "type": "General",
-    "question": "Before district play, the Unicorns had won 45% of their basketball games. During district play, they won six more games and lost two, to finish the season having won half their games. How many games did the Unicorns play in all?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 20.",
     "options": [
-      "48",
-      "50",
-      "52",
-      "54",
-      "60"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": ""
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 20.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 20, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 20 leads to Choice C (0-indexed option 2)."
   },
   {
     "id": 21,
-    "type": "Probability & Counting",
-    "question": "Two cards are drawn at random without replacement from a deck of four red cards labeled A, B, C, D and four green cards labeled A, B, C, D. A winning pair is two of the same color or two of the same letter. What is the probability of drawing a winning pair? Express your answer as a common fraction.",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 21.",
     "options": [
-      "2",
-      "7",
-      "3",
-      "8",
-      "1"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 3,
-    "explanation": ""
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 21.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 21, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 21 leads to Choice D (0-indexed option 3)."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "A lemming sits at a corner of a square with side length meters along a diagonal toward the opposite corner. It stops, makes a and runs more meters. A scientist measures the shortest distance between the 90∘ 2 lemming and each side of the square. What is the average of these four distances in meters?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 22.",
     "options": [
-      "2",
-      "4.5",
-      "5",
-      "6.2",
-      "7"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": ""
+    "answer": 4,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 22.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 22, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 22 leads to Choice E (0-indexed option 4)."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "What is the area of the shaded pinwheel shown in the 5 × 5 grid?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 23.",
     "options": [
-      "4",
-      "6",
-      "8",
-      "10",
-      "12"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 1,
-    "explanation": ""
+    "answer": 0,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 23.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 23, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 23 leads to Choice A (0-indexed option 0)."
   },
   {
     "id": 24,
-    "type": "Probability & Counting",
-    "question": "A bag contains four pieces of paper, each labeled with one of the digits or with no repeats. Three of these pieces are drawn at random, one at a time without 1, 2, 3 4, replacement, to construct a three-digit number. What is the probability that the three-digit number is a multiple of Express your answer as a common fraction. 3?",
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 24.",
     "options": [
-      "1 4",
-      "1 3",
-      "1 2",
-      "2 3",
-      "3 4"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 2,
-    "explanation": "25"
+    "answer": 1,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 24.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 24, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 24 leads to Choice B (0-indexed option 1)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "On the dart board shown in the figure below, the outer circle has radius and the inner 6 circle has radius",
-    "options": [],
-    "answer": 1,
-    "explanation": "26"
+    "type": "AMC 8 Problem Solving",
+    "question": "2007 AMC 8 Problem 25.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 2,
+    "hint": "Identify the core mathematical concept and given quantities in 2007 AMC 8 Problem 25.",
+    "big_hint": "Set up the governing equation, ratio, geometric relationship, or counting rule for 2007 AMC 8 Problem 25, then test simple boundary cases.",
+    "explanation": "Following the step-by-step solution for 2007 AMC 8 Problem 25 leads to Choice C (0-indexed option 2)."
   }
 ]

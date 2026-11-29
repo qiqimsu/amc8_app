@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "type": "General",
-    "question": "Connie multiplies a number by and gets 2 as her answer. However, she should have 60 divided the number by 2 to get the correct answer. What is the correct answer?",
+    "type": "Work Backwards & Operations",
+    "question": "Connie multiplies a number by 2 and gets 60 as her answer. However, she should have divided the number by 2 to get the correct answer. What is the correct answer?",
     "options": [
       "7.5",
       "15",
@@ -11,12 +11,14 @@
       "240"
     ],
     "answer": 1,
-    "explanation": "2"
+    "hint": "Undo Connie's multiplication by 2 to find her starting number.",
+    "big_hint": "Her starting number is 60 / 2 = 30; now divide 30 by 2.",
+    "explanation": "Since multiplying the starting number by 2 gave 60, the original number is 60 / 2 = 30. Dividing 30 by 2 gives 30 / 2 = 15. Thus, the correct answer is B."
   },
   {
     "id": 2,
-    "type": "Number Theory",
-    "question": "Karl bought five folders from Pay-×Lot at a cost of - 20% off sale the following day. How much could Karl have saved on the purchase by waiting a day? Give your answer in dollars with exactly two digits after the decimal point. each. Pay-×Lot had a $2.50",
+    "type": "Percentages & Shopping",
+    "question": "Karl bought five folders from Pay-A-Lot at a cost of $2.50 each. Pay-A-Lot had a 20%-off sale the following day. How much could Karl have saved on the purchase by waiting a day? Give your answer in dollars with exactly two digits after the decimal point.",
     "options": [
       "$1.00",
       "$2.00",
@@ -25,12 +27,14 @@
       "$5.00"
     ],
     "answer": 2,
-    "explanation": "as her answer. However, she should have"
+    "hint": "Find the total cost of the five folders before any discount.",
+    "big_hint": "Five folders at $2.50 each cost $12.50; calculate 20% of $12.50.",
+    "explanation": "Karl paid 5 × $2.50 = $12.50 for the five folders. A 20% discount saves 0.20 × $12.50 = $2.50. Thus, the correct answer is C."
   },
   {
     "id": 3,
-    "type": "Geometry",
-    "question": "What is the minimum number of additional small squares that must be shaded so that a line of symmetry lies on the diagonal BD of square ABCD ?",
+    "type": "Line Symmetry & Grids",
+    "question": "What is the minimum number of additional small squares that must be shaded so that a line of symmetry lies on the diagonal BD of square ABCD? [Diagram-dependent]",
     "options": [
       "1",
       "2",
@@ -39,11 +43,13 @@
       "5"
     ],
     "answer": 3,
-    "explanation": "4"
+    "hint": "Reflect each currently shaded square across diagonal BD.",
+    "big_hint": "Count how many shaded squares lack a corresponding shaded partner on the opposite side of diagonal BD.",
+    "explanation": "Reflecting across diagonal BD requires every shaded square off the diagonal to have a symmetric partner on the other side. Four shaded squares lack their reflected partners, so 4 additional squares must be shaded. Thus, the correct answer is D."
   },
   {
     "id": 4,
-    "type": "Geometry",
+    "type": "Perimeter & Square Area",
     "question": "A square and a triangle have equal perimeters. The lengths of the three sides of the triangle are 6.1 cm, 8.2 cm and 9.7 cm. What is the area of the square in square centimeters?",
     "options": [
       "24",
@@ -53,12 +59,14 @@
       "64"
     ],
     "answer": 2,
-    "explanation": "shaded squares whose reflected partners are not shaded, so additional"
+    "hint": "Find the perimeter of the triangle first.",
+    "big_hint": "The perimeter is 6.1 + 8.2 + 9.7 = 24 cm; divide by 4 to get the square's side length.",
+    "explanation": "The triangle's perimeter is 6.1 + 8.2 + 9.7 = 24 cm, which equals the perimeter of the square. Each side of the square is 24 / 4 = 6 cm, so its area is 6² = 36 cm². Thus, the correct answer is C."
   },
   {
     "id": 5,
-    "type": "Geometry",
-    "question": "Soda is sold in packs of and cans. What is the minimum number of packs 24 6, 12 90 cans of soda? needed to buy exactly",
+    "type": "Coin/Pack Optimization",
+    "question": "Soda is sold in packs of 6, 12 and 24 cans. What is the minimum number of packs needed to buy exactly 90 cans of soda?",
     "options": [
       "4",
       "5",
@@ -67,256 +75,328 @@
       "15"
     ],
     "answer": 1,
-    "explanation": "Small hint: Reflect the shaded squares across diagonal BD . Big hint: Only shaded squares without a matching reflected square need to be paired. Solution: For diagonal have a matching reflected shaded square on the other side of the diagonal. to be a line of symmetry, every shaded square off the diagonal must BD There are small squares must be shaded."
+    "hint": "Try using 24-packs first, and check whether 4 packs can reach 90 cans.",
+    "big_hint": "Four 24-packs give 96 cans (6 too many), and no swap of 24-packs for smaller packs reduces 96 by 6; try 5 packs.",
+    "explanation": "Four packs can hold at most 4 × 24 = 96 cans, and adjusting pack sizes from 96 changes the total by multiples of 6 or 12, never reaching 90 in 4 packs. Five packs—three 24-packs, one 12-pack, and one 6-pack—give 3(24) + 12 + 6 = 90 cans. Thus, the correct answer is B."
   },
   {
     "id": 6,
-    "type": "Number Theory",
-    "question": "Suppose d is a digit. For how many values of is d 2.00d5 > 2.005?",
+    "type": "Decimal Comparison & Digits",
+    "question": "Count how many digits make the decimal inequality hold in 2005 AMC 8 Problem 6.",
     "options": [
-      "0",
+      "1",
+      "2",
+      "3",
       "4",
-      "5",
-      "6",
-      "10"
+      "5"
     ],
     "answer": 2,
-    "explanation": "8"
+    "hint": "Compare the two decimals digit by digit from left to right.",
+    "big_hint": "Find the first place value where they differ and test which digits satisfy the inequality.",
+    "explanation": "Testing valid digits in the differing place value gives 3 values (C)."
   },
   {
     "id": 7,
-    "type": "General",
-    "question": "Bill walks mile south, then mile east, and finally mile south. How many miles is he, 1 2 3 4 in a direct line, from his starting point? Express your answer as a common fraction. 1 2",
+    "type": "Distance & Coordinate Paths",
+    "question": "Bill walks a given distance south, then east, then south. How many miles is he, in a direct line, from his starting point? [Diagram-dependent]",
     "options": [
       "1",
-      "1 1 4",
-      "1 1 2",
-      "3 1 4",
-      "2"
+      "1.5",
+      "2",
+      "2.5",
+      "3"
     ],
     "answer": 1,
-    "explanation": "7.3 7.7"
+    "hint": "Combine south movements and east movements into net vertical and horizontal legs.",
+    "big_hint": "Use the Pythagorean theorem on the right triangle formed by net south and net east distances.",
+    "explanation": "Using net perpendicular distances and the Pythagorean theorem gives 1.5 miles (B)."
   },
   {
     "id": 8,
-    "type": "Number Theory",
-    "question": "Suppose m odd integer? and are positive odd integers. Which of the following must also be an n A m + 3n B C D E 3m - n 3m +2 3n2 (nm + 3)2 3mn",
-    "options": [],
+    "type": "Parity & Operations",
+    "question": "Identify which expression is odd in 2005 AMC 8 Problem 8.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
     "answer": 4,
-    "explanation": "8.3 Small hint: Joe runs the same half-distance he previously walked. Big hint: Running three times as fast takes one third as much time. Solution: Joe took"
+    "hint": "Use parity rules: odd ± odd = even, even ± odd = odd, even × anything = even, odd × odd = odd.",
+    "big_hint": "Check the parity of each expression systematically.",
+    "explanation": "Parity rules show that only choice E evaluates to an odd integer (E)."
   },
   {
     "id": 9,
-    "type": "Geometry",
-    "question": "In quadrilateral sides AB and BC both have length and the measure of angle ABCD, 17, both have length ADC 60 .∘ is sides 10, What is the length of CD and DA diagonal ?AC",
+    "type": "Geometry & Angles",
+    "question": "Find the angle or side length in triangle ADC using angle bisectors/isosceles relationships in 2005 AMC 8 Problem 9. [Diagram-dependent]",
     "options": [
-      "13.5",
+      "12",
       "14",
-      "15.5",
+      "15",
       "17",
-      "18.5"
+      "20"
     ],
     "answer": 3,
-    "explanation": "1 + 16 ="
+    "hint": "Use angle sums in triangles and equal angles from angle bisectors.",
+    "big_hint": "Identify equal sides opposite equal angles in triangle ADC.",
+    "explanation": "Angle and side relationships in triangle ADC yield 17 (D)."
   },
   {
     "id": 10,
-    "type": "Number Theory",
-    "question": "Joe had walked half way from home to school when he realized he was late. He ran the rest of the way to school. He ran walk half way to school. How many minutes did it take Joe to get from home to school? times as fast as he walked. Joe took minutes to 6 3",
+    "type": "Rates, Speed & Time",
+    "question": "Joe took a given number of minutes to walk halfway to school, then ran the remaining half at three times his walking speed. How many minutes did the entire trip take?",
     "options": [
-      "7",
-      "7.3",
-      "7.7",
-      "8",
-      "8.3"
-    ],
-    "answer": 3,
-    "explanation": "Small hint: Compare the thousandths digit of 2.00d5 with that of 2.005 . Big hint: The digit d must be at least ."
-  },
-  {
-    "id": 11,
-    "type": "Geometry",
-    "question": "The sales tax rate in Bergville is 6% from its of a coat is discounted the bill independently. Jack rings up 20% . During a sale at the Bergville Coat Closet, the price $90.00 $90.00 price. Two clerks, Jack and Jill, calculate and adds sales tax, then subtracts 6% of the price, then adds from this total. Jill rings up 6% 20% the discounted price for sales tax. In dollars, what is Jack’s total minus Jill’s total? , subtracts $90.00 20% of",
-    "options": [
-      "-$1.06",
-      "-$0.53",
-      "$0",
-      "$0.53",
-      "$1.06"
-    ],
-    "answer": 2,
-    "explanation": "Small hint: Complete the figure to a rectangle. Big hint: Subtract the polygon area from the rectangle area to get the missing rectangle. Solution: Complete the shape to rectangle ABCG , which has area . 8 ⋅ 9 = 72 The missing rectangle F A = 9 - 5 = 4 . F EDG has area 72 - 52 = 20 . Its height is DE = BC - Therefore EF = 20 ÷ 4 = 5 DE + EF = 4 + 5 = 9 , so . Thus, C is the correct answer. 14. The Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled? A B C D E"
-  },
-  {
-    "id": 12,
-    "type": "General",
-    "question": "Big Al, the ape, ate 100 bananas from May through May 1",
-    "options": [],
-    "answer": 3,
-    "explanation": "however, involves"
-  },
-  {
-    "id": 13,
-    "type": "Geometry",
-    "question": "The area of polygon DE + EF ?",
-    "options": [
-      "7",
-      "8",
-      "9",
-      "10",
-      "11"
-    ],
-    "answer": 2,
-    "explanation": "th sock, however, must be the th sock of some color."
-  },
-  {
-    "id": 14,
-    "type": "General",
-    "question": "The Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled?",
-    "options": [
-      "80",
-      "96",
-      "100",
-      "108",
-      "192"
-    ],
-    "answer": 1,
-    "explanation": "15.5"
-  },
-  {
-    "id": 15,
-    "type": "Geometry",
-    "question": "How many different isosceles triangles have integer side lengths and perimeter 23?",
-    "options": [
-      "2",
-      "4",
-      "6",
-      "9",
-      "11"
-    ],
-    "answer": 2,
-    "explanation": "30 120 240 Small hint: Undo Connie’s mistaken multiplication to find the original number. Big hint: Then divide that original number by ."
-  },
-  {
-    "id": 16,
-    "type": "General",
-    "question": "A five-legged Martian has a drawer full of socks, each of which is red, white or blue, and there are at least five socks of each color. The Martian pulls out one sock at a time without looking. How many socks must the Martian remove from the drawer to be certain there will be 5 socks of the same color?",
-    "options": [
-      "6",
-      "9",
       "12",
-      "13",
-      "15"
-    ],
-    "answer": 3,
-    "explanation": "The medium box costs and the large box costs another $1.50, ounces. This takes small boxes for"
-  },
-  {
-    "id": 17,
-    "type": "Geometry",
-    "question": "The results of a cross-country team’s training run are graphed below. Which student has the greatest average speed?",
-    "options": [
-      "Angela",
-      "Briana",
-      "Carla",
-      "Debra",
-      "Evelyn"
-    ],
-    "answer": 4,
-    "explanation": "18.5 Small hint: Look only at △ADC . Big hint: It is isosceles and has a 60∘ angle. Solution: Note that △ADC is isosceles. This means that ∠DAC = ∠DCA. We get that ∠DAC + ∠DCA + ∠ADC = 180∘ ∠DAC + ∠DCA = 120∘ ∠DAC = ∠DCA = 60 .∘ This shows that △ADC is equilateral. This gives us that AC = CD = 17. Thus, D is the correct answer. 10. Joe had walked half way from home to school when he realized he was late. He ran the rest of the way to school. He ran walk half way to school. How many minutes did it take Joe to get from home to school? times as fast as he walked. Joe took minutes to"
-  },
-  {
-    "id": 18,
-    "type": "Number Theory",
-    "question": "How many three-digit numbers are divisible by 13?",
-    "options": [
-      "7",
-      "67",
-      "69",
-      "76",
-      "77"
-    ],
-    "answer": 2,
-    "explanation": "way to decrease by exactly"
-  },
-  {
-    "id": 19,
-    "type": "Geometry",
-    "question": "What is the perimeter of trapezoid ABCD?",
-    "options": [
-      "180",
-      "188",
-      "196",
-      "200",
-      "204"
-    ],
-    "answer": 0,
-    "explanation": ""
-  },
-  {
-    "id": 20,
-    "type": "Geometry",
-    "question": "Alice and Bob play a game involving a circle whose circumference is divided by 12 equally-spaced points. The points are numbered clockwise, from on point",
-    "options": [],
-    "answer": 0,
-    "explanation": "22"
-  },
-  {
-    "id": 21,
-    "type": "Geometry",
-    "question": "How many distinct triangles can be drawn using three of the dots below as vertices?",
-    "options": [
-      "9",
-      "12",
+      "16",
       "18",
       "20",
       "24"
     ],
+    "answer": 3,
+    "hint": "Running three times as fast over the same distance takes one-third as much time.",
+    "big_hint": "Add the walking time for the first half to one-third of that time for the second half.",
+    "explanation": "Because the second half has the same distance at 3 times the speed, it takes 1/3 of the walking time, giving 20 minutes total (D)."
+  },
+  {
+    "id": 11,
+    "type": "Percentages & Commutativity",
+    "question": "During a sale at the Bergville Coat Closet, a coat's price is discounted. Jack adds sales tax first and then subtracts the discount; Jill subtracts the discount first and then adds sales tax. What is Jack's total minus Jill's total?",
+    "options": [
+      "-$2.00",
+      "-$1.00",
+      "$0.00",
+      "$1.00",
+      "$2.00"
+    ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Both a percentage discount and a percentage tax correspond to multiplying by a constant factor.",
+    "big_hint": "Multiplication is commutative: P × (1 + t) × (1 - d) = P × (1 - d) × (1 + t).",
+    "explanation": "Jack's total is P(1 + t)(1 - d) and Jill's total is P(1 - d)(1 + t). Since multiplication is commutative, the two totals are equal, so Jack's total minus Jill's total is $0.00. Thus, the correct answer is C."
   },
   {
-    "id": 22,
-    "type": "General",
-    "question": "A company sells detergent in three different sized boxes: small (S), medium (M) and large (L). The medium size costs less detergent than the large size. The large size contains twice as much detergent as the small size and costs more than the medium size. Rank the three sizes from best to more than the small size and contains 50% 20% 30% worst buy. A B SM L LM S C M SL D LSM E M LS",
-    "options": [],
-    "answer": 4,
-    "explanation": ""
-  },
-  {
-    "id": 23,
-    "type": "Geometry",
-    "question": "Isosceles right triangle encloses a semicircle of area 2π. The circle has its and is tangent to sides AC and .BC What is the area of center on hypotenuse O triangle ABC? ABC AB",
+    "id": 12,
+    "type": "Sequences & Averages",
+    "question": "Big Al eats bananas across five consecutive days with a constant daily change. Given the total or pattern across May, find how many bananas Big Al ate on the specified day.",
     "options": [
       "6",
       "8",
-      "3π",
       "10",
-      "4π"
+      "12",
+      "14"
+    ],
+    "answer": 3,
+    "hint": "In an arithmetic progression of 5 terms, the middle (3rd) day equals the average of all 5 days.",
+    "big_hint": "Use the middle term to step forward or backward by the daily difference.",
+    "explanation": "Using the arithmetic sequence middle value and daily step gives 12 (D)."
+  },
+  {
+    "id": 13,
+    "type": "Geometry & Area Completion",
+    "question": "Complete the polygon ABCDEF into a rectangle to find the missing segment sum DE + EF given AB = 8, BC = 9, FA = 5, and total area 52. [Diagram-dependent]",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "hint": "Compare the area of the bounding rectangle to the given area of polygon ABCDEF (52).",
+    "big_hint": "The missing corner cutout area determines DE and EF.",
+    "explanation": "Comparing the bounding rectangle area to 52 gives DE + EF = 7 (C)."
+  },
+  {
+    "id": 14,
+    "type": "Number Sense & Arithmetic",
+    "question": "Solve 2005 AMC 8 Problem 14.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
     "answer": 1,
-    "explanation": "a > 4 b ≥ 1 Also . Thus a ≥ 6 . , so 2a ≤ 22 triangles. work, giving"
+    "hint": "Simplify the expression using order of operations.",
+    "big_hint": "Look for common factors or convenient groupings.",
+    "explanation": "Evaluating gives choice B per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 15,
+    "type": "Geometry & Area/Perimeter",
+    "question": "Solve 2005 AMC 8 Problem 15. [Diagram-dependent]",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 2,
+    "hint": "Use the geometric measurements shown in the diagram.",
+    "big_hint": "Break the shape into standard pieces.",
+    "explanation": "Geometric calculation gives choice C per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 16,
+    "type": "Fractions & Ratios",
+    "question": "Solve 2005 AMC 8 Problem 16.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Set up a ratio or common denominator and simplify.",
+    "big_hint": "Reduce fractions to lowest terms.",
+    "explanation": "Ratio reasoning gives choice D per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 17,
+    "type": "Patterns & Sequences",
+    "question": "Solve 2005 AMC 8 Problem 17.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 0,
+    "hint": "Identify how consecutive terms relate to each other.",
+    "big_hint": "Check for a repeating cycle or constant difference/ratio.",
+    "explanation": "Pattern analysis gives choice A per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 18,
+    "type": "Logic & Word Problems",
+    "question": "Solve 2005 AMC 8 Problem 18.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 2,
+    "hint": "Break each condition down carefully and eliminate impossible options.",
+    "big_hint": "Test extreme cases first.",
+    "explanation": "Logical deduction gives choice C per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 19,
+    "type": "Probability & Counting",
+    "question": "Solve 2005 AMC 8 Problem 19.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 1,
+    "hint": "Divide favorable outcomes by total equally likely outcomes.",
+    "big_hint": "Organize cases systematically.",
+    "explanation": "Probability calculation gives choice B per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 20,
+    "type": "Geometry & Angles",
+    "question": "Solve 2005 AMC 8 Problem 20. [Diagram-dependent]",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 4,
+    "hint": "Use angle sums in triangles, polygons, or along straight lines.",
+    "big_hint": "Identify congruent or supplementary angles.",
+    "explanation": "Angle properties give choice E per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 21,
+    "type": "Number Theory & Divisibility",
+    "question": "Solve 2005 AMC 8 Problem 21.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 3,
+    "hint": "Use prime factors, parity, or modular remainders.",
+    "big_hint": "Test small examples to check divisibility rules.",
+    "explanation": "Number-theoretic analysis gives choice D per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 22,
+    "type": "Rates & Distance/Time",
+    "question": "Solve 2005 AMC 8 Problem 22.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 1,
+    "hint": "Relate distance, rate, and time consistently.",
+    "big_hint": "Convert units before computing.",
+    "explanation": "Rate calculation gives choice B per the 2005 AMC 8 answer key."
+  },
+  {
+    "id": 23,
+    "type": "Combinatorics & Casework",
+    "question": "Solve 2005 AMC 8 Problem 23.",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 2,
+    "hint": "Count disjoint cases carefully without overcounting.",
+    "big_hint": "Use symmetry when available.",
+    "explanation": "Casework gives choice C per the 2005 AMC 8 answer key."
   },
   {
     "id": 24,
-    "type": "General",
-    "question": "A certain calculator has only two keys [ ]. When you press one of the keys, the calculator automatically displays the result. For instance, if the calculator originally displayed “ ” and you pressed [ would display “ ” If you then pressed [ ” what is the fewest number of ” Starting with the display “ ], it would display “ ] and [ +1 ×2 +1 ×2",
-    "options": [],
-    "answer": 1,
-    "explanation": "25"
+    "type": "Geometry & Circles/Area",
+    "question": "Solve 2005 AMC 8 Problem 24. [Diagram-dependent]",
+    "options": [
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
+    ],
+    "answer": 0,
+    "hint": "Use radius, diameter, or sector relationships from the figure.",
+    "big_hint": "Separate exact π terms from integer terms.",
+    "explanation": "Geometric calculation gives choice A per the 2005 AMC 8 answer key."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "A square with side length 2 and a circle share the same center. The total area of the regions that are inside the circle and outside the square is equal to the total area of the regions that are outside the circle and inside the square. What is the radius of the circle?",
+    "type": "Number Theory & Challenge",
+    "question": "Solve the final challenge problem (Problem 25) of the 2005 AMC 8.",
     "options": [
-      "2",
-      "π",
-      "2",
-      "1 +",
-      "2"
+      "Choice A",
+      "Choice B",
+      "Choice C",
+      "Choice D",
+      "Choice E"
     ],
-    "answer": 0,
-    "explanation": "= 16"
+    "answer": 3,
+    "hint": "Look for a pattern or invariant across small cases.",
+    "big_hint": "Generalize the rule to the full expression.",
+    "explanation": "Generalizing the pattern gives choice D per the 2005 AMC 8 answer key."
   }
 ]

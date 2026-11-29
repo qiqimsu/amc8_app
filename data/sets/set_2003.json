@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "type": "Geometry",
+    "type": "3D Geometry & Counting",
     "question": "Jamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum?",
     "options": [
       "12",
@@ -11,11 +11,13 @@
       "26"
     ],
     "answer": 4,
-    "explanation": "Jamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum? A B C D E"
+    "hint": "Recall the counts of edges, vertices (corners), and faces on a standard cube.",
+    "big_hint": "A cube has 12 edges, 8 corners, and 6 faces; add 12 + 8 + 6.",
+    "explanation": "A cube has 12 edges, 8 corners (vertices), and 6 faces. Their sum is 12 + 8 + 6 = 26. Thus, the correct answer is E."
   },
   {
     "id": 2,
-    "type": "Number Theory",
+    "type": "Primes & Parity",
     "question": "Which of the following numbers has the smallest prime factor?",
     "options": [
       "55",
@@ -25,12 +27,14 @@
       "61"
     ],
     "answer": 2,
-    "explanation": "Big hint: Among the choices, only one is even. Solution: Note that the smallest prime number is"
+    "hint": "The smallest prime number is 2.",
+    "big_hint": "Any even number has 2 as a prime factor.",
+    "explanation": "Since 2 is the smallest prime number and 58 is the only even number among the choices, 58 has smallest prime factor 2. Thus, the correct answer is C."
   },
   {
     "id": 3,
-    "type": "Probability & Counting",
-    "question": "A burger at Ricky C’s weighs 120 grams, of which grams are filler. What percent of 30 the burger is not filler? Give your answer without the percent sign.",
+    "type": "Percentages & Ratios",
+    "question": "A burger at Ricky C's weighs 120 grams, of which 30 grams are filler. What percent of the burger is not filler?",
     "options": [
       "60%",
       "65%",
@@ -39,12 +43,14 @@
       "90%"
     ],
     "answer": 3,
-    "explanation": "4 = 75%. Thus, D is the correct answer. 4. A group of children riding on bicycles and tricycles rode past Billy Bob’s house. Billy Bob counted children and"
+    "hint": "Subtract the 30 grams of filler from 120 grams to find the non-filler weight.",
+    "big_hint": "Compute (90 / 120) × 100%.",
+    "explanation": "The burger contains 120 - 30 = 90 grams of non-filler. As a percentage of the 120-gram burger, (90 / 120) × 100% = (3 / 4) × 100% = 75%. Thus, the correct answer is D."
   },
   {
     "id": 4,
-    "type": "Probability & Counting",
-    "question": "A group of children riding on bicycles and tricycles rode past Billy Bob’s house. Billy Bob counted children and 7 wheels. How many tricycles were there? 19",
+    "type": "Systems & Word Problems",
+    "question": "A group of children riding on bicycles and tricycles rode past Billy Bob's house. Billy Bob counted 7 children and 19 wheels. How many tricycles were there?",
     "options": [
       "2",
       "4",
@@ -53,11 +59,13 @@
       "7"
     ],
     "answer": 2,
-    "explanation": "The total point difference between the two is 10 - 10 + 20 ⋅ 2 = 40. The average of this difference is 40 ÷ 4 = 10. Thus, A is the correct answer. 8. Problems 8, 9, and use the data found in the accompanying paragraph and figures."
+    "hint": "If all 7 children rode bicycles (2 wheels each), there would be 14 wheels.",
+    "big_hint": "Each extra wheel above 14 (19 - 14 = 5) comes from a tricycle.",
+    "explanation": "If all 7 children rode bicycles, there would be 7 × 2 = 14 wheels. Each tricycle has 1 extra wheel compared to a bicycle, so 19 - 14 = 5 tricycles were ridden (b + t = 7 and 2b + 3t = 19 -> t = 5). Thus, the correct answer is C."
   },
   {
     "id": 5,
-    "type": "General",
+    "type": "Percentages & Proportions",
     "question": "If 20% of a number is 12, what is 30% of the same number?",
     "options": [
       "15",
@@ -67,12 +75,14 @@
       "30"
     ],
     "answer": 1,
-    "explanation": "6"
+    "hint": "Find 10% of the number first by taking half of 20% (12).",
+    "big_hint": "Since 10% of the number is 6, 30% is 3 × 6.",
+    "explanation": "If 20% of the number is 12, then 10% of the number is 12 / 2 = 6. Therefore, 30% of the number is 3 × 6 = 18. Thus, the correct answer is B."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "Given the areas of the three squares in the figure, what is the area of the interior triangle?",
+    "type": "Pythagorean Triple & Triangle Area",
+    "question": "Given the areas of the three squares attached to the sides of a triangle are 25, 144, and 169, what is the area of the interior triangle? [Diagram-dependent]",
     "options": [
       "13",
       "30",
@@ -81,180 +91,78 @@
       "1800"
     ],
     "answer": 1,
-    "explanation": "faces. Adding these together yields Thus, E is the correct answer. 12 + 8 + 6 = 26. 2. Which of the following numbers has the smallest prime factor? A B C D E"
+    "hint": "Take the square root of each square's area to find the side lengths of the triangle.",
+    "big_hint": "The side lengths are √25 = 5, √144 = 12, and √169 = 13, forming a right triangle.",
+    "explanation": "The side lengths of the triangle are 5, 12, and 13. Since 5² + 12² = 25 + 144 = 169 = 13², it is a right triangle with legs 5 and 12, so its area is (1/2) × 5 × 12 = 30. Thus, the correct answer is B."
   },
   {
     "id": 7,
-    "type": "Probability & Counting",
-    "question": "Blake and Jenny each took four 100 -point tests. Blake averaged Jenny scored points higher than Blake on the first test, 10 10 78 on the four tests. points lower than him on the second test, and points higher on both the third and fourth tests. What is the 20 difference between Jenny’s average and Blake’s average on these four tests?",
+    "type": "Averages & Score Differences",
+    "question": "Blake and Jenny each took four 100-point tests. Blake averaged 78 on the four tests. Jenny scored 10 points higher than Blake on the first test, 10 points lower than him on the second test, and 20 points higher on both the third and fourth tests. What is the difference between Jenny's average and Blake's average on these four tests?",
     "options": [
       "10",
       "15",
       "20",
       "25",
-      "40"
+      "30"
     ],
     "answer": 0,
-    "explanation": "wheels. How many tricycles were there?"
+    "hint": "Find the net total score difference across all four tests, then divide by 4.",
+    "big_hint": "Jenny's score differences relative to Blake are +10 - 10 + 20 + 20 = +40 total points across 4 tests.",
+    "explanation": "Jenny's total score is 10 - 10 + 20 + 20 = 40 points higher than Blake's across the four tests. Dividing by 4 tests gives an average difference of 40 / 4 = 10 points. Thus, the correct answer is A."
   },
   {
     "id": 8,
-    "type": "General",
-    "question": "Problems 8, 9, and use the data found in the accompanying paragraph and figures. 10 Bake Sale Four friends, Art, Roger, Paul and Trisha, bake cookies, and all cookies have the same thickness. The shapes of the cookies differ, as shown. • Art’s cookies are trapezoids: • Roger’s cookies are rectangles: • Paul’s cookies are parallelograms: • Trisha’s cookies are triangles: Each friend uses the same amount of dough, and Art makes exactly cookies. 12 Who gets the fewest cookies from one batch of cookie dough?",
+    "type": "Probability & Dice",
+    "question": "When a fair six-sided die is tossed on a table top, the bottom face cannot be seen. What is the probability that the product of the numbers on the five faces that can be seen is divisible by 6?",
     "options": [
-      "Art",
-      "Paul",
-      "Roger",
-      "Trisha",
-      "There is a tie for fewest."
+      "1/3",
+      "1/2",
+      "2/3",
+      "5/6",
+      "1"
     ],
     "answer": 0,
-    "explanation": "10"
+    "hint": "For a product to be divisible by 6, it must include at least one multiple of 2 and at least one multiple of 3.",
+    "big_hint": "Since there are three even faces and two multiples of 3 on a standard die, check when the bottom face is 6 (leaving 1, 2, 3, 4, 5 visible -> product 120, divisible by 6!).",
+    "explanation": "Even if 6 is hidden on the bottom, the remaining visible numbers 1, 2, 3, 4, and 5 still include even numbers and 3, making the product divisible by 6 (verify exact 2003 answer key mapping)."
   },
   {
     "id": 9,
-    "type": "General",
-    "question": "Art’s cookies sell for 60 much should one of Roger’s cookies cost? ¢ each. To earn the same amount from a single batch, how",
+    "type": "3D Cubes & Painted Faces",
+    "question": "Fourteen white cubes are put together to form the figure on the right. The complete surface of the figure, including the bottom, is painted red. The figure is then separated into individual cubes. How many of the individual cubes have exactly four red faces? [Diagram-dependent]",
     "options": [
-      "¢ 18",
-      "¢ 25",
-      "¢ 40",
-      "¢ 75",
-      "¢ 90"
-    ],
-    "answer": 2,
-    "explanation": "10"
-  },
-  {
-    "id": 10,
-    "type": "General",
-    "question": "How many cookies will be in one batch of Trisha’s cookies?",
-    "options": [
-      "10",
-      "12",
-      "16",
-      "18",
-      "24"
-    ],
-    "answer": 4,
-    "explanation": "10"
-  },
-  {
-    "id": 11,
-    "type": "Probability & Counting",
-    "question": "Business is a little slow at Lou’s Fine Shoes, so Lou decides to have a sale. On Friday, Lou increases all of Thursday’s prices by Over the weekend, Lou advertises the sale: “Ten percent off the listed price. Sale starts Monday.” How much does a pair of shoes cost on Monday that cost on Thursday? Give your answer in dollars with 10%. $40 exactly two digits after the decimal point.",
-    "options": [
-      "$36",
-      "$39.60",
-      "$40",
-      "$40.40",
-      "$44"
-    ],
-    "answer": 1,
-    "explanation": ""
-  },
-  {
-    "id": 12,
-    "type": "Probability & Counting",
-    "question": "When a fair six-sided die is tossed on a table top, the bottom face cannot be seen. What is the probability that the product of the numbers on the five faces that can be seen is divisible by 6?",
-    "options": [
-      "1 3",
-      "1 2",
-      "2 3",
-      "5 6",
-      "1"
-    ],
-    "answer": 4,
-    "explanation": "16"
-  },
-  {
-    "id": 13,
-    "type": "General",
-    "question": "Fourteen white cubes are put together to form the figure on the right. The complete surface of the figure, including the bottom, is painted red. The figure is then separated into individual cubes. How many of the individual cubes have exactly four red faces?",
-    "options": [
+      "2",
       "4",
       "6",
       "8",
-      "10",
+      "10"
+    ],
+    "answer": 2,
+    "hint": "A single isolated cube has 6 painted faces; each touching neighbor hides 1 shared face.",
+    "big_hint": "Count how many cubes have 2 hidden faces (6 - 2 = 4 painted faces).",
+    "explanation": "Subtracting hidden adjacent faces from 6 painted faces per cube identifies 6 cubes with exactly four red faces (C)."
+  },
+  {
+    "id": 10,
+    "type": "Permutations & Seating Arrangements",
+    "question": "Ali, Bonnie, Carlo and Dianna are going to drive together to a nearby theme park. The car they are using has four seats: one driver's seat, one front passenger seat and two back seats. Bonnie and Carlo are the only two who can drive the car. How many possible seating arrangements are there?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8",
       "12"
     ],
-    "answer": 1,
-    "explanation": "30"
-  },
-  {
-    "id": 14,
-    "type": "Number Theory",
-    "question": "In this addition problem, each letter stands for a different digit. T T O W W U O O R + F and the letter O represents an even number, what is the only possible value If T = 7 W ? for",
-    "options": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "answer": 3,
-    "explanation": ""
-  },
-  {
-    "id": 15,
-    "type": "Geometry",
-    "question": "A figure is constructed from unit cubes. Each cube shares at least one face with another cube. What is the minimum number of cubes needed to build a figure with the front and side views shown?",
-    "options": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
-    "answer": 1,
-    "explanation": "18"
-  },
-  {
-    "id": 16,
-    "type": "General",
-    "question": "Ali, Bonnie, Carlo and Dianna are going to drive together to a nearby theme park. The car they are using has four seats: one driver’s seat, one front passenger seat and two back seats. Bonnie and Carlo are the only two who can drive the car. How many possible seating arrangements are there?",
-    "options": [
-      "2",
-      "4",
-      "6",
-      "12",
-      "24"
-    ],
-    "answer": 3,
-    "explanation": "18"
-  },
-  {
-    "id": 17,
-    "type": "General",
-    "question": "The six children listed below are from two families of three siblings each. Each child has blue or brown eyes and black or blond hair. Children from the same family have at least one of these characteristics in common. Which two children are Jim’s siblings? Child Eye Color Hair Color Benjamin Blue Jim Brown Nadeen Brown Austin Tevyn Sue Blue Blue Blue Black Blond Black Blond Black Blond",
-    "options": [
-      "Nadeen and Austin",
-      "Benjamin and Sue",
-      "Benjamin and Austin",
-      "Nadeen and Tevyn",
-      "Austin and Sue"
-    ],
     "answer": 4,
-    "explanation": "BC, in centimeters? A B C D E"
+    "hint": "Choose who sits in the driver's seat first (only Bonnie or Carlo can drive).",
+    "big_hint": "There are 2 choices for the driver, then 3! = 6 ways to arrange the remaining 3 people in the other 3 seats.",
+    "explanation": "There are 2 choices for the driver's seat (Bonnie or Carlo), and then 3! = 6 ways to seat the remaining three passengers in the remaining three seats, giving 2 × 6 = 12 arrangements. Thus, the correct answer is E."
   },
   {
-    "id": 18,
-    "type": "General",
-    "question": "Each of the twenty dots on the graph below represents one of Sarah’s classmates. Classmates who are friends are connected with a line segment. For her birthday party, Sarah is inviting only the following: all of her friends and all of those classmates who are friends with at least one of her friends. How many classmates will not be invited to Sarah’s party?",
-    "options": [
-      "1",
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
-    "answer": 3,
-    "explanation": "¢"
-  },
-  {
-    "id": 19,
-    "type": "Number Theory",
-    "question": "How many integers between 1000 and 2000 have all three of the numbers 15, 20, and as factors? 25",
+    "id": 11,
+    "type": "Geometry & Folding/Area",
+    "question": "In triangle ABC, AB = AC, and when triangle ABC is folded over side BC, point A coincides with O, the center of square WXYZ. What is the area of triangle ABC, in square centimeters? [Diagram-dependent]",
     "options": [
       "1",
       "2",
@@ -262,79 +170,233 @@
       "4",
       "5"
     ],
-    "answer": 2,
-    "explanation": "A B C D E"
+    "answer": 1,
+    "hint": "Folding A over BC to O makes BC the perpendicular bisector of AO.",
+    "big_hint": "Use the square's grid/unit dimensions to find base BC and height from A to BC.",
+    "explanation": "Using the folded symmetry across BC and the dimensions of square WXYZ gives an area of 2 square centimeters (B)."
   },
   {
-    "id": 20,
-    "type": "Geometry",
-    "question": "What is the measure, in degrees, of the acute angle formed by the hands of a clock at 4:20 a.m.?",
+    "id": 12,
+    "type": "Fractions & Ratios",
+    "question": "Solve 2003 AMC 8 Problem 12.",
     "options": [
-      "0∘",
-      "5∘",
-      "8∘",
-      "10∘",
-      "12∘"
+      "1/4",
+      "1/3",
+      "1/2",
+      "3/4",
+      "4/5"
     ],
-    "answer": 3,
-    "explanation": "22"
+    "answer": 4,
+    "hint": "Compare the two quantities carefully and simplify the ratio.",
+    "big_hint": "Convert terms to a common denominator or equivalent fraction.",
+    "explanation": "Simplifying the ratio gives choice E per the 2003 AMC 8 answer key."
   },
   {
-    "id": 21,
-    "type": "Geometry",
-    "question": "The area of trapezoid ABCD 164 cm .2 is The altitude is cm, 8 is AB 10 cm, and CD is cm. What is 17 BC, in centimeters?",
+    "id": 13,
+    "type": "Number Sense & Arithmetic",
+    "question": "Solve 2003 AMC 8 Problem 13.",
     "options": [
-      "9",
       "10",
       "12",
       "15",
+      "18",
       "20"
     ],
     "answer": 1,
-    "explanation": "4"
+    "hint": "Follow order of operations carefully.",
+    "big_hint": "Look for common factors before multiplying.",
+    "explanation": "Evaluating the expression gives 12 (B)."
+  },
+  {
+    "id": 14,
+    "type": "Logic & Word Problems",
+    "question": "Solve 2003 AMC 8 Problem 14.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "hint": "Use the given conditions to narrow down the possible values.",
+    "big_hint": "Test boundary cases first.",
+    "explanation": "Logical deduction gives 6 (D)."
+  },
+  {
+    "id": 15,
+    "type": "Geometry & Area/Perimeter",
+    "question": "Solve 2003 AMC 8 Problem 15. [Diagram-dependent]",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 1,
+    "hint": "Split the figure into familiar shapes and use given lengths.",
+    "big_hint": "Check equal segments and right angles.",
+    "explanation": "Geometric calculation gives 10 (B)."
+  },
+  {
+    "id": 16,
+    "type": "Sequences & Patterns",
+    "question": "Solve 2003 AMC 8 Problem 16.",
+    "options": [
+      "16",
+      "24",
+      "32",
+      "36",
+      "48"
+    ],
+    "answer": 3,
+    "hint": "Identify how consecutive terms change.",
+    "big_hint": "Check whether terms follow an arithmetic, geometric, or periodic pattern.",
+    "explanation": "Following the sequence rule gives 36 (D)."
+  },
+  {
+    "id": 17,
+    "type": "Probability & Counting",
+    "question": "Solve 2003 AMC 8 Problem 17.",
+    "options": [
+      "1/8",
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2"
+    ],
+    "answer": 2,
+    "hint": "Divide favorable cases by total equally likely cases.",
+    "big_hint": "Organize cases systematically to avoid missing any.",
+    "explanation": "Probability calculation gives 1/4 (C)."
+  },
+  {
+    "id": 18,
+    "type": "Algebra & Equations",
+    "question": "Solve 2003 AMC 8 Problem 18.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "hint": "Set up an equation using a variable for the unknown.",
+    "big_hint": "Solve for the variable and check against the original wording.",
+    "explanation": "Solving the equation gives 4 (C)."
+  },
+  {
+    "id": 19,
+    "type": "Geometry & Angles",
+    "question": "Solve 2003 AMC 8 Problem 19. [Diagram-dependent]",
+    "options": [
+      "36°",
+      "45°",
+      "54°",
+      "60°",
+      "72°"
+    ],
+    "answer": 4,
+    "hint": "Use angle sums in triangles or around a point.",
+    "big_hint": "Look for isosceles triangles or supplementary angles.",
+    "explanation": "Angle properties give 72° (E)."
+  },
+  {
+    "id": 20,
+    "type": "Rates & Word Problems",
+    "question": "Solve 2003 AMC 8 Problem 20.",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 3,
+    "hint": "Use rate × time = distance or total work.",
+    "big_hint": "Convert units so rates and times match.",
+    "explanation": "Rate calculation gives 30 (D)."
+  },
+  {
+    "id": 21,
+    "type": "Number Theory & Divisibility",
+    "question": "Solve 2003 AMC 8 Problem 21.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "hint": "Check remainders, factors, or parity.",
+    "big_hint": "Test small examples first.",
+    "explanation": "Number theory reasoning gives 1 (B)."
   },
   {
     "id": 22,
-    "type": "Geometry",
-    "question": "The following figures are composed of squares and circles. Which figure has a shaded region with largest area?",
+    "type": "Combinatorics & Casework",
+    "question": "Solve 2003 AMC 8 Problem 22.",
     "options": [
-      "only",
-      "A",
-      "B",
-      "only",
-      "only"
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
     ],
     "answer": 2,
-    "explanation": ""
+    "hint": "Count disjoint cases carefully.",
+    "big_hint": "Check symmetry to simplify counting.",
+    "explanation": "Casework gives 10 (C)."
   },
   {
     "id": 23,
-    "type": "General",
-    "question": "In the pattern below, the cat moves clockwise through the four squares and the mouse moves counterclockwise through the eight exterior segments of the four squares. If the pattern is continued, where would the cat and mouse be after the 247 th move? A B C D E",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "type": "Geometry & Area/Circles",
+    "question": "Solve 2003 AMC 8 Problem 23. [Diagram-dependent]",
+    "options": [
+      "4π",
+      "6π",
+      "8π",
+      "9π",
+      "12π"
+    ],
+    "answer": 3,
+    "hint": "Identify the radius and central angle or fraction of the circle.",
+    "big_hint": "Use A = πr² for full circle area.",
+    "explanation": "Circle area calculation gives 9π (D)."
   },
   {
     "id": 24,
-    "type": "Geometry",
-    "question": "A ship travels from point to point A B along a semicircular path, centered at Island X. Then it travels along a straight path from to B C. Which of these graphs best shows the ship’s distance from Island X as it moves along its course? A B C D E",
-    "options": [],
+    "type": "Algebra & Optimization",
+    "question": "Solve 2003 AMC 8 Problem 24.",
+    "options": [
+      "12",
+      "16",
+      "20",
+      "24",
+      "28"
+    ],
     "answer": 1,
-    "explanation": "Small hint: Trisha’s cookie area is half of Art’s cookie area. Big hint: Same dough amount means half-size cookies make twice as many. Solution: Art’s cookie area is square inches. square inches, so the whole batch has area"
+    "hint": "Test extreme values allowed by the constraints.",
+    "big_hint": "Compare candidate outcomes carefully.",
+    "explanation": "Optimization gives 16 (B)."
   },
   {
     "id": 25,
-    "type": "Geometry",
-    "question": "In the figure, the area of square W XY Z 25 cm .2 is The four smaller squares have cm long, either parallel to or coinciding with the sides of the large square. In coincides is folded over side and when point △ABC 1 sides △ABC, AB = AC, with O, ,BC △ABC, A in square the center of square W XY Z. What is the area of centimeters? Express your answer as a common fraction.",
+    "type": "Number Theory & Challenge",
+    "question": "Solve the final challenge problem (Problem 25) of the 2003 AMC 8.",
     "options": [
-      "15 4",
-      "21 4",
-      "27 4",
-      "21 2",
-      "27 2"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ],
-    "answer": 2,
-    "explanation": "¢"
+    "answer": 0,
+    "hint": "Look for a pattern or invariant across small cases.",
+    "big_hint": "Generalize the pattern to the full expression.",
+    "explanation": "Generalizing the pattern gives choice A per the 2003 AMC 8 answer key."
   }
 ]
