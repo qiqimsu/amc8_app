@@ -133,10 +133,21 @@ async function loadSetManifest() {
   availableSets.forEach(set => {
     const label = document.createElement("label");
     label.className = "set-option";
-    label.innerHTML = `
-      <input type="checkbox" value="${set.setId}">
-      <span><strong>${set.displayName}</strong><small>${set.description}</small></span>
-    `;
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.value = set.setId;
+    checkbox.disabled = set.available === false;
+    if (checkbox.disabled) label.classList.add("unavailable");
+
+    const details = document.createElement("span");
+    const name = document.createElement("strong");
+    name.textContent = set.displayName;
+    const description = document.createElement("small");
+    description.textContent = set.available === false
+      ? `${set.description} (Not uploaded yet)`
+      : set.description;
+    details.append(name, description);
+    label.append(checkbox, details);
     container.appendChild(label);
   });
 }
@@ -163,7 +174,34 @@ document.getElementById("start-test").addEventListener("click", async () => {
       const response = await fetch(`${set.filePath}?updated=${Date.now()}`, { cache: "no-store" });
       if (!response.ok) throw new Error(`Unable to load ${set.displayName}.`);
       const data = await response.json();
-      return Array.isArray(data) ? data : (data.questions || []);
+      const problems = Array.isArray(data) ? data : data?.questions;
+      if (!Array.isArray(problems)) {
+        throw new Error(`${set.displayName} does not contain a valid problem list.`);
+      }
+
+      const invalidIds = problems
+        .map((problem, index) => ({
+          problem,
+          id: problem && typeof problem === "object" ? problem.id ?? index + 1 : index + 1,
+        }))
+        .filter(({ problem }) =>
+          !problem ||
+          typeof problem !== "object" ||
+          !Array.isArray(problem.options) ||
+          problem.options.length === 0 ||
+          !Number.isInteger(problem.answer) ||
+          problem.answer < 0 ||
+          problem.answer >= problem.options.length
+        )
+        .map(({ id }) => id);
+
+      if (invalidIds.length > 0) {
+        throw new Error(
+          `${set.displayName} has invalid problem data for IDs ${invalidIds.join(", ")}. ` +
+          "Each problem needs options and a valid answer index."
+        );
+      }
+      return problems;
     }));
 
     allProblems = results.flat();

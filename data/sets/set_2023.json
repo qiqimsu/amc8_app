@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "type": "Geometry",
+    "question": "What is the value of the following expression? (8 × 4 + 2) - (8 + 4 × 2)",
+    "options": [
+      "0",
+      "6",
+      "10",
+      "18",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "are arranged in a spiral pattern on a square grid, beginning at"
+  },
+  {
+    "id": 2,
+    "type": "Geometry",
+    "question": "A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures? A B C D E",
+    "options": [],
+    "answer": 4,
+    "explanation": "3"
+  },
+  {
+    "id": 3,
+    "type": "Number Theory",
+    "question": "Wind chill is a measure of how cold people feel when exposed to wind outside. A good estimate for wind chill can be found using this calculation: represents the wind chill, Here W Fahrenheit ∘ ( F ), and S represents wind speed measured in miles per hour (mph). W = T - 0.7 ⋅ S represents air temperature measured in degrees T Suppose the air temperature is 36 F∘ and the wind speed is mph. Which of the 18 following is closest to the approximate wind chill?",
+    "options": [
+      "18",
+      "23",
+      "28",
+      "32",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "are placed in the expression below, one digit per box. What is the maximum possible value of the expression? A B C D E"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "The numbers from are arranged in a spiral pattern on a square grid, beginning at the center. The first few numbers have been entered into the grid below. Consider the 49 to 1 four numbers that will appear in the shaded squares, on the same diagonal as the number How many of these four numbers are prime?",
+    "options": [],
+    "answer": 3,
+    "explanation": "Small hint: Continue the spiral until the shaded diagonal is filled Big hint: Check each shaded number for divisibility by small primes Solution: We can fill in the other numbers to get the complete grid. From this, we can see that the only prime numbers in the shaded boxes are 19, 23, and"
+  },
+  {
+    "id": 7,
+    "type": "Number Theory",
+    "question": "A B C D E 0 1 2 3 4",
+    "options": [],
+    "answer": 1,
+    "explanation": "How many of these four numbers are prime? A B C D E"
+  },
+  {
+    "id": 5,
+    "type": "Probability & Counting",
+    "question": "A lake contains trout, along with a variety of other fish. When a marine biologist 250 catches and releases a sample of Assume that the ratio of trout to the total number of fish is the same in both the sample are identified as trout. fish from the lake, 180 30 and the lake. How many fish are there in the lake?",
+    "options": [
+      "1250",
+      "1500",
+      "1750",
+      "1800",
+      "2000"
+    ],
+    "answer": 1,
+    "explanation": "12 Small hint: Work with the fraction of the original pie remaining Big hint: After Harold,"
+  },
+  {
+    "id": 6,
+    "type": "Number Theory",
+    "question": "The digits 2, 0, 2, and 3 are placed in the expression below, one digit per box. What is the maximum possible value of the expression?",
+    "options": [
+      "0",
+      "8",
+      "9",
+      "16",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Therefore, there are 6 ⋅ 250 = 1500 fish in the lake. Thus, B is the correct answer. 6. The digits 2, 0, 2, and"
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "Lola, Lolo, Tiya, and Tiyo participated in a ping pong tournament. Each player competed against each of the other three players exactly twice. Shown below are the win-loss records for the players. The numbers represent a win or loss, and 1 0 respectively. For example, Lola won five matches and lost the fourth match. What was Tiyo’s win-loss record?",
+    "options": [
+      "000101",
+      "001001",
+      "010000",
+      "010101",
+      "011000"
+    ],
+    "answer": 0,
+    "explanation": "16"
+  },
+  {
+    "id": 9,
+    "type": "General",
+    "question": "Malaika is skiing on a mountain. The graph below shows her elevation, in meters, above the base of the mountain as she skis along a trail. In total, how many seconds does she spend at an elevation between 4 and 7 meters?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "16"
+  },
+  {
+    "id": 10,
+    "type": "General",
+    "question": "Harold made a plum pie to take on a picnic. He was able to eat only left the rest for his friends. A moose came by and ate 1 After that, a porcupine ate 3 1 3 of what the moose left behind. How much of the original pie still remained after the porcupine left? Express your answer as a common fraction. 1 4 of what Harold left behind. of the pie, and he",
+    "options": [
+      "1 12",
+      "1 6",
+      "1 4",
+      "1 3",
+      "5 12"
+    ],
+    "answer": 3,
+    "explanation": "18"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "NASA’s Perseverance Rover was launched on July 30, 2020. miles, it landed on Mars in Jezero Crater about months later. Which of 292,526,838 the following is closest to the Rover’s average interplanetary speed in miles per hour? After traveling 6.5",
+    "options": [
+      "6,000",
+      "12,000",
+      "60,000",
+      "120,000",
+      "600,000"
+    ],
+    "answer": 2,
+    "explanation": "36"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "The figure below shows a large unshaded circle with a number of smaller unshaded and shaded circles in its interior. What fraction of the interior of the large unshaded circle is shaded? Express your answer as a common fraction.",
+    "options": [
+      "1 4",
+      "11 36",
+      "1 3",
+      "19 36",
+      "5 9"
+    ],
+    "answer": 1,
+    "explanation": "Using the formula, the wind chill is 36 - 0.7 ⋅ 18 = 36 - 12.6 = 23.4. The closest choice is"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "Along the route of a bicycle race, 7 water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also spaced between the start and finish lines. The rd water station is located 2 repair stations evenly miles after 2 3 the st repair station. How long is the race in miles? 1",
+    "options": [
+      "8",
+      "16",
+      "24",
+      "48",
+      "96"
+    ],
+    "answer": 3,
+    "explanation": "times in"
+  },
+  {
+    "id": 14,
+    "type": "Algebra",
+    "question": "Nicolas is planning to send a package to his friend Anton, who is a stamp collector. To pay for the postage, Nicolas would like to cover the package with a large number of stamps. Suppose he has a collection of -cent, -cent stamps, with of each type. What is the greatest number of stamps Nicolas can use to exactly -cent, and 25 10 5 20 make exactly $7.10 in postage? (Note: The amount $7.10 corresponds to dollars and 7 cents. One dollar is worth 10 100 cents.)",
+    "options": [
+      "45",
+      "46",
+      "51",
+      "54",
+      "55"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: Count the time intervals where the graph is between the two heights Big hint: Split the count into the three separate intervals visible on the graph Solution: The first time that she hits an elevation of"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "Viswam walks half a mile to get to school each day. His route consists of city blocks 10 of equal length and he takes one minute to walk each block. Today, after walking 5 blocks of equal blocks, Viswam discovers that he has to make a detour, walking 3 length instead of 1 block to reach the next corner. From the time he starts his detour, at what speed, in miles per hour, must Viswam walk in order to arrive at school at his usual time? Give your answer as a decimal.",
+    "options": [
+      "4",
+      "4.2",
+      "4.5",
+      "4.8",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "10 - =2 2.5, (15, 5). The correct answer is B. (15, 5) and rises above the rectangle. The below the rectangle. The only point is 8. Lola, Lolo, Tiya, and Tiyo participated in a ping pong tournament. Each player competed against each of the other three players exactly twice. Shown below are the win-loss records for the players. The numbers respectively. For example, Lola won five matches and lost the fourth match. What was Tiyo’s win-loss record? represent a win or loss, and"
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "The letters P , Q, and R are entered into a 20 × 20 table according to the pattern shown below. How many s, s, and s will appear in the completed table? R P Q",
+    "options": [
+      "132 P 134 Q 134 R",
+      "s,",
+      "s,",
+      "133 P 133 Q 134 R",
+      "s,"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "A regular octahedron has eight equilateral triangle faces with four faces meeting at each vertex. Jun will make the regular octahedron shown in the figure by folding the piece of paper below. Which numbered face will end up to the right of the shaded region Q?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Using the smallest possible value for"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "Greta Grasshopper sits on a long line of lily pads in a pond. From any lily pad, Greta can 5 pads to the right or jump Greta must make to reach the lily pad located 3 pads to the left. What is the fewest number of jumps 2023 pads to the right of her starting position?",
+    "options": [
+      "405",
+      "407",
+      "409",
+      "411",
+      "413"
+    ],
+    "answer": 3,
+    "explanation": "following is closest to the approximate wind chill? A B C D E"
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "An equilateral triangle is placed inside a larger equilateral triangle so that the region between them can be divided into three congruent trapezoids, as shown below. The side length of the inner triangle is the side length of the larger triangle. What is the 2 3 ratio of the area of one trapezoid to the area of the inner triangle? Give the ratio in the are relatively prime positive integers. form , where and a : b a b",
+    "options": [
+      "1 : 3",
+      "3 : 8",
+      "5 : 12",
+      "7 : 16",
+      "4 : 9"
+    ],
+    "answer": 2,
+    "explanation": "36"
+  },
+  {
+    "id": 20,
+    "type": "Probability & Counting",
+    "question": "Two integers are inserted into the list to double its range. The mode and median remain unchanged. What is the maximum possible sum of the two additional 3, 3, 8, 11, 28 numbers?",
+    "options": [
+      "56",
+      "57",
+      "58",
+      "60",
+      "61"
+    ],
+    "answer": 3,
+    "explanation": "10"
+  },
+  {
+    "id": 21,
+    "type": "Probability & Counting",
+    "question": "Alina writes the numbers 1, 2, ⋯ , 9 wishes to divide the cards into 3 each group will be the same. In how many ways can this be done? groups of 3 on separate cards, one number per card. She cards so that the sum of the numbers in",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "= 5 = 4.2 16. The letters P , Q, and R are entered into a 20 × 20 table according to the pattern shown below. How many s, s, and s will appear in the completed table? R P Q A B C D E 132 P 134 Q 134 R s, s, 133 P 133 Q 134 R s, s, 133 P 134 Q 133 R s, s, 134 P 132 Q 134 R s, s, 134 P 133 Q 133 R s, s, s s s s s Small hint: The pattern repeats every"
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "In a sequence of positive integers, each term after the second is the product of the previous two terms. The sixth term in the sequence is 4000. What is the first term?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "Each square in a 3 × 3 grid is randomly filled with one of the shaded-and-unshaded 4 tiles shown below. Choose a tile independently for each square, with all four tiles equally likely. What is the probability that the tiling will contain a large shaded diamond in one of the smaller grids? Express your answer as a common fraction. Below is an example of such a tiling. 2 × 2",
+    "options": [
+      "1 1024",
+      "1 256",
+      "1 64",
+      "1 16",
+      "1 4"
+    ],
+    "answer": 2,
+    "explanation": "Thus, B is the correct answer. 4. The numbers from to"
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "Isosceles triangle ABC has equal side lengths AB and BC. segments are drawn parallel to AC so that the shaded portions of same area. The heights of the two unshaded portions are In the figures below, △ABC units, respectively. have the and 11 5 What is the height of h △ABC? Give your answer as a decimal.",
+    "options": [
+      "14.6",
+      "14.8",
+      "15",
+      "15.2",
+      "15.4"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: Follow order of operations before subtracting Big hint: Compute the two parenthesized expressions separately Solution: We can simplify this as follows. (32 + 2) - (8 + 8) = 34 - 16 = 18 Thus, D is the correct answer. 2. A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures? A B C D E Small hint: Unfold the cut by reflecting it across each fold line Big hint: The single cut appears four times after both folds are undone Solution: We can unfold the cut up paper to achieve the following figure. Thus, E is the correct answer. 3. Wind chill is a measure of how cold people feel when exposed to wind outside. A good estimate for wind chill can be found using this calculation: represents the wind chill, Here W Fahrenheit ∘ ( F ), and S represents wind speed measured in miles per hour (mph). W = T - 0.7 ⋅ S represents air temperature measured in degrees T Suppose the air temperature is 36 F∘ and the wind speed is mph. Which of the"
+  },
+  {
+    "id": 25,
+    "type": "Number Theory",
+    "question": "Fifteen integers a ,1 a ,2 a ,3 ⋯ , a 15 are arranged in order on a number line. The integers are equally spaced and have the property that and 1 ≤ a ≤1 10, 13 ≤ a ≤2 20, 241 ≤ a ≤15 250. What is the sum of the digits of a ?14",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "5 $7.10 (Note: The amount $7.10 corresponds to dollars and"
+  }
+]

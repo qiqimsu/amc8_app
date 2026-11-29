@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "What is the value of the following product? 3 × 5 9 × 11 × 7 × 9 × 11 3 × 5 × 7",
+    "options": [
+      "1",
+      "0",
+      "49",
+      "1 49",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "0"
+  },
+  {
+    "id": 2,
+    "type": "Algebra",
+    "question": "What is the value of 90 + 91 + 92 + ⋯ + 98 + 99?",
+    "options": [
+      "845",
+      "945",
+      "1005",
+      "1025",
+      "1045"
+    ],
+    "answer": 1,
+    "explanation": "= 94.5. So the sum is 10 ⋅ 94.5 = 945. Thus, the correct answer is B . 3. What is the value of the following expression? 107 5 × 104 A B C D E 0.002 0.2"
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "What is the value of the following expression? 107 5 × 104",
+    "options": [
+      "0.002",
+      "0.2",
+      "20",
+      "200",
+      "2000"
+    ],
+    "answer": 3,
+    "explanation": "3"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "What is the area of polygon ABCDEF in square units?",
+    "options": [
+      "24",
+      "30",
+      "46",
+      "66",
+      "74"
+    ],
+    "answer": 2,
+    "explanation": "earned a B, an A, satisfactory grades, what fraction of the grades are satisfactory? Express your answer earned a D, and earned a C,"
+  },
+  {
+    "id": 5,
+    "type": "Algebra",
+    "question": "The grades in a mathematics class for the last grading period were: 5 earned an F. If A, B, C, and D are students earned an A, 4 earned a B, 3 earned a C, 3 earned a D, and 5 satisfactory grades, what fraction of the grades are satisfactory? Express your answer as a common fraction.",
+    "options": [
+      "1 2",
+      "2 3",
+      "3 4",
+      "4 5",
+      "9 10"
+    ],
+    "answer": 2,
+    "explanation": "Since 107 104 = 10 =3 1000, the expression is 1000"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "A ream of paper containing 500 sheets is 5 cm thick. Approximately how many sheets of this type of paper would there be in a stack 7.5 cm high?",
+    "options": [
+      "250",
+      "550",
+      "667",
+      "750",
+      "1250"
+    ],
+    "answer": 3,
+    "explanation": "cm, so its area is 6 =2 36 cm .2 Thus, the correct answer is B . 13. If you walk for minutes at a rate of"
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "A “stair-step” figure is made up of alternating shaded and unshaded squares in each row. Rows through 1 4 are shown. All rows begin and end with an unshaded square. How many shaded squares are in the th row? 37",
+    "options": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "answer": 2,
+    "explanation": "or"
+  },
+  {
+    "id": 8,
+    "type": "Geometry",
+    "question": "If a = -2, the largest number in the set -3a, 4a, { 24 a 2 , a , 1 } is",
+    "options": [
+      "-3a",
+      "4a",
+      "24 a",
+      "a2",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "2 So the polygon’s area is 54 - 8 = 46. Thus, the correct answer is C . 5. The grades in a mathematics class for the last grading period were:"
+  },
+  {
+    "id": 9,
+    "type": "Number Theory",
+    "question": "What is the value of the product of the factors below? Express your answer as a 9 common fraction. ( 1 ) ( 1 ) ( 1 - 1 - 2 3 1 ) ⋅ 1 - 10 ( 1 ) 1 - ⋯ 4",
+    "options": [
+      "1 10",
+      "1 9",
+      "1 2",
+      "10 11",
+      "11 2"
+    ],
+    "answer": 0,
+    "explanation": "10 Small hint: Add the counts for the satisfactory grades A, B, C, and D Big hint: Divide the satisfactory count by the total number of grades Solution: The satisfactory grades number is 15 + 5 = 20. 5 + 4 + 3 + 3 = 15, and the total number of grades So the fraction that is satisfactory is Thus, the correct answer is C ."
+  },
+  {
+    "id": 10,
+    "type": "General",
+    "question": "What fraction lies halfway between as a common fraction. and 1 5 1 3 on the number line? Express your answer",
+    "options": [
+      "1 4",
+      "2 15",
+      "4 15",
+      "53 200",
+      "8 15"
+    ],
+    "answer": 2,
+    "explanation": "up to"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "A piece of paper containing six joined squares labeled as shown is folded along the edges of the squares to form a cube. The label of the face opposite the face labeled isX A B C Z U V D W E Y",
+    "options": [],
+    "answer": 4,
+    "explanation": "2 Small hint: Rewrite each factor:"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "A square and a triangle have equal perimeters. The lengths of the three sides of the triangle are 6.2 cm, 8.3 cm, and 9.5 cm. What is the area of the square in square centimeters?",
+    "options": [
+      "24 cm2",
+      "36 cm2",
+      "48 cm2",
+      "64 cm2",
+      "144 cm2"
+    ],
+    "answer": 1,
+    "explanation": "parts"
+  },
+  {
+    "id": 13,
+    "type": "Algebra",
+    "question": "If you walk for minutes at a rate of 45 4 mph and then run for 30 mph, how many miles have you gone at the end of one hour and minutes at a rate of minutes? 10 15",
+    "options": [
+      "3.5",
+      "miles",
+      "miles",
+      "8",
+      "miles"
+    ],
+    "answer": 1,
+    "explanation": "Thus, the correct answer is D . 25. Five cards are lying on a table. Each card has a letter on one side and a whole number Jane said, “If a vowel is on on the other side. The visible faces show and P , Q, 3, 4,"
+  },
+  {
+    "id": 14,
+    "type": "Number Theory",
+    "question": "What is the difference between a sales tax on an item priced sales tax and a before tax? Give your answer in dollars with exactly two digits after the decimal 6.5% 6% at $20 point.",
+    "options": [
+      "$0.01",
+      "$0.10",
+      "$0.50",
+      "$1",
+      "$10"
+    ],
+    "answer": 1,
+    "explanation": "14, between put"
+  },
+  {
+    "id": 15,
+    "type": "Number Theory",
+    "question": "How many whole numbers between 100 and 400 contain the digit 2?",
+    "options": [
+      "100",
+      "120",
+      "138",
+      "140",
+      "148"
+    ],
+    "answer": 2,
+    "explanation": "20 ="
+  },
+  {
+    "id": 16,
+    "type": "Probability & Counting",
+    "question": "The ratio of boys to girls in Mr. Brown’s math class is 2 : 3. If there are students in the 30 class, how many more girls than boys are in the class?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "type": "Probability & Counting",
+    "question": "If your average score on your first six mathematics tests was and your average 84 score on your first seven mathematics tests was seventh test? 85, what was your score on the",
+    "options": [
+      "86",
+      "88",
+      "90",
+      "91",
+      "92"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "Nine copies of a certain pamphlet cost less than pamphlet (at the same price) cost more than $10.00 while ten copies of the same How much does one copy of this $11.00. pamphlet cost?",
+    "options": [
+      "$1.07",
+      "$1.08",
+      "$1.09",
+      "$1.10",
+      "$1.11"
+    ],
+    "answer": 4,
+    "explanation": "("
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "If the length and width of a rectangle are each increased by 10%, by what percent does the perimeter of the rectangle increase? Give your answer without the percent sign.",
+    "options": [
+      "1%",
+      "10%",
+      "20%",
+      "21%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "there are with a"
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "In a certain year, January had exactly four Tuesdays and four Saturdays. On what day did January 1 fall that year?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "answer": 2,
+    "explanation": "200 2000 Small hint: 107 104 = 103 Big hint: Then divide 10 =3 1000 by"
+  },
+  {
+    "id": 21,
+    "type": "Probability & Counting",
+    "question": "Mr. Green receives a by what percent? 10% raise every year. His salary after four such raises has gone up",
+    "options": [
+      "less than",
+      "40%",
+      "40%",
+      "44%",
+      "45%"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "Assume every -digit whole number is a possible telephone number except those that begin with 0 What fraction of telephone numbers begin with and end with 9 0? 7 or",
+    "options": [],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "General",
+    "question": "King Middle School has classes. Each class has teacher teaches teachers are there at King Middle School? 4 30 1200 students. Each student takes students and classes a day. Each 5 teacher. How many 1",
+    "options": [
+      "30",
+      "32",
+      "40",
+      "45",
+      "50"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "In a magic triangle, each of the six whole numbers S is placed in one of the of the three numbers on each side of the triangle is the same. circles so that the sum through 15 10 What is the largest possible value of S?",
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "30"
+  },
+  {
+    "id": 25,
+    "type": "General",
+    "question": "Five cards are lying on a table. Each card has a letter on one side and a whole number Jane said, “If a vowel is on on the other side. The visible faces show and P , Q, 3, 4,",
+    "options": [],
+    "answer": 0,
+    "explanation": ""
+  }
+]

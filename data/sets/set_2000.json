@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "Aunt Anna is 5 old as Aunt Anna. How old is Caitlin? years old. Caitlin is 42 years younger than Brianna, and Brianna is half as",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "21",
+      "37"
+    ],
+    "answer": 1,
+    "explanation": "- 2 Solution:"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "Which of these numbers is less than its reciprocal?",
+    "options": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: Check whether"
+  },
+  {
+    "id": 3,
+    "type": "General",
+    "question": "How many whole numbers lie in the interval between and 2π? 5 3",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "infinitely many"
+    ],
+    "answer": 3,
+    "explanation": "The whole numbers within this range are The greatest whole number less than Thus, D is the correct answer. 2, 3, 4, 5, 6. 4. In 1960 only 5% of the working adults in Carlin City worked at home. By 1970 the “at- home” work force had increased to 1990 there were In 8%. 1980 30%. there were approximately 15% The graph that best illustrates this is working at home, and in A B C D E Small hint: Match the four percentages to the four years Big hint: The plotted values should rise from about to"
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "In 1960 only 5% of the working adults in Carlin City worked at home. By 1970 the “at- home” work force had increased to 1990 there were In 8%. 1980 30%. there were approximately 15% The graph that best illustrates this is working at home, and in A B C D E",
+    "options": [],
+    "answer": 4,
+    "explanation": "5 infinitely many Small hint: Locate and 2π"
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "Each principal of Lincoln High School serves exactly one -year term. What is the maximum number of principals this school could have during an -year period? 3 8",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "old as Aunt Anna. How old is Caitlin? years old. Caitlin is"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "Figure ABCD is a square. Inside this square three smaller squares are drawn with side lengths as labeled. What is the area of the shaded L-shaped region?",
+    "options": [
+      "7",
+      "10",
+      "12.5",
+      "14",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "years, followed by another principal who Then, there can be"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "What is the minimum possible product of three different numbers of the set {-8, -6, -4, 0, 3, 5, 7}?",
+    "options": [
+      "-336",
+      "-280",
+      "-210",
+      "-192",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "10 12.5"
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "Three dice with faces numbered 6 eighteen faces are visible, leaving eleven faces hidden (back, bottom, between). How many dots are hidden from view? are stacked as shown. Seven of the through 1",
+    "options": [
+      "21",
+      "22",
+      "31",
+      "41",
+      "53"
+    ],
+    "answer": 3,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "Three-digit powers of 2 and 5 are used in this “cross-number” puzzle. What is the only possible digit for the outlined square? ACROSS",
+    "options": [],
+    "answer": 3,
+    "explanation": "Small hint: Only the units digit matters Big hint: Odd powers of a number ending in end in"
+  },
+  {
+    "id": 10,
+    "type": "Number Theory",
+    "question": "Ara and Shea were once the same height. Since then Shea has grown 20% while Ara has grown half as many inches as Shea. Shea is now inches tall. How tall, in inches, is 60 Ara now?",
+    "options": [
+      "48",
+      "51",
+      "52",
+      "54",
+      "55"
+    ],
+    "answer": 4,
+    "explanation": "10 ÷ 2 = 5 inches, making her 50 + 5 = 55 inches tall. Thus, E is the correct answer. 11. The number has the property that it is divisible by its unit digit. How many whole"
+  },
+  {
+    "id": 11,
+    "type": "Number Theory",
+    "question": "The number has the property that it is divisible by its unit digit. How many whole 64 numbers between and 10 have this property? 50",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "type": "Number Theory",
+    "question": "A block wall 100 feet long and 7 feet high will be constructed using blocks that are 1 foot high and either 2 feet long or 1 foot long (no blocks may be cut). The vertical joins in the blocks must be staggered as shown, and the wall must be even on the ends. What is the smallest number of blocks needed to build this wall?",
+    "options": [
+      "344",
+      "347",
+      "350",
+      "353",
+      "356"
+    ],
+    "answer": 3,
+    "explanation": "11, 21, 31, and 41; 12, 22, 32, and 42; The remaining working numbers are 24, 33, 36, 44, and"
+  },
+  {
+    "id": 13,
+    "type": "Geometry",
+    "question": "In triangle ∠AT C, CAT , we have ∠ACT = ∠AT C ∠CRT what is the measure of in degrees? and ∠CAT = 36 .∘ T R If bisects",
+    "options": [
+      "16∘",
+      "51∘",
+      "72∘",
+      "90∘",
+      "108∘"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "type": "Geometry",
+    "question": "What is the units digit of 19 +19 99 ?99",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "15 Small hint: Break the shaded L into rectangles Big hint: A 4 × 4 square minus a 3 × 3 square also works Solution: We can subtract out the areas of the top unit square, the bottom right unit square, and the top right square. 4 × 4 The shaded area in ABCD is therefore 5 -2 2 ⋅ 1 -2 4 =2"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "Triangles AC and ABC, ADE, ,AE respectively. If and EF G AB = 4, are all equilateral. Points G what is the perimeter of figure and D are midpoints of ABCDEF G?",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "16"
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "In order for Mateen to walk a kilometer ( 1000 meters) in his rectangular backyard, he must walk the length Mateen’s backyard in square meters? 25 times or walk its perimeter times. What is the area of 10",
+    "options": [
+      "40",
+      "200",
+      "400",
+      "500",
+      "1000"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "type": "Algebra",
+    "question": "The operation ⊗ is defined for all nonzero numbers by a2 a ⊗ b = . b Express the value of the following expression as a common fraction. [(1 ⊗ 2) ⊗ 3] - [1 ⊗ (2 ⊗ 3)].",
+    "options": [
+      "2 - 3",
+      "1 - 4",
+      "0",
+      "1 4",
+      "2 3"
+    ],
+    "answer": 0,
+    "explanation": "21"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "Consider these two geoboard quadrilaterals. Which of the following statements is true?",
+    "options": [
+      "The area of quadrilateral",
+      "The area of quadrilateral",
+      "I",
+      "I",
+      "is more than the area of quadrilateral"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "Three circular arcs of radius units bound the region shown. Arcs AB and AD are is a semicircle. What is the area, in square units, of the 5 BCD quarter-circles, and arc region?",
+    "options": [
+      "25",
+      "10 + 5π",
+      "50",
+      "50 + 5π",
+      "25π"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Number Theory",
+    "question": "You have nine coins: a collection of pennies, nickels, dimes, and quarters having a total value of $1.02, with at least one coin of each type. How many dimes must you have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: Group numbers by their units digit Big hint: Remember numbers ending in do not work"
+  },
+  {
+    "id": 21,
+    "type": "Probability & Counting",
+    "question": "Keiko tosses one penny and Ephraim tosses two pennies. The tosses are independent and each penny is equally likely to land heads or tails. What is the probability that Ephraim gets the same number of heads as Keiko? Express your answer as a common fraction.",
+    "options": [
+      "1 4",
+      "3 8",
+      "1 2",
+      "2 3",
+      "3 4"
+    ],
+    "answer": 1,
+    "explanation": "22"
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "A cube has edge length on top of the big cube so that one of its faces rests entirely on the top face of the larger cube. What is the percent increase in surface area (sides, top, and bottom) from the original cube Suppose that we glue a cube of edge length",
+    "options": [],
+    "answer": 2,
+    "explanation": "⊗ 3] - [1 ⊗ ]"
+  },
+  {
+    "id": 23,
+    "type": "Probability & Counting",
+    "question": "There is a list of seven numbers. The average of the first four numbers is 5, If the average of all seven numbers is what is and the 4 6 ,7 average of the last four numbers is",
+    "options": [],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Algebra",
+    "question": "If ∠A = 20∘ and ∠AF G = ∠AGF , what is the sum of ∠B and ∠D in degrees?",
+    "options": [
+      "48∘",
+      "60∘",
+      "72∘",
+      "80∘",
+      "90∘"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "The area of rectangle BC are joined to form a triangle, what is the area of that triangle in square units? and the midpoints of square units. If point ABCD 72 A is and CD",
+    "options": [
+      "21",
+      "27",
+      "30",
+      "36",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "times or walk its perimeter times. What is the area of"
+  }
+]

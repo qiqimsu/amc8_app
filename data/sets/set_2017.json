@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "Which of the following values is largest?",
+    "options": [
+      "2 + 0 + 1 + 7",
+      "2 × 0 + 1 + 7",
+      "2 + 0 × 1 + 7",
+      "2 + 0 + 1 × 7",
+      "2 × 0 × 1 × 7"
+    ],
+    "answer": 0,
+    "explanation": "2"
+  },
+  {
+    "id": 2,
+    "type": "Geometry",
+    "question": "Alicia, Brenda, and Colby were the candidates in a recent election for student president. The pie chart below shows how the votes were distributed among the three candidates. If Brenda received votes, then how many votes were cast all together? 36",
+    "options": [
+      "70",
+      "84",
+      "100",
+      "106",
+      "120"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: Start with the innermost square root. Big hint: After simplifying , the middle radical becomes easier."
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "What is the value of the expression 16 8 ? 4",
+    "options": [
+      "4",
+      "4",
+      "8",
+      "8",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "What is the value of the expression"
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "When 0.000315 is multiplied by 7,928,564 the product is closest to which of the following?",
+    "options": [
+      "210",
+      "240",
+      "2,100",
+      "2,400",
+      "24,000"
+    ],
+    "answer": 3,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 5,
+    "type": "Number Theory",
+    "question": "What is the value of the expression 1 ⋅ 2 ⋅ 3 ⋅ 4 ⋅ 5 ⋅ 6 ⋅ 7 ⋅ 8 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 ?",
+    "options": [
+      "1020",
+      "1120",
+      "1220",
+      "2240",
+      "3360"
+    ],
+    "answer": 1,
+    "explanation": "Small hint: The total number of marbles must be divisible by both"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "If the degree measures of the angles of a triangle are in the ratio degree measure of the largest angle of the triangle? 3 : 3 : 4, what is the",
+    "options": [
+      "18",
+      "36",
+      "60",
+      "72",
+      "90"
+    ],
+    "answer": 3,
+    "explanation": "If the degree measures of the angles of a triangle are in the ratio 3 : 3 : 4, what is the degree measure of the largest angle of the triangle? A B C D E"
+  },
+  {
+    "id": 7,
+    "type": "Number Theory",
+    "question": "Let Z be a -digit positive integer, such as 6 247247, whose first three digits are the same as its last three digits taken in the same order. Which of the following numbers must be a factor of Z?",
+    "options": [
+      "11",
+      "19",
+      "101",
+      "111",
+      "1111"
+    ],
+    "answer": 0,
+    "explanation": "One of its digits is"
+  },
+  {
+    "id": 8,
+    "type": "Number Theory",
+    "question": "Malcolm wants to visit Isabella after school today and knows the street where she lives but doesn’t know her house number. She tells him, “My house number has two digits, and exactly three of the following four statements about it are true.” (1) It is prime. (2) It is even. (3) (4) It is divisible by",
+    "options": [],
+    "answer": 3,
+    "explanation": "8"
+  },
+  {
+    "id": 9,
+    "type": "Number Theory",
+    "question": "This information allows Malcolm to determine Isabella’s house number. What is its units digit?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "This information allows Malcolm to determine Isabella’s house number. What is its units digit? A B C D E"
+  },
+  {
+    "id": 10,
+    "type": "General",
+    "question": "A box contains five cards, numbered 1, 2, 3, 4, and",
+    "options": [],
+    "answer": 2,
+    "explanation": "Option (B) evaluates to 0 + 1 + 7 = 8. Option (C) evaluates to 2 + 0 + 7 = 9. Option (D) evaluates to 2 + 0 + 7 = 9. Option (E) evaluates to"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "A square-shaped floor is covered with congruent square tiles. If the total number of tiles that lie on the two diagonals is 37, how many tiles cover the floor?",
+    "options": [
+      "148",
+      "324",
+      "361",
+      "1296",
+      "1369"
+    ],
+    "answer": 2,
+    "explanation": "19 101 111 1111 Small hint: Let n be the three-digit block that is repeated. Express Z in terms of . n Big hint: Factor . 1001 Solution: Let n be the three-digit number formed by either repeated block. Then Z = 1000n + n = 1001n = 7 ⋅ 11 ⋅ 13 ⋅ n. Therefore, must be a factor of"
+  },
+  {
+    "id": 12,
+    "type": "Number Theory",
+    "question": "The smallest positive integer greater than 1 that leaves a remainder of when divided 1 by 4, 5, and 6 lies between which of the following pairs of numbers?",
+    "options": [
+      "and",
+      "2",
+      "19",
+      "and",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "Thus, E is the correct answer."
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "Peter, Emma, and Kyler played chess with each other. Peter won 4 games and lost 2 games. Emma won 3 games and lost 3 games. If Kyler lost 3 games, how many games did he win?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "5"
+  },
+  {
+    "id": 14,
+    "type": "Probability & Counting",
+    "question": "Chloe and Zoe are both students in Ms. Demeanor’s math class. Last night they each solved half of the problems in their homework assignment alone and then solved the other half together. Chloe had correct answers to only solved alone, but overall 80% of her answers were correct. Zoe had correct answers to of the problems she solved alone. What was Zoe’s overall percentage of correct of the problems she 88% 90% answers? Give your answer without the percent sign.",
+    "options": [
+      "89",
+      "92",
+      "93",
+      "96",
+      "98"
+    ],
+    "answer": 2,
+    "explanation": "Among the two-digit is 9 98. Therefore, the units digit is"
+  },
+  {
+    "id": 15,
+    "type": "Probability & Counting",
+    "question": "In the arrangement of letters and numerals below, by how many different paths can one spell AMC8 ? Beginning at the A in the middle, a path allows only moves from one character to an adjacent character above, below, left, or right. One example of such a path is traced in the picture.",
+    "options": [
+      "8",
+      "9",
+      "12",
+      "24",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "the third child calls second children call on the same day times."
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "In the figure shown below, choose point D have equal perimeters. What is the area of on side △ABD? BC so that △ACD and △ABD Express your answer as a common fraction.",
+    "options": [
+      "3 4",
+      "3 2",
+      "2",
+      "12 5",
+      "5 2"
+    ],
+    "answer": 3,
+    "explanation": "8 ?"
+  },
+  {
+    "id": 17,
+    "type": "Algebra",
+    "question": "Starting with some gold coins and some empty treasure chests, I tried to put gold 9 treasure chests empty and used all the 2 gold coins in each treasure chest, but then I had gold coins 3 coins in each treasure chest, but that left coins. So instead I put 6 left over. How many gold coins did I have?",
+    "options": [
+      "9",
+      "27",
+      "45",
+      "63",
+      "81"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "In the non-convex quadrilateral ABCD AD = 13. shown below, ∠BCD is a right angle, AB = What is the area of quadrilateral ABCD? 12, BC = 4, CD = 3, and",
+    "options": [
+      "12",
+      "24",
+      "26",
+      "30",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "36"
+  },
+  {
+    "id": 19,
+    "type": "Number Theory",
+    "question": "For any positive integer M . M , What is the largest integer the notation through n M ! for which denotes the product of the integers 1 5n is a factor of the sum: 98! + 99! + 100!",
+    "options": [
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "Thus, C is the correct answer. 12. The smallest positive integer greater than"
+  },
+  {
+    "id": 20,
+    "type": "Probability & Counting",
+    "question": "An integer between 1000 and 9999, inclusive, is chosen at random. What is the probability that it is an odd integer whose digits are all distinct? Express your answer as a common fraction.",
+    "options": [
+      "14 75",
+      "56 225",
+      "107 400",
+      "7 25",
+      "9 25"
+    ],
+    "answer": 1,
+    "explanation": "39 and"
+  },
+  {
+    "id": 21,
+    "type": "General",
+    "question": "Suppose c possible value(s) for a, b, and are nonzero real numbers, and a + b + c = 0. What are the a ∣a∣ + b ∣b∣ + c ∣c∣ + abc ∣abc∣ ?",
+    "options": [
+      "0",
+      "and",
+      "1",
+      "-1",
+      "and"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "In the right triangle ABC, AC = 12, BC = 5, and angle C is a right angle. A semicircle is inscribed in the triangle as shown. What is the radius of the semicircle? Express your answer as a common fraction.",
+    "options": [
+      "7 6",
+      "13 5",
+      "59 18",
+      "10 3",
+      "60 13"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Number Theory",
+    "question": "Each day for four days, Linda traveled for one hour at a speed that resulted in her traveling one mile in an integer number of minutes. Each day after the first, her speed decreased so that the number of minutes to travel one mile increased by over the preceding day. Each of the four days, her distance traveled was also an minutes 5 integer number of miles. What was the total number of miles for the four trips?",
+    "options": [
+      "10",
+      "15",
+      "25",
+      "50",
+      "82"
+    ],
+    "answer": 2,
+    "explanation": "24"
+  },
+  {
+    "id": 24,
+    "type": "General",
+    "question": "Mrs. Sanders has three grandchildren, who call her regularly. One calls her every three days, one calls her every four days, and one calls her every five days. All three called her on December On how many days during the next year did she not 31, 2016. receive a phone call from any of her grandchildren?",
+    "options": [
+      "78",
+      "80",
+      "144",
+      "146",
+      "152"
+    ],
+    "answer": 3,
+    "explanation": "8 blue marbles and"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "In the figure shown, U S and U T are line segments each of length and 2, m∠T U S = 60 .∘ Arcs ⌢ T R region shown? and ⌢ SR are each one-sixth of a circle with radius What is the area of the",
+    "options": [],
+    "answer": 1,
+    "explanation": "26"
+  }
+]

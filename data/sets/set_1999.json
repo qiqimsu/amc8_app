@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "(6 ? 3) + 4 - (2 - 1) = 5. the 3 and the 6 should be replaced by To make this statement true, the question mark between",
+    "options": [
+      "÷",
+      "×",
+      "+",
+      "-",
+      "None of these"
+    ],
+    "answer": 0,
+    "explanation": "(6 ? 3) + 4 - (2 - 1) = 5. the"
+  },
+  {
+    "id": 2,
+    "type": "Geometry",
+    "question": "What is the degree measure of the smaller angle formed by the hands of a clock at 10 o’clock?",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "75",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": ","
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "Which triplet of numbers has a sum NOT equal to 1?",
+    "options": [
+      "1",
+      "(  ,",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "and the"
+  },
+  {
+    "id": 4,
+    "type": "Algebra",
+    "question": "The diagram shows the miles traveled by bikers Alberto and Bjorn. After four hours, how many more miles has Alberto biked than Bjorn?",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "Big hint: Subtract Bjorn’s distance from Alberto’s Solution: Looking at the graph, we have that Alberto has biked miles and Bjorn"
+  },
+  {
+    "id": 5,
+    "type": "Geometry",
+    "question": "A rectangular garden feet wide is enclosed by a fence. To make the garden larger, while using the same fence, its shape is changed to a square. By how many square feet does this enlarge the garden? feet long and 50 10",
+    "options": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500"
+    ],
+    "answer": 3,
+    "explanation": "2"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "Bo, Coe, Flo, Jo, and Moe have different amounts of money. Neither Jo nor Bo has as much money as Flo. Both Bo and Coe have more than Moe. Jo has more than Moe, but less than Bo. Who has the least amount of money?",
+    "options": [
+      "Bo",
+      "Coe",
+      "Flo",
+      "Jo",
+      "Moe"
+    ],
+    "answer": 4,
+    "explanation": "should be replaced by To make this statement true, the question mark between A B C D E ÷ × + - None of these Small hint: Simplify the part without the question mark first Big hint: Find the operation that makes 6 ? 3 = 2 Solution: We have that Then 4 - (2 - 1) = 4 - 1 = 3. (6 ? 3) + 3 = 5 6 ? 3 = 2. The only choice that works is ÷. Thus, A is the correct answer. 2. What is the degree measure of the smaller angle formed by the hands of a clock at"
+  },
+  {
+    "id": 7,
+    "type": "Probability & Counting",
+    "question": "The third exit on a highway is located at milepost and the tenth exit is at milepost There is a service center on the highway located three-fourths of the way from 160. the third exit to the tenth exit. At what milepost would you expect to find this service 40 center?",
+    "options": [
+      "90",
+      "100",
+      "110",
+      "120",
+      "130"
+    ],
+    "answer": 4,
+    "explanation": "12 Small hint: Not green means red or yellow Big hint: Use time not green over total cycle time Solution: During a given cycle, the light is not green for 30 + 5 = 35 seconds. Then the probability that it is not green is Thus, E is the correct answer."
+  },
+  {
+    "id": 8,
+    "type": "Geometry",
+    "question": "Six squares are colored, front and back ( R = red, B = blue, O = orange, Y = yellow, = G green, and W = white). They are hinged together as shown, then folded to form a cube. The face opposite the white face is",
+    "options": [
+      "B",
+      "G",
+      "O",
+      "R",
+      "Y"
+    ],
+    "answer": 0,
+    "explanation": "- +"
+  },
+  {
+    "id": 9,
+    "type": "General",
+    "question": "Three flower beds overlap as shown. Bed has A share 50 500 plants, bed B plants, while beds A 450 C and share 100. has plants, and bed C has 350 plants. Beds and A B How many plants are there altogether?",
+    "options": [
+      "850",
+      "1000",
+      "1150",
+      "1300",
+      "1450"
+    ],
+    "answer": 2,
+    "explanation": "10"
+  },
+  {
+    "id": 10,
+    "type": "Probability & Counting",
+    "question": "A complete cycle of a traffic light takes seconds. During each cycle the light is 60 green for chosen time, what is the probability that the light will NOT be green? Express your seconds, and red for seconds. At a randomly seconds, yellow for 25 30 5 answer as a common fraction.",
+    "options": [
+      "1 4",
+      "1 3",
+      "5 12",
+      "1 2",
+      "7 12"
+    ],
+    "answer": 4,
+    "explanation": "o’clock? A B C D E"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "Each of the five numbers and the sum of the three numbers in the horizontal row equals the sum of the three is placed in one of the five squares so that 1, 4, 7, 10, 13 numbers in the vertical column. What is the largest possible value for the horizontal or vertical sum?",
+    "options": [
+      "20",
+      "21",
+      "22",
+      "24",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": ".4 did the team lose? Give your answer without the percent sign. A B C D E 24% 27% 36% 45% 73% Small hint: Use wins and"
+  },
+  {
+    "id": 12,
+    "type": "Probability & Counting",
+    "question": "The ratio of the number of games won to the number of games lost (no ties) by the Middle School Middies is To the nearest whole percent, what percent of its games 11 .4 did the team lose? Give your answer without the percent sign.",
+    "options": [
+      "24%",
+      "27%",
+      "36%",
+      "45%",
+      "73%"
+    ],
+    "answer": 1,
+    "explanation": "35 ⋅ 0.6 = 21 arithmetic questions correctly. She answered 30 ⋅ 0.4 = geometry questions correctly. This means she got a total of 7 + 12 + 21 = 40 questions correct. As such, in order to get a 60%, Tori must have answered 75 ⋅ 0.6 = 45 questions correctly. This means that she would have needed to answer an additional 45 - 40 = 5 questions correctly. Thus, B is the correct answer. 17. Problems 17, 18, and refer to the following:"
+  },
+  {
+    "id": 13,
+    "type": "Probability & Counting",
+    "question": "The average age of the girls, 20 of the boys is 15 boys, and 5 members of a computer science camp is 40 adults. If the average age of the girls is years. There are 17 and the average age 15 16, what is the average age of the adults?",
+    "options": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 14,
+    "type": "Geometry",
+    "question": "In trapezoid ABCD? ABCD, the sides AB and CD are equal. What is the perimeter of",
+    "options": [
+      "27",
+      "30",
+      "32",
+      "34",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "General",
+    "question": "Bicycle license plates in Flatville each contain three letters. The first is chosen from the {D, M , N , T }. {C, H, L, P , R}, and the third from the second from {A, I, O}, set When Flatville needed more license plates, they added two new letters. The new letters may both be added to one set or one letter may be added to one set and one to another set. What is the largest possible number of additional license plates that can be made by adding two letters?",
+    "options": [
+      "24",
+      "30",
+      "36",
+      "40",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "20"
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "Tori’s mathematics test had problems. Although she answered 70% problems: 75 10 arithmetic, 30 of the arithmetic, algebra, and geometry 35 40% of the algebra, and of the geometry problems correctly, she did not pass the test because she got 60% less than 60% of the problems right. How many more problems would she have needed to answer correctly to earn a passing grade? 60%",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "type": "Probability & Counting",
+    "question": "Problems 17, 18, and refer to the following: 19 Cookies For a Crowd At Central Middle School the 108 students who take the AMC meet in the evening to 8 talk about problems and eat an average of two cookies apiece. Walter and Gretel are baking Bonnie’s Best Bar Cookies this year. Their recipe, which makes a pan of cookies, lists these items: cups of flour, eggs, 2 3 tablespoons butter, cups package of chocolate drops. They will make only full recipes, not partial 1 1 2 15 3 4 sugar, and recipes. 1 Walter can buy eggs by the half-dozen. What is the fewest half-dozens he can buy to make enough cookies? (Some eggs and some cookies may be left over.)",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "7",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "and the average age"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "They learn that a big concert is scheduled for the same night and attendance will be How many recipes of cookies should they make for their smaller party? down 25%.",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "type": "Probability & Counting",
+    "question": "The drummer gets sick. The concert is cancelled. Walter and Gretel must make enough pans of cookies to supply How many sticks of butter will be needed? (Some butter may be left over, of course.) tablespoons in a stick of butter. cookies. There are 216 8",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Cookies For a Crowd meet in the evening to At Central Middle School the talk about problems and eat an average of two cookies apiece. Walter and Gretel are baking Bonnie’s Best Bar Cookies this year. Their recipe, which makes a pan of students who take the AMC 108"
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "Figure 1 position. Fig. seen from the front. 2 is called a “stack map.” The numbers tell how many cubes are stacked in each shows the view of the stacked cubes as shows these cubes, and Fig. 3 Which of the following is the front view for the stack map in Fig. 4? A B C D E",
+    "options": [],
+    "answer": 1,
+    "explanation": "21"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "What is the measure of angle in degrees? A",
+    "options": [
+      "20",
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "General",
+    "question": "In a far-off land three fish can be traded for two loaves of bread and a loaf of bread can be traded for four bags of rice. How many bags of rice is one fish worth? Express your answer as a common fraction.",
+    "options": [
+      "3 8",
+      "1 2",
+      "3 4",
+      "2 2 3",
+      "1 3 3"
+    ],
+    "answer": 3,
+    "explanation": "24"
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "Square ABCD has sides of length",
+    "options": [],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Number Theory",
+    "question": "When 19992000 is divided by 5, what is the remainder?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "at the ends of one row, and and"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "Points B, D, J are midpoints of the sides of triangle are midpoints of the sides of right triangle JDG, ACG. etc. If the dividing and shading process is K, E, I Points and 100 done times (the first three are shown) and AC = CG = 6, of the shaded triangles, rounded to the nearest whole number? what is the total area",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "30"
+  }
+]

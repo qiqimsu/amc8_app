@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "Geometry",
+    "question": "What is the ones digit of 222, 222 - 22, 222 - 2, 222 - 222 - 22 - 2?",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "9, she mistakenly left out a number. Her incorrect sum turned out to be a square number. Which number did Yunji leave out? A B C D E"
+  },
+  {
+    "id": 2,
+    "type": "Algebra",
+    "question": "What is the value of this expression in decimal form? 44 11 + 110 44 + 44 1100",
+    "options": [
+      "6.4",
+      "6.504",
+      "6.54",
+      "6.9",
+      "6.94"
+    ],
+    "answer": 2,
+    "explanation": "Thus, B is the correct answer. 2. What is the value of this expression in decimal form?"
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "Four squares of side length 10 that their left edges and bottom edges align. The squares alternate shaded and units are arranged in increasing size order so 4, 7, 9, and unshaded, as shown in the figure. What is the area of the visible shaded region in square units?",
+    "options": [
+      "42",
+      "45",
+      "49",
+      "50",
+      "52"
+    ],
+    "answer": 4,
+    "explanation": "Big hint: List the possible sums from dice products divisible by"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "When Yunji added all the integers from to 1 9, she mistakenly left out a number. Her incorrect sum turned out to be a square number. Which number did Yunji leave out?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "6"
+  },
+  {
+    "id": 5,
+    "type": "Number Theory",
+    "question": "Aaliyah rolls two standard -sided dice. She notices that the product of the two 6 numbers rolled is a multiple of",
+    "options": [],
+    "answer": 1,
+    "explanation": "2"
+  },
+  {
+    "id": 6,
+    "type": "Number Theory",
+    "question": "Which of the following integers cannot be the sum of the two numbers?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "numbers rolled is a multiple of the two numbers?"
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "A 3 × 7 1 × 1, rectangle is covered without overlap by shapes of tiles: 3 shown below. What is the minimum possible number of 2 × 2, 1 × 4, tiles used? 1 × 1 and",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "4 by"
+  },
+  {
+    "id": 8,
+    "type": "Number Theory",
+    "question": "On Monday Taye has $2. Every day, he either gains or doubles the amount of money $3 he had on the previous day. How many different dollar amounts could Taye have on Thursday, 3 days later?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Small hint: Only the ones digits affect the ones digit of the result Big hint: Compute the ones digit of 2 - 2 - 2 - 2 - 2 - 2 Solution: Only the ones digits matter. Modulo 10, the expression is 2 - 2 - 2 - 2 - 2 - 2 = -8, -8 ≡ 2 (mod 10). Therefore its ones digit is"
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "All of the marbles in Maria’s collection are red, green, or blue. Maria has half as many red marbles as green marbles and twice as many blue marbles as green marbles. Which of the following could be the total number of marbles in Maria’s collection?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "answer": 4,
+    "explanation": "9 square."
+  },
+  {
+    "id": 10,
+    "type": "Probability & Counting",
+    "question": "In January 1980 the Mauna Loa Observatory recorded carbon dioxide CO levels of 2 ppm (parts per million). Over the years the average CO reading has increased by 338 about Round your answer to the nearest integer. 1.515 2 2 ppm each year. What is the expected CO level in ppm in January 2030?",
+    "options": [
+      "399",
+      "414",
+      "420",
+      "444",
+      "459"
+    ],
+    "answer": 1,
+    "explanation": "4"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "The coordinates of △ABC are A(5, 7), B(11, 7), and C(3, y), with y > 7. The area of △ABC 12. is What is the value of y?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "44"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "Rohan keeps a total of guppies in 90 fish tanks. 4 • There is 1 more guppy in the nd tank than in the st tank. 2 1 • There are • There are 2 3 more guppies in the rd tank than in the nd tank. more guppies in the th tank than in the rd tank. 3 4 2 3 How many guppies are in the th tank? 4",
+    "options": [
+      "20",
+      "21",
+      "23",
+      "24",
+      "26"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: Use AB as the base of the triangle Big hint: The height from Solution: to C AB y - 7 is Consider the base of the triangle to be AB which has length 11 - 5 = 6 . Given that the area of the triangle is , its height must be of length"
+  },
+  {
+    "id": 13,
+    "type": "Probability & Counting",
+    "question": "Buzz Bunny is hopping up and down a set of stairs, one step at a time. In how many hops, and end up back on ways can Buzz start on the ground, make a sequence of the ground? (For example, one sequence of hops is up-up-down-down-up-down.) 6",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": ", it will take us Y"
+  },
+  {
+    "id": 14,
+    "type": "Algebra",
+    "question": "The one-way routes connecting towns A, M , C, X, Y , and Z are shown in the figure below (not drawn to scale). The distances in kilometers along each route are marked. in kilometers? Traveling along these routes, what is the shortest distance from to A Z",
+    "options": [
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Number Theory",
+    "question": "Let the letters F , L, Y , B, U , G represent distinct digits. Suppose FLYFLY is the greatest number that satisfies the equation 8 ⋅ FLYFLY = BUGBUG. What is the value of FLY + BUG?",
+    "options": [
+      "1089",
+      "1098",
+      "1107",
+      "1116",
+      "1125"
+    ],
+    "answer": 2,
+    "explanation": "km is the length of shortest path to km if we come from town Y from X . A and only km coming from"
+  },
+  {
+    "id": 16,
+    "type": "Number Theory",
+    "question": "Minh enters the numbers through 1 into the cells of a 81 9 × 9 grid in some order. She calculates the product of the numbers in each row and column. What is the least number of rows and columns that could have a product divisible by 3?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "20"
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "A chess king is said to attack all the squares one step away from it, horizontally, vertically, or diagonally. For instance, a king on the center square of a attacks all placed on different squares of a other squares, as shown below. Suppose a white king and a black king are grid so that they do not attack each other. In 3 × 3 grid 8 3 × 3 how many ways can this be done?",
+    "options": [
+      "20",
+      "24",
+      "27",
+      "28",
+      "32"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "Three concentric circles centered at C the largest circle. The region between the two smaller circles is shaded, as is the portion of the region between the two larger circles bounded by central angle BOC, as shown in the figure below. Suppose the shaded and unshaded regions are equal in in degrees? area. What is the measure of have radii of Points lie on 1, 2, and and",
+    "options": [],
+    "answer": 0,
+    "explanation": "town Y . Finally, for town Z , we can either come from town come from each three towns respectively would be or Y , C, M 30, 28, . The total distance if we and . Hence,"
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "Jordan owns pairs of sneakers. Three fifths of the pairs are red and the rest are 15 white. Two thirds of the pairs are high-top and the rest are low-top. The red high-top sneakers make up a fraction of the collection. What is the least possible value of this fraction? Express your answer as a common fraction.",
+    "options": [
+      "0",
+      "1 5",
+      "4 15",
+      "1 3",
+      "2 5"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "Any three vertices of the cube P QRST U V W , shown in the figure below, can be P connected to form a triangle. (For example, vertices P , Q, ) How many of these triangles are equilateral and contain can be connected and R to form isosceles △P QR. as a vertex?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "21"
+  },
+  {
+    "id": 21,
+    "type": "Probability & Counting",
+    "question": "A group of frogs (called an army) is living in a tree. A frog turns green when in the shade and turns yellow when in the sun. Initially, the ratio of green to yellow frogs was Then side. Now the ratio is 3 : 1. yellow frogs moved to the shady What is the difference between the number of green frogs green frogs moved to the sunny side and 3 5 4 : 1. and yellow frogs now?",
+    "options": [
+      "10",
+      "12",
+      "16",
+      "20",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "A 1 × 4 either"
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "A roll of tape is 4 inches in diameter and is wrapped around a ring that is inches in 2 diameter. A cross section of the tape is shown in the figure below. The tape is 0.015 inches thick. If the tape is completely unrolled, approximately how long would it be? Round your answer to the nearest 100 inches.",
+    "options": [
+      "300",
+      "600",
+      "1200",
+      "1500",
+      "1800"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "General",
+    "question": "Rodrigo has a very large piece of graph paper. First he draws a line segment connecting point (0, 4) to point (2, 0) and colors the 4 cells whose interiors intersect the segment, as shown below. Next, Rodrigo draws a line segment connecting point (2000, 3000) the segment. How many cells will he color this time? (5000, 8000). to point Again he colors the cells whose interiors intersect",
+    "options": [
+      "6000",
+      "6500",
+      "7000",
+      "7500",
+      "8000"
+    ],
+    "answer": 2,
+    "explanation": "24"
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "Jean made a piece of stained glass art in the shape of two mountains, as shown in the figure below. One mountain peak is feet high and the other peak is 8 feet high. Each angle, and the straight sides of the mountains form angles with 12 45∘ peak forms a the ground. The artwork has an area of 90∘ 183 square feet. The sides of the mountains meet at an intersection point near the center of the artwork, feet above the ground. h What is the value of h?",
+    "options": [
+      "4",
+      "5",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "25"
+  },
+  {
+    "id": 25,
+    "type": "Probability & Counting",
+    "question": "A small airplane has 4 rows of seats with 3 boarded the plane and are distributed randomly among the seats, with every set of eight occupied seats equally likely. A married couple is next to board. What is the probability there will be answer as a common fraction. adjacent seats in the same row for the couple? Express your seats in each row. Eight passengers have 2",
+    "options": [
+      "8 15",
+      "32 55",
+      "20 33",
+      "34 55",
+      "8 11"
+    ],
+    "answer": 2,
+    "explanation": "in a"
+  }
+]

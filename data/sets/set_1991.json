@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "What is the value of 1,000,000,000,000 - 777,777,777,777?",
+    "options": [
+      "222,222,222,222",
+      "222,222,222,223",
+      "233,333,333,333",
+      "322,222,222,223",
+      "333,333,333,333"
+    ],
+    "answer": 1,
+    "explanation": "6"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "What is the value of 16 + 8 4 - 2 ?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "in each of the other eleven places. Thus, the correct answer is B . 2. What is the value of 16 + 8 4 - 2 ? A B C D E"
+  },
+  {
+    "id": 3,
+    "type": "General",
+    "question": "What is two hundred thousand times two hundred thousand?",
+    "options": [
+      "four hundred thousand",
+      "four million",
+      "forty thousand",
+      "four hundred million",
+      "forty billion"
+    ],
+    "answer": 4,
+    "explanation": "the units place and"
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "If 991 + 993 + 995 +997 + 999 = 5000 - N , what is N ?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answer": 4,
+    "explanation": "8"
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "A “domino” is made up of two small squares: . Which of the “checkerboards” illustrated below CANNOT be covered exactly and completely by a whole number of non-overlapping dominoes? 3 × 4 3 × 5 4 × 4 4 × 5 6 × 3 A B C D E",
+    "options": [],
+    "answer": 1,
+    "explanation": "10"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "Which number in the array below is both the largest in its column and the smallest in its row? (Columns go up and down, rows go right and left.) 10 11 8 13 8 6 7 3 4 2 4 14 4 15 5 3 10 5 12 9 2 8 9 1 3 (487,000)(12,027,300) + (9,621,001)(487,000) (19,367)(0.05)",
+    "options": [
+      "1",
+      "6",
+      "7",
+      "12",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "8"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "The value of is closest to",
+    "options": [
+      "10,000,000",
+      "100,000,000",
+      "1,000,000,000",
+      "10,000,000,000",
+      "100,000,000,000"
+    ],
+    "answer": 3,
+    "explanation": "3"
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "What is the largest quotient that can be formed using two numbers chosen from the set {-24, -3, -2, 1, 2, 8}?",
+    "options": [
+      "-24",
+      "-3",
+      "8",
+      "12",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "13"
+  },
+  {
+    "id": 9,
+    "type": "Number Theory",
+    "question": "How many whole numbers from through 1 are divisible by either 46 3 or 5 or both?",
+    "options": [
+      "18",
+      "21",
+      "24",
+      "25",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "1"
+  },
+  {
+    "id": 10,
+    "type": "Geometry",
+    "question": "What is the area, in square units, of the region enclosed by parallelogram ABCD?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "15",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "with a carry, and every other"
+  },
+  {
+    "id": 11,
+    "type": "Algebra",
+    "question": "There are several sets of three different numbers whose sum is which can be 15 chosen from {1, 2, 3, 4, 5, 6, 7, 8, 9}. How many of these sets contain a 5?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "13"
+  },
+  {
+    "id": 12,
+    "type": "General",
+    "question": "If what is N ?",
+    "options": [
+      "3",
+      "6",
+      "1990",
+      "1991",
+      "1992"
+    ],
+    "answer": 3,
+    "explanation": "16"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "How many zeros are at the end of the product 25 × 25 × 25 × 25 × 25 × 25 × 25 × 8 × 8 × 8?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "), 1 7 (column ), 2 15 (column ), 3 12 Of these, only"
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "Several students are competing in a series of three races. A student earns points for 5 winning a race, 3 points for finishing second, and 1 point for finishing third. There are no ties. What is the smallest number of points that a student must earn in the three races to be guaranteed of earning more points than any other student?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "All six sides of a rectangular solid were rectangles. A one-foot cube was cut out of the rectangular solid as shown. The total number of square feet in the surface of the new solid is how many more or less than that of the original solid?",
+    "options": [
+      "less",
+      "2",
+      "less",
+      "1",
+      "the same"
+    ],
+    "answer": 2,
+    "explanation": "20"
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "The squares on a piece of paper are numbered as shown below. While lying on a 16 table, the paper is folded in half four times in the following sequence: (1) (2) (3) (4) fold the top half over the bottom half; fold the bottom half over the top half; fold the right half over the left half; fold the left half over the right half. Which numbered square is on top after step 1 5 9 13 2 6 10 14 4? 3 7 11 15 4 8 12 16",
+    "options": [
+      "1",
+      "9",
+      "10",
+      "14",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "table, the paper is folded in half four times in the following sequence: (1) (2) (3) (4) fold the top half over the bottom half; fold the bottom half over the top half; fold the right half over the left half; fold the left half over the right half. Which numbered square is on top after step"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "An auditorium with rows of seats has 20 seats in the first row. Each successive row 10 has one more seat than the previous row. If students taking an exam are permitted to sit in any row, but not next to another student in that row, what is the maximum number of students who can be seated for the exam?",
+    "options": [
+      "150",
+      "180",
+      "200",
+      "400",
+      "460"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "The vertical axis indicates the number of employees, but the scale was accidentally omitted from this graph. What percent of the employees at the Gauss Company have worked there for years or more? Give your answer without the percent sign. 5",
+    "options": [
+      "9%",
+      "1 23 % 3",
+      "30%",
+      "6 42 % 7",
+      "50%"
+    ],
+    "answer": 2,
+    "explanation": "boards has a side of even length and is easily tiled with dominoes.) is odd, so that board cannot be covered. (Each of the even 3 × 5 = 15 Thus, the correct answer is B . 6. Which number in the array below is both the largest in its column and the smallest in its row? (Columns go up and down, rows go right and left.)"
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "The average (arithmetic mean) of different positive whole numbers is 10",
+    "options": [],
+    "answer": 2,
+    "explanation": "1 + 19 = 20 Thus, the correct answer is E . 25. An equilateral triangle is originally painted black. Each time the triangle is changed, the middle fourth of each black triangle turns white. After five changes, what fractional part of the original area of the black triangle remains black? Express your answer as a common fraction. A B C D E"
+  },
+  {
+    "id": 20,
+    "type": "Number Theory",
+    "question": "In the addition problem shown, each digit has been replaced by a letter. If different letters represent different digits, what is C? A B A 3 0 C B A 0 +",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: The fraction bar groups the whole numerator over the whole denominator Big hint: Simplify 16 + 8 and 4 - 2 separately before dividing Solution: 16 + 8 4 - 2 ="
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "For every 3∘ rise in temperature, the volume of a certain gas expands by cubic 4 what was the volume of the gas in cubic centimeters when the temperature was cubic centimeters when the temperature is 24 centimeters. If the volume of the gas is 32 ,∘ 20 ?∘",
+    "options": [
+      "8",
+      "12",
+      "15",
+      "16",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Probability & Counting",
+    "question": "Each spinner is divided into 3 equal parts. The two spinners are spun independently, and the resulting numbers are multiplied. What is the probability that this product is an even number? Express your answer as a common fraction.",
+    "options": [
+      "1 3",
+      "1 2",
+      "2 3",
+      "7 9",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "General",
+    "question": "The Pythagoras High School band has Pythagoras High School orchestra has females who are members in both band and orchestra. Altogether, there are male members. The male members. There are female and female and 100 80 80 100 230 60 students who are in either band or orchestra or both. How many boys are in the band but do not play in the orchestra?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "50",
+      "70"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "A cube of edge 3 cm is cut into N smaller cubes, not all the same size. If the edge of each of the smaller cubes is a whole number of centimeters, what is N ?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "2 ="
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "An equilateral triangle is originally painted black. Each time the triangle is changed, the middle fourth of each black triangle turns white. After five changes, what fractional part of the original area of the black triangle remains black? Express your answer as a common fraction.",
+    "options": [
+      "1 1024",
+      "15 64",
+      "243 1024",
+      "1 4",
+      "81 256"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: Each of the five numbers is just a little less than 1000 Big hint: Write each as 1000 - k; the sum becomes 5000 - (9 + 7 + 5 + 3 + 1) Solution: Since 991 + 993 + 995 + 997 + 999 = (1000 - 9) + (1000 - 7) + (1000 - 5) + (1000 - 3) + (1000 - 1) = 5000 - (9 + 7 + 5 + 3 + 1) = 5000 - 25, we get N = 25. Thus, the correct answer is E . 5. A “domino” is made up of two small squares: . Which of the “checkerboards” illustrated below CANNOT be covered exactly and completely by a whole number of non-overlapping dominoes? 3 × 4 3 × 5 4 × 4 4 × 5 6 × 3 A B C D E Small hint: Each domino covers exactly two small squares, so focus on how many small squares each board has. Big hint: A board can be fully covered only if its total number of squares is even; find the number of squares in each board by multiplying its two dimensions. Solution: Every domino covers exactly non-overlapping dominoes must contain an even number of small squares. squares, so any board that is completely covered by"
+  }
+]

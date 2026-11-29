@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "Number Theory",
+    "question": "Margie bought 3 apples at a cost of 50 cents per apple. She paid with a -dollar bill. 5 How much change did Margie receive? Give your answer in dollars with exactly two digits after the decimal point.",
+    "options": [
+      "$1.50",
+      "$2.00",
+      "$2.50",
+      "$3.00",
+      "$3.50"
+    ],
+    "answer": 4,
+    "explanation": "9 : 31 PM January at"
+  },
+  {
+    "id": 2,
+    "type": "Geometry",
+    "question": "Karl’s rectangular vegetable garden is feet by 20 feet, and Makenna’s is 45 feet by 25 feet. Whose garden is larger in area? 40",
+    "options": [
+      "Karl’s garden is larger by",
+      "100",
+      "square feet.",
+      "Karl’s garden is larger by",
+      "square feet."
+    ],
+    "answer": 4,
+    "explanation": "3 : 11 AM January at"
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "Extend the square pattern of 17 border of shaded tiles around the square. What is the ratio of shaded tiles to unshaded unshaded square tiles by attaching a shaded and 8 tiles in the extended pattern? Give the ratio in simplest a : b form.",
+    "options": [
+      "8 : 17",
+      "25 : 49",
+      "36 : 25",
+      "32 : 17",
+      "36 : 17"
+    ],
+    "answer": 3,
+    "explanation": "apples at a cost of"
+  },
+  {
+    "id": 4,
+    "type": "Probability & Counting",
+    "question": "Here is a list of the numbers of fish that Tyler caught in nine outings last summer: Which statement about the mean, mode, and median of these numbers is true? 2, 0, 1, 3, 0, 3, 3, 1, 2.",
+    "options": [
+      "median",
+      "mean",
+      "<",
+      "<",
+      "mode"
+    ],
+    "answer": 2,
+    "explanation": "5"
+  },
+  {
+    "id": 5,
+    "type": "Number Theory",
+    "question": "What time was it 2011 minutes after the beginning of January 1, 2011?",
+    "options": [
+      "January",
+      "at",
+      "1",
+      "9 : 31",
+      "PM"
+    ],
+    "answer": 3,
+    "explanation": "How much change did Margie receive? Give your answer in dollars with exactly two digits after the decimal point. A B C D E $1.50 $2.00 $2.50 $3.00 $3.50 Small hint: Subtract the apple cost from five dollars. Big hint: Find the total cost of the apples first. Solution: The apples cost a total of 3 ⋅ 50 = 150 cents, which equals $1.50. This means that Margie received $5.00 - $1.50 = $3.50 in change. Thus, E is the correct answer. 2. Karl’s rectangular vegetable garden is feet by"
+  },
+  {
+    "id": 6,
+    "type": "General",
+    "question": "In a town of cars and motorcycle? 45 adults, every adult owns a car, a motorcycle, or both. If 351 adults own motorcycles, how many of the car owners do not own a 331 adults own",
+    "options": [
+      "20",
+      "25",
+      "45",
+      "306",
+      "351"
+    ],
+    "answer": 3,
+    "explanation": "In a town of cars and motorcycle?"
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "Each of the following four large congruent squares is subdivided into combinations of congruent triangles or rectangles and is partially shaded. What percent of the combined area of the four squares is shaded? Give your answer without the percent sign.",
+    "options": [
+      "1 12 2",
+      "20",
+      "25",
+      "1 33 3",
+      "1 37 2"
+    ],
+    "answer": 2,
+    "explanation": "18"
+  },
+  {
+    "id": 8,
+    "type": "Probability & Counting",
+    "question": "Bag A contains three chips labeled",
+    "options": [],
+    "answer": 1,
+    "explanation": "tiles in the extended pattern? Give the ratio in simplest a : b form. A B C D E 8 : 17 25 : 49 36 : 25 32 : 17 36 : 17 Small hint: A border around a"
+  },
+  {
+    "id": 9,
+    "type": "Probability & Counting",
+    "question": "Carmen takes a long bike ride on a hilly highway. The graph indicates the miles traveled during the time of her ride. What is Carmen’s average speed for her entire ride in miles per hour?",
+    "options": [
+      "2",
+      "2.5",
+      "4",
+      "4.5",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "Big hint: Order the nine numbers before finding the median and mode. Solution: To find these values more easily, we can get the following ordered list: 0, 0, 1, 1, 2, 2, 3, 3, 3. From this, we see that the mode is the median is 3, 2, and the mean is"
+  },
+  {
+    "id": 10,
+    "type": "Algebra",
+    "question": "The taxi fare in Gotham City is $2.40 for the first mile and additional mileage charged at the rate $0.20 many miles can you ride for for each additional 0.1 $10 ? Give your answer as a decimal. mile. You plan to give the driver a tip. How $2 1 2",
+    "options": [
+      "3.0",
+      "3.25",
+      "3.3",
+      "3.5",
+      "3.75"
+    ],
+    "answer": 2,
+    "explanation": "11"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "The graph shows the number of minutes studied by both Asha (left bar) and Sasha (right bar) in one week. On the average, how many more minutes per day did Sasha study than Asha?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Big hint: List the possible sums from the two bags. Solution: The table shows all nine outcomes. The distinct sums are 3, 5, 7, 9, and , so there are"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "Angie, Bridget, Carlos, and Diego are seated at random around a square table, one person to a side. What is the probability that Angie and Carlos are seated opposite each other? Express your answer as a common fraction.",
+    "options": [
+      "1 4",
+      "1 3",
+      "1 2",
+      "2 3",
+      "3 4"
+    ],
+    "answer": 1,
+    "explanation": "Small hint: Average the five daily differences instead of averaging each person separately. Big hint: Compare Sasha and Asha day by day. Solution: We can calculate the difference in average minutes by looking at the differences per day. Starting with Monday, the differences between Sasha and Asha are and minutes. Therefore, the average difference is This is a total of 10, -10, 20, 30, -20."
+  },
+  {
+    "id": 13,
+    "type": "Geometry",
+    "question": "Two congruent squares, ABCD and have side length P QRS, shown. What percent of the area of rectangle They overlap to",
+    "options": [],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "form the AQRD 25 by rectangle 15 is shaded? Give your answer without the percent sign. AQRD",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "24",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "=9"
+  },
+  {
+    "id": 14,
+    "type": "Probability & Counting",
+    "question": "There are There are 270 180 students at Colfax Middle School, where the ratio of boys to girls is students at Winthrop Middle School, where the ratio of boys to girls is 5 : 4. The two schools hold a dance and all students from both schools attend. What 4 : 5. fraction of the students at the dance are girls? Express your answer as a common fraction.",
+    "options": [
+      "7 18",
+      "7 15",
+      "22 45",
+      "1 2",
+      "23 45"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "Let A be the area of the triangle with sides of length and 25, 25,",
+    "options": [],
+    "answer": 2,
+    "explanation": "9 Small hint: The two right triangles use legs 15, 20, 25 in opposite roles. Big hint: Drop an altitude in each isosceles triangle. Solution: Since these triangles are isosceles, the altitude shown from the apex of each triangle bisects its base and creates two congruent right triangles. Using the Pythagorean theorem, we get that the altitude of the triangle with area A equals Similarly, we get that the altitude of the triangle with area B equals"
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "Let w, x, y, and z be whole numbers. If 2 ⋅w 3 ⋅x 5 ⋅y 7 =z 588, 2w + 3x + 5y + 7z then what does equal?",
+    "options": [
+      "21",
+      "25",
+      "27",
+      "35",
+      "56"
+    ],
+    "answer": 0,
+    "explanation": "border of shaded tiles around the square. What is the ratio of shaded tiles to unshaded unshaded square tiles by attaching a shaded and"
+  },
+  {
+    "id": 18,
+    "type": "Probability & Counting",
+    "question": "A fair six-sided die is rolled twice. What is the probability that the first number that comes up is greater than or equal to the second number? Express your answer as a common fraction.",
+    "options": [
+      "1 6",
+      "5 12",
+      "1 2",
+      "7 12",
+      "5 6"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "How many rectangles are in this figure?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "Quadrilateral is a trapezoid, ABCD What is the area of the trapezoid? AD = 15, AB = 50, BC = 20, and the altitude is",
+    "options": [],
+    "answer": 3,
+    "explanation": "feet, and Makenna’s is"
+  },
+  {
+    "id": 21,
+    "type": "General",
+    "question": "Students guess that Norb’s age is 24, 28, 30, 32, 36, 38, 41, 44, 47, and",
+    "options": [],
+    "answer": 2,
+    "explanation": "25"
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "What is the tens digit of 7 2011 ?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "4",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "45"
+  },
+  {
+    "id": 23,
+    "type": "Probability & Counting",
+    "question": "How many -digit positive integers have four different digits, where the leading digit 4 is not zero, the integer is a multiple of 5, and 5 is the largest digit?",
+    "options": [
+      "24",
+      "48",
+      "60",
+      "84",
+      "108"
+    ],
+    "answer": 3,
+    "explanation": "45 Small hint: Then divide the total number of girls by 270 + 180 . Big hint: Find the number of girls at each school from its ratio. Solution: The total number of girls is"
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "In how many ways can 10001 be written as the sum of two primes?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "shaded tiles. The original shaded tiles, there are 24 + 8 = 32 5 =2"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "A circle with radius 1 is inscribed in a square and circumscribed about another square as shown. Which fraction is closest to the ratio of the circle’s shaded area to the shaded area between the two squares?",
+    "options": [
+      "1 2",
+      "1",
+      "3 2",
+      "2",
+      "5 2"
+    ],
+    "answer": 0,
+    "explanation": "feet. Whose garden is larger in area?"
+  }
+]

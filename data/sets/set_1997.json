@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "Algebra",
+    "question": "Give the value of this expression as a decimal. 1 10 + 9 100 + 9 1000 + 7 10000",
+    "options": [
+      "0.0026",
+      "0.0197",
+      "0.1997",
+      "0.26",
+      "1.997"
+    ],
+    "answer": 2,
+    "explanation": "10 +"
+  },
+  {
+    "id": 2,
+    "type": "Number Theory",
+    "question": "Ahn chooses a positive two-digit integer, subtracts it from 200, and doubles the result. What is the largest number Ahn can get?",
+    "options": [
+      "200",
+      "202",
+      "220",
+      "380",
+      "398"
+    ],
+    "answer": 3,
+    "explanation": "6 classes that school. He takes the bus home and arrives at 4 : 00 p.m. How many minutes has he spent on the bus? A B C D E"
+  },
+  {
+    "id": 3,
+    "type": "Number Theory",
+    "question": "Which of the following numbers is the largest?",
+    "options": [
+      "0.97",
+      "0.979",
+      "0.9709",
+      "0.907",
+      "0.9089"
+    ],
+    "answer": 1,
+    "explanation": "Note that each digit has ten times the value of the digit to its right. The place occupied by is 9 5 spaces to the left of the place occupied by"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "Julie is preparing a speech for her class. Her speech must last between one-half hour and three-quarters of an hour. The ideal rate of speech is 150 words per minute. If Julie speaks at the ideal rate, which of the following number of words would be an appropriate length for her speech?",
+    "options": [
+      "2250",
+      "3000",
+      "4200",
+      "4350",
+      "5650"
+    ],
+    "answer": 4,
+    "explanation": "Big hint: First find angle"
+  },
+  {
+    "id": 5,
+    "type": "Number Theory",
+    "question": "There are many two-digit multiples of 7, but only two of the multiples have a digit sum of",
+    "options": [],
+    "answer": 0,
+    "explanation": "12"
+  },
+  {
+    "id": 10,
+    "type": "Number Theory",
+    "question": "What is the sum of these two multiples of 7?",
+    "options": [
+      "119",
+      "126",
+      "140",
+      "175",
+      "189"
+    ],
+    "answer": 2,
+    "explanation": "Big hint: To maximize the result, subtract the smallest possible two-digit number Solution: To get the largest number, we would want to subtract the smallest number possible from 200. The smallest two-digit number is"
+  },
+  {
+    "id": 6,
+    "type": "Number Theory",
+    "question": "In the number times as great as the value of the place occupied by the digit the value of the place occupied by the digit 74982.1035 3? is how many 9",
+    "options": [
+      "1,000",
+      "10,000",
+      "100,000",
+      "1,000,000",
+      "10,000,000"
+    ],
+    "answer": 2,
+    "explanation": "In the number times as great as the value of the place occupied by the digit the value of the place occupied by the digit 74982.1035 3? is how many"
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "What is the area of the smallest square that can contain a circle of radius 4?",
+    "options": [
+      "8",
+      "16",
+      "32",
+      "64",
+      "128"
+    ],
+    "answer": 3,
+    "explanation": "10000 A B C D E 0.0026 0.0197 0.1997 0.26 1.997 Small hint: Add the tenths, hundredths, thousandths, and ten-thousandths digits Big hint: Convert each fraction to its decimal place value Solution: Converting all the fractions to decimals, we get 0.1 + 0.09 + 0.009 + 0.0007 = 0.1997. Thus, C is the correct answer. 2. Ahn chooses a positive two-digit integer, subtracts it from 200, and doubles the result. What is the largest number Ahn can get? A B C D E 200 202 220 380 398 Small hint: The smallest two-digit integer is"
+  },
+  {
+    "id": 8,
+    "type": "Algebra",
+    "question": "Walter gets up at a.m., catches the school bus at 6 : 30 50 minutes each, has last school. He takes the bus home and arrives at 30 minutes for lunch, and has a.m., has 7 : 30 hours additional time at 2 6 classes that 4 : 00 p.m. How many minutes has he spent on the bus?",
+    "options": [
+      "30",
+      "60",
+      "75",
+      "90",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "16"
+  },
+  {
+    "id": 9,
+    "type": "Probability & Counting",
+    "question": "Three students with different names line up single file. Each possible order is equally likely. What is the probability that they are in alphabetical order from front-to-back? Express your answer as a common fraction.",
+    "options": [
+      "1 12",
+      "1 9",
+      "1 6",
+      "1 3",
+      "2 3"
+    ],
+    "answer": 2,
+    "explanation": "100 +"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "Let N mean the number of whole number divisors of N . For example, =3 2 because 3 has two divisors, and 1",
+    "options": [],
+    "answer": 0,
+    "explanation": "×"
+  },
+  {
+    "id": 12,
+    "type": "General",
+    "question": "∠1 + ∠2 = 180∘ ∠3 = ∠4 Find the measure of ∠4 in degrees.",
+    "options": [
+      "20∘",
+      "25∘",
+      "30∘",
+      "35∘",
+      "40∘"
+    ],
+    "answer": 3,
+    "explanation": "16"
+  },
+  {
+    "id": 13,
+    "type": "Probability & Counting",
+    "question": "Three bags of jelly beans contain beans. The ratios of yellow beans to all and 26, 28, 50%, 25%, 30 and beans in each of these bags are 20%, respectively. All three bags of candy are dumped into one bowl. Which of the following is closest to the ratio of yellow jelly beans to all beans in the bowl?",
+    "options": [
+      "31%",
+      "32%",
+      "33%",
+      "35%",
+      "95%"
+    ],
+    "answer": 0,
+    "explanation": "42 100% ≈ 30.9%. Thus, A is the correct answer. 14. There is a list of five positive integers whose average (mean) is 5, What is the difference between the largest and smallest whose median is 5, and whose only mode is integers in the set?"
+  },
+  {
+    "id": 14,
+    "type": "Probability & Counting",
+    "question": "There is a list of five positive integers whose average (mean) is 5, What is the difference between the largest and smallest whose median is 5, and whose only mode is",
+    "options": [],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "Each side of the large square in the figure is trisected (divided into three equal parts). The corners of an inscribed square are at these trisection points, as shown. What is the ratio of the area of the inscribed square to the area of the large square? Express your answer as a common fraction.",
+    "options": [
+      "3 3",
+      "5 9",
+      "2 3",
+      "5 3",
+      "7 9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "Penni Precisely buys $100 worth of stock in each of three companies: Alabama Almonds, Boston Beans, and California Cauliflower. After one year, AA was up was down and CC was unchanged. For the second year, AA was down 20%, BB from 20% from the previous year, and CC was unchanged. If 25%, the previous year, BB was up A, B, and C 25% are the final values of the stock, then",
+    "options": [
+      "A = B = C",
+      "A = B < C",
+      "C < B = A",
+      "A < B < C",
+      "B < A < C"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: Each face has two diagonals, and opposite vertices give space diagonals Big hint: Count face diagonals and space diagonals separately Solution: Each face has two diagonals connecting each of the two pairs of opposite vertices. Also, for each vertex, there is one corresponding vertex that lies opposite it on the cube. There are then 8 ÷ 2 = 4 interior space diagonals in the cube. The total number of diagonals is then Thus, E is the correct answer. 6 ⋅ 2 + 4 = 12 + 4 = 16. 18. At the grocery store last week, small boxes of facial tissue were priced at boxes for"
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "A cube has eight vertices (corners) and twelve edges. A segment, such as joins two vertices not joined by an edge is called a diagonal. Segment y diagonal. How many diagonals does a cube have? which x, is also a",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 4,
+    "explanation": "35"
+  },
+  {
+    "id": 18,
+    "type": "Probability & Counting",
+    "question": "At the grocery store last week, small boxes of facial tissue were priced at boxes for 4 This week they are on sale at 5 $5. box during the sale was closest to boxes for $4. The percent decrease in the price per",
+    "options": [
+      "30%",
+      "35%",
+      "40%",
+      "45%",
+      "65%"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "type": "Algebra",
+    "question": "If the product what is the sum of and a b? 3 2 ⋅ 4 3 ⋅ 5 4 ⋅ 6 5 ⋅ … ⋅ a b = 9,",
+    "options": [
+      "11",
+      "13",
+      "17",
+      "35",
+      "37"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Probability & Counting",
+    "question": "A pair of -sided dice has sides numbered 1 probability (chance) of landing face up. What is the probability that the product of the two numbers that land face-up exceeds Express your answer as a common Each side has the same through",
+    "options": [],
+    "answer": 0,
+    "explanation": ". A B C D E"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "Each corner cube is removed from this 3 cm × 3 cm × 3 cm cube. What is the surface area of the remaining figure in square centimeters?",
+    "options": [
+      "19 sq.cm",
+      "24 sq.cm",
+      "30 sq.cm",
+      "54 sq.cm",
+      "72 sq.cm"
+    ],
+    "answer": 3,
+    "explanation": "36 ="
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "A two-inch cube (2 × 2 × 2) of silver weighs 3 pounds and is worth $200. How many dollars is a three-inch cube of silver worth?",
+    "options": [
+      "$300",
+      "$375",
+      "$450",
+      "$560",
+      "$675"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Number Theory",
+    "question": "There are positive integers that have these properties: I. the sum of the squares of their digits is 50, and II. each digit is larger than the one to its left. What is the product of the digits of the largest integer with both properties?",
+    "options": [
+      "7",
+      "25",
+      "36",
+      "48",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "Diameter CDE, What is the ratio of the area of the upper region to that of the lower region? Give the ratio as are positive integers with no common factor greater than The two semicircles, in the ratio ABC where and and C a : b, a b",
+    "options": [],
+    "answer": 2,
+    "explanation": "Small hint: Use prime factorization to count divisors Big hint: Evaluate the inside boxes before the outside box Solution: We know that is prime, which means that it only has"
+  },
+  {
+    "id": 25,
+    "type": "Number Theory",
+    "question": "All of the even numbers from are multiplied together. What is the rightmost digit (the units digit) of the product? inclusive, excluding those ending in 98 to 0, 2",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": ""
+  }
+]

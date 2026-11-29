@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "Ike and Mike go into a sandwich shop with a total of $30.00 to spend. Sandwiches cost each and soft drinks cost $4.50 sandwiches as they can, and use any remaining money to buy soft drinks. Counting each. Ike and Mike plan to buy as many $1.00 both soft drinks and sandwiches, how many items will they buy?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Ike and Mike go into a sandwich shop with a total of $30.00 to spend. Sandwiches cost each and soft drinks cost $4.50 sandwiches as they can, and use any remaining money to buy soft drinks. Counting each. Ike and Mike plan to buy as many $1.00 both soft drinks and sandwiches, how many items will they buy? A B C D E"
+  },
+  {
+    "id": 2,
+    "type": "Geometry",
+    "question": "Three identical rectangles are put together to form rectangle ABCD, as shown in the figure below. Given that the length of the shorter side of each of the smaller rectangles is 5 feet, what is the area in square feet of rectangle ABCD?",
+    "options": [
+      "45",
+      "75",
+      "100",
+      "125",
+      "150"
+    ],
+    "answer": 4,
+    "explanation": "13 - 12"
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "Which of the following is the correct order of the fractions to greatest?",
+    "options": [
+      "15",
+      "11",
+      "15",
+      "11",
+      "17"
+    ],
+    "answer": 4,
+    "explanation": "Thus, the correct answer is D. 2. Three identical rectangles are put together to form rectangle ABCD, as shown in the figure below. Given that the length of the shorter side of each of the smaller rectangles is"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "Quadrilateral is AC 24 ABCD is a rhombus with perimeter 52 meters. What is the area in square meters of rhombus meters. The length of diagonal ABCD?",
+    "options": [
+      "60",
+      "90",
+      "105",
+      "120",
+      "144"
+    ],
+    "answer": 3,
+    "explanation": ",11"
+  },
+  {
+    "id": 5,
+    "type": "Geometry",
+    "question": "A tortoise challenges a hare to a race. The hare eagerly agrees and quickly runs ahead, leaving the slow-moving tortoise behind. Confident that he will win, the hare stops to take a nap. Meanwhile, the tortoise walks at a slow steady pace for the entire race. The hare awakes and runs to the finish line, only to find the tortoise already there. Which of the following graphs matches the description of the race, showing the distance d traveled by the two animals over time from start to finish? t A B C D E",
+    "options": [],
+    "answer": 1,
+    "explanation": "feet, what is the area in square feet of rectangle ABCD? A B C D E"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "There are grid points (uniformly spaced) in the square shown in the diagram below, 81 including the points on the edges. Point P is in the center of the square. Given that is randomly chosen among the other points, what is the probability that the 80 is a line of symmetry for the square? Express your answer as a common point Q P Q fraction. line",
+    "options": [
+      "1 5",
+      "1 4",
+      "2 5",
+      "9 20",
+      "1 2"
+    ],
+    "answer": 2,
+    "explanation": "7"
+  },
+  {
+    "id": 7,
+    "type": "Probability & Counting",
+    "question": "Shauna takes five tests, each worth a maximum of In order to average 100 three tests are 81 score she could earn on one of the other two tests? 76, 94, and",
+    "options": [],
+    "answer": 0,
+    "explanation": "25"
+  },
+  {
+    "id": 8,
+    "type": "Probability & Counting",
+    "question": "Gilda has a bag of marbles. She gives 20% of what is left to another friend, Ebony. Finally, Gilda gives gives now left in the bag to her brother Jimmy. What percentage of her original bag of marbles does Gilda have left for herself? Give your answer without the percent sign. of them to her friend Pedro. Then Gilda of what is 10% 25%",
+    "options": [
+      "20",
+      "1 33 3",
+      "38",
+      "45",
+      "54"
+    ],
+    "answer": 4,
+    "explanation": "9"
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "Alex and Felicia each have cats as pets. Alex buys cat food in cylindrical cans that are 6 cm cm high. Felicia buys cat food in cylindrical cans that are cm in diameter and 12 12 in diameter and 6 cm high. What is the ratio of the volume of one of Alex’s cans to the volume of one of Felicia’s cans? Give the ratio in simplest a : b form.",
+    "options": [
+      "1 : 4",
+      "1 : 2",
+      "1 : 1",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "answer": 1,
+    "explanation": "20"
+  },
+  {
+    "id": 10,
+    "type": "Probability & Counting",
+    "question": "The diagram shows the number of students at soccer practice each weekday during last week. After computing the mean and median values, Coach discovers that there were actually describes the change in the mean and median after the correction is made? participants on Wednesday. Which of the following statements 21",
+    "options": [
+      "The mean increases by",
+      "The mean increases by",
+      "The mean increases by",
+      "The mean increases by",
+      "The mean increases by"
+    ],
+    "answer": 1,
+    "explanation": "Small hint: Find the greatest whole number of sandwiches first Big hint: Spend the remaining money on drinks $1 Solution: If they buy would not be able to buy any more sandwiches. sandwiches, they would spend"
+  },
+  {
+    "id": 11,
+    "type": "General",
+    "question": "The eighth grade class at Lincoln Middle School has students. Each student takes a 93 math class or a foreign language class or both. There are math class, and there are 70 eighth graders taking a foreign language class. How many eighth graders taking a 54 eighth graders take only a math class and not a foreign language class?",
+    "options": [
+      "16",
+      "23",
+      "31",
+      "39",
+      "70"
+    ],
+    "answer": 3,
+    "explanation": "4 = 1 +"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "The faces of a cube are painted in six different colors: red ( R ). Three views of the cube are shown below. What is ), green ( ), white ( W G ), brown ( B ), aqua ( A ), and purple ( P the color of the face opposite the aqua face?",
+    "options": [
+      "red",
+      "white",
+      "green",
+      "brown",
+      "purple"
+    ],
+    "answer": 0,
+    "explanation": "12"
+  },
+  {
+    "id": 13,
+    "type": "Number Theory",
+    "question": "A palindrome is a number that has the same value when read from left to right or from right to left. (For example, 12321 is a palindrome.) Let N be the least three-digit integer which is not a palindrome but which is the sum of three distinct two-digit palindromes. What is the sum of the digits of N ?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "4 = 1 + ."
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "Isabella has 6 coupons that can be redeemed for free ice cream cones at Pete’s Sweet Treats. In order to make the coupons last, she decides that she will redeem one days until she has used them all. She knows that Pete’s is closed on Sundays, every 10 but as she circles the Sunday. On what day of the week does Isabella redeem her first coupon? dates on her calendar, she realizes that no circled date falls on a 6",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 2,
+    "explanation": "85"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "On a beach people are wearing sunglasses and 50 people are wearing caps. Some 35 people are wearing both sunglasses and caps. If one of the people wearing a cap is 2 5 selected at random, the probability that this person is also wearing sunglasses is instead, someone wearing sunglasses is selected at random, what is the probability . If that this person is also wearing a cap? Express your answer as a common fraction.",
+    "options": [
+      "14 85",
+      "7 25",
+      "2 5",
+      "4 7",
+      "7 10"
+    ],
+    "answer": 1,
+    "explanation": "From the figure, we can see that the longer side has the same length as two of the shorter sides. This makes it 2 ⋅ 5 = 10 feet long. This tells us that 10 ⋅ 15 = 150 BC = 10 square feet. feet and DC = 10 + 5 = 15 feet. Therefore, the area is Thus, the correct answer is E."
+  },
+  {
+    "id": 16,
+    "type": "Probability & Counting",
+    "question": "Qiang drives 15 miles will he have to drive at miles at an average speed of miles per hour. How many additional 30 miles per hour to average 55 miles per hour for the 50 entire trip?",
+    "options": [
+      "45",
+      "62",
+      "90",
+      "110",
+      "135"
+    ],
+    "answer": 3,
+    "explanation": "23"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "What is the value of the product below? Express your answer as a common fraction. 1 ⋅ 3 ( 2 ⋅ 2 2 ⋅ 4 ) ( 3 ⋅ 3 3 ⋅ 5 ) ( 4 ⋅ 4 98 ⋅ 100 ) ( 99 ⋅ 99 ) ) … 97 ⋅ 99 ( 98 ⋅ 98",
+    "options": [
+      "1 2",
+      "50 99",
+      "9800 9801",
+      "100 99",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "13 , from least 3. Which of the following is the correct order of the fractions to greatest? A B C D E"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "The faces of each of two fair dice are numbered 1, 2, 3, 5, 7, and",
+    "options": [],
+    "answer": 2,
+    "explanation": "give the top teams at most 18 ⋅ 3 = 54 points combined. games in all against the other three teams. Those games The top three teams also play teams at most"
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "In a tournament there are six teams that play each other twice. A team earns points 3 1 point for a draw, and for a win, played it turns out that the top three teams earned the same number of total points. What is the greatest possible number of total points for each of the top three teams? points for a loss. After all the games have been 0",
+    "options": [
+      "22",
+      "23",
+      "24",
+      "26",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "15 and ,"
+  },
+  {
+    "id": 20,
+    "type": "Algebra",
+    "question": "How many different real numbers satisfy the equation x (x -2 5) =2 16?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "1"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "What is the area of the triangle formed by the lines y = 5, y = 1 + x, and y = 1 - x?",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "12",
+      "16"
+    ],
+    "answer": 4,
+    "explanation": "A B C D E The mean increases by The mean increases by The mean increases by The mean increases by The mean increases by"
+  },
+  {
+    "id": 22,
+    "type": "Probability & Counting",
+    "question": "A store increased the original price of a shirt by a certain percent and then decreased the new price by the same percent. Given that the resulting price was 84% of the original price, by what percent was the price increased and decreased? Give your answer without the percent sign.",
+    "options": [
+      "16",
+      "20",
+      "28",
+      "36",
+      "40"
+    ],
+    "answer": 4,
+    "explanation": "23"
+  },
+  {
+    "id": 23,
+    "type": "General",
+    "question": "After Euclid High School’s last basketball game, it was determined that of the 1 4 team’s points were scored by Alexa and were scored by Brittany. Chelsea scored 15 points. None of the other total number of points scored by the other team members scored more than team members? 7 points. What was the 2 2 7 7",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "In triangle midpoint of ABC, BD that the area of point D and let F is △ABC 360, divides side AC so that AD : DC = 1 : 2. Let be the BC and line Given E AE. be the point of intersection of line △EBF ? what is the area of",
+    "options": [
+      "24",
+      "30",
+      "32",
+      "36",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "26"
+  },
+  {
+    "id": 25,
+    "type": "Probability & Counting",
+    "question": "Alice has apples. In how many ways can she share them with Becky and Chris so 24 that each of the three people has at least two apples?",
+    "options": [
+      "105",
+      "114",
+      "190",
+      "210",
+      "380"
+    ],
+    "answer": 2,
+    "explanation": "At miles per hour he gains"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "Connie multiplies a number by and gets 2 as her answer. However, she should have 60 divided the number by 2 to get the correct answer. What is the correct answer?",
+    "options": [
+      "7.5",
+      "15",
+      "30",
+      "120",
+      "240"
+    ],
+    "answer": 1,
+    "explanation": "2"
+  },
+  {
+    "id": 2,
+    "type": "Number Theory",
+    "question": "Karl bought five folders from Pay-×Lot at a cost of - 20% off sale the following day. How much could Karl have saved on the purchase by waiting a day? Give your answer in dollars with exactly two digits after the decimal point. each. Pay-×Lot had a $2.50",
+    "options": [
+      "$1.00",
+      "$2.00",
+      "$2.50",
+      "$2.75",
+      "$5.00"
+    ],
+    "answer": 2,
+    "explanation": "as her answer. However, she should have"
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "What is the minimum number of additional small squares that must be shaded so that a line of symmetry lies on the diagonal BD of square ABCD ?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "4"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "A square and a triangle have equal perimeters. The lengths of the three sides of the triangle are 6.1 cm, 8.2 cm and 9.7 cm. What is the area of the square in square centimeters?",
+    "options": [
+      "24",
+      "25",
+      "36",
+      "48",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "shaded squares whose reflected partners are not shaded, so additional"
+  },
+  {
+    "id": 5,
+    "type": "Geometry",
+    "question": "Soda is sold in packs of and cans. What is the minimum number of packs 24 6, 12 90 cans of soda? needed to buy exactly",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Small hint: Reflect the shaded squares across diagonal BD . Big hint: Only shaded squares without a matching reflected square need to be paired. Solution: For diagonal have a matching reflected shaded square on the other side of the diagonal. to be a line of symmetry, every shaded square off the diagonal must BD There are small squares must be shaded."
+  },
+  {
+    "id": 6,
+    "type": "Number Theory",
+    "question": "Suppose d is a digit. For how many values of is d 2.00d5 > 2.005?",
+    "options": [
+      "0",
+      "4",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "8"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "Bill walks mile south, then mile east, and finally mile south. How many miles is he, 1 2 3 4 in a direct line, from his starting point? Express your answer as a common fraction. 1 2",
+    "options": [
+      "1",
+      "1 1 4",
+      "1 1 2",
+      "3 1 4",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "7.3 7.7"
+  },
+  {
+    "id": 8,
+    "type": "Number Theory",
+    "question": "Suppose m odd integer? and are positive odd integers. Which of the following must also be an n A m + 3n B C D E 3m - n 3m +2 3n2 (nm + 3)2 3mn",
+    "options": [],
+    "answer": 4,
+    "explanation": "8.3 Small hint: Joe runs the same half-distance he previously walked. Big hint: Running three times as fast takes one third as much time. Solution: Joe took"
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "In quadrilateral sides AB and BC both have length and the measure of angle ABCD, 17, both have length ADC 60 .∘ is sides 10, What is the length of CD and DA diagonal ?AC",
+    "options": [
+      "13.5",
+      "14",
+      "15.5",
+      "17",
+      "18.5"
+    ],
+    "answer": 3,
+    "explanation": "1 + 16 ="
+  },
+  {
+    "id": 10,
+    "type": "Number Theory",
+    "question": "Joe had walked half way from home to school when he realized he was late. He ran the rest of the way to school. He ran walk half way to school. How many minutes did it take Joe to get from home to school? times as fast as he walked. Joe took minutes to 6 3",
+    "options": [
+      "7",
+      "7.3",
+      "7.7",
+      "8",
+      "8.3"
+    ],
+    "answer": 3,
+    "explanation": "Small hint: Compare the thousandths digit of 2.00d5 with that of 2.005 . Big hint: The digit d must be at least ."
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "The sales tax rate in Bergville is 6% from its of a coat is discounted the bill independently. Jack rings up 20% . During a sale at the Bergville Coat Closet, the price $90.00 $90.00 price. Two clerks, Jack and Jill, calculate and adds sales tax, then subtracts 6% of the price, then adds from this total. Jill rings up 6% 20% the discounted price for sales tax. In dollars, what is Jack’s total minus Jill’s total? , subtracts $90.00 20% of",
+    "options": [
+      "-$1.06",
+      "-$0.53",
+      "$0",
+      "$0.53",
+      "$1.06"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: Complete the figure to a rectangle. Big hint: Subtract the polygon area from the rectangle area to get the missing rectangle. Solution: Complete the shape to rectangle ABCG , which has area . 8 ⋅ 9 = 72 The missing rectangle F A = 9 - 5 = 4 . F EDG has area 72 - 52 = 20 . Its height is DE = BC - Therefore EF = 20 ÷ 4 = 5 DE + EF = 4 + 5 = 9 , so . Thus, C is the correct answer. 14. The Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled? A B C D E"
+  },
+  {
+    "id": 12,
+    "type": "General",
+    "question": "Big Al, the ape, ate 100 bananas from May through May 1",
+    "options": [],
+    "answer": 3,
+    "explanation": "however, involves"
+  },
+  {
+    "id": 13,
+    "type": "Geometry",
+    "question": "The area of polygon DE + EF ?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "th sock, however, must be the th sock of some color."
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "The Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled?",
+    "options": [
+      "80",
+      "96",
+      "100",
+      "108",
+      "192"
+    ],
+    "answer": 1,
+    "explanation": "15.5"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "How many different isosceles triangles have integer side lengths and perimeter 23?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "9",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "30 120 240 Small hint: Undo Connie’s mistaken multiplication to find the original number. Big hint: Then divide that original number by ."
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "A five-legged Martian has a drawer full of socks, each of which is red, white or blue, and there are at least five socks of each color. The Martian pulls out one sock at a time without looking. How many socks must the Martian remove from the drawer to be certain there will be 5 socks of the same color?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "The medium box costs and the large box costs another $1.50, ounces. This takes small boxes for"
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "The results of a cross-country team’s training run are graphed below. Which student has the greatest average speed?",
+    "options": [
+      "Angela",
+      "Briana",
+      "Carla",
+      "Debra",
+      "Evelyn"
+    ],
+    "answer": 4,
+    "explanation": "18.5 Small hint: Look only at △ADC . Big hint: It is isosceles and has a 60∘ angle. Solution: Note that △ADC is isosceles. This means that ∠DAC = ∠DCA. We get that ∠DAC + ∠DCA + ∠ADC = 180∘ ∠DAC + ∠DCA = 120∘ ∠DAC = ∠DCA = 60 .∘ This shows that △ADC is equilateral. This gives us that AC = CD = 17. Thus, D is the correct answer. 10. Joe had walked half way from home to school when he realized he was late. He ran the rest of the way to school. He ran walk half way to school. How many minutes did it take Joe to get from home to school? times as fast as he walked. Joe took minutes to"
+  },
+  {
+    "id": 18,
+    "type": "Number Theory",
+    "question": "How many three-digit numbers are divisible by 13?",
+    "options": [
+      "7",
+      "67",
+      "69",
+      "76",
+      "77"
+    ],
+    "answer": 2,
+    "explanation": "way to decrease by exactly"
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "What is the perimeter of trapezoid ABCD?",
+    "options": [
+      "180",
+      "188",
+      "196",
+      "200",
+      "204"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "Alice and Bob play a game involving a circle whose circumference is divided by 12 equally-spaced points. The points are numbered clockwise, from on point",
+    "options": [],
+    "answer": 0,
+    "explanation": "22"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "How many distinct triangles can be drawn using three of the dots below as vertices?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "20",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "General",
+    "question": "A company sells detergent in three different sized boxes: small (S), medium (M) and large (L). The medium size costs less detergent than the large size. The large size contains twice as much detergent as the small size and costs more than the medium size. Rank the three sizes from best to more than the small size and contains 50% 20% 30% worst buy. A B SM L LM S C M SL D LSM E M LS",
+    "options": [],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "Isosceles right triangle encloses a semicircle of area 2π. The circle has its and is tangent to sides AC and .BC What is the area of center on hypotenuse O triangle ABC? ABC AB",
+    "options": [
+      "6",
+      "8",
+      "3π",
+      "10",
+      "4π"
+    ],
+    "answer": 1,
+    "explanation": "a > 4 b ≥ 1 Also . Thus a ≥ 6 . , so 2a ≤ 22 triangles. work, giving"
+  },
+  {
+    "id": 24,
+    "type": "General",
+    "question": "A certain calculator has only two keys [ ]. When you press one of the keys, the calculator automatically displays the result. For instance, if the calculator originally displayed “ ” and you pressed [ would display “ ” If you then pressed [ ” what is the fewest number of ” Starting with the display “ ], it would display “ ] and [ +1 ×2 +1 ×2",
+    "options": [],
+    "answer": 1,
+    "explanation": "25"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "A square with side length 2 and a circle share the same center. The total area of the regions that are inside the circle and outside the square is equal to the total area of the regions that are outside the circle and inside the square. What is the radius of the circle?",
+    "options": [
+      "2",
+      "π",
+      "2",
+      "1 +",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "= 16"
+  }
+]

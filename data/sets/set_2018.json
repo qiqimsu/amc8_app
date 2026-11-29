@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "Probability & Counting",
+    "question": "An amusement park has a collection of scale models, with a ratio of 1 : 20, of buildings and other sights from around the country. The height of the United States Capitol is feet. What is the height in feet of its replica at this park, rounded to the nearest 289 whole number?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "18",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "1 +"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "What is the value of the product 1 1 + 1 1 ⋅ 1 + 2 ) ) ( 1 ⋅ 1 + ( 3 1 ⋅ 1 + 5 ( ) ( ) 1 ⋅ 1 + 4 1 6 ⋅ 1 + ? ) ) ( (",
+    "options": [
+      "7 6",
+      "4 3",
+      "7 2",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": ") ) ("
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "Students Arn, Bob, Cyd, Dan, Eve, and Fon are arranged in that order in a circle. They start counting: Arn first, then Bob, and so forth. When the number contains a ) or is a multiple of digit (such as continues. Who is the last one present in the circle? as a that person leaves the circle and the counting 47 7 7",
+    "options": [
+      "Arn",
+      "Bob",
+      "Cyd",
+      "Dan",
+      "Eve"
+    ],
+    "answer": 3,
+    "explanation": "1 ⋅ 1 +"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "The twelve-sided figure shown has been drawn on 1 cm × 1 cm graph paper. What is the area of the figure in cm ?2",
+    "options": [
+      "12",
+      "12.5",
+      "13",
+      "13.5",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "1"
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "What is the value of 1 + 3 + 5 + ⋯ + 2017 + 2019 2 - 4 - 6 - ⋯ - 2016 - 2018? -",
+    "options": [
+      "-1010",
+      "-1009",
+      "1008",
+      "1009",
+      "1010"
+    ],
+    "answer": 4,
+    "explanation": "( ) ( )"
+  },
+  {
+    "id": 6,
+    "type": "Algebra",
+    "question": "On a trip to the beach, Anh traveled miles on the highway and 50 miles on a coastal 10 access road. He drove three times as fast on the highway as on the coastal road. If Anh minutes driving on the coastal road, how many minutes did his entire trip 30 spent take?",
+    "options": [
+      "50",
+      "70",
+      "80",
+      "90",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "⋅ 1 + ? ) ) ( ( A B C D E"
+  },
+  {
+    "id": 7,
+    "type": "Number Theory",
+    "question": "The -digit number 5 2 0 1 8 U is divisible by",
+    "options": [],
+    "answer": 1,
+    "explanation": "6"
+  },
+  {
+    "id": 9,
+    "type": "Number Theory",
+    "question": "What is the remainder when this number is divided by 8?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "What is the remainder when this number is divided by 8? A B C D E"
+  },
+  {
+    "id": 8,
+    "type": "Probability & Counting",
+    "question": "Mr. Garcia asked the members of his health class how many days last week they exercised for at least graph, where the heights of the bars represent the number of students. minutes. The results are summarized in the following bar 30 What was the mean number of days of exercise last week reported by the students in Mr. Garcia’s class? Give your answer as a decimal rounded to the nearest hundredth.",
+    "options": [
+      "3.50",
+      "3.57",
+      "4.36",
+      "4.50",
+      "5.00"
+    ],
+    "answer": 2,
+    "explanation": "12"
+  },
+  {
+    "id": 10,
+    "type": "Probability & Counting",
+    "question": "The harmonic mean of a set of non-zero numbers is the reciprocal of the average of the reciprocals of the numbers. What is the harmonic mean of 1, 2, and 4? Express your answer as a common fraction.",
+    "options": [
+      "3 7",
+      "7 12",
+      "12 7",
+      "7 4",
+      "7 3"
+    ],
+    "answer": 2,
+    "explanation": "access road. He drove three times as fast on the highway as on the coastal road. If Anh minutes driving on the coastal road, how many minutes did his entire trip"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "Abby, Bridget, and four of their classmates will be seated in two rows of three for a group picture, as shown. X X X X X X If the seating positions are assigned randomly, what is the probability that Abby and Bridget are adjacent to each other in the same row or the same column? Express your answer as a common fraction.",
+    "options": [
+      "1 3",
+      "2 5",
+      "7 15",
+      "1 2",
+      "2 3"
+    ],
+    "answer": 2,
+    "explanation": "so 20 18, U = 7. is Since 1000 187, and is divisible by 8, 187 = 8 ⋅ 23 + 3. only the last three digits matter. The last three digits give The correct answer is B. 8. Mr. Garcia asked the members of his health class how many days last week they exercised for at least graph, where the heights of the bars represent the number of students. minutes. The results are summarized in the following bar"
+  },
+  {
+    "id": 12,
+    "type": "Number Theory",
+    "question": "The clock in Sri’s car, which is not accurate, gains time at a constant rate. One day as he begins shopping he notes that his car clock and his watch (which is accurate) both say noon. When he is done shopping, his watch says 12:00 Later that day, Sri loses his watch. He looks at his car clock and it says 7:00. 12:35. What is the actual time? Give the hour and two-digit minute separated by a colon. and his car clock says 12:30 Omit a.m. or p.m.",
+    "options": [
+      "5 : 50",
+      "6 : 00",
+      "6 : 30",
+      "6 : 55",
+      "8 : 10"
+    ],
+    "answer": 1,
+    "explanation": "12.5"
+  },
+  {
+    "id": 13,
+    "type": "Probability & Counting",
+    "question": "Laila took five math tests, each worth a maximum of 100 points. Laila’s score on each test was an integer between first four tests, and she received a higher score on the last test. Her average score on How many values are possible for Laila’s score on the last test? the five tests was inclusive. Laila received the same score on the 100, and 0",
+    "options": [],
+    "answer": 0,
+    "explanation": "13.5"
+  },
+  {
+    "id": 14,
+    "type": "Number Theory",
+    "question": "Let N be the greatest five-digit number whose digits have a product of 120. What is the sum of the digits of N ?",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "15"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "In the diagram below, a diameter of each of the two smaller circles is a radius of the larger circle. If the two smaller circles have a combined area of square unit, then what 1 is the area of the shaded region, in square units?",
+    "options": [
+      "1 4",
+      "1 3",
+      "1 2",
+      "1",
+      "π 2"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is C. 12. The clock in Sri’s car, which is not accurate, gains time at a constant rate. One day as he begins shopping he notes that his car clock and his watch (which is accurate) both say noon. When he is done shopping, his watch says 12:00 Later that day, Sri loses his watch. He looks at his car clock and it says 7:00. 12:35. What is the actual time? Give the hour and two-digit minute separated by a colon. Omit a.m. or p.m. and his car clock says 12:30 A B C D E 5 : 50 6 : 00 6 : 30 6 : 55 8 : 10 Small hint: Compare how much time the car clock gains to how much real time passes. Big hint: The car clock’s minutes correspond to"
+  },
+  {
+    "id": 16,
+    "type": "Probability & Counting",
+    "question": "Professor Chang has nine different language books lined up on a bookshelf: two Arabic, three German, and four Spanish. How many ways are there to arrange the nine books on the shelf keeping the Arabic books together and keeping the Spanish books together?",
+    "options": [
+      "1440",
+      "2880",
+      "5760",
+      "182,440",
+      "362,880"
+    ],
+    "answer": 2,
+    "explanation": "18"
+  },
+  {
+    "id": 17,
+    "type": "Algebra",
+    "question": "Bella begins to walk from her house toward her friend Ella’s house. At the same time, Ella begins to ride her bicycle toward Bella’s house. They each maintain a constant speed, and Ella rides miles, which is is 5 10,560 2 times as fast as Bella walks. The distance between their houses feet, and Bella covers feet with each step. How many 1 2 2 steps will Bella take by the time she meets Ella?",
+    "options": [
+      "704",
+      "845",
+      "1056",
+      "1760",
+      "3520"
+    ],
+    "answer": 0,
+    "explanation": ", and Eve says"
+  },
+  {
+    "id": 18,
+    "type": "Probability & Counting",
+    "question": "How many positive factors does 23,232 have?",
+    "options": [
+      "9",
+      "12",
+      "28",
+      "36",
+      "42"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: Let the repeated score be f and the last test score be . l Big hint: Use 4f + l = 410 and the fact that l is larger than the average. Solution: Since the average score on the five tests is be 5 ⋅ 82 = 410. 82, the total score of those five tests must Now, let f be the score on the first"
+  },
+  {
+    "id": 19,
+    "type": "Probability & Counting",
+    "question": "In a sign pyramid a cell gets a “+” if the two cells below it have the same sign, and it gets a “-” if the two cells below it have different signs. The diagram below illustrates a sign pyramid with four levels. How many possible ways are there to fill the four cells in the bottom row to produce a “+” at the top of the pyramid?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "12",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "In △ABC, ∥DE BC CDEF a point E and point is on BC F to the area of △ABC? is on AB with AE = 1 and Point D is on AC so that so that ∥EF What is the ratio of the area of Express your answer as a common fraction. EB = 2. .AC",
+    "options": [
+      "4 9",
+      "1 2",
+      "5 9",
+      "3 5",
+      "2 3"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: A 1 : 20 scale means the replica height is the real height divided by ."
+  },
+  {
+    "id": 21,
+    "type": "Number Theory",
+    "question": "How many positive three-digit integers have a remainder of 2 when divided by a 6, remainder of 5 when divided by 9, and a remainder of when divided by 7 11?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "."
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "Point F . E is the midpoint of side CD in square ABCD, and BE meets diagonal AC at The area of quadrilateral AF ED 45. is What is the area of ABCD?",
+    "options": [
+      "100",
+      "108",
+      "120",
+      "135",
+      "144"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "From a regular octagon, a triangle is formed by connecting three randomly chosen vertices of the octagon. What is the probability that at least one of the sides of the triangle is also a side of the octagon? Express your answer as a common fraction.",
+    "options": [
+      "2 7",
+      "5 42",
+      "11 14",
+      "5 7",
+      "6 7"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "In the cube midpoints of edges ABCDEF GH and F B with opposite vertices ,HD respectively. Let C R and and E, J I be the ratio of the area of the are the cross-section EJCI your answer as a common fraction. to the area of one of the faces of the cube. What is R ?2 Express",
+    "options": [
+      "5 4",
+      "4 3",
+      "3 2",
+      "25 16",
+      "9 4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "How many perfect cubes lie between 2 +8 1 and 2 +18 1, inclusive?",
+    "options": [
+      "4",
+      "9",
+      "10",
+      "57",
+      "58"
+    ],
+    "answer": 4,
+    "explanation": "The total number of reported exercise days is 1 ⋅ 1 + 2 ⋅ 3 + 3 ⋅ 2 + 4 ⋅ 6 + 5 ⋅ 8 + 6 ⋅ 3 + 7 ⋅ 2 = 109. The mean is 109 =25 Thus, C is the correct answer. 4.36 days. 9. Tyler is tiling the floor of his foot living room. He plans to place one-foot by one-foot square tiles to form a border along the edges of the room and to fill in the rest of the floor with two-foot by two-foot square tiles. How many tiles will he use? foot by"
+  }
+]

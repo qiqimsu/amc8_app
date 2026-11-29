@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "For x = 7, which of the following is the smallest?",
+    "options": [
+      "6 x",
+      "6 x + 1",
+      "6 x - 1",
+      "x 6",
+      "x + 1 6"
+    ],
+    "answer": 1,
+    "explanation": "the fraction with the larger denominator is smaller. Thus, the correct answer is B ."
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "If a c b d = a ⋅ d - b ⋅ c, what is the value of 3 1 4 2 ?",
+    "options": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "If a c b d = a ⋅ d - b ⋅ c, what is the value of"
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "What is the value of the following expression? 3 8 7 + 8 4 5 Express your answer as a common fraction.",
+    "options": [
+      "1",
+      "25 16",
+      "2",
+      "43 20",
+      "47 16"
+    ],
+    "answer": 1,
+    "explanation": "1"
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "How many triangles are in this figure? (Some triangles may overlap other triangles.)",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "3 1, , , , ."
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "Which of the following numbers is largest?",
+    "options": [
+      "9.12344",
+      "9.1234",
+      "9.1234",
+      "9.1234",
+      "9.1234"
+    ],
+    "answer": 1,
+    "explanation": "Express your answer as a common fraction. A B C D E"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "Dots are spaced one unit apart, horizontally and vertically. What is the area enclosed by the polygon in square units?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "x"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "100 × 19.98 × 1.998 × 1000 =",
+    "options": [
+      "(1.998)2",
+      "(19.98)2",
+      "(199.8)2",
+      "(1998)2",
+      "(19980)2"
+    ],
+    "answer": 3,
+    "explanation": "6"
+  },
+  {
+    "id": 8,
+    "type": "Algebra",
+    "question": "A child’s wading pool contains 200 gallons of water. If water evaporates at the rate of gallons per day and no other water is added or removed, how many gallons of 0.5 water will be in the pool after days? 30",
+    "options": [
+      "140",
+      "170",
+      "185",
+      "198.5",
+      "199.85"
+    ],
+    "answer": 2,
+    "explanation": "4"
+  },
+  {
+    "id": 9,
+    "type": "Number Theory",
+    "question": "For a sale, a store owner reduces the price of a $10 scarf by 20%. Later the price is lowered again, this time by one-half the reduced price. What is the price now? Give your answer in dollars with exactly two digits after the decimal point.",
+    "options": [
+      "$2.00",
+      "$3.75",
+      "$4.00",
+      "$4.90",
+      "$6.40"
+    ],
+    "answer": 2,
+    "explanation": "8"
+  },
+  {
+    "id": 10,
+    "type": "Number Theory",
+    "question": "Each of the letters W , X, Y , Z but not necessarily in that order. They satisfy and represents a different integer in the set {1, 2, 3, 4}, W X - Y Z = 1 What is the sum of W and Y ?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 4,
+    "explanation": "Big hint: Group the product as (100 ⋅ 19.98)(1000 ⋅ 1.998). Solution: Group the first two factors and the last two factors: (100 ⋅ 19.98)(1.998 ⋅ 1000) = 1998 ⋅ 1998 = (1998) .2 Thus, the correct answer is D . 8. A child’s wading pool contains 200 gallons of water. If water evaporates at the rate of gallons per day and no other water is added or removed, how many gallons of 0.5 water will be in the pool after days?"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "Harry has 3 is the product of S",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "45 Small hint: At step n, there are n2 small triangles. Big hint: The shaded count is 1 + 2 + ⋯ + (n - 1). Solution: The th triangle has n n2 small triangles. The number of shaded small triangles is 1 + 2 + ⋯ + (n - 1) = n(n - 1)"
+  },
+  {
+    "id": 12,
+    "type": "Algebra",
+    "question": "What is the value of the following expression? 1 2 1 - + 3 1 - 3 1 2 ( ) ( ) 1 + 4 1 - + ⋯ 4 ( ) 1 + 10 1 - 10 ( )",
+    "options": [
+      "45",
+      "49",
+      "50",
+      "54",
+      "55"
+    ],
+    "answer": 0,
+    "explanation": "15"
+  },
+  {
+    "id": 13,
+    "type": "Geometry",
+    "question": "What is the ratio of the area of the shaded square to the area of the large square? (The figure is drawn to scale.) Express your answer as a common fraction.",
+    "options": [
+      "1 6",
+      "1 7",
+      "1 8",
+      "1 12",
+      "1 16"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "At Annville Junior High School, 30% of the students in the Math Club are in the Science Club, and 80% of the students in the Science Club are in the Math Club. There are 15 students in the Science Club. How many students are in the Math Club?",
+    "options": [
+      "12",
+      "15",
+      "30",
+      "36",
+      "40"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "Problems 15, 16, and all refer to the following: 17 Don’t Crowd The Isles In the very center of the Irenic Sea lie the beautiful Nisos Isles. In people on these islands is only Irene has decreed that there must be at least 1998 but the population triples every 200, 25 the number of years. Queen square miles for every person living in the Isles. The total area of the Nisos Isles is square miles. 1.5 24,900 Estimate the population of Nisos in the year 2050.",
+    "options": [
+      "600",
+      "800",
+      "1000",
+      "2000",
+      "3000"
+    ],
+    "answer": 3,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "Estimate the year in which the population of Nisos will be approximately 6000.",
+    "options": [
+      "2050",
+      "2075",
+      "2100",
+      "2125",
+      "2150"
+    ],
+    "answer": 1,
+    "explanation": "2"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "In how many years, approximately, from 1998 will the population of Nisos be as much as Queen Irene has proclaimed that the islands can support?",
+    "options": [
+      "years",
+      "50",
+      "years",
+      "75",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "Don’t Crowd The Isles In the very center of the Irenic Sea lie the beautiful Nisos Isles. In people on these islands is only 1998 but the population triples every the number of years. Queen 200,"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "As indicated by the diagram below, a rectangular piece of paper is folded bottom to top, then left to right, and finally, a hole is punched at X. What does the paper look like when unfolded? A B C D E",
+    "options": [],
+    "answer": 1,
+    "explanation": "Small hint: First count the total boys and girls in the family. Big hint: Harriet is one of Harry’s sisters. Solution: Since Harry has"
+  },
+  {
+    "id": 19,
+    "type": "Probability & Counting",
+    "question": "Tamika selects two different numbers at random from the set {8, 9, 10} and adds them. Independently of Tamika, Carlos takes two different numbers at random from the set greater than Carlos’ result? Express your answer as a common fraction. and multiplies them. What is the probability that Tamika’s result is {3, 5, 6}",
+    "options": [
+      "4",
+      "9",
+      "5",
+      "9",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "Let S. P QRS.",
+    "options": [
+      "9",
+      "16",
+      "18",
+      "24",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "type": "General",
+    "question": "A 4 × 4 × 4 cubical box contains identical small cubes that exactly fill the box. How 64 many of these small cubes touch a side or the bottom of the box?",
+    "options": [
+      "48",
+      "52",
+      "60",
+      "64",
+      "80"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "Terri produces a sequence of positive integers by following three rules. She starts with a positive integer, then applies the appropriate rule to the result, and continues in this fashion. Rule 1 : If the integer is less than 10, multiply it by",
+    "options": [],
+    "answer": 3,
+    "explanation": "27"
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "If the pattern in the diagram continues, what fraction of the interior would be shaded in the eighth triangle? Express your answer as a common fraction.",
+    "options": [
+      "3 8",
+      "5 27",
+      "7 16",
+      "9 16",
+      "11 45"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "A rectangular board of 8 columns has squares numbered beginning in the upper left corner and moving left to right so row one is numbered through and so on. A student shades square 8, then skips one square and shades row two is through 9 1 16, skips two squares and shades square 3, 1, 6, squares and shades square and continues in this way until there is at least one shaded square in each column. skips 3 square 10, What is the number of the shaded square that first achieves this result?",
+    "options": [
+      "36",
+      "64",
+      "78",
+      "91",
+      "120"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "type": "General",
+    "question": "Three generous friends, each with some cash, redistribute their money as follows: Ami gives enough money to Jan and Toy to double the amount that each has. Jan then gives enough to Ami and Toy to double their amounts. Finally, Toy gives Ami and Jan enough to double their amounts. If Toy has when they end, how many dollars do the three friends have altogether? when they begin and $36 $36",
+    "options": [
+      "$108",
+      "$180",
+      "$216",
+      "$252",
+      "$288"
+    ],
+    "answer": 3,
+    "explanation": "= ."
+  }
+]

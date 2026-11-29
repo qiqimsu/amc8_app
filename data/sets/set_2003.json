@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "Geometry",
+    "question": "Jamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum?",
+    "options": [
+      "12",
+      "16",
+      "20",
+      "22",
+      "26"
+    ],
+    "answer": 4,
+    "explanation": "Jamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum? A B C D E"
+  },
+  {
+    "id": 2,
+    "type": "Number Theory",
+    "question": "Which of the following numbers has the smallest prime factor?",
+    "options": [
+      "55",
+      "57",
+      "58",
+      "59",
+      "61"
+    ],
+    "answer": 2,
+    "explanation": "Big hint: Among the choices, only one is even. Solution: Note that the smallest prime number is"
+  },
+  {
+    "id": 3,
+    "type": "Probability & Counting",
+    "question": "A burger at Ricky C’s weighs 120 grams, of which grams are filler. What percent of 30 the burger is not filler? Give your answer without the percent sign.",
+    "options": [
+      "60%",
+      "65%",
+      "70%",
+      "75%",
+      "90%"
+    ],
+    "answer": 3,
+    "explanation": "4 = 75%. Thus, D is the correct answer. 4. A group of children riding on bicycles and tricycles rode past Billy Bob’s house. Billy Bob counted children and"
+  },
+  {
+    "id": 4,
+    "type": "Probability & Counting",
+    "question": "A group of children riding on bicycles and tricycles rode past Billy Bob’s house. Billy Bob counted children and 7 wheels. How many tricycles were there? 19",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "The total point difference between the two is 10 - 10 + 20 ⋅ 2 = 40. The average of this difference is 40 ÷ 4 = 10. Thus, A is the correct answer. 8. Problems 8, 9, and use the data found in the accompanying paragraph and figures."
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "If 20% of a number is 12, what is 30% of the same number?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "24",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "6"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "Given the areas of the three squares in the figure, what is the area of the interior triangle?",
+    "options": [
+      "13",
+      "30",
+      "60",
+      "300",
+      "1800"
+    ],
+    "answer": 1,
+    "explanation": "faces. Adding these together yields Thus, E is the correct answer. 12 + 8 + 6 = 26. 2. Which of the following numbers has the smallest prime factor? A B C D E"
+  },
+  {
+    "id": 7,
+    "type": "Probability & Counting",
+    "question": "Blake and Jenny each took four 100 -point tests. Blake averaged Jenny scored points higher than Blake on the first test, 10 10 78 on the four tests. points lower than him on the second test, and points higher on both the third and fourth tests. What is the 20 difference between Jenny’s average and Blake’s average on these four tests?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "wheels. How many tricycles were there?"
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "Problems 8, 9, and use the data found in the accompanying paragraph and figures. 10 Bake Sale Four friends, Art, Roger, Paul and Trisha, bake cookies, and all cookies have the same thickness. The shapes of the cookies differ, as shown. • Art’s cookies are trapezoids: • Roger’s cookies are rectangles: • Paul’s cookies are parallelograms: • Trisha’s cookies are triangles: Each friend uses the same amount of dough, and Art makes exactly cookies. 12 Who gets the fewest cookies from one batch of cookie dough?",
+    "options": [
+      "Art",
+      "Paul",
+      "Roger",
+      "Trisha",
+      "There is a tie for fewest."
+    ],
+    "answer": 0,
+    "explanation": "10"
+  },
+  {
+    "id": 9,
+    "type": "General",
+    "question": "Art’s cookies sell for 60 much should one of Roger’s cookies cost? ¢ each. To earn the same amount from a single batch, how",
+    "options": [
+      "¢ 18",
+      "¢ 25",
+      "¢ 40",
+      "¢ 75",
+      "¢ 90"
+    ],
+    "answer": 2,
+    "explanation": "10"
+  },
+  {
+    "id": 10,
+    "type": "General",
+    "question": "How many cookies will be in one batch of Trisha’s cookies?",
+    "options": [
+      "10",
+      "12",
+      "16",
+      "18",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "10"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "Business is a little slow at Lou’s Fine Shoes, so Lou decides to have a sale. On Friday, Lou increases all of Thursday’s prices by Over the weekend, Lou advertises the sale: “Ten percent off the listed price. Sale starts Monday.” How much does a pair of shoes cost on Monday that cost on Thursday? Give your answer in dollars with 10%. $40 exactly two digits after the decimal point.",
+    "options": [
+      "$36",
+      "$39.60",
+      "$40",
+      "$40.40",
+      "$44"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "type": "Probability & Counting",
+    "question": "When a fair six-sided die is tossed on a table top, the bottom face cannot be seen. What is the probability that the product of the numbers on the five faces that can be seen is divisible by 6?",
+    "options": [
+      "1 3",
+      "1 2",
+      "2 3",
+      "5 6",
+      "1"
+    ],
+    "answer": 4,
+    "explanation": "16"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "Fourteen white cubes are put together to form the figure on the right. The complete surface of the figure, including the bottom, is painted red. The figure is then separated into individual cubes. How many of the individual cubes have exactly four red faces?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "30"
+  },
+  {
+    "id": 14,
+    "type": "Number Theory",
+    "question": "In this addition problem, each letter stands for a different digit. T T O W W U O O R + F and the letter O represents an even number, what is the only possible value If T = 7 W ? for",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "A figure is constructed from unit cubes. Each cube shares at least one face with another cube. What is the minimum number of cubes needed to build a figure with the front and side views shown?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "18"
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "Ali, Bonnie, Carlo and Dianna are going to drive together to a nearby theme park. The car they are using has four seats: one driver’s seat, one front passenger seat and two back seats. Bonnie and Carlo are the only two who can drive the car. How many possible seating arrangements are there?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "12",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "18"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "The six children listed below are from two families of three siblings each. Each child has blue or brown eyes and black or blond hair. Children from the same family have at least one of these characteristics in common. Which two children are Jim’s siblings? Child Eye Color Hair Color Benjamin Blue Jim Brown Nadeen Brown Austin Tevyn Sue Blue Blue Blue Black Blond Black Blond Black Blond",
+    "options": [
+      "Nadeen and Austin",
+      "Benjamin and Sue",
+      "Benjamin and Austin",
+      "Nadeen and Tevyn",
+      "Austin and Sue"
+    ],
+    "answer": 4,
+    "explanation": "BC, in centimeters? A B C D E"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "Each of the twenty dots on the graph below represents one of Sarah’s classmates. Classmates who are friends are connected with a line segment. For her birthday party, Sarah is inviting only the following: all of her friends and all of those classmates who are friends with at least one of her friends. How many classmates will not be invited to Sarah’s party?",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "¢"
+  },
+  {
+    "id": 19,
+    "type": "Number Theory",
+    "question": "How many integers between 1000 and 2000 have all three of the numbers 15, 20, and as factors? 25",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "What is the measure, in degrees, of the acute angle formed by the hands of a clock at 4:20 a.m.?",
+    "options": [
+      "0∘",
+      "5∘",
+      "8∘",
+      "10∘",
+      "12∘"
+    ],
+    "answer": 3,
+    "explanation": "22"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "The area of trapezoid ABCD 164 cm .2 is The altitude is cm, 8 is AB 10 cm, and CD is cm. What is 17 BC, in centimeters?",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "4"
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "The following figures are composed of squares and circles. Which figure has a shaded region with largest area?",
+    "options": [
+      "only",
+      "A",
+      "B",
+      "only",
+      "only"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "General",
+    "question": "In the pattern below, the cat moves clockwise through the four squares and the mouse moves counterclockwise through the eight exterior segments of the four squares. If the pattern is continued, where would the cat and mouse be after the 247 th move? A B C D E",
+    "options": [],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "A ship travels from point to point A B along a semicircular path, centered at Island X. Then it travels along a straight path from to B C. Which of these graphs best shows the ship’s distance from Island X as it moves along its course? A B C D E",
+    "options": [],
+    "answer": 1,
+    "explanation": "Small hint: Trisha’s cookie area is half of Art’s cookie area. Big hint: Same dough amount means half-size cookies make twice as many. Solution: Art’s cookie area is square inches. square inches, so the whole batch has area"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "In the figure, the area of square W XY Z 25 cm .2 is The four smaller squares have cm long, either parallel to or coinciding with the sides of the large square. In coincides is folded over side and when point △ABC 1 sides △ABC, AB = AC, with O, ,BC △ABC, A in square the center of square W XY Z. What is the area of centimeters? Express your answer as a common fraction.",
+    "options": [
+      "15 4",
+      "21 4",
+      "27 4",
+      "21 2",
+      "27 2"
+    ],
+    "answer": 2,
+    "explanation": "¢"
+  }
+]

@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "What is the value of (1 + 11 + 21 + 31 + 41) + (9 + 19 + 29 + 39 + 49)?",
+    "options": [
+      "150",
+      "199",
+      "200",
+      "249",
+      "250"
+    ],
+    "answer": 4,
+    "explanation": "49, 11 with 39, and so on, each pair sums to"
+  },
+  {
+    "id": 2,
+    "type": "Algebra",
+    "question": "Evaluate the following expression. Give your answer as a decimal. 2 10 + 4 100 + 6 1000 ?",
+    "options": [
+      "0.012",
+      "0.0246",
+      "0.12",
+      "0.246",
+      "246"
+    ],
+    "answer": 3,
+    "explanation": "10 +"
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "Which of the following numbers is the largest?",
+    "options": [
+      "0.99",
+      "0.9099",
+      "0.9",
+      "0.909",
+      "0.9009"
+    ],
+    "answer": 0,
+    "explanation": "12 Small hint: Follow the order of operations: parentheses first, then multiplication, then addition Big hint: 6 ÷ 3 = 2, so the expression becomes -15 + 9 × 2 Solution: Inside the parentheses, 6 ÷ 3 = 2. Then multiplication comes before addition, so 9 × 2 = 18. Finally, -15 + 18 = 3. Thus, the correct answer is D ."
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "Estimate to determine which of the following is closest to 401 0.205 .",
+    "options": [
+      "0.2",
+      "2",
+      "20",
+      "200",
+      "2000"
+    ],
+    "answer": 4,
+    "explanation": "100 +"
+  },
+  {
+    "id": 5,
+    "type": "Algebra",
+    "question": "What is the value of -15 + 9 × (6 ÷ 3)?",
+    "options": [
+      "-48",
+      "-12",
+      "-3",
+      "3",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "such pairs, so the total is 5 × 50 = 250. Thus, the correct answer is E . 2. Evaluate the following expression. Give your answer as a decimal."
+  },
+  {
+    "id": 6,
+    "type": "General",
+    "question": "If the markings on the number line shown are equally spaced, what is the number y?",
+    "options": [
+      "3",
+      "10",
+      "12",
+      "15",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "1000 ? A B C D E 0.012 0.0246 0.12 0.246 246 Small hint: Write each fraction as a decimal using its place value Big hint:"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "The value of quarters and 20 dimes equals the value of 10 quarters and 10 dimes. n What is n?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "35",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "gives"
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "What is the value of (2 × 3 × 4) 1 ( 2",
+    "options": [
+      "1",
+      "3",
+      "9",
+      "24",
+      "26"
+    ],
+    "answer": 4,
+    "explanation": "The parallelogram has base and height"
+  },
+  {
+    "id": 9,
+    "type": "Probability & Counting",
+    "question": "There are 2 boys for every 3 girls in Ms. Johnson’s math class. If there are students in 30 her class, what percent of them are boys? Give your answer without the percent sign.",
+    "options": [
+      "12%",
+      "20%",
+      "40%",
+      "60%",
+      "2 66 % 3"
+    ],
+    "answer": 2,
+    "explanation": "There are"
+  },
+  {
+    "id": 10,
+    "type": "Geometry",
+    "question": "How many degrees are in the smaller angle between the hour hand and the minute hand of a clock that reads seven o’clock?",
+    "options": [
+      "50∘",
+      "120∘",
+      "135∘",
+      "150∘",
+      "165∘"
+    ],
+    "answer": 3,
+    "explanation": "quarters and"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "Which of the five “T-like shapes” would be symmetric to the one shown with respect to the dashed line? A B C D E",
+    "options": [],
+    "answer": 1,
+    "explanation": "The average is 6+10+N"
+  },
+  {
+    "id": 12,
+    "type": "Algebra",
+    "question": "Evaluate the following expression. Express your answer as a common fraction. 1 1 - 3 1 1 - 2 ?",
+    "options": [
+      "1 3",
+      "2 3",
+      "3 4",
+      "3 2",
+      "4 3"
+    ],
+    "answer": 4,
+    "explanation": "15"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "Which of the following is equal to 9 7 × 53 ?",
+    "options": [
+      "0.9 0.7 × 53",
+      "0.9 0.7 × 0.53",
+      "0.9 0.7 × 5.3",
+      "0.9 7 × 0.53",
+      "0.09 0.07 × 0.53"
+    ],
+    "answer": 0,
+    "explanation": "14"
+  },
+  {
+    "id": 14,
+    "type": "Geometry",
+    "question": "When placing each of the digits 2, 4, 5, 6, 9 in exactly one of the boxes of this subtraction problem, what is the smallest difference that is possible?",
+    "options": [
+      "58",
+      "123",
+      "149",
+      "171",
+      "176"
+    ],
+    "answer": 2,
+    "explanation": "1 meter. She stands them on the ground to form a sculpture as shown. She then paints the exposed surface of the sculpture. How many square meters does she paint? A B C D E"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "In parallelogram ABCD shown, what is the area of the shaded region BEDC?",
+    "options": [
+      "24",
+      "48",
+      "60",
+      "64",
+      "80"
+    ],
+    "answer": 3,
+    "explanation": "Small hint: A corner uses three faces that are mutually adjacent, so no two of them can be opposite faces Big hint: Folding the net, the opposite face pairs are each pair Solution: & 1 3, 2 5, & and & 4 6; take the larger of When the net is folded, the pairs of opposite faces are"
+  },
+  {
+    "id": 16,
+    "type": "Probability & Counting",
+    "question": "In how many ways can be written as the sum of two primes? 47",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "more than"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: Count how many equal spaces lie between and"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "The number N ? and 10, N is between and 9",
+    "options": [],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "A calculator has a reciprocal key that replaces the number currently displayed with its reciprocal. For example, if the display shows becomes times you can press the reciprocal key so that the display again reads and the key is pressed, the display is currently displayed, what is the smallest positive number of 0.25. 32 If 4 32?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "The graph below shows the total accumulated dollars (in millions) spent by the Surf For example, about million had been spent by the City government during beginning of February and approximately million by the end of April. Approximately 2 how many millions of dollars were spent during the summer months of June, July, and 1988. 0.5 August?",
+    "options": [
+      "1.5",
+      "2.5",
+      "3.5",
+      "4.5",
+      "5.5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "The figure shown may be folded along the lines to form a number cube. Three faces come together at each corner of the cube. What is the largest sum of three numbers whose faces come together at a corner?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "=5 4; then count the spaces up to Solution: From to"
+  },
+  {
+    "id": 21,
+    "type": "General",
+    "question": "Jack had a bag of 25% remaining to June. Of those apples still in his bag, he gave the shiniest one to his teacher. How many apples did Jack have then? of them to Jill. Next he sold apples. He sold 25% 128 of those",
+    "options": [
+      "7",
+      "63",
+      "65",
+      "71",
+      "111"
+    ],
+    "answer": 3,
+    "explanation": "24"
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "The letters A, J, H, S, M , E and the digits 1, 9, 8, 9 are each cycled separately (shifted one place at a time) to build a numbered list. Starting from AJHSME list begins: line is SMEAJH is JHSMEA is HSMEAJ line line 1989, the and so 8919, 3 9198, 2 on. On what numbered line will AJHSME 9891, 1 1989 appear for the first time?",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "18",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "An artist has 14 cubes, each with an edge of meter. She stands them on the ground to form a sculpture as shown. She then paints the exposed surface of the sculpture. How many square meters does she paint? 1",
+    "options": [
+      "21",
+      "24",
+      "33",
+      "37",
+      "42"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "Suppose a square piece of paper is folded in half vertically. The folded paper is then cut in half along the dashed line. Three rectangles are formed—a large one and two small ones. What is the ratio of the perimeter of one of the small rectangles to the perimeter of the large rectangle? Express your answer as a common fraction.",
+    "options": [
+      "1 2",
+      "2 3",
+      "3 4",
+      "4 5",
+      "5 6"
+    ],
+    "answer": 4,
+    "explanation": "48"
+  },
+  {
+    "id": 25,
+    "type": "Probability & Counting",
+    "question": "The two wheels shown are spun independently. Each pointer is equally likely to select any sector on its wheel. What is the probability that the sum of the two selected numbers is even? Express your answer as a common fraction.",
+    "options": [
+      "1 6",
+      "3 7",
+      "1 2",
+      "2 3",
+      "5 7"
+    ],
+    "answer": 2,
+    "explanation": "3 to"
+  }
+]

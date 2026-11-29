@@ -1,26 +1,317 @@
 [
   {
+    "setId": "amc8_1985",
+    "displayName": "AMC 8 1985",
+    "description": "1985 AMC 8 problems",
+    "filePath": "data/sets/set_1985.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1986",
+    "displayName": "AMC 8 1986",
+    "description": "1986 AMC 8 problems",
+    "filePath": "data/sets/set_1986.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1987",
+    "displayName": "AMC 8 1987",
+    "description": "1987 AMC 8 problems",
+    "filePath": "data/sets/set_1987.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1988",
+    "displayName": "AMC 8 1988",
+    "description": "1988 AMC 8 problems",
+    "filePath": "data/sets/set_1988.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1989",
+    "displayName": "AMC 8 1989",
+    "description": "1989 AMC 8 problems",
+    "filePath": "data/sets/set_1989.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1990",
+    "displayName": "AMC 8 1990",
+    "description": "1990 AMC 8 problems",
+    "filePath": "data/sets/set_1990.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1991",
+    "displayName": "AMC 8 1991",
+    "description": "1991 AMC 8 problems",
+    "filePath": "data/sets/set_1991.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1992",
+    "displayName": "AMC 8 1992",
+    "description": "1992 AMC 8 problems",
+    "filePath": "data/sets/set_1992.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1993",
+    "displayName": "AMC 8 1993",
+    "description": "1993 AMC 8 problems",
+    "filePath": "data/sets/set_1993.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1994",
+    "displayName": "AMC 8 1994",
+    "description": "1994 AMC 8 problems",
+    "filePath": "data/sets/set_1994.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1995",
+    "displayName": "AMC 8 1995",
+    "description": "1995 AMC 8 problems",
+    "filePath": "data/sets/set_1995.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1996",
+    "displayName": "AMC 8 1996",
+    "description": "1996 AMC 8 problems",
+    "filePath": "data/sets/set_1996.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1997",
+    "displayName": "AMC 8 1997",
+    "description": "1997 AMC 8 problems",
+    "filePath": "data/sets/set_1997.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1998",
+    "displayName": "AMC 8 1998",
+    "description": "1998 AMC 8 problems",
+    "filePath": "data/sets/set_1998.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_1999",
+    "displayName": "AMC 8 1999",
+    "description": "1999 AMC 8 problems",
+    "filePath": "data/sets/set_1999.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2000",
+    "displayName": "AMC 8 2000",
+    "description": "2000 AMC 8 problems",
+    "filePath": "data/sets/set_2000.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2001",
+    "displayName": "AMC 8 2001",
+    "description": "2001 AMC 8 problems",
+    "filePath": "data/sets/set_2001.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2002",
+    "displayName": "AMC 8 2002",
+    "description": "2002 AMC 8 problems",
+    "filePath": "data/sets/set_2002.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2003",
+    "displayName": "AMC 8 2003",
+    "description": "2003 AMC 8 problems",
+    "filePath": "data/sets/set_2003.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2004",
+    "displayName": "AMC 8 2004",
+    "description": "2004 AMC 8 problems",
+    "filePath": "data/sets/set_2004.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2005",
+    "displayName": "AMC 8 2005",
+    "description": "2005 AMC 8 problems",
+    "filePath": "data/sets/set_2005.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2006",
+    "displayName": "AMC 8 2006",
+    "description": "2006 AMC 8 problems",
+    "filePath": "data/sets/set_2006.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2007",
+    "displayName": "AMC 8 2007",
+    "description": "2007 AMC 8 problems",
+    "filePath": "data/sets/set_2007.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2008",
+    "displayName": "AMC 8 2008",
+    "description": "2008 AMC 8 problems",
+    "filePath": "data/sets/set_2008.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2009",
+    "displayName": "AMC 8 2009",
+    "description": "2009 AMC 8 problems",
+    "filePath": "data/sets/set_2009.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2010",
+    "displayName": "AMC 8 2010",
+    "description": "2010 AMC 8 problems",
+    "filePath": "data/sets/set_2010.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2011",
+    "displayName": "AMC 8 2011",
+    "description": "2011 AMC 8 problems",
+    "filePath": "data/sets/set_2011.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2012",
+    "displayName": "AMC 8 2012",
+    "description": "2012 AMC 8 problems",
+    "filePath": "data/sets/set_2012.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2013",
+    "displayName": "AMC 8 2013",
+    "description": "2013 AMC 8 problems",
+    "filePath": "data/sets/set_2013.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2014",
+    "displayName": "AMC 8 2014",
+    "description": "2014 AMC 8 problems",
+    "filePath": "data/sets/set_2014.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2015",
+    "displayName": "AMC 8 2015",
+    "description": "2015 AMC 8 problems",
+    "filePath": "data/sets/set_2015.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2016",
+    "displayName": "AMC 8 2016",
+    "description": "2016 AMC 8 problems",
+    "filePath": "data/sets/set_2016.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2017",
+    "displayName": "AMC 8 2017",
+    "description": "2017 AMC 8 problems",
+    "filePath": "data/sets/set_2017.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2018",
+    "displayName": "AMC 8 2018",
+    "description": "2018 AMC 8 problems",
+    "filePath": "data/sets/set_2018.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2019",
+    "displayName": "AMC 8 2019",
+    "description": "2019 AMC 8 problems",
+    "filePath": "data/sets/set_2019.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2020",
+    "displayName": "AMC 8 2020",
+    "description": "2020 AMC 8 problems",
+    "filePath": "data/sets/set_2020.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2022",
+    "displayName": "AMC 8 2022",
+    "description": "2022 AMC 8 problems",
+    "filePath": "data/sets/set_2022.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2023",
+    "displayName": "AMC 8 2023",
+    "description": "2023 AMC 8 problems",
+    "filePath": "data/sets/set_2023.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2024",
+    "displayName": "AMC 8 2024",
+    "description": "2024 AMC 8 problems",
+    "filePath": "data/sets/set_2024.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2025",
+    "displayName": "AMC 8 2025",
+    "description": "2025 AMC 8 problems",
+    "filePath": "data/sets/set_2025.json",
+    "available": true
+  },
+  {
+    "setId": "amc8_2026",
+    "displayName": "AMC 8 2026",
+    "description": "2026 AMC 8 problems",
+    "filePath": "data/sets/set_2026.json",
+    "available": true
+  },
+  {
     "setId": "mix_50",
     "displayName": "50 Mixed Problems",
     "description": "The 50 problems from the original HTML set",
-    "filePath": "data/sets/set_mix_50.json"
+    "filePath": "data/sets/set_mix_50.json",
+    "available": true
   },
   {
     "setId": "algebra_nt",
     "displayName": "Algebra & Number Theory",
     "description": "50 problems on equations, primes, and modular arithmetic",
-    "filePath": "data/sets/set_algebra.json"
+    "filePath": "data/sets/set_algebra.json",
+    "available": true
   },
   {
     "setId": "geometry",
     "displayName": "Geometry Mastery",
     "description": "50 problems on areas, angles, and 3D shapes",
-    "filePath": "data/sets/set_geometry.json"
+    "filePath": "data/sets/set_geometry.json",
+    "available": true
   },
   {
     "setId": "counting_prob",
     "displayName": "Counting & Probability",
     "description": "50 problems on combinatorics and chance",
-    "filePath": "data/sets/set_counting.json"
+    "filePath": "data/sets/set_counting.json",
+    "available": true
   }
 ]

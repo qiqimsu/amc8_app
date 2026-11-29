@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "Geometry",
+    "question": "A circle and two distinct lines are drawn on a sheet of paper. What is the largest possible number of points of intersection of these figures?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "is B .2 What is the Express your answer as a common"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "How many different combinations of bills and $5 bills can be used to make a total of $2 $17? Order does not matter in this problem.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "3"
+  },
+  {
+    "id": 3,
+    "type": "Probability & Counting",
+    "question": "What is the smallest possible average of four distinct positive even integers?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "4"
+  },
+  {
+    "id": 4,
+    "type": "Number Theory",
+    "question": "The year 2002 is a palindrome (a number that reads the same from left to right as it does from right to left). What is the product of the digits of the next year after 2002 that is a palindrome?",
+    "options": [
+      "0",
+      "4",
+      "9",
+      "16",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "5"
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "Carlos Montado was born on Saturday, November 9, 2002. On what day of the week will Carlos be 706 days old?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "6"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "A birdbath is designed to overflow so that it will be self-cleaning. Water flows in at the milliliters per minute. One of milliliters per minute and drains at the rate of rate of 18 20 these graphs shows the volume of water in the birdbath during the filling time and continuing into the overflow time. Which one is it? A B C D E",
+    "options": [],
+    "answer": 0,
+    "explanation": "Small hint: Count each type of pair of figures separately. Big hint: Each line can meet the circle at most twice, and the two lines can meet once. Solution: A line and a circle can intersect at no more than two points, and two distinct lines can intersect at no more than one point. Arrange the two lines so each meets the circle twice and the two lines meet at a different point. This gives Thus, D is the correct answer. 2 + 2 + 1 = 5. 2. How many different combinations of bills and $5 bills can be used to make a total of $2 $17? Order does not matter in this problem. A B C D E"
+  },
+  {
+    "id": 7,
+    "type": "Probability & Counting",
+    "question": "The students in Mrs. Sawyer’s class were asked to do a taste test of five kinds of candy. Each student chose one kind of candy. A bar graph of their preferences is shown. What percent of her class chose candy E? Give your answer without the percent sign.",
+    "options": [
+      "5",
+      "12",
+      "15",
+      "16",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: To make the average as small as possible, choose the smallest possible integers. Big hint: Use the four smallest distinct positive even integers. Solution: To get the smallest possible average, we want to use the smallest integers."
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "Problems 8, 9, and use the data found in the accompanying paragraph and table. 10 Juan’s Old Stamping Grounds Juan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, ¢ 6 each, Peru ¢ each, and Spain ¢ each. (Brazil and Peru are South American countries 4 5 and France and Spain are in Europe.) Number of Stamps by Decade How many of his European stamps were issued in the ‘ s? 80",
+    "options": [
+      "9",
+      "15",
+      "18",
+      "24",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "8"
+  },
+  {
+    "id": 9,
+    "type": "General",
+    "question": "His South American stamps issued before the ‘ s cost him 70",
+    "options": [
+      "$0.40",
+      "$1.06",
+      "$1.80",
+      "$2.38",
+      "$2.64"
+    ],
+    "answer": 1,
+    "explanation": "16"
+  },
+  {
+    "id": 10,
+    "type": "Probability & Counting",
+    "question": "The average price of his ‘ s stamps is closest to 70",
+    "options": [
+      "3.5",
+      "¢",
+      "¢",
+      "4",
+      "4.5"
+    ],
+    "answer": 4,
+    "explanation": "Juan’s Old Stamping Grounds Juan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, ¢"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "A sequence of squares is made of identical square tiles. The edge of each square is one tile length longer than the edge of the previous square. The first three squares are shown. How many more tiles does the seventh square require than the sixth?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "12"
+  },
+  {
+    "id": 12,
+    "type": "Probability & Counting",
+    "question": "A board game spinner is divided into three regions labeled A, B and on region The and C. 1 is B .2 What is the Express your answer as a common 1 is A 3 C? probability of the arrow stopping on region probability of the arrow stopping on region fraction.",
+    "options": [
+      "1 12",
+      "1 6",
+      "1 5",
+      "1 3",
+      "2 5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "type": "Geometry",
+    "question": "For his birthday, Bert gets a box that holds jellybeans when filled to capacity. A few weeks later, Carrie gets a larger box full of jellybeans. Her box is twice as high, twice as 125 wide and twice as long as Bert’s. Assume each box holds the same number of jellybeans per unit of volume. How many jellybeans did Carrie get?",
+    "options": [
+      "250",
+      "500",
+      "625",
+      "750",
+      "1000"
+    ],
+    "answer": 4,
+    "explanation": "14"
+  },
+  {
+    "id": 14,
+    "type": "Probability & Counting",
+    "question": "A merchant offers a large group of items at 30% off. Later, the merchant takes off these sale prices and claims that the final price of these items is price. What was the actual total percent discount? Give your answer without the percent sign. 50% 20% off the original",
+    "options": [
+      "35%",
+      "44%",
+      "50%",
+      "56%",
+      "60%"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "Which of the following polygons has the largest area?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": 4,
+    "explanation": "16"
+  },
+  {
+    "id": 16,
+    "type": "Geometry",
+    "question": "Right isosceles triangles are constructed on the sides of a 3 - 4 - 5 right triangle, as shown. A capital letter represents the area of each triangle. Which one of the following is true? A X + Z = W + Y B W + X = Z C 3X + 4Y = 5Z D X + W = (Y + 1 2 Z) E X + Y = Z",
+    "options": [],
+    "answer": 4,
+    "explanation": "At least as many heads as tails means getting 2, 3, or"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "In a mathematics contest with ten problems, a student gains points for a correct 5 points for an incorrect answer. If Olivia answered every problem answer and loses 2 and her score was 29, how many correct answers did she have?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "Gage skated hr 1 min each day for 15 5 days and hr 1 30 min each day for days. How 3 minutes of 85 many minutes would he have to skate the ninth day in order to average skating each day for the entire time?",
+    "options": [
+      "hr",
+      "1",
+      "hr",
+      "1",
+      "min"
+    ],
+    "answer": 4,
+    "explanation": "20 continuing into the overflow time. Which one is it? A B C D E Small hint: Before overflow, the volume rises at a constant positive rate. Big hint: After the birdbath is full, extra water overflows so the volume stays constant. Solution: Before the birdbath overflows, it gains its volume increases steadily. 20 - 18 = 2 milliliters of water per minute, so Once the birdbath is full, the incoming extra water overflows, so the volume remains constant. Only graph A shows an increasing line followed by a horizontal line. Thus, A is the correct answer. 7. The students in Mrs. Sawyer’s class were asked to do a taste test of five kinds of candy. Each student chose one kind of candy. A bar graph of their preferences is shown. E? Give your answer without the percent sign. What percent of her class chose candy A B C D E"
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "How many whole numbers between and 99 999 contain exactly one 0?",
+    "options": [
+      "72",
+      "90",
+      "144",
+      "162",
+      "180"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Geometry",
+    "question": "The area of triangle congruent segments shaded region in square inches? is XY Z 8 and XY square inches. Points .XZ Altitude XC A bisects and B .Y Z are midpoints of What is the area of the",
+    "options": [
+      "1 1 2",
+      "2",
+      "1 2 2",
+      "3",
+      "1 3 2"
+    ],
+    "answer": 3,
+    "explanation": "4 = 5. Thus, C is the correct answer. 4. The year 2002 is a palindrome (a number that reads the same from left to right as it does from right to left). What is the product of the digits of the next year after that is a palindrome? 2002 A B C D E"
+  },
+  {
+    "id": 21,
+    "type": "Probability & Counting",
+    "question": "Harold tosses a nickel four times. What is the probability that he gets at least as many heads as tails? Express your answer as a common fraction.",
+    "options": [
+      "5 16",
+      "3 8",
+      "1 2",
+      "5 8",
+      "11 16"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "Six cubes, each an inch on an edge, are fastened together, as shown. Find the total surface area in square inches. Include the top, bottom, and sides.",
+    "options": [
+      "18",
+      "24",
+      "26",
+      "30",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "A corner of a tiled floor is shown. If the entire floor is tiled in this way and each of the four corners looks like this one, then what fraction of the floor’s area is covered by darker tiles? Express your answer as a common fraction.",
+    "options": [
+      "1 3",
+      "4 9",
+      "1 2",
+      "5 9",
+      "5 8"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Probability & Counting",
+    "question": "Miki has a dozen oranges of the same size and a dozen pears of the same size. Miki ounces of pear juice from ounces of orange oranges. She makes a pear-orange juice blend from an equal number of uses her juicer to extract juice from pears and 8 3 8 2 pears and oranges. What percent of the blend is pear juice? Give your answer without the percent sign.",
+    "options": [
+      "30",
+      "40",
+      "50",
+      "60",
+      "70"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "type": "General",
+    "question": "Loki, Moe, Nick and Ott are good friends. Ott had no money, but the others did. Moe gave Ott one-fifth of his money, Loki gave Ott one-fourth of his money and Nick gave Ott one-third of his money. Each gave Ott the same amount of money. What fractional part of the group’s money does Ott now have? Express your answer as a common fraction.",
+    "options": [
+      "1 10",
+      "1 4",
+      "1 3",
+      "2 5",
+      "1 2"
+    ],
+    "answer": 1,
+    "explanation": "Small hint: The next palindrome after 2002 still starts and ends with"
+  }
+]

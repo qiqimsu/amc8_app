@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "On a map, a -centimeter length represents 12 kilometers. How many kilometers 72 does a -centimeter length represent? 17",
+    "options": [
+      "6",
+      "102",
+      "204",
+      "864",
+      "1224"
+    ],
+    "answer": 1,
+    "explanation": "Big hint: Multiply that scale by"
+  },
+  {
+    "id": 2,
+    "type": "Number Theory",
+    "question": "How many different four-digit numbers can be formed by rearranging the four digits in 2004?",
+    "options": [
+      "4",
+      "6",
+      "16",
+      "24",
+      "81"
+    ],
+    "answer": 1,
+    "explanation": "non-zero digits that could be the thousands digit. After choosing that, we need to arrange the other other non-zero digit."
+  },
+  {
+    "id": 3,
+    "type": "Number Theory",
+    "question": "Twelve friends met for dinner at Oscar’s Overstuffed Oyster House, and each ordered one meal. The portions were so large, there was enough food for people. If they 18 shared, how many meals should they have ordered to have just enough food for the 12 of them?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "15",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "digits. There are spots for the"
+  },
+  {
+    "id": 4,
+    "type": "Probability & Counting",
+    "question": "Ms. Hamilton’s eighth-grade class wants to participate in the annual three-person- team basketball tournament. Lance, Sally, Joy, and Fred are chosen for the team. In how many ways can the three starters be chosen?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "6"
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "Ms. Hamilton’s eighth-grade class wants to participate in the annual three-person- team basketball tournament. The losing team of each game is eliminated from the tournament. If sixteen teams compete, how many games will be played to determine the winner?",
+    "options": [
+      "4",
+      "7",
+      "8",
+      "15",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "shots did she make? more 56%."
+  },
+  {
+    "id": 6,
+    "type": "General",
+    "question": "After Sally takes 20 shots, she raises her percentage to shots, she has made of her shots. After she takes 55% How many of the last 5 shots did she make? more 56%. 5",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "102 204 864 1224 Small hint: Find how many kilometers centimeter represents."
+  },
+  {
+    "id": 7,
+    "type": "Algebra",
+    "question": "An athlete’s target heart rate, in beats per minute, is of the theoretical maximum heart rate. The maximum heart rate is found by subtracting the athlete’s age, in years, 80% To the nearest whole number, what is the target heart rate of an athlete who from is 26 220. years old?",
+    "options": [
+      "134",
+      "155",
+      "176",
+      "194",
+      "243"
+    ],
+    "answer": 1,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 8,
+    "type": "Number Theory",
+    "question": "Find the number of two-digit positive integers whose digits total 7.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "9"
+  },
+  {
+    "id": 9,
+    "type": "Probability & Counting",
+    "question": "The average of the five numbers in a list is",
+    "options": [],
+    "answer": 3,
+    "explanation": "in some order. Their average is (4 + 9) ÷ 2 = 13 ÷ 2 = 6.5. Thus, C is the correct answer. 12. Niki usually leaves her cell phone on. If her cell phone is on but she is not actually using hours. Since the last recharge, her phone has been on hours. If she is using it constantly, the battery will last for hours, and during that"
+  },
+  {
+    "id": 10,
+    "type": "Algebra",
+    "question": "Handy Aaron helped a neighbor hours on Monday, on Wednesday morning, and a half-hour on Friday. He is paid minutes on Tuesday, from 8 : per hour. 50 1 1 4 $3 to 10 : 45 20 How many dollars did he earn for the week?",
+    "options": [
+      "$8",
+      "$9",
+      "$10",
+      "$12",
+      "$15"
+    ],
+    "answer": 4,
+    "explanation": "15"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "The numbers -2, 4, 6, 9 and are rearranged according to these rules: 12 The largest isn’t first, but it is in one of the first three places. The smallest isn’t last, but it is in one of the last three places. The median isn’t first or last.",
+    "options": [],
+    "answer": 2,
+    "explanation": "14"
+  },
+  {
+    "id": 12,
+    "type": "Algebra",
+    "question": "Niki usually leaves her cell phone on. If her cell phone is on but she is not actually using it, the battery will last for only hours. Since the last recharge, her phone has been on hours. If she is using it constantly, the battery will last for hours, and during that 24 3 9 time she has used it for minutes. Assume the battery drains at a constant rate in 60 each of the two modes. If she leaves the phone on without using it, how many more hours will the battery last?",
+    "options": [
+      "7",
+      "8",
+      "11",
+      "14",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "kilometers. How many kilometers"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "Amy, Bill and Celine are friends with different ages. Exactly one of the following statements is true. Bill is the oldest. I. Amy is not the oldest. II. III. Celine is not the youngest. Rank the friends from the oldest to youngest.",
+    "options": [
+      "Bill, Amy, Celine",
+      "Amy, Bill, Celine",
+      "Celine, Amy, Bill",
+      "Celine, Bill, Amy",
+      "Amy, Celine, Bill"
+    ],
+    "answer": 4,
+    "explanation": "unshaded tiles."
+  },
+  {
+    "id": 14,
+    "type": "Geometry",
+    "question": "Adjacent pegs on the geoboard are one unit apart horizontally and vertically. What is the area enclosed by the quadrilateral in square units? Express your answer as a common fraction.",
+    "options": [
+      "15",
+      "1 18 2",
+      "1 22 2",
+      "27",
+      "41"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "Thirteen shaded and six unshaded hexagonal tiles were used to create the figure below. If a new figure is created by attaching a border of unshaded tiles with the same size and shape as the others, what will be the difference between the total number of unshaded tiles and the total number of shaded tiles in the new figure?",
+    "options": [
+      "5",
+      "7",
+      "11",
+      "12",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "This means that games had to have been played."
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "Two 2 full. Water is added to fill each pitcher completely, then both pitchers are poured 5 into one large container. What fraction of the mixture in the large container is orange juice? Express your answer as a common fraction. full and the other pitcher is 1 3",
+    "options": [
+      "1 8",
+      "3 16",
+      "11 30",
+      "11 19",
+      "11 15"
+    ],
+    "answer": 2,
+    "explanation": "24"
+  },
+  {
+    "id": 17,
+    "type": "Probability & Counting",
+    "question": "Three friends have a total of 6 identical pencils, and each one has at least one pencil. In how many ways can this happen?",
+    "options": [
+      "1",
+      "3",
+      "6",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 18,
+    "type": "Algebra",
+    "question": "Five friends compete in a dart-throwing contest. Each one has two darts to throw at the same circular target, and each individual’s score is the sum of the scores in the target regions that are hit. The scores for the target regions are the whole numbers through Each throw hits the target in a region with a different value. The scores are: 1 points, Cindy points, Dave 7 points, and Ellen 11 points. Who 17",
+    "options": [],
+    "answer": 0,
+    "explanation": "shared, how many meals should they have ordered to have just enough food for the"
+  },
+  {
+    "id": 19,
+    "type": "Number Theory",
+    "question": "A whole number larger than 2 leaves a remainder of 2 The smallest such number lies between which two numbers? when divided by each of the numbers 3, 4, 5, and",
+    "options": [],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "Two-thirds of the people in a room are seated in three-fourths of the chairs. The rest of the people are standing. If there are room? 6 empty chairs, how many people are in the",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "27",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "shots, she raises her percentage to shots, she has made of her shots. After she takes 55% How many of the last"
+  },
+  {
+    "id": 21,
+    "type": "Probability & Counting",
+    "question": "Spinners and A B are spun. On each spinner, the arrow is equally likely to land on each number. What is the probability that the product of the two spinners’ numbers is even? Express your answer as a common fraction.",
+    "options": [
+      "1 4",
+      "1 3",
+      "1 2",
+      "2 3",
+      "3 4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Probability & Counting",
+    "question": "At a party there are only single women and married men with their wives. The probability that a randomly selected woman is single is What fraction of the people . in the room are married men? Express your answer as a common fraction. 2 5",
+    "options": [
+      "1 3",
+      "3 8",
+      "2 5",
+      "5 12",
+      "3 5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Algebra",
+    "question": "Tess runs counterclockwise around rectangular block JKLM . She lives at corner J. Which graph could represent her straight-line distance from home? A B C D E",
+    "options": [],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "In the figure, ABCD is a rectangle and EF GH is a parallelogram. Using the measurements given in the figure, what is the length of the segment that is d perpendicular to HE and ?F G Give your answer as a decimal.",
+    "options": [
+      "6.8",
+      "7.1",
+      "7.6",
+      "7.8",
+      "8.1"
+    ],
+    "answer": 2,
+    "explanation": "9 it, the battery will last for only time she has used it for"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "Two 4 × 4 squares intersect at right angles, bisecting their intersecting sides, as shown. The circle’s diameter is the segment between the two points of intersection. What is the area of the shaded region created by removing the circle from the squares?",
+    "options": [
+      "16 - 4π",
+      "16 - 2π",
+      "28 - 4π",
+      "28 - 2π",
+      "32 - 2π"
+    ],
+    "answer": 3,
+    "explanation": "Sally made 20 × 0.55 = 11 of her first shots. Then we get that"
+  }
+]

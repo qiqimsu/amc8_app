@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "type": "Probability & Counting",
+    "question": "Walter has exactly one penny, one nickel, one dime and one quarter in his pocket. What percent of one dollar is in his pocket? Give your answer without the percent sign.",
+    "options": [
+      "4%",
+      "25%",
+      "40%",
+      "41%",
+      "59%"
+    ],
+    "answer": 3,
+    "explanation": "1 to it, and double the result. Give the from the number you are given and double the result to get your answer.” Ben thinks of and gives his answer to Sue. What 6, should Sue’s answer be? A B C D E"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "years younger than Zack. Zack is Jose is 4 How old is Jose? 3 years older than Inez. Inez is years old. 15",
+    "options": [
+      "8",
+      "11",
+      "14",
+      "16",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "years younger than Zack. Zack is Jose is"
+  },
+  {
+    "id": 3,
+    "type": "General",
+    "question": "Which of the following operations has the same effect on a number as multiplying by 3 4 and then dividing by 3 5 ? A B dividing by dividing by 4 3 9 20 C multiplying by D E dividing by 5 4 multiplying by 9 20 5 4",
+    "options": [],
+    "answer": 4,
+    "explanation": "years older than Inez. Inez is years old."
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "A teacher tells the class, “Think of a number, add answer to your partner. Partner, subtract 1 1 to it, and double the result. Give the from the number you are given and double the result to get your answer.” Ben thinks of should Sue’s answer be? 6, and gives his answer to Sue. What",
+    "options": [
+      "18",
+      "24",
+      "26",
+      "27",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "How old is Jose?"
+  },
+  {
+    "id": 5,
+    "type": "Algebra",
+    "question": "Find the smallest whole number that is larger than the sum 1 2 +2 1 3 +3 1 4 +4 1 5 .5",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "4 multiplying by"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "Figures I, II and III are squares. The perimeter of is I 12 and the perimeter of II is",
+    "options": [],
+    "answer": 2,
+    "explanation": "blocks (to E, then up to ), and Jane walks D D. blocks (to"
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "What is the perimeter of IIπ",
+    "options": [
+      "9",
+      "18",
+      "36",
+      "72",
+      "81"
+    ],
+    "answer": 2,
+    "explanation": "What is the perimeter of IIπ A B C D E"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "At Clover View Junior High, one half of the students go home on the school bus. One fourth go home by automobile. One tenth go home on their bicycles. The rest walk home. What fractional part of the students walk home? Express your answer as a common fraction.",
+    "options": [
+      "1 16",
+      "3 20",
+      "1 3",
+      "17 20",
+      "9 10"
+    ],
+    "answer": 1,
+    "explanation": "4."
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "An American traveling in Italy wishes to exchange American money (dollars) for Italian money (lire). If 3000 = $1.60, lire how many lire will the traveler receive in exchange for $1.00?",
+    "options": [
+      "180",
+      "480",
+      "1800",
+      "1875",
+      "4875"
+    ],
+    "answer": 3,
+    "explanation": "11"
+  },
+  {
+    "id": 9,
+    "type": "Geometry",
+    "question": "Three congruent circles with centers P , Q as shown. The circle centered at Q What is the area of the rectangle? ABCD and R. P and are tangent to the sides of rectangle R has diameter and passes through points 4",
+    "options": [
+      "16",
+      "24",
+      "32",
+      "64",
+      "128"
+    ],
+    "answer": 2,
+    "explanation": "20 C multiplying by D E dividing by"
+  },
+  {
+    "id": 10,
+    "type": "Probability & Counting",
+    "question": "A jacket and a shirt originally sold for respectively. During a sale Chris bought the amount saved was what percent of the total of the original prices? Give your answer discount. The total jacket at a shirt at a 40% 55% $40 $80 and $80 $40, discount and the without the percent sign.",
+    "options": [
+      "45%",
+      "1 47 %2",
+      "50%",
+      "1 79 %6",
+      "95%"
+    ],
+    "answer": 0,
+    "explanation": "5"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "Jane can walk any distance in half the time it takes Hector to walk the same distance. They set off in opposite directions around the outside of the When they meet for the first time, they will be closest to -block area as shown. 18 A B C A B C D D E E",
+    "options": [],
+    "answer": 3,
+    "explanation": "Small hint: Track one Houston-bound bus over its -hour trip and see which oncoming buses"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "A lucky year is one in which at least one date, when written in the form month/day/year, has the following property: the product of the month times the day equals the last two and digits of the year. For example, is a lucky year because it has the date 7/8/56 1956 7 × 8 = 56. Which year from 1990 through 1994 is not a lucky year?",
+    "options": [
+      "1990",
+      "1991",
+      "1992",
+      "1993",
+      "1994"
+    ],
+    "answer": 4,
+    "explanation": "6 Solution: The perimeter of the region is together walked Hector covers"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "In the figure, ∠BDE, what is the measure of ∠CDE in degrees? ∠A, ∠B and ∠C are right angles. If ∠AEB = 40∘ and ∠BED =",
+    "options": [
+      "75∘",
+      "80∘",
+      "85∘",
+      "90∘",
+      "95∘"
+    ],
+    "answer": 4,
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "A team won of its first 40 games. How many of the remaining 50 games must this 40 team win so it will have won exactly 70% of its games for the season?",
+    "options": [
+      "20",
+      "23",
+      "28",
+      "30",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "16"
+  },
+  {
+    "id": 15,
+    "type": "Number Theory",
+    "question": "What is the 100 th digit to the right of the decimal point in the decimal form of 4 37 ?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "7",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "Students from three middle schools worked on a summer project. Seven students from Allen School worked for days. Five students from Carver School worked for days. Four students from Balboa School worked for 5 days. The total amount paid for 3 9 the students’ work was $774. Assuming each student received the same amount for a day’s work, how many dollars did the students from Balboa School earn altogether?",
+    "options": [
+      "$9.00",
+      "$48.38",
+      "$180.00",
+      "$193.50",
+      "$258.00"
+    ],
+    "answer": 2,
+    "explanation": "17"
+  },
+  {
+    "id": 17,
+    "type": "Probability & Counting",
+    "question": "The table below gives the percent of students in each grade at Annville and Cleona elementary schools: K 1 2 3 4 5 6 Annville 16% 15% 15% 14% 13% 16% 11% Cleona 12% 15% 14% 13% 15% 14% 17% Annville has students and Cleona has what percent of the students are in grade 100 200 6? students. In the two schools combined, Give your answer without the percent sign.",
+    "options": [
+      "12%",
+      "13%",
+      "14%",
+      "15%",
+      "28%"
+    ],
+    "answer": 3,
+    "explanation": "20"
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "The area of each of the four congruent L-shaped regions of this 100 -inch by 100 -inch of the total area. How many inches long is the side of the center square? square is 3 16",
+    "options": [
+      "25",
+      "44",
+      "50",
+      "62",
+      "75"
+    ],
+    "answer": 2,
+    "explanation": "24"
+  },
+  {
+    "id": 19,
+    "type": "Probability & Counting",
+    "question": "The graph shows the distribution of the number of children in the families of the students in Ms. Jordan’s English class. What is the median number of children per family?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "type": "Probability & Counting",
+    "question": "Diana and Apollo each roll a standard die obtaining a number at random from",
+    "options": [],
+    "answer": 1,
+    "explanation": "2 = + +"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "A plastic snap-together cube has a protruding snap on one side and receptacle holes on the other five sides. What is the smallest number of these cubes that can be snapped together so that only receptacle holes are showing?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "The number 6545 can be written as a product of a pair of positive two-digit numbers. What is the sum of this pair of numbers?",
+    "options": [
+      "162",
+      "172",
+      "173",
+      "174",
+      "222"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: Work from Inez up to Zack, then down to Jose Big hint: Zack = 15 + 3; then Jose Zack = -4 Solution: Zack is 15 + 3 = 18 years old. Jose is"
+  },
+  {
+    "id": 23,
+    "type": "Number Theory",
+    "question": "How many four-digit whole numbers are there such that the leftmost digit is odd, the second digit is even, and all four digits are different?",
+    "options": [
+      "1120",
+      "1400",
+      "1800",
+      "2025",
+      "2500"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "type": "Algebra",
+    "question": "Buses from Dallas to Houston leave every hour on the hour. Buses from Houston to Dallas leave every hour on the half hour. The trip from one city to the other takes hours. Assuming the buses travel on the same highway, how many Dallas-bound buses does a Houston-bound bus pass on the highway (not in the station)? 5",
+    "options": [
+      "5",
+      "6",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "44"
+  }
+]

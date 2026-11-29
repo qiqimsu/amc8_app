@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "Mindy made three purchases for , $1.98 $5.04 , and $9.89 . What was her total, to the nearest dollar?",
+    "options": [
+      "$10",
+      "$15",
+      "$16",
+      "$17",
+      "$18"
+    ],
+    "answer": 3,
+    "explanation": "questions correctly, answers questions"
+  },
+  {
+    "id": 2,
+    "type": "Algebra",
+    "question": "On the AMC 8 contest Billy answers 13 incorrectly and doesn’t answer the last",
+    "options": [],
+    "answer": 2,
+    "explanation": "cents lower, respectively. The net adjustment is cents lower, cents"
+  },
+  {
+    "id": 5,
+    "type": "General",
+    "question": "answer and no points for incorrect or unanswered questions. What is his score? The contest awards questions correctly, answers questions 1 7 point for each correct",
+    "options": [
+      "1",
+      "6",
+      "13",
+      "19",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "4 × ⋯ × 2006 2005 ? A B C D E"
+  },
+  {
+    "id": 3,
+    "type": "Algebra",
+    "question": "Elisa swims laps in the pool. When she first started, she completed 25 minutes. By how many minutes has she 10 laps in minutes. Now, she can finish laps in 12 24 improved her lap time? Express your answer as a common fraction.",
+    "options": [
+      "1 2",
+      "3 4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "4"
+  },
+  {
+    "id": 4,
+    "type": "General",
+    "question": "Initially, a spinner points west. Chenille moves it clockwise revolutions and then revolutions. In what direction does the spinner point after the 1 2 4 counterclockwise two moves? 3 3 4",
+    "options": [
+      "North",
+      "East",
+      "South",
+      "West",
+      "Northwest"
+    ],
+    "answer": 1,
+    "explanation": "-2 + 4 - 11 = -9"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "The letter T is formed by placing two 2 × 4 inch rectangles next to each other, as shown. What is the perimeter of the T, in inches?",
+    "options": [
+      "12",
+      "16",
+      "20",
+      "22",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: Use the congruent triangles to relate EC and AB . Big hint: Then use AB = BC and the fact that D is the midpoint of BC . Solution: By the congruency condition, we know that Also from the isosceles condition, we know that AB = EC = 11. Since D is the midpoint of ,BC we know that BC = AB = 11. Thus, D is the correct answer. BD = BC ÷ 2 = 5.5. 20. A singles tournament had six players. Each player played every other player only once, games, Kendra won games, Janet won games, Ines won with no ties. If Helen won games and Lara won"
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "Circle X has a radius of π. Circle Y has a circumference of 8π. Circle Z has an area of 9π. List the circles in order from smallest to largest radius. A X, Y , Z B C D Z, X, Y Y , X, Z Z, Y , X E X, Z, Y",
+    "options": [],
+    "answer": 1,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 8,
+    "type": "Probability & Counting",
+    "question": "The table shows some of the results of a survey by radio station KAMC. What percentage of the males surveyed listen to the station? Give your answer without the percent sign.",
+    "options": [
+      "39",
+      "48",
+      "52",
+      "55",
+      "75"
+    ],
+    "answer": 4,
+    "explanation": "5. answer and no points for incorrect or unanswered questions. What is his score? The contest awards point for each correct"
+  },
+  {
+    "id": 9,
+    "type": "General",
+    "question": "What is the product of 3 2 × 4 3 × 5 4 × ⋯ × 2006 2005 ?",
+    "options": [
+      "1",
+      "1002",
+      "1003",
+      "2005",
+      "2006"
+    ],
+    "answer": 2,
+    "explanation": "4 of them are black. This means that face is white. Thus, D is the correct answer. of each"
+  },
+  {
+    "id": 10,
+    "type": "Geometry",
+    "question": "Jorge’s teacher asks him to plot all the ordered pairs (w, l) of positive integers for is the width and which w graph look like? is the length of a rectangle with area l",
+    "options": [],
+    "answer": 0,
+    "explanation": "laps in minutes. Now, she can finish laps in"
+  },
+  {
+    "id": 12,
+    "type": "General",
+    "question": "What should his A B C D E",
+    "options": [],
+    "answer": 3,
+    "explanation": "24 improved her lap time? Express your answer as a common fraction. A B C D E"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "How many two-digit numbers have digits whose sum is a perfect square?",
+    "options": [
+      "13",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "cents. The exact total is $16.91, which rounds to $17. The correct answer is D. 2. On the AMC"
+  },
+  {
+    "id": 13,
+    "type": "Number Theory",
+    "question": "Cassie leaves Escanaba at 8 : 30 AM heading for Marquette on her bike. She bikes at a uniform rate of Escanaba on his bike. He bikes at a uniform rate of miles per hour. Brian leaves Marquette at 12 9 : 00 AM heading for miles per hour. They both bike on 16 62 -mile route between Escanaba and Marquette. At what time in the the same morning do they meet? Use a colon between the hour and the two-digit minute. Omit a.m.",
+    "options": [
+      "10 : 00",
+      "10 : 15",
+      "10 : 30",
+      "11 : 00",
+      "11 : 30"
+    ],
+    "answer": 3,
+    "explanation": "incorrectly and doesn’t answer the last contest Billy answers"
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "Problems 14, 15, and involve Mrs. Reed’s English assignment. 16 A Novel Assignment The students in Mrs. Reed’s English class are reading the same friends, Alice, Bob and Chandra, are in the class. Alice reads a page in 760 -page novel. Three seconds, Bob 20 reads a page in seconds and Chandra reads a page in 45 seconds. 30 If Bob and Chandra both read the whole book, Bob will spend how many more seconds reading than Chandra?",
+    "options": [
+      "7,600",
+      "11,400",
+      "12,500",
+      "15,200",
+      "22,800"
+    ],
+    "answer": 1,
+    "explanation": "Problems: https://live.poshenloh.com/past-contests/amc8/2006"
+  },
+  {
+    "id": 15,
+    "type": "General",
+    "question": "Chandra and Bob, who each have a copy of the book, decide that they can save time by “team reading” the novel. In this scheme, Chandra will read from page page and Bob will read from the next page through page When they are through they will tell each other about the part they read. What is the finishing the book. 760, 1 to a certain last page that Chandra should read so that she and Bob spend the same amount of time reading the novel?",
+    "options": [
+      "425",
+      "444",
+      "456",
+      "484",
+      "506"
+    ],
+    "answer": 2,
+    "explanation": "20"
+  },
+  {
+    "id": 16,
+    "type": "General",
+    "question": "Before Chandra and Bob start reading, Alice says she would like to team read with them. If they divide the book into three sections so that each reads for the same length of time, how many seconds will each have to read?",
+    "options": [
+      "6400",
+      "6600",
+      "6800",
+      "7000",
+      "7200"
+    ],
+    "answer": 4,
+    "explanation": "There is"
+  },
+  {
+    "id": 17,
+    "type": "Probability & Counting",
+    "question": "Jeff rotates spinners P , Q and R and adds the resulting numbers. What is the probability that his sum is an odd number? Express your answer as a common fraction.",
+    "options": [
+      "1",
+      "4",
+      "1",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "18"
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "A cube with -inch edges is made using 27 smaller cubes are white and eight are black. If the eight black cubes are placed at the corners of the larger cube, what fraction of the surface area of the larger cube is white? Express your answer as a common fraction. cubes with -inch edges. Nineteen of the 1",
+    "options": [
+      "1 9",
+      "1 4",
+      "4 9",
+      "5 9",
+      "19 27"
+    ],
+    "answer": 3,
+    "explanation": "Big hint: Count the two-digit numbers whose digit sums are 1, 4, 9, and ."
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "Triangle ABC ,AE BC What is the length of and and is CE 11 ?BD is an isosceles triangle with =AB .BC Point D is the midpoint of both units long. Triangle ABD is congruent to triangle ECD. Give your answer as a decimal.",
+    "options": [
+      "4",
+      "4.5",
+      "5",
+      "5.5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Small hint: The largest possible digit sum is ."
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "A singles tournament had six players. Each player played every other player only once, games, Kendra won games, Janet won games, Ines won with no ties. If Helen won games and Lara won 2 3 4 games, how many games did Monica win? 2 2",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "22"
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "An aquarium has a rectangular base that measures 100 cm. The aquarium is filled with water to a depth of of 50 1000 cm3 centimeters does the water level rise? Give your answer as a decimal. cm by 37 is then placed in the aquarium and completely submerged. By how many cm and has a height 40 cm. A rock with volume",
+    "options": [
+      "0.25",
+      "0.5",
+      "1",
+      "1.25",
+      "2.5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Number Theory",
+    "question": "Three different one-digit positive integers are placed in the bottom row of cells. Numbers in adjacent cells are added and the sum is placed in the cell above them. In the second row, continue the same process to obtain a number in the top cell. What is the difference between the largest and smallest numbers possible in the top cell?",
+    "options": [
+      "16",
+      "24",
+      "25",
+      "26",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Algebra",
+    "question": "A box contains gold coins. If the coins are equally divided among six people, four coins are left over. If the coins are equally divided among five people, three coins are left over. If the box holds the smallest number of coins that meets these two conditions, how many coins are left when equally divided among seven people?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Number Theory",
+    "question": "In the multiplication problem below A, B, C, D are different digits. What is A + B? A D B C C A D D × C",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "12 Initially, Elisa swam one lap in minutes."
+  },
+  {
+    "id": 25,
+    "type": "Probability & Counting",
+    "question": "Barry wrote 6 different numbers, one on each side of cards, and laid the cards on a table, as shown. The sums of the two numbers on each of the three cards are equal. The three numbers on the hidden sides are prime numbers. What is the average of the 3 hidden prime numbers?",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "minutes. By how many minutes has she"
+  }
+]

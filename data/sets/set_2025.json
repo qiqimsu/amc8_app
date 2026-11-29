@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "Probability & Counting",
+    "question": "The eight-pointed star, shown in the figure below, is a popular quilting pattern. What percent of the entire -by- grid is covered by the star? Give your answer without the 4 4 percent sign.",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "75",
+      "80"
+    ],
+    "answer": 1,
+    "explanation": "glyph worth 10,000. There are There are There are"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "The table below shows the ancient Egyptian hieroglyphs that were used to represent different numbers. 100,000 10,000 1,000 For example, the number was represented by: 32 100 10 1 What number was represented by the following combination of hieroglyphs?",
+    "options": [
+      "1,423",
+      "10,423",
+      "14,023",
+      "14,203",
+      "14,230"
+    ],
+    "answer": 1,
+    "explanation": "3 friends), each with"
+  },
+  {
+    "id": 3,
+    "type": "General",
+    "question": "Buffalo Shuffle-o is a card game in which all the cards are distributed evenly among all players at the start of the game. When Annika and of her friends play Buffalo Shuffle- 3 o, each player is dealt cards. Suppose 15 2 more friends join the next game. How many cards will be dealt to each player?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "glyphs worth 100 each. glyphs worth each."
+  },
+  {
+    "id": 4,
+    "type": "Probability & Counting",
+    "question": "Lucius is counting backward by s. His first three numbers are 7 100, 93, and",
+    "options": [],
+    "answer": 1,
+    "explanation": "4 percent sign. A B C D E"
+  },
+  {
+    "id": 5,
+    "type": "Algebra",
+    "question": "Betty drives a truck to deliver packages in a neighborhood whose street map is shown C, below. Betty starts at the factory (labeled F . B, What is the shortest distance, in blocks, she can drive to ) and drives to location before returning to then then A, F complete the route?",
+    "options": [
+      "20",
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "students earned a score of at least 95%, • • • students earned a score of at least"
+  },
+  {
+    "id": 6,
+    "type": "Number Theory",
+    "question": "Sekou writes the numbers 15, 16, 17, 18, 19. After he erases one of the numbers, the sum of the remaining four numbers is a multiple of Which number did he erase?",
+    "options": [],
+    "answer": 2,
+    "explanation": "At the start, there are total people (Annika plus"
+  },
+  {
+    "id": 7,
+    "type": "General",
+    "question": "On the most recent exam in Prof. Xochi’s class, • 5 students earned a score of at least 95%, • • • students earned a score of at least 13 90%, students earned a score of at least 27 85%, and students earned a score of at least 50 80%. How many students earned a score of at least 80% and less than 90%?",
+    "options": [
+      "8",
+      "14",
+      "22",
+      "37",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "100, 93, and"
+  },
+  {
+    "id": 8,
+    "type": "Geometry",
+    "question": "Isaiah cuts open a cardboard cube along some of its edges to form the flat shape shown, which has an area of in cubic centimeters? square centimeters. What was the volume of the cube 18",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "9"
+  },
+  {
+    "id": 9,
+    "type": "Probability & Counting",
+    "question": "Ningli looks at the 6 pairs of numbers directly across from each other on a clock. She takes the average of each pair of numbers. What is the average of the resulting numbers? Give your answer as a decimal. 6",
+    "options": [
+      "5",
+      "6.5",
+      "8",
+      "9.5",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "6"
+  },
+  {
+    "id": 10,
+    "type": "Geometry",
+    "question": "In the figure below, is a rectangle with sides of length AD = 3 side DC 90∘ to give a second rectangle. What is the total area, in square inches, covered is rotated ABCD AB = 5 clockwise around the midpoint of inches and ABCD inches. Rectangle by the two overlapping rectangles? Give your answer as a decimal.",
+    "options": [
+      "21",
+      "22.25",
+      "23",
+      "23.75",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "1 What number was represented by the following combination of hieroglyphs? A B C D E 1,423 10,423 14,023 14,203 14,230 Small hint: Use place values separately Big hint: Count each kind of glyph, then multiply by its value and add Solution: We just need to count how many of each type of glyph there are. There is"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "A tetromino consists of four squares connected along their edges. There are five possible tetromino shapes, , , I O L T flipped over. Three tetrominoes are used to completely cover a least one of the tiles is an tile. What are the other two tiles? , and S , S , shown below, which can be rotated or 3 × 4 rectangle. At",
+    "options": [
+      "and",
+      "I",
+      "L",
+      "and",
+      "I"
+    ],
+    "answer": 2,
+    "explanation": "20 are chosen. No two numbers differ by exactly numbers?"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "The region shown below consists of squares, each with side length 24 centimeter. 1 What is the area, in square centimeters, of the largest circle that can fit inside the region, possibly touching the boundaries?",
+    "options": [
+      "3π",
+      "4π",
+      "5π",
+      "6π",
+      "8π"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: First find the total number of cards in the deck Big hint: The first game has"
+  },
+  {
+    "id": 13,
+    "type": "Number Theory",
+    "question": "Each of the even numbers 2, 4, 6, … , 50 is divided by",
+    "options": [],
+    "answer": 0,
+    "explanation": "90%, students earned a score of at least"
+  },
+  {
+    "id": 14,
+    "type": "Probability & Counting",
+    "question": "A number N is inserted into the list 2, 6, 7, 7, 28. The mean is now twice as great as the median. What is N ?",
+    "options": [
+      "7",
+      "14",
+      "20",
+      "28",
+      "34"
+    ],
+    "answer": 4,
+    "explanation": "15"
+  },
+  {
+    "id": 15,
+    "type": "General",
+    "question": "Kei draws a -by- grid. He colors 6 6 of the unit squares silver and the remaining 13 squares gold. Kei then folds the grid in half vertically, forming pairs of overlapping unit equal the least and greatest possible number of gold-on-gold squares. Let and m M pairs, respectively. What is the value of m + M ?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "2 more friends join the next game. How many cards will be dealt to each player? A B C D E"
+  },
+  {
+    "id": 16,
+    "type": "Number Theory",
+    "question": "Five distinct integers from to 1 are chosen, and five distinct integers from 10 to 11 20 are chosen. No two numbers differ by exactly numbers?",
+    "options": [],
+    "answer": 2,
+    "explanation": "18"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "In the land of Markovia, there are three cities: and C. There are 100 people who live in A, 120 who live in B, and 160 who live in Everyone works in one of the three cities, and a person may work in the same city where they live. In the figure below, an arrow pointing from one city to another is labeled with the fraction of people living in the first city who work in the second city. (For example, A of the people who live in 1 4 A, B, C. work in B. ) How many people work in A?",
+    "options": [
+      "55",
+      "60",
+      "85",
+      "115",
+      "160"
+    ],
+    "answer": 3,
+    "explanation": "18"
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "The circle shown below on the left has a radius of unit. The region between the circle and the inscribed square is shaded. In the circle shown on the right, one quarter of the region between the circle and the inscribed square is shaded. The shaded regions in in units, of the circle on the the two circles have the same area. What is the radius 1 R, right?",
+    "options": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 19,
+    "type": "Algebra",
+    "question": "Two towns, town A to town and B, hour (mph). Two cars, one at town A are connected by a straight road, B, the speed limit changes every 15 miles: from and one at town A B, 5 miles long. Traveling from to 25 40 start moving toward each 20 to miles per other at the same time. They drive at exactly the speed limit in each portion of the in miles, will the two cars meet? Give your answer as a road. How far from town A, decimal.",
+    "options": [
+      "7.75",
+      "8",
+      "8.25",
+      "8.5",
+      "8.75"
+    ],
+    "answer": 3,
+    "explanation": "Small hint: Compare the total sum modulo before and after erasing"
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "Sarika, Dev, and Rajiv are sharing a large block of cheese. They take turns cutting off half of what remains and eating it: first Sarika eats half of the cheese, then Dev eats half of the remaining half, then Rajiv eats half of what remains, then back to Sarika, and so on. They stop when the cheese is too small to see. About what fraction of the original block of cheese does Sarika eat in total?",
+    "options": [
+      "4 7",
+      "3 5",
+      "2 3",
+      "3 4",
+      "7 8"
+    ],
+    "answer": 0,
+    "explanation": "22"
+  },
+  {
+    "id": 21,
+    "type": "Algebra",
+    "question": "The Konigsberg School has assigned grades 1 through 7 to pods A through G, one grade per pod. Some of the pods are connected by walkways, as shown in the figure below. The school noticed that each pair of connected pods has been assigned grades differing by will not be in or more grade levels. (For example, grades pods directly connected by a walkway.) What is the sum of the grade levels assigned to pods and and 2 2 1 C, E, F ?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "22.25"
+  },
+  {
+    "id": 22,
+    "type": "General",
+    "question": "A classroom has a row of coat hooks. Paulina likes coats to be equally spaced, so 35 that there is the same number of empty hooks before the first coat, after the last coat, coat and at least and between every coat and the next one. Suppose there is at least 1 empty hook. How many different numbers of coats can satisfy Paulina’s pattern? 1",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "37"
+  },
+  {
+    "id": 23,
+    "type": "Number Theory",
+    "question": "How many four-digit numbers have all three of the following properties? (I) The tens digit and ones digit are both",
+    "options": [],
+    "answer": 1,
+    "explanation": "23.75"
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "In trapezoid ABCD, angles B and C measure 60∘ and AB = DC. The side lengths are all positive integers and the perimeter of ABCD 30 is units. How many non- congruent trapezoids satisfy all of these conditions?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "26"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "Makayla finds all the possible ways to draw a path in a 5 × 5 diamond-shaped grid. Each path starts at the bottom of the grid and ends at the top, always moving one unit northeast or northwest. She computes the area of the region between each path and the right side of the grid. Two examples are shown in the figures below. What is the sum of the areas determined by all possible paths?",
+    "options": [
+      "2520",
+      "3150",
+      "3840",
+      "4730",
+      "5050"
+    ],
+    "answer": 1,
+    "explanation": "Small hint: Add the two rectangle areas and subtract the overlap Big hint: The overlap is a square whose side is half of the -inch side"
+  }
+]

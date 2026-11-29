@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "Rachelle uses 3 pounds of meat to make hamburgers for her family. How many hamburgers for a neighborhood picnic? 8 24 pounds of meat does she need to make",
+    "options": [
+      "6",
+      "2 6 3",
+      "1 7 2",
+      "8",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "7 2"
+  },
+  {
+    "id": 2,
+    "type": "Algebra",
+    "question": "In the county of East Westmore, statisticians estimate there is a baby born every hours and a death every day. To the nearest hundred, how many people are added to 8 the population of East Westmore each year?",
+    "options": [
+      "600",
+      "700",
+      "800",
+      "900",
+      "1000"
+    ],
+    "answer": 1,
+    "explanation": "3 700."
+  },
+  {
+    "id": 3,
+    "type": "Number Theory",
+    "question": "On February The Oshkosh Northwester listed the length of daylight as hours and 24 daylight and sunrise were correct, but the sunset was wrong. When did the sun really 6 : 57 AM, 8 : 15PM. and the sunset as 10 The length of set? Give the hour and two-digit minute separated by a colon. Omit p.m.",
+    "options": [
+      ":",
+      "5 10 PM",
+      ":",
+      "5 21 PM",
+      ":"
+    ],
+    "answer": 1,
+    "explanation": "pounds of meat to make hamburgers for her family. How many hamburgers for a neighborhood picnic?"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "Peter’s family ordered a -slice pizza for dinner. Peter ate one slice and shared 12 another slice equally with his brother Paul. What fraction of the pizza did Peter eat? Express your answer as a common fraction.",
+    "options": [
+      "1 24",
+      "1 12",
+      "1 8",
+      "1 6",
+      "1 4"
+    ],
+    "answer": 2,
+    "explanation": "inches total on both sides. This means that the dimensions of the outer part of the frame are 12 × 14. The area of this is 12 ⋅ 14 = 168. However, we must take out the area of the inner part of the frame which has area 8 ⋅ 10 = 80. Therefore, the total area is 168 - 80 = 88. Thus, the answer is E ."
+  },
+  {
+    "id": 5,
+    "type": "Algebra",
+    "question": "In the diagram, all angles are right angles and the lengths of the sides are given in centimeters. Note the diagram is not drawn to scale. What is X , in centimeters?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "hours"
+  },
+  {
+    "id": 6,
+    "type": "Geometry",
+    "question": "A rectangular photograph is placed in a frame that forms a border two inches wide on all sides of the photograph. The photograph measures 8 inches high and inches 10 wide. What is the area of the border, in square inches?",
+    "options": [
+      "36",
+      "40",
+      "64",
+      "72",
+      "88"
+    ],
+    "answer": 4,
+    "explanation": "2"
+  },
+  {
+    "id": 7,
+    "type": "Probability & Counting",
+    "question": "Isabella must take four average grade of at least 100 95 -point tests in her math class. Her goal is to achieve an on the tests. Her first two test scores were and 97",
+    "options": [],
+    "answer": 1,
+    "explanation": "Isabella must take four average grade of at least 100"
+  },
+  {
+    "id": 8,
+    "type": "Probability & Counting",
+    "question": "A shop advertises that everything is “half price in today’s sale.” In addition, a coupon gives a 20% discount on sale prices. Using the coupon, the price today represents what percentage discount off the original price? Give your answer without the percent sign.",
+    "options": [
+      "10",
+      "33",
+      "40",
+      "60",
+      "70"
+    ],
+    "answer": 3,
+    "explanation": "24 pounds of meat does she need to make A B C D E"
+  },
+  {
+    "id": 9,
+    "type": "Number Theory",
+    "question": "The Fort Worth Zoo has a number of two-legged birds and a number of four-legged mammals. On one visit to the zoo, Margie counted of the animals that Margie counted were two-legged birds? 200 heads and 522 legs. How many",
+    "options": [
+      "61",
+      "122",
+      "139",
+      "150",
+      "161"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: Only the units digit of the base matters. Big hint: Powers of"
+  },
+  {
+    "id": 10,
+    "type": "Number Theory",
+    "question": "How many -digit numbers greater than 4 1000 are there that use the four digits of 2012?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "The length of A B C D E : 5 10 PM : 5 21 PM : 5 41 PM : 5 57 PM : 6 03 PM Small hint: Add the correct daylight length to the sunrise time. Big hint: From 6 : 57 AM to noon is"
+  },
+  {
+    "id": 11,
+    "type": "Probability & Counting",
+    "question": "The mean, median, and unique mode of the positive integers 3, 4, 5, 6, 6, 7, and are x all equal. What is the value of x?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "cents. and 187 = 11 ⋅ 17 , the greatest common divisor is . Thus each"
+  },
+  {
+    "id": 12,
+    "type": "Number Theory",
+    "question": "What is the units digit of 13 2012 ?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "another slice equally with his brother Paul. What fraction of the pizza did Peter eat? Express your answer as a common fraction. A B C D E"
+  },
+  {
+    "id": 13,
+    "type": "Algebra",
+    "question": "Jamar bought some pencils at the school bookstore. Each pencil cost a whole number of cents, greater than one cent. He paid pencils and paid $1.87. $1.43. Sharona bought some of the same How many more pencils did Sharona buy than Jamar?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "minutes, the sunrise as"
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "In the BIG N, a middle school football conference, each team plays every other team exactly once. If a total of how many teams were members of the BIG N conference? conference games were played during the 21 2012 season,",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 15,
+    "type": "Number Theory",
+    "question": "The smallest number greater than 2 lies between what numbers? 5, or 6 that leaves a remainder of when divided by 2 3, 4,",
+    "options": [
+      "and",
+      "40",
+      "50",
+      "and",
+      "51"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "type": "Number Theory",
+    "question": "Each of the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9 is used only once to make two five-digit numbers so that they have the largest possible sum. Which of the following could be one of the numbers?",
+    "options": [
+      "76531",
+      "86724",
+      "87431",
+      "96240",
+      "97403"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "type": "Geometry",
+    "question": "A square with an integer side length is cut into squares, all of which have integer side 10 length and at least 8 length of the side of the original square? of which have area",
+    "options": [],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "type": "Geometry",
+    "question": "What is the smallest positive integer that is neither prime nor square and that has no prime factor less than 50?",
+    "options": [
+      "3127",
+      "3133",
+      "3137",
+      "3139",
+      "3149"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: Translate each “all but” statement into a sum of two colors. Big hint: Adding the three equations counts every marble twice. Solution: Let r, g, b be the number of red marbles, green marbles, and blue marbles respectively. We then know r + g + b - r = 6, r + g + b - g = 8, r + g + b - b = 4 by the statements given. Adding these equations yields 3(r + g + b) - (r + g + This would mean b) = 18. of all of the marbles is"
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "In a jar of red, green, and blue marbles, all but 6 are red marbles, all but are green, and 8 all but 4 are blue. How many marbles are in the jar?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "3 . Therefore <"
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "What is the correct ordering of the three numbers 5 ,19 7 ,21 and 9 ,23 in increasing order?",
+    "options": [
+      "9",
+      "23",
+      "5",
+      "19",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "type": "Geometry",
+    "question": "Marla has a large white cube that has an edge of feet. She also has enough green 10 300 square feet. Marla uses all the paint to leave a white square of the paint to cover same size centered on each face, surrounded by a green border. What is the area of one of the white squares, in square feet?",
+    "options": [
+      "5",
+      "2",
+      "10",
+      "10",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "5 : 21PM. Thus, the answer is B . 4. Peter’s family ordered a -slice pizza for dinner. Peter ate one slice and shared"
+  },
+  {
+    "id": 22,
+    "type": "Probability & Counting",
+    "question": "Let be a set of nine distinct integers. Six of the elements of the set are 2, 3, 4, 6, 9, and What is the number of possible values of the median of R? R",
+    "options": [],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "type": "Geometry",
+    "question": "An equilateral triangle and a regular hexagon have equal perimeters. If the triangle’s area is 4 , what is the area of the hexagon?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "A circle of radius 2 is cut into four congruent arcs. The four arcs are joined to form the star figure shown. What is the ratio of the area of the star figure to the area of the original circle?",
+    "options": [
+      "4 - π π",
+      "1 π",
+      "2 π",
+      "π - 1 π",
+      "3 π"
+    ],
+    "answer": 0,
+    "explanation": "Big hint: The hamburger count triples, so the meat amount triples. Solution: If we have"
+  },
+  {
+    "id": 25,
+    "type": "Geometry",
+    "question": "A square with area , with one vertex of the smaller square on each side of the larger square. A vertex of the smaller square divides a side of the larger square into two segments, one of length is inscribed in a square with area and the other of length . What 4 5 a b is the value of ab? Express your answer as a common fraction.",
+    "options": [
+      "1 5",
+      "2 5",
+      "1 2",
+      "1",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  }
+]

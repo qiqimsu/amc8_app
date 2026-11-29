@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "type": "Number Theory",
+    "question": "What is the smallest sum of two -digit numbers that can be obtained by placing each 3 of the six digits 4, 5, 6, 7, 8, 9 into one of the six boxes of a sum of two -digit 3 numbers?",
+    "options": [
+      "947",
+      "1037",
+      "1047",
+      "1056",
+      "1245"
+    ],
+    "answer": 2,
+    "explanation": "2"
+  },
+  {
+    "id": 2,
+    "type": "Number Theory",
+    "question": "Which digit of 0.12345, when changed to 9, gives the largest number?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "5"
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "What fraction of the square is shaded? Express your answer as a common fraction.",
+    "options": [
+      "1 3",
+      "2 5",
+      "5 12",
+      "3 7",
+      "1 2"
+    ],
+    "answer": 4,
+    "explanation": "of the six digits 4, 5, 6, 7, 8, 9 into one of the six boxes of a sum of two -digit"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "Which of the following could not be the units digit [one’s digit] of the square of a whole number?",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "and"
+  },
+  {
+    "id": 5,
+    "type": "Number Theory",
+    "question": "Which of the following is closest to the product (0.48017)(0.48017)(0.48017)?",
+    "options": [
+      "0.011",
+      "0.110",
+      "1.10",
+      "11.0",
+      "110"
+    ],
+    "answer": 1,
+    "explanation": ", tens digits"
+  },
+  {
+    "id": 6,
+    "type": "General",
+    "question": "Which of these five numbers is the largest?",
+    "options": [
+      "13579 +",
+      "13579 -",
+      "13579 ×",
+      "13579 ÷",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "and"
+  },
+  {
+    "id": 7,
+    "type": "Number Theory",
+    "question": "When three different numbers from the set {-3, -2, -1, 4, 5} are multiplied, what is the largest possible product?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": ", units digits"
+  },
+  {
+    "id": 8,
+    "type": "General",
+    "question": "A dress originally priced at $80 was put on sale at 25% off. If 10% tax was added to the sale price, what was the total selling price of the dress? Give your answer as a whole number of dollars.",
+    "options": [
+      "$45",
+      "$52",
+      "$54",
+      "$66",
+      "$68"
+    ],
+    "answer": 3,
+    "explanation": "and"
+  },
+  {
+    "id": 9,
+    "type": "Probability & Counting",
+    "question": "The grading scale shown is used at Jones Junior High. The fifteen scores in Mr. Freeman’s class were: 89, 72, 54, 97, 77, 92, 85, 74, 75, 63, 84, 78, 71, 80, 90. A B C D F 93–100 85–92 75–84 70–74 0–69 In Mr. Freeman’s class, what percent of the students received a grade of C?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "1 33 % 3",
+      "40%"
+    ],
+    "answer": 3,
+    "explanation": "To make the sum small, the two smallest digits go in the hundreds places, the next two in the tens places, and the two largest in the units places. One such arrangement is gives the same sum. 468 + 579 = 1047 , and every arrangement of this type Thus, the correct answer is C . 2. Which digit of 0.12345, when changed to 9, gives the largest number? A B C D E"
+  },
+  {
+    "id": 10,
+    "type": "Algebra",
+    "question": "On this monthly calendar, the date behind one of the letters is added to the date behind C . If this sum equals the sum of the dates behind and A B , then the letter is",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+    ],
+    "answer": 0,
+    "explanation": "20"
+  },
+  {
+    "id": 11,
+    "type": "Geometry",
+    "question": "The numbers on the faces of this cube are consecutive whole numbers. The sums of the two numbers on each of the three pairs of opposite faces are equal. What is the sum of the six numbers on this cube?",
+    "options": [
+      "75",
+      "76",
+      "78",
+      "80",
+      "81"
+    ],
+    "answer": 4,
+    "explanation": "."
+  },
+  {
+    "id": 12,
+    "type": "Number Theory",
+    "question": "There are twenty-four -digit whole numbers that use each of the four digits 4 2, 4, 5, and 7 exactly once. When these numbers are listed from smallest to largest, which number is in the th position? 17",
+    "options": [
+      "4527",
+      "5724",
+      "5742",
+      "7245",
+      "7524"
+    ],
+    "answer": 1,
+    "explanation": "18"
+  },
+  {
+    "id": 13,
+    "type": "Number Theory",
+    "question": "One proposal for new postage rates for a letter was ¢ for each additional ounce (or fraction of an ounce). What would the postage be for a letter ¢ for the first ounce and 22 30 weighing decimal point. 4.5 ounces? Give your answer in dollars with exactly two digits after the",
+    "options": [
+      "¢ 96",
+      "$1.07",
+      "$1.18",
+      "$1.20",
+      "$1.40"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "type": "Probability & Counting",
+    "question": "A bag contains only blue balls and green balls. There are 1 4 , of drawing a blue ball at random from this bag is bag?",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "30",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "11, 14, 15"
+  },
+  {
+    "id": 15,
+    "type": "Geometry",
+    "question": "The area of this figure is 100 cm .2 What is its perimeter in centimeters? (The figure consists of four identical squares.)",
+    "options": [
+      "20 cm",
+      "25 cm",
+      "30 cm",
+      "40 cm",
+      "50 cm"
+    ],
+    "answer": 4,
+    "explanation": "A grade of C corresponds to scores from to"
+  },
+  {
+    "id": 16,
+    "type": "Algebra",
+    "question": "What is the value of the following expression? 1990 - 1980 + 1970 - 1960 + ⋯ - 20 + 10",
+    "options": [
+      "-990",
+      "-10",
+      "990",
+      "1000",
+      "1990"
+    ],
+    "answer": 3,
+    "explanation": "If the sixth were , equal opposite sums would force the pairs (10, 15), (11, 14), , making (12, 13) corner, so no two of them are opposite. Hence the sixth number is opposite. But the figure shows and"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "A straight concrete sidewalk is to be feet wide, 3 feet long, and 60 3 inches thick. How many cubic yards of concrete must a contractor order for the sidewalk if concrete must be ordered in a whole number of cubic yards?",
+    "options": [
+      "2",
+      "5",
+      "12",
+      "20",
+      "more than"
+    ],
+    "answer": 0,
+    "explanation": "A B C D E 4527 5724 5742 7245 7524 Small hint: The numbers split into four blocks of"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "Every corner of a rectangular prism is cut off by a straight slice through the three edges meeting at that corner, removing a small triangular piece at each of the eight corners. How many edges does the new figure have?",
+    "options": [
+      "24",
+      "30",
+      "36",
+      "42",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: The nine squares come in three types:"
+  },
+  {
+    "id": 19,
+    "type": "General",
+    "question": "There are 120 seats in a row. What is the fewest number of seats that must be occupied so the next person to be seated must sit next to someone?",
+    "options": [
+      "30",
+      "40",
+      "41",
+      "60",
+      "119"
+    ],
+    "answer": 1,
+    "explanation": "20"
+  },
+  {
+    "id": 20,
+    "type": "General",
+    "question": "The annual incomes of 1,000 largest income was entered on the computer as the means of the incorrect and actual data differ? families range from to $8200 $980,000. In error, the $98,000. In dollars, how much do",
+    "options": [
+      "$882",
+      "$980",
+      "$1078",
+      "$482,000",
+      "$882,000"
+    ],
+    "answer": 0,
+    "explanation": "Small hint: First convert"
+  },
+  {
+    "id": 21,
+    "type": "General",
+    "question": "A list of 8 numbers is formed by beginning with two given numbers. Each new number in the list is the product of the two previous numbers. Find the first number if the last three are . Express your answer as a common fraction. 16, 64, 1024 x x x x , , , , 16, 64, 1024 ?,",
+    "options": [
+      "1 64",
+      "1 4",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "General",
+    "question": "Several students are seated at a large circular table. They pass around a bag 100 pieces of candy. Each person receives the bag, takes one piece of containing candy, and then passes the bag to the next person. If Chris takes the first and the last piece of candy, then the number of students at the table could be",
+    "options": [
+      "10",
+      "11",
+      "19",
+      "20",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "30 A B C D E ¢"
+  },
+  {
+    "id": 23,
+    "type": "Probability & Counting",
+    "question": "The graph relates the distance traveled (in miles) to the time elapsed (in hours) on a trip taken by an experimental airplane. During which hour was the average speed of this airplane the largest?",
+    "options": [
+      "first",
+      "(0-1)",
+      "second",
+      "(1-2)",
+      "third"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "Three triangles and a diamond balance nine dots. Also, one triangle balances a diamond and a dot. How many dots will balance two diamonds?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "by their leading digit"
+  },
+  {
+    "id": 25,
+    "type": "General",
+    "question": "How many different patterns can be made by shading exactly two of the nine unit grid? Patterns that can be matched by flips and/or turns are not squares in a considered different. 3 × 3",
+    "options": [
+      "3",
+      "6",
+      "8",
+      "12",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Small hint: Chris takes piece 100"
+  }
+]

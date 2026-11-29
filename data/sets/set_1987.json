@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "General",
+    "question": "What is 0.4 + 0.02 + 0.006? Give your answer as a decimal.",
+    "options": [
+      "0.012",
+      "0.066",
+      "0.12",
+      "0.24",
+      "0.426"
+    ],
+    "answer": 4,
+    "explanation": "4 Big hint: Take"
+  },
+  {
+    "id": 2,
+    "type": "General",
+    "question": "What is 2 25 written as a decimal?",
+    "options": [
+      "0.008",
+      "0.08",
+      "0.8",
+      "1.25",
+      "12.5"
+    ],
+    "answer": 1,
+    "explanation": "25 written as a decimal? A B C D E 0.008 0.08 0.8 1.25 12.5 Small hint: Rewrite the fraction with a denominator of 100 Big hint: Multiply the numerator and denominator by"
+  },
+  {
+    "id": 3,
+    "type": "Geometry",
+    "question": "What is the value of 2(81 + 83 + 85 + 87 + 89 + 91 + 93 + 95 + 97 + 99)?",
+    "options": [
+      "1600",
+      "1650",
+      "1700",
+      "1750",
+      "1800"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: The smallest product is the most negative one, which comes from one negative and one positive factor Big hint: Pair the most negative number with the largest positive number Solution: A negative product comes from multiplying a negative number by a positive number, and it is most negative when both factors are largest in size. The most negative product is (-7)(3) = -21. Thus, the correct answer is B . 7. The large cube shown is made up of identical sized smaller cubes. For each face of"
+  },
+  {
+    "id": 4,
+    "type": "Geometry",
+    "question": "Martians measure angles in clerts. There are 500 clerts in a full circle. How many clerts are there in a right angle?",
+    "options": [
+      "90",
+      "100",
+      "125",
+      "180",
+      "250"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying top and bottom by gives"
+  },
+  {
+    "id": 5,
+    "type": "Geometry",
+    "question": "What is the area, in square meters, of the rectangular region shown? Give your answer as a decimal.",
+    "options": [
+      "0.088 m2",
+      "0.62 m2",
+      "0.88 m2",
+      "1.24 m2",
+      "4.22 m2"
+    ],
+    "answer": 0,
+    "explanation": "and A digits. B are at least 1, the sum is at least 9876 + 132 + 11 = 10,019, which At the other extreme, with the sum is 9876 + 932 + 91 = 10,899, still"
+  },
+  {
+    "id": 6,
+    "type": "Algebra",
+    "question": "What is the smallest product one could obtain by multiplying two numbers in the set {-7, -5, -1, 1, 3}?",
+    "options": [
+      "-35",
+      "-21",
+      "-15",
+      "-1",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "9 depends on the values of and A B Small hint: 9876 is already close to 10,000, so adding anything pushes the sum past The number it Big hint: Check the largest possible sum too, using A = B = 9 Solution: Since has"
+  },
+  {
+    "id": 7,
+    "type": "Geometry",
+    "question": "The large cube shown is made up of identical sized smaller cubes. For each face of 27 the large cube, the opposite face is shaded the same way. How many smaller cubes must have at least one face shaded?",
+    "options": [
+      "10",
+      "16",
+      "20",
+      "22",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "small cubes avoid every shaded square: the one hidden cube at the very Exactly center of the block; the two cubes at the centers of the edge-midpoints faces, whose only exposed square is that blank center; and the four cubes at the midpoints of the edges where a corners-and-center face meets the top or bottom face, since there each exposed square is a blank edge cell. Hence 27 - 7 = 20 cubes have at least one shaded face. Thus, the correct answer is C . 8. In the addition problem below, and A B are nonzero digits: 9876 A32 +B1 How many digits (not necessarily different) are in the sum of the three whole numbers? A B C D E"
+  },
+  {
+    "id": 8,
+    "type": "Probability & Counting",
+    "question": "In the addition problem below, and A B are nonzero digits: 9876 A32 +B1 How many digits (not necessarily different) are in the sum of the three whole numbers?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "9",
+      "depends on the values of"
+    ],
+    "answer": 1,
+    "explanation": "100 = 0.08. 3. What is the value of 2(81 + 83 + 85 + 87 + 89 + 91 + 93 + 95 + 97 + 99)? A B C D E 1600 1650 1700 1750 1800 Small hint: The ten numbers 81, 83, … , 99 are evenly spaced Big hint: Their average is 81 + 99"
+  },
+  {
+    "id": 9,
+    "type": "Algebra",
+    "question": "When finding the sum 1 2 + 1 3 + 1 4 + 1 5 + 1 6 + 1 7 , what is the least common denominator used?",
+    "options": [
+      "120",
+      "210",
+      "420",
+      "840",
+      "5040"
+    ],
+    "answer": 2,
+    "explanation": "7 less than each numerator is less than half its denominator, so each is and , 100 201 ,"
+  },
+  {
+    "id": 10,
+    "type": "General",
+    "question": "What is the value of 4(299) + 3(299) + 2(299) + 298?",
+    "options": [
+      "2889",
+      "2989",
+      "2991",
+      "2999",
+      "3009"
+    ],
+    "answer": 1,
+    "explanation": "16"
+  },
+  {
+    "id": 11,
+    "type": "Algebra",
+    "question": "The sum 1 2 + 7 1 3 + 2 5 1 19 is between which two values?",
+    "options": [
+      "and",
+      "10",
+      "1",
+      "10  2",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "11 and"
+  },
+  {
+    "id": 12,
+    "type": "Geometry",
+    "question": "What fraction of the large as a common fraction. by 12 rectangular region is shaded? Express your answer 18",
+    "options": [
+      "1 108",
+      "1 18",
+      "1 12",
+      "2 9",
+      "1 3"
+    ],
+    "answer": 2,
+    "explanation": "and"
+  },
+  {
+    "id": 13,
+    "type": "General",
+    "question": "Which of the following fractions has the largest value?",
+    "options": [
+      "3 7",
+      "4 9",
+      "17 35",
+      "100 201",
+      "151 301"
+    ],
+    "answer": 4,
+    "explanation": "16"
+  },
+  {
+    "id": 14,
+    "type": "General",
+    "question": "A computer can do 10,000 additions per second. How many additions can it do in one hour?",
+    "options": [
+      "million",
+      "6",
+      "million",
+      "36",
+      "million"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "type": "Number Theory",
+    "question": "A sale ad read: “Buy three tires at the regular price and get the fourth tire for ” Sam for a set of four tires at the sale. What was the regular price of one tire? Give paid $3. $240 your answer as a whole number of dollars.",
+    "options": [
+      "$59.25",
+      "$60",
+      "$70",
+      "$79",
+      "$80"
+    ],
+    "answer": 3,
+    "explanation": "27 = ≈ 55.6%, which rounds to 56%. 24. A multiple choice examination consists of questions. The scoring is"
+  },
+  {
+    "id": 16,
+    "type": "Probability & Counting",
+    "question": "Joyce made of her first 12 shots in the first three games of the basketball season, so 30 her seasonal shooting average was 40%. raised her seasonal shooting average to In her next game, she took 50%. How many of these 10 shots and 10 shots did she make?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "Small hint: If c answers are correct and are wrong, then w 5c - 2w = 48 Big hint: Try the largest possible : w ≤ 20 c 5c - 48 must be a nonnegative even number 2w, with c + Solution: be the number correct and the number wrong, so w 5c - 2w = 48. Then 2w = Let c 5c - 48, which requires to be even. c Trying c = 14 c + w = 25 > 20, would require still more answered questions. Trying w = 11, gives but too many; every larger even c = 12 c c + w = w = 6 gives and 18 ≤ 20, which works. So the maximum is"
+  },
+  {
+    "id": 17,
+    "type": "General",
+    "question": "Abby, Bret, Carl, and Dana are seated in a row of four seats numbered to 1",
+    "options": [],
+    "answer": 3,
+    "explanation": "35 100 201 151 301 Small hint: Compare each fraction to"
+  },
+  {
+    "id": 18,
+    "type": "General",
+    "question": "Half the people in a room left. One third of those remaining started to dance. There people who were not dancing. What was the original number of people in 12 were then the room?",
+    "options": [
+      "24",
+      "30",
+      "36",
+      "42",
+      "72"
+    ],
+    "answer": 2,
+    "explanation": "A B C D E"
+  },
+  {
+    "id": 19,
+    "type": "Geometry",
+    "question": "A calculator has a squaring key x2 that replaces the number currently displayed with its square. For example, if the display reads 003 and x2 is pressed, the display becomes , produce a displayed number greater than 500? If the display reads 002 009 . how many times must x2 be pressed to",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "9",
+      "250"
+    ],
+    "answer": 0,
+    "explanation": "So the sum lies between"
+  },
+  {
+    "id": 20,
+    "type": "Number Theory",
+    "question": "Consider the statement: “If a whole number is not prime, then the whole number n is not prime.” Which of the following values of shows this statement to be n n - 2 false?",
+    "options": [
+      "9",
+      "12",
+      "13",
+      "16",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "22"
+  },
+  {
+    "id": 21,
+    "type": "General",
+    "question": "Suppose n∗ means the reciprocal of , For example, n. 5 =∗ 1 n following four statements are true? How many of the 1 5 . (i) 3 +∗ 6 =∗ 9∗ (ii) 6 -∗ 4 =∗ 2∗ (iii) 2 ⋅∗ 6 =∗ 12∗ (iv) 10 ÷∗ 2 =∗ 5∗",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "type": "Geometry",
+    "question": "ABCD and CD = 3, is a rectangle, D is the center of the circle, and B is on the circle. If AD = 4 then the area of the shaded region is between which two values?",
+    "options": [
+      "4",
+      "and",
+      "5",
+      "5",
+      "and"
+    ],
+    "answer": 3,
+    "explanation": "ABCD and CD = 3, is a rectangle, D is the center of the circle, and B is on the circle. If AD = 4 then the area of the shaded region is between which two values? A B C D E"
+  },
+  {
+    "id": 23,
+    "type": "Probability & Counting",
+    "question": "Assume the adjoining chart shows the 1980 U.S. population, in millions, for each region by ethnic group. To the nearest percent, what percent of the U.S. Black population lived in the South? Give your answer without the percent sign. NE MW South West White Black Asian Other 42 5 1 1 52 5 1 1 57 15 1 2 35 2 3 4",
+    "options": [
+      "20%",
+      "25%",
+      "40%",
+      "56%",
+      "80%"
+    ],
+    "answer": 3,
+    "explanation": "Small hint: To disprove an “if ... then” statement, find a case where the “if” part holds but the “then” part fails Big hint: Look for n that is not prime while n - 2 is prime Solution: A counterexample needs not prime but n n - 2 prime. For n = 9, the number is not"
+  },
+  {
+    "id": 24,
+    "type": "Geometry",
+    "question": "A multiple choice examination consists of questions. The scoring is 20 +5 for each correct answer, -2 John’s score on the examination is could have answered correctly?",
+    "options": [],
+    "answer": 3,
+    "explanation": "Small hint: A small cube shows a shaded face only when one of its surface squares is shaded, so count the cubes that stay completely blank, beginning with the single hidden cube at the center of the block Big hint: Besides the hidden center cube, find the cubes whose every exposed square lands on a blank position, then subtract the number of blank cubes from"
+  },
+  {
+    "id": 25,
+    "type": "Probability & Counting",
+    "question": "Ten balls numbered to 1 are in a jar. Jack reaches into the jar and randomly removes 10 one of the balls. Then Jill reaches into the jar and randomly removes a different ball. What is the probability that the sum of the two numbers on the balls removed is even? Express your answer as a common fraction.",
+    "options": [
+      "4 9",
+      "9 19",
+      "1 2",
+      "10 19",
+      "5 9"
+    ],
+    "answer": 0,
+    "explanation": ""
+  }
+]
