@@ -181,6 +181,18 @@ button {
   width: 100%;
 }
 
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.history-heading h2 {
+  margin: 0;
+}
+
 .history-list {
   display: grid;
   gap: 8px;
