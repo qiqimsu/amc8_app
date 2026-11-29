@@ -24,6 +24,9 @@ Problem entries may include optional "hint" and "big_hint" strings alongside
 or absent.
 Problem types are read from the selected sets. Type filters start selected and
 can be adjusted before starting a test.
+Problem-level filters group problems by ID: 1-10, 11-20, 21-25, and Other.
+Each problem allows two answer attempts. A first incorrect attempt does not
+reveal the correct answer; it is shown after a second incorrect attempt.
 The quiz includes a four-operation calculator beside each problem. It can be
 shown or hidden with the quiz header control; its display is cleared when
 moving to the next problem.

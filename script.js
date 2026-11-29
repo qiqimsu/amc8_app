@@ -22,6 +22,7 @@ let currentIndex = 0;
 let currentRound = 1;
 let totalRounds = 1;
 let roundAnswers = [];
+let attemptsForCurrentProblem = 0;
 let elapsedSeconds = 0;
 let timerInterval = null;
 let roundStartTime = 0;
@@ -290,6 +291,15 @@ function getProblemType(problem) {
     : "General";
 }
 
+function getProblemLevel(problem) {
+  const problemId = Number(problem?.id);
+  if (!Number.isInteger(problemId)) return "other";
+  if (problemId >= 1 && problemId <= 10) return "1-10";
+  if (problemId > 10 && problemId <= 20) return "11-20";
+  if (problemId >= 21 && problemId <= 25) return "21-25";
+  return "other";
+}
+
 async function loadSetProblems(set) {
   if (setProblemCache.has(set.setId)) {
     return setProblemCache.get(set.setId);
@@ -390,8 +400,15 @@ document.getElementById("start-test").addEventListener("click", async () => {
   const selectedTypes = new Set(
     [...document.querySelectorAll("#type-selection input:checked")].map(input => input.value)
   );
+  const selectedLevels = new Set(
+    [...document.querySelectorAll("#level-selection input:checked")].map(input => input.value)
+  );
   if (selectedTypes.size === 0) {
     alert("Select at least one problem type.");
+    return;
+  }
+  if (selectedLevels.size === 0) {
+    alert("Select at least one problem level.");
     return;
   }
 
@@ -424,7 +441,10 @@ document.getElementById("start-test").addEventListener("click", async () => {
       return problems;
     }));
 
-    allProblems = results.flat().filter(problem => selectedTypes.has(getProblemType(problem)));
+    allProblems = results.flat().filter(problem =>
+      selectedTypes.has(getProblemType(problem)) &&
+      selectedLevels.has(getProblemLevel(problem))
+    );
     if (allProblems.length === 0) {
       alert("No problems match the selected types in the selected sets.");
       return;
@@ -454,6 +474,18 @@ document.getElementById("select-all-types").addEventListener("click", () => {
 
 document.getElementById("clear-all-types").addEventListener("click", () => {
   document.querySelectorAll("#type-selection input[type=checkbox]").forEach(input => {
+    input.checked = false;
+  });
+});
+
+document.getElementById("select-all-levels").addEventListener("click", () => {
+  document.querySelectorAll("#level-selection input[type=checkbox]").forEach(input => {
+    input.checked = true;
+  });
+});
+
+document.getElementById("clear-all-levels").addEventListener("click", () => {
+  document.querySelectorAll("#level-selection input[type=checkbox]").forEach(input => {
     input.checked = false;
   });
 });
@@ -495,6 +527,7 @@ function renderProblem() {
     return;
   }
 
+  attemptsForCurrentProblem = 0;
   clearCalculator();
   document.getElementById("round-indicator").textContent = `Round ${currentRound}/${totalRounds}`;
   document.getElementById("progress-indicator").textContent =
@@ -513,6 +546,7 @@ function renderProblem() {
     button.setAttribute("aria-pressed", "false");
   });
   document.getElementById("next-btn").classList.add("hidden");
+  document.getElementById("answer-feedback").textContent = "";
 
   const optionsList = document.getElementById("options-list");
   optionsList.innerHTML = "";
@@ -721,12 +755,24 @@ function handleAnswer(selectedIndex, selectedButton) {
   const buttons = [...document.querySelectorAll(".option-btn")];
   if (buttons[selectedIndex]?.disabled) return;
 
-  buttons.forEach(button => button.disabled = true);
   const correct = selectedIndex === problem.answer;
+  attemptsForCurrentProblem++;
+
+  if (!correct && attemptsForCurrentProblem === 1) {
+    selectedButton.classList.add("incorrect");
+    selectedButton.disabled = true;
+    document.getElementById("answer-feedback").textContent = "Incorrect. Try one more time.";
+    return;
+  }
+
+  buttons.forEach(button => button.disabled = true);
   selectedButton.classList.add(correct ? "correct" : "incorrect");
   if (!correct && buttons[problem.answer]) {
     buttons[problem.answer].classList.add("correct");
   }
+  document.getElementById("answer-feedback").textContent = correct
+    ? ""
+    : "Incorrect. The correct answer is shown.";
 
   roundAnswers.push({
     problem,

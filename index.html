@@ -61,6 +61,33 @@
         </div>
 
         <div class="card">
+          <h2>Problem levels</h2>
+          <p>Choose problem number ranges to include.</p>
+          <div class="type-actions">
+            <button id="select-all-levels" class="btn-link" type="button">Select all</button>
+            <button id="clear-all-levels" class="btn-link" type="button">Clear all</button>
+          </div>
+          <div id="level-selection" class="type-selection">
+            <label class="type-option">
+              <input type="checkbox" value="1-10" checked>
+              <span>Level 1 (Problems 1-10)</span>
+            </label>
+            <label class="type-option">
+              <input type="checkbox" value="11-20" checked>
+              <span>Level 2 (Problems 11-20)</span>
+            </label>
+            <label class="type-option">
+              <input type="checkbox" value="21-25" checked>
+              <span>Level 3 (Problems 21-25)</span>
+            </label>
+            <label class="type-option">
+              <input type="checkbox" value="other" checked>
+              <span>Other</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
           <h2>Test setup</h2>
           <label>Number of rounds
             <input id="round-count" type="number" min="1" max="10" value="1">
@@ -103,6 +130,7 @@
           <span id="question-type" class="badge"></span>
           <h2 id="question-text"></h2>
           <div id="options-list" class="options-list"></div>
+          <p id="answer-feedback" class="message" aria-live="polite"></p>
           <div class="support-actions">
             <button id="hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Hint</button>
             <button id="big-hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Big Hint</button>
