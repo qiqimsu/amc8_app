@@ -542,19 +542,21 @@ button {
     grid-column: auto;
   }
 
-  .quiz-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .calculator-card {
-    position: static;
-  }
-
   .history-item {
     grid-template-columns: 70px 1fr;
   }
 
   .quiz-header {
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 620px) {
+  .quiz-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-card {
+    position: static;
   }
 }
