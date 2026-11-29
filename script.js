@@ -320,6 +320,11 @@ document.getElementById("play-again-btn").addEventListener("click", () => {
   document.getElementById("start-test").click();
 });
 
+document.getElementById("new-training-btn").addEventListener("click", () => {
+  renderHistory();
+  showScreen("setup-screen");
+});
+
 document.getElementById("review-btn").addEventListener("click", () => {
   showScreen("review-screen");
   renderReview(document.getElementById("review-list"), roundAnswers);
