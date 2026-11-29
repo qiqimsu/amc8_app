@@ -24,6 +24,9 @@ let roundAnswers = [];
 let elapsedSeconds = 0;
 let timerInterval = null;
 let roundStartTime = 0;
+let calculatorExpression = "";
+let calculatorResultDisplayed = false;
+let calculatorErrorDisplayed = false;
 const setProblemCache = new Map();
 let typeLoadGeneration = 0;
 
@@ -471,6 +474,7 @@ function renderProblem() {
     return;
   }
 
+  clearCalculator();
   document.getElementById("round-indicator").textContent = `Round ${currentRound}/${totalRounds}`;
   document.getElementById("progress-indicator").textContent =
     `Problem ${currentIndex + 1}/${roundProblems.length}`;
@@ -504,6 +508,146 @@ function renderProblem() {
 SUPPORT_FIELDS.forEach(({ field, buttonId }) => {
   document.getElementById(buttonId).addEventListener("click", () => toggleSupport(field));
 });
+
+document.querySelector(".calculator-keypad").addEventListener("click", event => {
+  const button = event.target.closest("[data-calculator-key]");
+  if (button) handleCalculatorKey(button.dataset.calculatorKey);
+});
+
+function clearCalculator() {
+  calculatorExpression = "";
+  calculatorResultDisplayed = false;
+  calculatorErrorDisplayed = false;
+  renderCalculatorDisplay();
+}
+
+function renderCalculatorDisplay() {
+  const display = document.getElementById("calculator-display");
+  display.textContent = calculatorErrorDisplayed
+    ? "Error"
+    : calculatorExpression
+      ? calculatorExpression.replace(/\*/g, "×").replace(/\//g, "÷")
+      : "0";
+}
+
+function handleCalculatorKey(key) {
+  if (key === "clear") {
+    clearCalculator();
+    return;
+  }
+  if (key === "backspace") {
+    if (calculatorErrorDisplayed) {
+      clearCalculator();
+      return;
+    }
+    calculatorExpression = calculatorExpression.slice(0, -1);
+    calculatorResultDisplayed = false;
+    renderCalculatorDisplay();
+    return;
+  }
+  if (key === "equals") {
+    if (!calculatorExpression || calculatorErrorDisplayed) return;
+    try {
+      const result = evaluateCalculatorExpression(calculatorExpression);
+      calculatorExpression = String(Number(result.toPrecision(12)));
+      calculatorResultDisplayed = true;
+      calculatorErrorDisplayed = false;
+    } catch {
+      calculatorExpression = "";
+      calculatorResultDisplayed = true;
+      calculatorErrorDisplayed = true;
+    }
+    renderCalculatorDisplay();
+    return;
+  }
+
+  if (calculatorErrorDisplayed) clearCalculator();
+  if (calculatorResultDisplayed && (/^\d$/.test(key) || key === ".")) {
+    calculatorExpression = "";
+  }
+  calculatorResultDisplayed = false;
+  calculatorErrorDisplayed = false;
+
+  if (/^\d$/.test(key)) {
+    if (calculatorExpression.endsWith(")")) calculatorExpression += "*";
+    calculatorExpression += key;
+  } else if (key === ".") {
+    if (calculatorExpression.endsWith(")")) {
+      calculatorExpression += "*0.";
+    } else if (/[+\-*/]$/.test(calculatorExpression) || !calculatorExpression) {
+      calculatorExpression += "0.";
+    } else {
+      const currentNumber = calculatorExpression.match(/(\d*\.?\d*)$/)?.[1] || "";
+      if (!currentNumber.includes(".")) calculatorExpression += ".";
+    }
+  } else if (/^[+\-*/]$/.test(key)) {
+    if (!calculatorExpression && key !== "-") return;
+    if (/[*/]$/.test(calculatorExpression) && /[*/]$/.test(key)) {
+      calculatorExpression = calculatorExpression.slice(0, -1) + key;
+    } else {
+      calculatorExpression += key;
+    }
+  }
+  renderCalculatorDisplay();
+}
+
+function evaluateCalculatorExpression(expression) {
+  const tokens = expression.match(/\d+(?:\.\d*)?|\.\d+|[()+\-*/]/g) || [];
+  if (!tokens.length || tokens.join("") !== expression) throw new Error("Invalid expression");
+  let position = 0;
+
+  function parsePrimary() {
+    const token = tokens[position++];
+    if (token === "(") {
+      const value = parseExpression();
+      if (tokens[position++] !== ")") throw new Error("Unclosed parenthesis");
+      return value;
+    }
+    if (!token || !/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(token)) {
+      throw new Error("Expected a number");
+    }
+    return Number(token);
+  }
+
+  function parseUnary() {
+    if (tokens[position] === "+") {
+      position++;
+      return parseUnary();
+    }
+    if (tokens[position] === "-") {
+      position++;
+      return -parseUnary();
+    }
+    return parsePrimary();
+  }
+
+  function parseTerm() {
+    let value = parseUnary();
+    while (tokens[position] === "*" || tokens[position] === "/") {
+      const operator = tokens[position++];
+      const operand = parseUnary();
+      if (operator === "/" && operand === 0) throw new Error("Division by zero");
+      value = operator === "*" ? value * operand : value / operand;
+    }
+    return value;
+  }
+
+  function parseExpression() {
+    let value = parseTerm();
+    while (tokens[position] === "+" || tokens[position] === "-") {
+      const operator = tokens[position++];
+      const operand = parseTerm();
+      value = operator === "+" ? value + operand : value - operand;
+    }
+    return value;
+  }
+
+  const result = parseExpression();
+  if (position !== tokens.length || !Number.isFinite(result)) {
+    throw new Error("Invalid expression");
+  }
+  return result;
+}
 
 function toggleSupport(field) {
   const problem = roundProblems[currentIndex];

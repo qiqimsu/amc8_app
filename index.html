@@ -94,17 +94,43 @@
         <span id="timer">00:00</span>
         <span id="progress-indicator"></span>
       </header>
-      <article class="card question-card">
-        <span id="question-type" class="badge"></span>
-        <h2 id="question-text"></h2>
-        <div id="options-list" class="options-list"></div>
-        <div class="support-actions">
-          <button id="hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Hint</button>
-          <button id="big-hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Big Hint</button>
-          <button id="explanation-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Explanation</button>
-        </div>
-        <div id="support-content" class="support-content hidden" aria-live="polite"></div>
-      </article>
+      <div class="quiz-layout">
+        <article class="card question-card">
+          <span id="question-type" class="badge"></span>
+          <h2 id="question-text"></h2>
+          <div id="options-list" class="options-list"></div>
+          <div class="support-actions">
+            <button id="hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Hint</button>
+            <button id="big-hint-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Big Hint</button>
+            <button id="explanation-btn" class="btn-secondary support-btn" type="button" aria-pressed="false">Explanation</button>
+          </div>
+          <div id="support-content" class="support-content hidden" aria-live="polite"></div>
+        </article>
+        <aside class="card calculator-card" aria-label="Calculator">
+          <h2>Calculator</h2>
+          <output id="calculator-display" class="calculator-display" aria-live="polite">0</output>
+          <div class="calculator-keypad">
+            <button type="button" data-calculator-key="clear">C</button>
+            <button type="button" data-calculator-key="backspace" aria-label="Backspace">⌫</button>
+            <button type="button" data-calculator-key="/">÷</button>
+            <button type="button" data-calculator-key="*">×</button>
+            <button type="button" data-calculator-key="7">7</button>
+            <button type="button" data-calculator-key="8">8</button>
+            <button type="button" data-calculator-key="9">9</button>
+            <button type="button" data-calculator-key="-">−</button>
+            <button type="button" data-calculator-key="4">4</button>
+            <button type="button" data-calculator-key="5">5</button>
+            <button type="button" data-calculator-key="6">6</button>
+            <button type="button" data-calculator-key="+">+</button>
+            <button type="button" data-calculator-key="1">1</button>
+            <button type="button" data-calculator-key="2">2</button>
+            <button type="button" data-calculator-key="3">3</button>
+            <button type="button" data-calculator-key="equals">=</button>
+            <button type="button" data-calculator-key="0" class="calculator-zero">0</button>
+            <button type="button" data-calculator-key=".">.</button>
+          </div>
+        </aside>
+      </div>
       <button id="next-btn" class="btn-primary hidden" type="button">Next problem</button>
     </section>
 

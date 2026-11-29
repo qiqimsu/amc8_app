@@ -319,8 +319,72 @@ button {
   font-weight: 800;
 }
 
+.quiz-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  align-items: start;
+  gap: 20px;
+  width: 100%;
+}
+
 .question-card {
   width: 100%;
+}
+
+.calculator-card {
+  position: sticky;
+  top: 16px;
+  padding: 18px;
+}
+
+.calculator-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.calculator-display {
+  display: flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: flex-end;
+  overflow-wrap: anywhere;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #fff;
+  padding: 10px;
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.calculator-keypad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.calculator-keypad button {
+  min-height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #f8fafc;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.calculator-keypad button:hover {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.calculator-keypad button[data-calculator-key="equals"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.calculator-keypad .calculator-zero {
+  grid-column: span 2;
 }
 
 .badge {
@@ -476,6 +540,14 @@ button {
 
   .setup-grid .card:last-child {
     grid-column: auto;
+  }
+
+  .quiz-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-card {
+    position: static;
   }
 
   .history-item {
