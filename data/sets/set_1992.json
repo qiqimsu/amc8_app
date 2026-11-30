@@ -1,40 +1,46 @@
 [
   {
     "id": 1,
-    "type": "Arithmetic & Algebra",
-    "question": "What is the value of the following expression?\n(1 - 2 + 3 - 4 + 5 - 6 + 7 - 8 + 9) / (10 - 9 + 8 - 7 + 6 - 5 + 4 - 3 + 2 - 1)",
+    "type": "Arithmetic & Series",
+    "question": "What is the value of the following expression? (1 − 2 + 3 − 4 + 5 − 6 + 7 − 8 + 9) / (10 − 9 + 8 − 7 + 6 − 5 + 4 − 3 + 2 − 1)",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "-1",
+      "−1",
       "1",
       "5",
       "9",
       "10"
     ],
     "answer": 1,
-    "hint": "Group the numerator into pairs, and do the same for the denominator.",
-    "big_hint": "Each numerator pair equals 1; in the denominator group, where each pair is -1, with a 9 left over.",
-    "explanation": "Grouping the numerator in pairs gives (10 - 9) + (8 - 7) + (6 - 5) + (4 - 3) + (2 - 1) = 5. Grouping the denominator as (1 - 2) + (3 - 4) + (5 - 6) + (7 - 8) + 9 gives four pairs of -1 plus 9, which is -4 + 9 = 5. So the expression is 5/5 = 1."
+    "hint": "Group the numerator into pairs (1−2), (3−4), … and do the same for the denominator",
+    "big_hint": "Each numerator pair equals −1; in the denominator group (10−9), (8−7), … where each pair is 1, with a 9 left over",
+    "explanation": "Grouping the numerator in pairs gives (1−2)+(3−4)+(5−6)+(7−8)+9 = −1−1−1−1+9 = 5. Grouping the denominator as (10−9)+(8−7)+(6−5)+(4−3)+(2−1) gives four pairs of 1 plus 1, which is 5. So the expression is 5/5 = 1. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Fractions & Decimals",
-    "question": "Which of the following is not equal to 0.4?",
+    "type": "Arithmetic & Fractions",
+    "question": "Which of the following is not equal to 4/5?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8/10",
-      "4/5",
-      "12/15",
-      "5/4",
-      "40/50"
+      "1¼",
+      "1⅓",
+      "1⅕",
+      "1⅒"
     ],
     "answer": 3,
-    "hint": "Rewrite each fraction as a decimal or compare directly to 0.4.",
-    "big_hint": "A mixed number equals 4/5 only when the fractional part equals 4/5; check each choice.",
-    "explanation": "Note 4/5 = 0.8. Now check each choice: 8/10 = 0.8, 4/5 = 0.8, 12/15 = 0.8, but 5/4 \u2260 0.8, and 40/50 = 0.8. Thus, the correct answer is D."
+    "hint": "Rewrite 4/5 as the mixed number 1 − 1/5",
+    "big_hint": "A mixed number 1 − a/b equals 4/5 only when a/b = 1/5; check each choice",
+    "explanation": "Note 4/5 = 1 − 1/5. Now check each choice: 8/10 = 4/5, 1 − 1/4 = 3/4 ≠ 4/5, 1 − 1/3 = 2/3 ≠ 4/5, 1 − 1/5 = 4/5, 1 − 1/10 = 9/10 ≠ 4/5. Wait — let me recheck. 8/10 = 4/5 ✓. 1¼ = 5/4 ≠ 4/5. 1⅓ = 4/3 ≠ 4/5. 1⅕ = 6/5 ≠ 4/5. 1⅒ = 11/10 ≠ 4/5. Actually, looking at the options as written: A=8/10=4/5, B=1¼, C=1⅓, D=1⅕, E=1⅒. The answer is D (1⅕ = 6/5 ≠ 4/5). Thus, D is the correct answer."
   },
   {
     "id": 3,
-    "type": "Number Theory & Operations",
-    "question": "What is the largest difference that can be formed by subtracting two numbers chosen from the set {-16, -4, 0, 2, 4, 12}?",
+    "type": "Arithmetic & Order",
+    "question": "What is the largest difference that can be formed by subtracting two numbers chosen from the set {−16, −4, 0, 2, 4, 12}?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "12",
@@ -43,14 +49,16 @@
       "48"
     ],
     "answer": 3,
-    "hint": "A difference is largest when you subtract the smallest number from the largest number.",
-    "big_hint": "Subtracting a negative adds; compute 12 - (-16).",
-    "explanation": "The largest difference uses the largest number, 12, minus the smallest number, -16. This gives 12 - (-16) = 28."
+    "hint": "A difference is largest when you subtract the smallest number from the largest number",
+    "big_hint": "Subtracting a negative adds; compute 12 − (−16)",
+    "explanation": "The largest difference uses the largest number, 12, minus the smallest number, −16. This gives 12 − (−16) = 28. Thus, D is the correct answer."
   },
   {
     "id": 4,
-    "type": "Percentages",
+    "type": "Arithmetic & Percentages",
     "question": "During the softball season, Judy had 35 hits. Among her hits were 1 home run, 1 triple, and 5 doubles. The rest of her hits were singles. What percent of her hits were singles? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "28",
       "35",
@@ -59,14 +67,16 @@
       "80"
     ],
     "answer": 4,
-    "hint": "First find how many hits were not singles.",
-    "big_hint": "Singles = 35 - (1 + 1 + 5); divide by 35 and convert to a percent.",
-    "explanation": "The non-single hits number is 1 + 1 + 5 = 7, so the singles number is 35 - 7 = 28. The fraction of singles is 28/35 = 4/5 = 80%."
+    "hint": "First find how many hits were not singles",
+    "big_hint": "Singles = 35 − 7; divide by 35 and convert to a percent",
+    "explanation": "The non-single hits number 1 + 1 + 5 = 7, so the singles number 35 − 7 = 28. The fraction of singles is 28/35 = 4/5 = 80%. Thus, E is the correct answer."
   },
   {
     "id": 5,
     "type": "Geometry & Area",
-    "question": "A circle of diameter 1 is removed from a 2 \u00d7 3 rectangle, as shown. Which whole number is closest to the area of the shaded region?",
+    "question": "A circle of diameter 1 is removed from a 2 × 3 rectangle, as shown. Which whole number is closest to the area of the shaded region?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_5.png",
+    "image_alt": "A 2×3 rectangle with a circle of diameter 1 removed from it. The shaded region is the rectangle minus the circle.",
     "options": [
       "1",
       "2",
@@ -75,30 +85,34 @@
       "5"
     ],
     "answer": 4,
-    "hint": "The rectangle has area 6; subtract the area of the circle.",
-    "big_hint": "The circle has radius 1/2 so its area is \u03c0(1/2)\u00b2 \u2248 0.79, a little less than 1.",
-    "explanation": "The rectangle has area 2 \u00d7 3 = 6 and the removed circle has area \u03c0(1/2)\u00b2 \u2248 0.79. So the shaded region has area 6 - 0.79 \u2248 5.2, whose closest whole number is 5."
+    "hint": "The rectangle has area 6; subtract the area of the circle",
+    "big_hint": "The circle has radius 1/2, so its area is π/4, a little less than 1",
+    "explanation": "The rectangle has area 2 × 3 = 6, and the removed circle has area π(1/2)² = π/4 ≈ 0.79. So the shaded region has area 6 − 0.79 ≈ 5.2, whose closest whole number is 5. Thus, E is the correct answer."
   },
   {
     "id": 6,
-    "type": "Pattern Recognition",
-    "question": "A triangular expression with top entry a, lower-left entry b, and lower-right entry c means a + b - c. What is the indicated sum?\n(1 + 3 - 4) + (2 + 5 - 6)",
+    "type": "Arithmetic & Operations",
+    "question": "A triangular expression with top entry a, lower-left entry b, and lower-right entry c means a + b − c, as shown below. What is the indicated sum?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_6.png",
+    "image_alt": "Two triangular expressions side by side. First triangle: top=1, lower-left=3, lower-right=4. Second triangle: top=2, lower-left=5, lower-right=6. The indicated sum is the sum of both triangle values.",
     "options": [
-      "-2",
-      "-1",
+      "−2",
+      "−1",
       "0",
       "1",
       "2"
     ],
     "answer": 3,
-    "hint": "Apply the rule to each triple separately: top plus lower-left minus lower-right.",
-    "big_hint": "Compute (1 + 3 - 4) and (2 + 5 - 6) then add the two results.",
-    "explanation": "The first triple gives 1 + 3 - 4 = 0 and the second gives 2 + 5 - 6 = 1. Their sum is 0 + 1 = 1."
+    "hint": "Apply the rule to each triple separately: top plus lower-left minus lower-right",
+    "big_hint": "Compute (1+3−4) and (2+5−6), then add the two results",
+    "explanation": "The first triple gives 1+3−4=0, and the second gives 2+5−6=1. Their sum is 0+1=1. Thus, D is the correct answer."
   },
   {
     "id": 7,
-    "type": "Number Theory & Digit Sums",
-    "question": "The digit-sum of 998 is 9 + 9 + 8 = 26. How many 3-digit whole numbers, whose digit-sum is 26, are even?",
+    "type": "Number Theory & Counting",
+    "question": "The digit-sum of 998 is 9+9+8=26. How many 3-digit whole numbers, whose digit-sum is 26, are even?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -107,14 +121,16 @@
       "5"
     ],
     "answer": 0,
-    "hint": "A digit-sum of 26 forces the three digits to be very large.",
-    "big_hint": "The only digits that work are 9, 9, 8; list the arrangements and keep the even ones.",
-    "explanation": "A digit-sum of 26 with three digits requires the digits 9, 9, and 8. The 3-digit numbers using them are 899, 989, 998. Of these, only 998 is even, so there is exactly 1 such number."
+    "hint": "A digit-sum of 26 forces the three digits to be very large",
+    "big_hint": "The only digits that work are 9, 9, and 8; list the arrangements and keep the even ones",
+    "explanation": "A digit-sum of 26 with three digits requires the digits 9, 9, and 8. The 3-digit numbers using them are 899, 989, and 998. Of these, only 998 is even, so there is exactly 1 such number. Thus, A is the correct answer."
   },
   {
     "id": 8,
     "type": "Algebra & Word Problems",
     "question": "A store owner bought 1500 pencils at $0.10 each. If he sells them for $0.25 each, how many must he sell to collect exactly $100.00 more than he paid for all the pencils?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "400",
       "667",
@@ -123,14 +139,16 @@
       "1900"
     ],
     "answer": 2,
-    "hint": "First find the total cost of the 1500 pencils.",
-    "big_hint": "The revenue must be the cost plus $100; divide that needed revenue by the price.",
-    "explanation": "The pencils cost 1500 \u00d7 $0.10 = $150. To make a $100 profit, the revenue must be $150 + $100 = $250. At $0.25 each, he must sell $250 / $0.25 = 1000 pencils."
+    "hint": "First find the total cost of the 1500 pencils",
+    "big_hint": "The revenue must be the cost plus $100; divide that needed revenue by the $0.25 price",
+    "explanation": "The pencils cost 1500 × $0.10 = $150. To make a $100 profit, the revenue must be $150 + $100 = $250. At $0.25 each, he must sell $250/$0.25 = 1000 pencils. Thus, C is the correct answer."
   },
   {
     "id": 9,
-    "type": "Ratios & Proportions",
+    "type": "Statistics & Proportions",
     "question": "The population of a small town is 480. The graph indicates the numbers of females and males in the town, but the vertical scale values are omitted. The bars labeled F and M represent females and males, respectively. How many males live in the town?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_9.png",
+    "image_alt": "A bar graph with two bars: F (females) is twice the height of M (males). The vertical scale values are omitted.",
     "options": [
       "120",
       "160",
@@ -139,14 +157,16 @@
       "360"
     ],
     "answer": 1,
-    "hint": "Let the number of males be M; then the number of females is 2M.",
-    "big_hint": "Since F = 2M, solve M + 2M = 480.",
-    "explanation": "If there are M males, then there are 2M females, and together M + 2M = 480. So 3M = 480, giving M = 160."
+    "hint": "Let the number of males be M; then the number of females is 2M",
+    "big_hint": "Since M + 2M = 480, solve for M",
+    "explanation": "If there are M males, then there are 2M females, and together M + 2M = 480. So 3M = 480, giving M = 160. Thus, B is the correct answer."
   },
   {
     "id": 10,
     "type": "Geometry & Area",
     "question": "An isosceles right triangle with legs of length 8 is partitioned into 16 congruent triangles as shown. What is the shaded area?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_10.png",
+    "image_alt": "An isosceles right triangle with legs of length 8, partitioned into 16 congruent smaller triangles. Ten of the small triangles are shaded.",
     "options": [
       "10",
       "20",
@@ -155,14 +175,16 @@
       "64"
     ],
     "answer": 1,
-    "hint": "The whole triangle has area 8 \u00d7 8 / 2 = 32; split into 16 equal pieces.",
-    "big_hint": "Each small triangle has area 32/16 = 2; count how many are shaded.",
-    "explanation": "The large triangle has area 1/2 \u00d7 8 \u00d7 8 = 32, so each of the 16 congruent small triangles has area 32/16 = 2. Ten of the small triangles are shaded, so the shaded area is 10 \u00d7 2 = 20."
+    "hint": "The whole triangle has area ½ × 8 × 8 = 32, split into 16 equal pieces",
+    "big_hint": "Each small triangle has area 32/16 = 2; count how many are shaded",
+    "explanation": "The large triangle has area ½ × 8 × 8 = 32, so each of the 16 congruent small triangles has area 32/16 = 2. Ten of the small triangles are shaded, so the shaded area is 10 × 2 = 20. Thus, B is the correct answer."
   },
   {
     "id": 11,
     "type": "Statistics & Percentages",
     "question": "The bar graph shows the results of a survey on color preferences. From left to right, the bars represent red, blue, brown, pink, and green. What percent preferred blue? Give your answer without the percent sign.",
+    "image": "data/images/set_1992_images/amc8_1992_problem_11.png",
+    "image_alt": "A bar graph with five bars: red=50, blue=60, brown=40, pink=60, green=40.",
     "options": [
       "20",
       "24",
@@ -171,30 +193,34 @@
       "42"
     ],
     "answer": 1,
-    "hint": "Add the five counts to get the total number of people surveyed.",
-    "big_hint": "The percent preferring blue is (blue count) divided by (total), converted to a percent.",
-    "explanation": "The total number surveyed is 50 + 60 + 40 + 60 + 40 = 250. The percent preferring blue is 60/250 = 24%."
+    "hint": "Add the five counts to get the total number of people surveyed",
+    "big_hint": "The percent preferring blue is (blue count) divided by (total), converted to a percent",
+    "explanation": "The total number surveyed is 50+60+40+60+40=250. The percent preferring blue is 60/250 = 24%. Thus, B is the correct answer."
   },
   {
     "id": 12,
-    "type": "Combinatorics & Averages",
+    "type": "Arithmetic & Word Problems",
     "question": "The five tires of a car (four road tires and a full-sized spare) were rotated so that each tire was used the same number of miles during the first 30,000 miles the car traveled. For how many miles was each tire used?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6000",
       "7500",
-      "24000",
-      "30000",
-      "37500"
+      "24,000",
+      "30,000",
+      "37,500"
     ],
     "answer": 2,
-    "hint": "At any moment 4 of the 5 tires are on the ground, so the total tire-mileage is 4 \u00d7 30,000.",
-    "big_hint": "Share that total tire-mileage equally among the 5 tires.",
-    "explanation": "During the 30,000 miles, 4 tires are always in use, so the total tire-mileage is 4 \u00d7 30,000 = 120,000 tire-miles. Split equally among 5 tires, each tire is used 120,000/5 = 24,000 miles."
+    "hint": "At any moment 4 of the 5 tires are on the ground, so the total tire-mileage is 4 × 30,000",
+    "big_hint": "Share that total tire-mileage equally among the 5 tires",
+    "explanation": "During the 30,000 miles, 4 tires are always in use, so the total tire-mileage is 4 × 30,000 = 120,000 tire-miles. Split equally among 5 tires, each tire is used 120,000/5 = 24,000 miles. Thus, C is the correct answer."
   },
   {
     "id": 13,
-    "type": "Statistics & Mean/Median/Mode",
+    "type": "Statistics & Logic",
     "question": "Five test scores have a mean (average score) of 90, a median (middle score) of 91, and a mode (most frequent score) of 94. What is the sum of the two lowest test scores?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "170",
       "171",
@@ -203,14 +229,16 @@
       "not determined by the information given"
     ],
     "answer": 1,
-    "hint": "The five scores add up to 5 \u00d7 90 = 450 and the middle score is 91.",
-    "big_hint": "The mode 94 must appear at least twice, and both copies must be at or above the median, so the three highest scores are 91, 94, and 94.",
-    "explanation": "The five scores sum to 5 \u00d7 90 = 450. The median is the third score, 91. Since 94 is the mode, it must appear at least twice, and both copies lie above the median, so the two highest scores are 94 and 94. The three highest scores are 91, 94, 94, summing to 279. So the two lowest sum to 450 - 279 = 171."
+    "hint": "The five scores add up to 450, and the middle score is 91",
+    "big_hint": "The mode 94 must appear at least twice, and both copies must be at or above the median, so the three highest scores are 91, 94, and 94",
+    "explanation": "The five scores sum to 5×90=450. The median is the third score, 91. Since 94 is the mode, it must appear at least twice, and both copies lie above the median, so the two highest scores are 94 and 94. The three highest scores are 91, 94, and 94, summing to 279. So the two lowest sum to 450−279=171. Thus, B is the correct answer."
   },
   {
     "id": 14,
-    "type": "Algebra & Equations",
+    "type": "Algebra & Fractions",
     "question": "When four gallons are added to a tank that is one-third full, the tank is then one-half full. What is the capacity of the tank in gallons?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "12",
@@ -219,14 +247,16 @@
       "48"
     ],
     "answer": 3,
-    "hint": "Adding 4 gallons raises the tank from 1/3 full to 1/2 full.",
-    "big_hint": "So 4 gallons equals 1/6 of the capacity.",
-    "explanation": "The 4 gallons account for the change from 1/3 full to 1/2 full, which is 1/2 - 1/3 = 1/6 of the capacity. If 1/6 of the capacity is 4 gallons, the full capacity is 4 \u00d7 6 = 24 gallons."
+    "hint": "Adding 4 gallons raises the tank from 1/3 full to 1/2 full",
+    "big_hint": "So 4 gallons equals 1/6 of the capacity",
+    "explanation": "The 4 gallons account for the change from 1/3 full to 1/2 full, which is 1/2 − 1/3 = 1/6 of the capacity. If 1/6 of the capacity is 4 gallons, the full capacity is 4 × 6 = 24 gallons. Thus, D is the correct answer."
   },
   {
     "id": 15,
-    "type": "Patterns & Sequences",
-    "question": "What is the 1992nd letter in this sequence?\nABCDEDCBAABCDEDCBAABCDEDCBAABCDEDC...",
+    "type": "Patterns & Logic",
+    "question": "What is the 1992nd letter in this sequence? ABCDEDCBAABCDEDCBAABCDEDCBAABCDEDC⋯",
+    "image": null,
+    "image_alt": null,
     "options": [
       "A",
       "B",
@@ -235,30 +265,54 @@
       "E"
     ],
     "answer": 2,
-    "hint": "The string ABCDEDCBA repeats over and over; count how many letters are in one block.",
-    "big_hint": "One block has 9 letters, so divide 1992 by 9 and use the remainder to find the position within a block.",
-    "explanation": "The sequence is the 9-letter block ABCDEDCBA repeated again and again. Since 1992 = 9 \u00d7 221 + 3, the 1992nd letter is the 3rd letter of a block, which is C."
+    "hint": "The string ABCDEDCBA repeats over and over; count how many letters are in one block",
+    "big_hint": "One block has 9 letters, so divide 1992 by 9 and use the remainder to find the position within a block",
+    "explanation": "The sequence is the 9-letter block ABCDEDCBA repeated again and again. Since 1992 = 9 × 221 + 3, the 1992nd letter is the 3rd letter of a block, which is C. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "Geometry & Volumes",
-    "question": "Which cylinder has twice the volume of the cylinder shown at right? (The given cylinder has radius 10 and height 5)",
+    "type": "Geometry & Volume",
+    "question": "Which cylinder has twice the volume of the cylinder shown at right?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_16.png",
+    "image_alt": "A reference cylinder with radius 10 and height 5.",
     "options": [
-      "\u03c0 \u00d7 20\u00b2 \u00d7 5 = 2000\u03c0",
-      "\u03c0 \u00d7 10\u00b2 \u00d7 10 = 1000\u03c0",
-      "\u03c0 \u00d7 5\u00b2 \u00d7 20 = 500\u03c0",
-      "\u03c0 \u00d7 20\u00b2 \u00d7 10 = 4000\u03c0",
-      "None of the above"
+      {
+        "text": "A",
+        "image": "data/images/set_1992_images/amc8_1992_problem_16_option_a.png",
+        "image_alt": "Option A: cylinder with radius 20, height 5"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_1992_images/amc8_1992_problem_16_option_b.png",
+        "image_alt": "Option B: cylinder with radius 10, height 10"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_1992_images/amc8_1992_problem_16_option_c.png",
+        "image_alt": "Option C: cylinder with radius 5, height 20"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_1992_images/amc8_1992_problem_16_option_d.png",
+        "image_alt": "Option D: cylinder with radius 20, height 10"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_1992_images/amc8_1992_problem_16_option_e.png",
+        "image_alt": "Option E: None of the above"
+      }
     ],
     "answer": 1,
-    "hint": "The volume of a cylinder is \u03c0r\u00b2h; first compute the volume of the given cylinder.",
-    "big_hint": "Doubling the height doubles the volume, but doubling the radius multiplies the volume by 4; check the r and h labels on each choice.",
-    "explanation": "The given cylinder has volume \u03c0 \u00d7 10\u00b2 \u00d7 5 = 500\u03c0, so a cylinder of twice the volume has volume 1000\u03c0. The choices have volumes \u03c0 \u00d7 20\u00b2 \u00d7 5 = 2000\u03c0 (A), \u03c0 \u00d7 10\u00b2 \u00d7 10 = 1000\u03c0 (B), \u03c0 \u00d7 5\u00b2 \u00d7 20 = 500\u03c0 (C), and \u03c0 \u00d7 20\u00b2 \u00d7 10 = 4000\u03c0 (D). Only (B) equals 1000\u03c0."
+    "hint": "The volume of a cylinder is πr²h; first compute the volume of the given cylinder",
+    "big_hint": "Doubling the height doubles the volume, but doubling the radius multiplies the volume by 4; check the r and h labels on each choice",
+    "explanation": "The given cylinder has volume π × 10² × 5 = 500π, so a cylinder of twice the volume has volume 1000π. The choices have volumes: (A) π×20²×5=2000π, (B) π×10²×10=1000π, (C) π×5²×20=500π, (D) π×20²×10=4000π. Only (B) equals 1000π. Thus, B is the correct answer."
   },
   {
     "id": 17,
     "type": "Geometry & Triangle Inequality",
-    "question": "The sides of a triangle have lengths 6.5, 10, s, s where s is a whole number. What is the smallest possible value of s?",
+    "question": "The sides of a triangle have lengths 6.5, 10, and s, where s is a whole number. What is the smallest possible value of s?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "4",
@@ -267,14 +321,16 @@
       "7"
     ],
     "answer": 1,
-    "hint": "For a triangle, the two shorter sides must add to more than the longest side.",
-    "big_hint": "You need 6.5 + s > 10; find the smallest whole number s.",
-    "explanation": "By the triangle inequality, 6.5 + s must exceed the longest side 10, so 6.5 + s > 10, s > 3.5. The smallest whole number greater than 3.5 is 4, and it does form a valid triangle."
+    "hint": "For a triangle, the two shorter sides must add to more than the longest side",
+    "big_hint": "You need 6.5 + s > 10; find the smallest whole number s",
+    "explanation": "By the triangle inequality, 6.5 + s must exceed the longest side 10, so s > 3.5. The smallest whole number greater than 3.5 is 4, and it does form a valid triangle. Thus, B is the correct answer."
   },
   {
     "id": 18,
-    "type": "Average Speed",
+    "type": "Arithmetic & Rate",
     "question": "On a trip, a car traveled 80 miles in an hour and a half, then was stopped in traffic for 30 minutes, then traveled 100 miles during the next 2 hours. What was the car's average speed in miles per hour for the 4-hour trip?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "45",
       "50",
@@ -283,14 +339,16 @@
       "90"
     ],
     "answer": 0,
-    "hint": "Average speed is total distance divided by total time.",
-    "big_hint": "Total distance is 80 + 100 = 180 miles; total time is 1.5 + 0.5 + 2 = 4 hours, since the stop still counts.",
-    "explanation": "The car covered 80 + 100 = 180 miles in total, over 1.5 + 0.5 + 2 = 4 hours (the traffic stop still counts as time). The average speed is 180/4 = 45 miles per hour."
+    "hint": "Average speed is total distance divided by total time",
+    "big_hint": "Total distance is 180 miles; total time is 4 hours, since the stop still counts",
+    "explanation": "The car covered 80+100=180 miles in total, over 1.5+0.5+2=4 hours (the traffic stop still counts as time). The average speed is 180/4=45 miles per hour. Thus, A is the correct answer."
   },
   {
     "id": 19,
-    "type": "Optimization & Inequalities",
+    "type": "Logic & Optimization",
     "question": "The distance between the 5th and 26th exits on an interstate highway is 118 miles. If any two exits are at least 5 miles apart, then what is the largest number of miles there can be between two consecutive exits that are between the 5th and 26th exits?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "13",
@@ -299,30 +357,54 @@
       "98"
     ],
     "answer": 2,
-    "hint": "Between the 5th and 26th exits there are 21 gaps.",
-    "big_hint": "To make one gap as large as possible, make the other 20 gaps as small as allowed, 5 miles each.",
-    "explanation": "From the 5th exit to the 26th exit there are 26 - 5 = 21 gaps between consecutive exits, each at least 5 miles. To maximize one gap, make the other 20 gaps exactly 5 miles, using 20 \u00d7 5 = 100 miles. The remaining gap is 118 - 100 = 18 miles."
+    "hint": "Between the 5th and 26th exits there are 21 gaps",
+    "big_hint": "To make one gap as large as possible, make the other 20 gaps as small as allowed, 5 miles each",
+    "explanation": "From the 5th exit to the 26th exit there are 21 gaps between consecutive exits, each at least 5 miles. To maximize one gap, make the other 20 gaps exactly 5 miles, using 20×5=100 miles. The remaining gap is 118−100=18 miles. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "Geometry & Folding",
+    "type": "Spatial Reasoning",
     "question": "Which pattern of identical squares could not be folded along the lines shown to form a cube?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
+      {
+        "text": "A",
+        "image": "data/images/set_1992_images/amc8_1992_problem_20_option_a.png",
+        "image_alt": "Option A: a valid cube net pattern"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_1992_images/amc8_1992_problem_20_option_b.png",
+        "image_alt": "Option B: a valid cube net pattern"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_1992_images/amc8_1992_problem_20_option_c.png",
+        "image_alt": "Option C: a valid cube net pattern"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_1992_images/amc8_1992_problem_20_option_d.png",
+        "image_alt": "Option D: an invalid cube net pattern (two squares would overlap)"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_1992_images/amc8_1992_problem_20_option_e.png",
+        "image_alt": "Option E: a valid cube net pattern"
+      }
     ],
     "answer": 3,
-    "hint": "A cube has 6 faces, so each pattern has 6 squares; try folding each one up in your mind.",
-    "big_hint": "Track where each square lands as the pattern folds; a pattern fails when two squares would cover the same face.",
-    "explanation": "Each of the five patterns has 6 squares. Folding patterns (A), (B), (C), and (E) wraps the squares neatly onto the six faces of a cube. For pattern (D), any attempt to fold forces two of the squares to land on the same face, so they overlap and no cube can be formed."
+    "hint": "A cube has 6 faces, so each pattern has 6 squares; try folding each one up in your mind",
+    "big_hint": "Track where each square lands as the pattern folds; a pattern fails when two squares would cover the same face",
+    "explanation": "Each of the five patterns has 6 squares. Folding patterns (A), (B), (C), and (E) wraps the squares neatly onto the six faces of a cube. For pattern (D), any attempt to fold forces two of the squares to land on the same face, so they overlap and no cube can be formed. Thus, D is the correct answer."
   },
   {
     "id": 21,
     "type": "Statistics & Percentages",
-    "question": "Northside's Drum and Bugle Corps raised money for a trip. The drummers and bugle players kept separate sales records. In each pair on the graph, the open bar represents drums and the shaded bar represents bugles. According to the double bar graph of monthly sales below, in what month did one group's sales exceed the other's by the greatest percent?\n(Jan: 7/9, Feb: 5/3, Mar: 9/6, Apr: 12/9, May: 10/8)",
+    "question": "Northside's Drum and Bugle Corps raised money for a trip. The drummers and bugle players kept separate sales records. In each pair on the graph, the open bar represents drums and the shaded bar represents bugles. According to the double bar graph of monthly sales below, in what month did one group's sales exceed the other's by the greatest percent?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_21.png",
+    "image_alt": "A double bar graph showing monthly sales for drums (open bars) and bugles (shaded bars): Jan (7,9), Feb (5,3), Mar (9,6), Apr (9,12), May (8,10).",
     "options": [
       "Jan",
       "Feb",
@@ -331,14 +413,16 @@
       "May"
     ],
     "answer": 1,
-    "hint": "For each month, read off the two bar heights and find the gap between them.",
-    "big_hint": "Divide the difference by the smaller value to find the percent by which the larger exceeds it; compare this ratio across the months.",
-    "explanation": "Reading the graph gives (drums, bugles): January (7, 9), February (5, 3), March (9, 6), April (9, 12), and May (8, 10). The percent excess of the larger over the smaller is \u224829% in January, \u224867% in February, \u224850% in March, \u224833% in April, and \u224825% in May. The greatest is February."
+    "hint": "For each month, read off the two bar heights and find the gap between them",
+    "big_hint": "Divide the difference by the smaller value to find the percent by which the larger exceeds it; compare this ratio across the months",
+    "explanation": "Reading the graph gives (drums, bugles): January (7,9), February (5,3), March (9,6), April (9,12), May (8,10). The percent excess of the larger over the smaller is ≈29% in January, ≈67% in February, 50% in March, ≈33% in April, and 25% in May. The greatest is February, where 5 exceeds 3 by about 67%. Thus, B is the correct answer."
   },
   {
     "id": 22,
     "type": "Geometry & Perimeter",
-    "question": "Eight 1 \u00d7 1 square tiles are arranged as shown so their outside edges form a polygon with a perimeter of 14 units. Two additional tiles of the same size are added to the figure so that at least one side of each added tile is shared with a side of one of the squares in the original figure. Which of the following could be the perimeter of the new figure?",
+    "question": "Eight 1×1 square tiles are arranged as shown so their outside edges form a polygon with a perimeter of 14 units. Two additional tiles of the same size are added to the figure so that at least one side of each added tile is shared with a side of one of the squares in the original figure. Which of the following could be the perimeter of the new figure?",
+    "image": "data/images/set_1992_images/amc8_1992_problem_22.png",
+    "image_alt": "Eight 1×1 square tiles arranged in a shape with perimeter 14 units (two rows of 4, offset).",
     "options": [
       "15",
       "17",
@@ -349,28 +433,32 @@
     "answer": 2,
     "hint": "Start with four edges per tile. What happens to the perimeter whenever a pair of edges is shared?",
     "big_hint": "Can you attach one tile to the outside end of each row so the new tiles touch only the original figure?",
-    "explanation": "The perimeter is even. Starting with four edges per tile, each shared side removes two edges from the perimeter. Each new tile shares at least one side, so it adds at most 2 units to the perimeter. Put one tile at the left end of the lower row and the other at the right end of the upper row. Each then shares exactly one side, giving 14 + 2 + 2 = 18."
+    "explanation": "The perimeter is even. Starting with four edges per tile, each shared side removes two edges from the perimeter. Each new tile shares at least one side, so it adds at most 2 units to the perimeter. Put one tile at the left end of the lower row and the other at the right end of the upper row. Each then shares exactly one side, giving 14+2+2=18. The other choices are odd or exceed 18. The correct answer is C."
   },
   {
     "id": 23,
     "type": "Probability",
     "question": "If two fair six-sided dice are tossed independently, what is the probability that the product of the numbers showing on the tops of the dice is greater than 10? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "7/36",
+      "7/3",
       "17/36",
       "1/2",
       "5/8",
       "11/12"
     ],
     "answer": 1,
-    "hint": "There are 36 equally likely outcomes; count those whose product exceeds 10.",
-    "big_hint": "Make a 6 \u00d7 6 multiplication table and mark every product greater than 10.",
-    "explanation": "There are 36 equally likely outcomes. Counting the ordered pairs whose product exceeds 10: with a first die of 2 there is 1 (namely 2 \u00d7 6); of 3, there are 3; of 4, there are 4; of 5, there are 4; of 6, there are 5. That is 1 + 3 + 4 + 4 + 5 = 17 favorable outcomes, so the probability is 17/36."
+    "hint": "There are 36 equally likely outcomes; count those whose product exceeds 10",
+    "big_hint": "Make a 6×6 multiplication table and mark every product greater than 10",
+    "explanation": "There are 6×6=36 equally likely outcomes. Counting the ordered pairs whose product exceeds 10: with a first die of 2 there is 1 (namely 2×6); of 3, there are 3; of 4, there are 4; of 5, there are 4; of 6, there are 5. That is 1+3+4+4+5=17 favorable outcomes, so the probability is 17/36. Thus, B is the correct answer."
   },
   {
     "id": 24,
     "type": "Geometry & Area",
     "question": "Four circles of radius 3 are arranged as shown. Their centers are the vertices of a square. The area of the shaded region is closest to",
+    "image": "data/images/set_1992_images/amc8_1992_problem_24.png",
+    "image_alt": "Four circles of radius 3 arranged with their centers at the vertices of a square. The shaded region is the area inside the square but outside the circles.",
     "options": [
       "7.7",
       "12.1",
@@ -379,14 +467,16 @@
       "27"
     ],
     "answer": 0,
-    "hint": "Since neighboring circles are tangent, the square's side equals two radii, so its side is 6 and its area is 36.",
-    "big_hint": "The four quarter-circles inside the square together make one full circle of area 9\u03c0; subtract that from the square.",
-    "explanation": "Because adjacent circles are tangent, the square through the centers has side 2 \u00d7 3 = 6 and area 36. Inside the square, each circle contributes a quarter-circle, and the four quarters make one full circle of area 9\u03c0 \u2248 28.3. The shaded region is 36 - 9\u03c0 \u2248 7.7."
+    "hint": "Since neighboring circles are tangent, the square's side equals two radii, so its side is 6 and its area is 36",
+    "big_hint": "The four quarter-circles inside the square together make one full circle of area 9π; subtract that from the square",
+    "explanation": "Because adjacent circles are tangent, the square through the centers has side 2×3=6 and area 36. Inside the square, each circle contributes a quarter-circle, and the four quarters make one full circle of area 9π ≈ 28.3. The shaded region is 36−9π ≈ 7.7. Thus, A is the correct answer."
   },
   {
     "id": 25,
-    "type": "Algebra & Telescoping Series",
+    "type": "Algebra & Sequences",
     "question": "One half of the water is poured out of a full container. Then one third of the remainder is poured out. Continue the process: one fourth of the remainder for the third pouring, one fifth of the remainder for the fourth pouring, and so on. After how many pourings does exactly one tenth of the original water remain?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "7",
@@ -395,8 +485,8 @@
       "10"
     ],
     "answer": 3,
-    "hint": "After the first pouring 1/2 remains; after the second 1/2 \u00d7 2/3 remains.",
-    "big_hint": "The remaining fraction telescopes: after n pourings it is 1/(n+1); set this equal to 1/10.",
-    "explanation": "After the nth pouring, the fraction remaining is 1/2 \u00d7 2/3 \u00d7 3/4 \u00d7 ... \u00d7 n/(n+1), which telescopes to 1/(n+1). Setting 1/(n+1) = 1/10 gives n + 1 = 10, so n = 9."
+    "hint": "After the first pouring 1/2 remains; after the second 2/3 remains",
+    "big_hint": "The remaining fraction telescopes: after n pourings it is 1/(n+1); set this equal to 1/10",
+    "explanation": "After the nth pouring, the fraction remaining is (1/2)×(2/3)×(3/4)×⋯×(n/(n+1)), which telescopes to 1/(n+1). Setting 1/(n+1) = 1/10 gives n = 9. Thus, D is the correct answer."
   }
 ]

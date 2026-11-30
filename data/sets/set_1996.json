@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Number Theory",
+    "type": "Number Theory & Factors",
     "question": "How many positive factors of 36 are also multiples of 4?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "3",
@@ -11,30 +13,34 @@
       "6"
     ],
     "answer": 1,
-    "hint": "List the positive factors of 36.",
-    "big_hint": "Among those factors, keep only the ones divisible by 4.",
-    "explanation": "The positive factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36. Of these, only 4, 12, and 36 are multiples of 4. Thus, the correct answer is B."
+    "hint": "List the positive factors of 36",
+    "big_hint": "Among those factors, keep only the ones divisible by 4",
+    "explanation": "The positive factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36. Of these, only 4, 12, and 36 are multiples of 4. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Arithmetic Operations",
-    "question": "Jos\u00e9, Thuy, and Kareem each start with the number 10. Jos\u00e9 subtracts 2 from the number, doubles his answer, and then adds 1. Thuy doubles the number, subtracts 1 from her answer, and then adds 2. Kareem subtracts 1 from the number, adds 2 to his answer, and then doubles the result. Who gets the largest final answer?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "José, Thuy, and Kareem each start with the number 10. José subtracts 1 from the number, doubles his answer, and then adds 2. Thuy doubles the number, subtracts 1 from her answer, and then adds 2. Kareem subtracts 1 from the number, adds 2 to his answer, and then doubles the result. Who gets the largest final answer?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "Jos\u00e9",
+      "José",
       "Thuy",
       "Kareem",
-      "Jos\u00e9 and Thuy",
+      "José and Thuy",
       "Thuy and Kareem"
     ],
     "answer": 2,
-    "hint": "Work out each person's three steps in order, beginning with 10.",
-    "big_hint": "The order of the steps matters; notice who doubles last, so the number they added also gets doubled.",
-    "explanation": "Starting from 10: Jos\u00e9 computes ((10-2)\u00d72)+1 = 17. Thuy computes (10\u00d72-1)+2 = 21. Kareem computes ((10-1)+2)\u00d72 = 22. Kareem doubles last, so the number he adds is doubled too, giving the largest result. Thus, the correct answer is C."
+    "hint": "Work out each person's three steps in order, beginning with 10",
+    "big_hint": "The order of the steps matters; notice who doubles last, so the 2 they added also gets doubled",
+    "explanation": "Starting from 10: José computes 10−1=9, 9×2=18, 18+2=20. Thuy computes 10×2=20, 20−1=19, 19+2=21. Kareem computes 10−1=9, 9+2=11, 11×2=22. Kareem doubles last, so the 2 he adds is doubled too, giving the largest result. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "Geometry - Grid",
+    "type": "Arithmetic & Patterns",
     "question": "The 64 whole numbers from 1 through 64 are written, one per square, on a checkerboard (an 8 by 8 array of 64 squares). The first 8 numbers are written in order across the first row, the next 8 across the second row, and so on. After all 64 numbers are written, what is the sum of the numbers in the four corners?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "130",
       "131",
@@ -43,46 +49,52 @@
       "134"
     ],
     "answer": 0,
-    "hint": "The first row holds 1 through 8; the last row holds 57 through 64.",
-    "big_hint": "The four corners are the first and last numbers of the top row and of the bottom row.",
-    "explanation": "The first row is 1, 2, ..., 8 and the last row is 57, 58, ..., 64. The four corners are 1, 8, 57, 64. Their sum is 1 + 8 + 57 + 64 = 130. Thus, the correct answer is A."
+    "hint": "The first row holds 1 through 8; the last row holds 57 through 64",
+    "big_hint": "The four corners are the first and last numbers of the top row and of the bottom row",
+    "explanation": "The first row is 1, 2, …, 8 and the last row is 57, 58, …, 64. The four corners are 1, 8, 57, and 64. Their sum is 1 + 8 + 57 + 64 = 130. Thus, A is the correct answer."
   },
   {
     "id": 4,
-    "type": "Fractions",
-    "question": "What is the value of the following expression? Express your answer as a common fraction.\n(3 + 6 + 9 + ... + 51) / (2 + 4 + 6 + ... + 34)",
+    "type": "Arithmetic & Series",
+    "question": "What is the value of the following expression? Express your answer as a common fraction. (3 + 6 + 9 + ⋯ + 51) / (2 + 4 + 6 + ⋯ + 34)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/3",
-      "3/2",
       "2/3",
-      "3/17",
-      "3/34"
+      "3/2",
+      "17/3",
+      "34/3"
     ],
-    "answer": 1,
-    "hint": "Factor 3 out of the numerator and 2 out of the denominator.",
-    "big_hint": "Both sums become the same multiple of (1 + 2 + ... + 17).",
-    "explanation": "The numerator is 3(1 + 2 + ... + 17) and the denominator is 2(1 + 2 + ... + 17). The common factor cancels, leaving 3/2. Thus, the correct answer is B."
+    "answer": 2,
+    "hint": "Factor 3 out of the numerator and 2 out of the denominator",
+    "big_hint": "Both sums become the same multiple of (1 + 2 + ⋯ + 17)",
+    "explanation": "The numerator is 3(1 + 2 + ⋯ + 17) and the denominator is 2(1 + 2 + ⋯ + 17). The common factor (1+2+⋯+17) cancels, leaving 3/2. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Number Line",
+    "type": "Number Line & Inequalities",
     "question": "The letters P, Q, R, S, T represent numbers located on the number line as shown. Which of the following expressions represents a negative number?",
+    "image": "data/images/set_1996_images/amc8_1996_problem_5.png",
+    "image_alt": "A number line with points P and Q to the left of 0 (negative) and points R, S, T to the right of 0 (positive).",
     "options": [
-      "P - Q",
-      "P \u00b7 Q",
-      "(P \u00b7 Q) / R",
-      "(P \u00b7 Q) / S",
+      "P − Q",
+      "P · Q",
+      "P · QS",
+      "(P · Q) / R",
       "R / (S + T)"
     ],
     "answer": 0,
-    "hint": "From the number line, P and Q are negative while R, S, and T are positive.",
-    "big_hint": "A product or quotient is negative only with an odd number of negative factors; check each choice.",
-    "explanation": "From the number line, P and Q are negative and R, S, T are positive. Then P\u00b7Q is positive; (P\u00b7Q)/R has two negative factors so it is positive; (P\u00b7Q)/S is positive; and R/(S+T) is positive. Since P-Q involves subtracting a more negative number from a less negative one, P-Q is negative. Thus, the correct answer is A."
+    "hint": "From the number line, P and Q are negative while R, S, T are positive",
+    "big_hint": "A product or quotient is negative only with an odd number of negative factors; check each choice",
+    "explanation": "From the number line, P and Q are negative and R, S, T are positive. Then P·Q is positive; P·QS has two negative factors, so it is positive; (P·Q)/R is positive; and R/(S+T) is positive. Since P is to the left of Q, P − Q is negative. Thus, A is the correct answer."
   },
   {
     "id": 6,
-    "type": "Optimization",
-    "question": "What is the smallest result that can be obtained by the following process?\n\u2022 Choose three different numbers from the set {3, 5, 7, 11, 13, 17}.\n\u2022 Add two of these numbers.\n\u2022 Multiply their sum by the third number.",
+    "type": "Arithmetic & Optimization",
+    "question": "What is the smallest result that can be obtained by the following process? Choose three different numbers from the set {3, 5, 7, 11, 13, 17}. Add two of these numbers. Multiply their sum by the third number.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "15",
       "30",
@@ -91,14 +103,16 @@
       "56"
     ],
     "answer": 2,
-    "hint": "To keep the result small, use the three smallest numbers 3, 5, and 7.",
-    "big_hint": "The smallest number should be the multiplier, since it scales the sum the least.",
-    "explanation": "Use the three smallest numbers 3, 5, 7. The choices are 3(5+7) = 36, 5(3+7) = 50, 7(3+5) = 56. Making the smallest number the multiplier gives the least result, 36. Thus, the correct answer is C."
+    "hint": "To keep the result small, use the three smallest numbers 3, 5, and 7",
+    "big_hint": "The smallest number should be the multiplier, since it scales the sum the least",
+    "explanation": "Use the three smallest numbers 3, 5, and 7. The choices are 3(5+7)=36, 5(3+7)=50, and 7(3+5)=56. Making the smallest number the multiplier gives the least result, 36. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Exponential Growth",
+    "type": "Algebra & Exponential Growth",
     "question": "Brent has goldfish that quadruple (become four times as many) every month, and Gretel has goldfish that double every month. If Brent has 4 goldfish at the same time that Gretel has 128 goldfish, then in how many months from that time will they have the same number of goldfish?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
@@ -109,12 +123,14 @@
     "answer": 1,
     "hint": "How many times as many fish does Gretel have at the start?",
     "big_hint": "How does the ratio of Gretel's fish count to Brent's change from one month to the next?",
-    "explanation": "Gretel starts with 128 \u00f7 4 = 32 times as many fish as Brent. Each month Brent's population quadruples while Gretel's doubles, so the ratio of Gretel's count to Brent's is cut in half. Since 32 = 2^5, the ratio first reaches 1 after 5 months. The correct answer is B."
+    "explanation": "Gretel starts with 128÷4 = 32 times as many fish as Brent. Each month Brent's population quadruples while Gretel's doubles, so the ratio of Gretel's count to Brent's is cut in half. Since 32 = 2⁵, the ratio first reaches 1 after 5 months. The correct answer is B."
   },
   {
     "id": 8,
-    "type": "Geometry - Distance",
+    "type": "Geometry & Distance",
     "question": "Points A and B are 10 units apart. Points B and C are 4 units apart. Points C and D are 3 units apart. If A and D are as close as possible, how many units apart are they?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "3",
@@ -123,14 +139,16 @@
       "17"
     ],
     "answer": 1,
-    "hint": "Place all the points on one line so that C and D are pulled back toward A.",
-    "big_hint": "With everything collinear, AD = AB - BC - CD.",
-    "explanation": "The distance is smallest when the points are collinear with C and D toward A. Take A = 0, B = 10, C = 6, D = 3. Then AD = 10 - 4 - 3 = 3. Thus, the correct answer is B."
+    "hint": "Place all the points on one line so that C and D are pulled back toward A",
+    "big_hint": "With everything collinear, AD = AB − BC − CD",
+    "explanation": "The distance is smallest when the points are collinear with C and D toward A. Then AD = AB − BC − CD = 10 − 4 − 3 = 3. Thus, B is the correct answer."
   },
   {
     "id": 9,
-    "type": "Algebra",
+    "type": "Algebra & Reciprocals",
     "question": "If 5 times a number is 2, what is 100 times the reciprocal of the number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2.5",
       "40",
@@ -139,14 +157,16 @@
       "500"
     ],
     "answer": 3,
-    "hint": "The number satisfies 5n = 2 so n = 2/5.",
-    "big_hint": "The reciprocal of 2/5 is 5/2; multiply it by 100.",
-    "explanation": "The number is n = 2/5, whose reciprocal is 5/2. Then 100 \u00d7 (5/2) = 250. Thus, the correct answer is D."
+    "hint": "The number satisfies 5n = 2, so n = 2/5",
+    "big_hint": "The reciprocal of 2/5 is 5/2; multiply it by 100",
+    "explanation": "The number is 2/5, whose reciprocal is 5/2. Then 100 · 5/2 = 250. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "Fractions - Word Problem",
+    "type": "Algebra & Word Problems",
     "question": "When Walter drove up to the gasoline pump, he noticed that his gasoline tank was 1/8 full. He purchased 7.5 gallons of gasoline for $10. With this additional gasoline, his gasoline tank was then 5/8 full. How many gallons of gasoline does his tank hold when full?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8.75",
       "10",
@@ -155,30 +175,34 @@
       "22.5"
     ],
     "answer": 3,
-    "hint": "Going from 1/8 to 5/8 full is an increase of 4/8 = 1/2 of a tank.",
-    "big_hint": "If half a tank is 7.5 gallons, double it for a full tank.",
-    "explanation": "The increase is (5/8 - 1/8) = 4/8 = 1/2 of a tank, which equals 7.5 gallons. So a full tank holds 2 \u00d7 7.5 = 15 gallons. Thus, the correct answer is D."
+    "hint": "Going from 1/8 to 5/8 full is an increase of 1/2 of a tank",
+    "big_hint": "If half a tank is 7.5 gallons, double it for a full tank",
+    "explanation": "The increase is 5/8 − 1/8 = 1/2 of a tank, which equals 7.5 gallons. So a full tank holds 2 × 7.5 = 15 gallons. Thus, D is the correct answer."
   },
   {
     "id": 11,
-    "type": "Scientific Notation",
-    "question": "Let x be the number 0.000...001 where there are 1996 zeros after the decimal point. Which of the following expressions represents the largest number?",
+    "type": "Arithmetic & Comparing Numbers",
+    "question": "Let x be the number 0.000…00001 where there are 1996 zeros after the decimal point. Which of the following expressions represents the largest number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3 + x",
-      "3 - x",
-      "3 \u00b7 x",
+      "3 − x",
+      "3 · x",
       "3 / x",
       "x / 3"
     ],
     "answer": 3,
-    "hint": "x is a tiny positive number, just above 0.",
-    "big_hint": "Dividing 3 by a tiny number gives a huge result, while the other choices stay near 3 or near 0.",
-    "explanation": "Since x is a very small positive number, 3+x and 3-x are near 3, while 3\u00b7x is near 0. But 3/x is 3 followed by 1997 zeros, far larger than any other choice. Thus, the correct answer is D."
+    "hint": "x is a tiny positive number, just above 0",
+    "big_hint": "Dividing 3 by a tiny number gives a huge result, while the other choices stay near 3 or near 0",
+    "explanation": "Since x is a very small positive number, 3+x and 3−x are near 3, while 3·x and x/3 are near 0. But 3/x is 3 followed by 1997 zeros (approximately 10¹⁹⁹⁷), far larger than any other choice. Thus, D is the correct answer."
   },
   {
     "id": 12,
-    "type": "Average",
+    "type": "Statistics & Averages",
     "question": "What number should be removed from the list 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 so that the average of the remaining numbers is 6.1?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
@@ -187,14 +211,16 @@
       "8"
     ],
     "answer": 1,
-    "hint": "The eleven numbers add up to 66.",
-    "big_hint": "Ten numbers averaging 6.1 must total 61; find what was removed.",
-    "explanation": "The sum of 1 through 11 is 66. For ten numbers to average 6.1, their sum must be 10 \u00d7 6.1 = 61. So the removed number is 66 - 61 = 5. Thus, the correct answer is B."
+    "hint": "The eleven numbers add up to 66",
+    "big_hint": "Ten numbers averaging 6.1 must total 61; find what was removed",
+    "explanation": "The sum of 1 through 11 is 66. For ten numbers to average 6.1, their sum must be 10 × 6.1 = 61. So the removed number is 66 − 61 = 5. Thus, B is the correct answer."
   },
   {
     "id": 13,
-    "type": "Percent Growth",
-    "question": "In the fall of 1996, a total of 800 students participated in an annual school clean-up day. The organizers of the event expect that in each of the years 1997 and 1998, participation will increase by 50% over the previous year. How many participants do the organizers expect in the fall of 1999?",
+    "type": "Arithmetic & Percentages",
+    "question": "In the fall of 1996, a total of 800 students participated in an annual school clean-up day. The organizers of the event expect that in each of the years 1997, 1998, and 1999, participation will increase by 50% over the previous year. How many participants do the organizers expect in the fall of 1999?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1200",
       "1500",
@@ -203,14 +229,16 @@
       "2700"
     ],
     "answer": 4,
-    "hint": "A 50% increase multiplies the number by 1.5.",
-    "big_hint": "Apply the factor 1.5 three times, for 1997, 1998, and 1999.",
-    "explanation": "Each year multiplies the count by 1.5. So 800 \u2192 1200 \u2192 1800 \u2192 2700 participants are expected in 1999. Thus, the correct answer is E."
+    "hint": "A 50% increase multiplies the number by 1.5",
+    "big_hint": "Apply the factor 1.5 three times, for 1997, 1998, and 1999",
+    "explanation": "Each year multiplies the count by 1.5. So 800 × 1.5³ = 800 × 3.375 = 2700 participants are expected in 1999. Thus, E is the correct answer."
   },
   {
     "id": 14,
-    "type": "Logic - Digit Puzzle",
+    "type": "Number Theory & Logic",
     "question": "Six different digits from the set {1, 2, 3, 4, 5, 6, 7, 8, 9} are placed in the squares in the figure shown so that the sum of the entries in the vertical column is 23 and the sum of the entries in the horizontal row is 12. What is the sum of the six digits used?",
+    "image": "data/images/set_1996_images/amc8_1996_problem_14.png",
+    "image_alt": "A cross-shaped figure with 6 squares: a vertical column of 3 squares and a horizontal row of 3 squares sharing the center square.",
     "options": [
       "27",
       "29",
@@ -219,14 +247,16 @@
       "35"
     ],
     "answer": 1,
-    "hint": "Three distinct digits summing to 23 must be 6, 8, and 9.",
-    "big_hint": "The shared square is counted in both sums, so the total of the six digits is (23 + 12) minus the shared digit.",
-    "explanation": "Three distinct digits from 1 through 9 summing to 23 must be 6, 8, and 9. The row's other three digits are at least 1+2+3 = 6, so the shared square is at most 12 - 6 = 6. Hence the shared digit is 6. The six digits are then 6, 8, 9, 1, 2, 3, whose sum is 29. Equivalently, 23 + 12 - 6 = 29. Thus, the correct answer is B."
+    "hint": "Three distinct digits summing to 23 must be 6, 8, and 9",
+    "big_hint": "The shared square is counted in both sums, so the total of the six digits is 23 + 12 minus the shared digit",
+    "explanation": "Three distinct digits from 1 through 9 summing to 23 must be 6, 8, and 9. The row's other three digits are at least 1+2+3=6, so the shared square (belonging to both the column and the row) is at most 12−6=6. Hence the shared digit is 6. The six digits are then 6, 8, 9, 1, 2, 3, whose sum is 29. Equivalently, 23 + 12 − 6 = 29. Thus, B is the correct answer."
   },
   {
     "id": 15,
-    "type": "Modular Arithmetic",
-    "question": "What is the remainder when the product 1492 \u00b7 1776 \u00b7 1812 \u00b7 1996 is divided by 5?",
+    "type": "Number Theory & Modular Arithmetic",
+    "question": "What is the remainder when the product 1492 × 1776 × 1812 × 1996 is divided by 5?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -235,46 +265,52 @@
       "4"
     ],
     "answer": 4,
-    "hint": "The remainder upon division by 5 depends only on the units digit of the product.",
-    "big_hint": "Multiply the units digits 2, 6, 2, 6 and look at that product's units digit.",
-    "explanation": "The units digit of the product equals the units digit of 2 \u00b7 6 \u00b7 2 \u00b7 6 = 144, which is 4. A number ending in 4 when divided by 5 leaves remainder 4. Thus, the correct answer is E."
+    "hint": "The remainder upon division by 5 depends only on the units digit of the product",
+    "big_hint": "Multiply the units digits 2, 6, 2, 6 and look at that product's units digit",
+    "explanation": "The units digit of the product equals the units digit of 2 × 6 × 2 × 6 = 144, which is 4. A number ending in 4 when divided by 5 leaves remainder 4. Thus, E is the correct answer."
   },
   {
     "id": 16,
-    "type": "Pattern Recognition",
-    "question": "What is the value of the following expression?\n1 - 2 - 3 + 4 + 5 - 6 - 7 + 8 + 9 - 10 - 11 + 12 + 13 - ... + 1992 + 1993 - 1994 - 1995 + 1996",
+    "type": "Arithmetic & Series",
+    "question": "What is the value of the following expression? 1 − 2 − 3 + 4 + 5 − 6 − 7 + 8 + 9 − 10 − 11 + 12 + 13 − ⋯ + 1992 + 1993 − 1994 − 1995 + 1996",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "-998",
-      "-1",
+      "−998",
+      "−1",
       "0",
       "1",
       "998"
     ],
     "answer": 2,
-    "hint": "Group the terms in blocks of four starting from the first: (1 - 2 - 3 + 4), (5 - 6 - 7 + 8), and so on.",
-    "big_hint": "Each block of four sums to 0; check that the 1996 terms divide evenly into such blocks.",
-    "explanation": "Grouping in blocks of four gives (1-2-3+4) = 0, (5-6-7+8) = 0, and so on. There are 1996/4 = 499 such blocks, each equal to 0, so the total is 0. Thus, the correct answer is C."
+    "hint": "Group the terms in blocks of four starting from the first: (1−2−3+4), (5−6−7+8), and so on",
+    "big_hint": "Each block of four sums to 0; check that the 1996 terms divide evenly into such blocks",
+    "explanation": "Grouping in blocks of four gives (1−2−3+4), (5−6−7+8), and so on. There are 1996/4 = 499 such blocks, each equal to 0, so the total is 0. Thus, C is the correct answer."
   },
   {
     "id": 17,
-    "type": "Coordinate Geometry",
-    "question": "Figure OPQR is a square. Point O is the origin, and point Q has coordinates (2, 2). What are the coordinates for point T so that the area of triangle PQT equals the area of square OPQR?",
+    "type": "Geometry & Coordinate Geometry",
+    "question": "Figure 1 is a square. Point O is the origin, and point Q has coordinates (2, 2). What are the coordinates for T so that the area of triangle PQT equals the area of square OPQR?",
+    "image": "data/images/set_1996_images/amc8_1996_problem_17.png",
+    "image_alt": "A square OPQR with O at the origin (0,0), P at (2,0), Q at (2,2), R at (0,2), and point T on the x-axis to the left of O.",
     "options": [
-      "(-6, 0)",
-      "(-4, 0)",
-      "(-2, 0)",
+      "(−6, 0)",
+      "(−4, 0)",
+      "(−2, 0)",
       "(2, 0)",
       "(4, 0)"
     ],
     "answer": 2,
-    "hint": "The square has side 2 so its area is 4. Also P = (2, 0) and the base PQ is vertical with length 2.",
-    "big_hint": "If T = (t, 0), its horizontal distance from line PQ is |2 - t|.",
-    "explanation": "Since OPQR is a square with O = (0,0) and Q = (2,2), we have P = (2,0) and R = (0,2), so the area is 2\u00b2 = 4. Triangle PQT has vertical base PQ of length 2, and T lies on the x-axis. Its area is (1/2) \u00b7 2 \u00b7 |2-t| = |2-t|. Setting |2-t| = 4 gives t = -2 or t = 6. Only t = -2 appears among the choices, so T = (-2, 0). Thus, the correct answer is C."
+    "hint": "The square has side 2, so its area is 4; also, the base PQ is vertical with length 2",
+    "big_hint": "If T = (t, 0), its horizontal distance from line PQ is |2 − t|",
+    "explanation": "Since OPQR is a square with O=(0,0) and Q=(2,2), we have P=(2,0) and R=(0,2), so the area is 2²=4. Triangle PQT has vertical base PQ of length 2 and T lies on the x-axis. Its area is ½·2·|2−t| = |2−t|. Setting |2−t| = 4 gives t = −2 or t = 6. Only −2 appears among the choices, so T = (−2, 0). Thus, C is the correct answer."
   },
   {
     "id": 18,
-    "type": "Percent Change",
+    "type": "Arithmetic & Percentages",
     "question": "Ana's monthly salary was $2000 in May. In June she received a 20% raise. In July she received a 20% pay cut. After the two changes in June and July, what was Ana's monthly salary? Give your answer as a whole number of dollars.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$1920",
       "$1980",
@@ -283,14 +319,16 @@
       "$2040"
     ],
     "answer": 0,
-    "hint": "A 20% raise multiplies by 1.2; a 20% cut multiplies by 0.8.",
-    "big_hint": "Apply both factors in turn: 2000 \u00b7 1.2 \u00b7 0.8.",
-    "explanation": "After the raise, the salary is 2000 \u00b7 1.2 = 2400. After the cut, it is 2400 \u00b7 0.8 = 1920. Thus, the correct answer is A."
+    "hint": "A 20% raise multiplies by 1.2; a 20% cut multiplies by 0.8",
+    "big_hint": "Apply both factors in turn: 2000 × 1.2 × 0.8",
+    "explanation": "After the raise, the salary is 2000 × 1.2 = 2400. After the cut, it is 2400 × 0.8 = 1920. Thus, A is the correct answer."
   },
   {
     "id": 19,
-    "type": "Percent - Pie Chart",
+    "type": "Statistics & Percentages",
     "question": "The pie charts below indicate the percent of students who prefer golf, bowling, or tennis at East Junior High School and West Middle School. The total number of students at East is 2000 and at West, 2500. In the two schools combined, what percent of students prefer tennis? Give your answer without the percent sign.",
+    "image": "data/images/set_1996_images/amc8_1996_problem_19.png",
+    "image_alt": "Two pie charts: East Junior High School showing 22% prefer tennis, and West Middle School showing 40% prefer tennis, with the remaining percentages split between golf and bowling.",
     "options": [
       "30",
       "31",
@@ -299,30 +337,34 @@
       "34"
     ],
     "answer": 2,
-    "hint": "Find the actual number of tennis fans at each school, not just the percents.",
-    "big_hint": "Add the two counts and divide by the total of 4500 students.",
-    "explanation": "East has 0.22 \u00b7 2000 = 440 tennis fans, and West has 0.40 \u00b7 2500 = 1000 tennis fans. Together 1440 of the 4500 students prefer tennis, which is 1440/4500 = 32%. Thus, the correct answer is C."
+    "hint": "Find the actual number of tennis fans at each school, not just the percents",
+    "big_hint": "Add the two counts and divide by the total of 4500 students",
+    "explanation": "East has 0.22 × 2000 = 440 tennis fans, and West has 0.40 × 2500 = 1000. Together, 1440 of the 4500 students prefer tennis, which is 1440/4500 = 32%. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "Recurrence / Cycle",
-    "question": "Suppose there is a special key on a calculator that replaces the number x currently displayed with the number given by the formula (1-x)/(1+x). For example, if the calculator is displaying 5 and the special key is pressed, then the calculator will display (1-5)/(1+5) = -4/6 = -2/3. Now suppose that the calculator is displaying 5. What will the calculator display after the special key is pressed 100 times in a row? Give your answer as a decimal.",
+    "type": "Algebra & Functions",
+    "question": "Suppose there is a special key on a calculator that replaces the number x currently displayed with the number given by the formula 1/(1−x). For example, if the calculator is displaying 2 and the special key is pressed, then the calculator will display −1 since 1/(1−2) = 1/(−1) = −1. Now suppose that the calculator is displaying 5. What will the calculator display after the special key is pressed 100 times in a row? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "-0.25",
+      "−0.25",
       "0",
       "0.8",
       "1.25",
       "5"
     ],
     "answer": 0,
-    "hint": "Apply the key a few times starting from 5 and watch for a repeating cycle.",
-    "big_hint": "The values cycle with period 3; find where 100 lands in the cycle.",
-    "explanation": "Starting from 5: first press gives (1-5)/(1+5) = -4/6 = -2/3 \u2248 -0.25, second press gives (1+2/3)/(1-2/3) = (5/3)/(1/3) = 5, third press gives (1-5)/(1+5) = -2/3. The values repeat with period 3. Since 100 = 3 \u00b7 33 + 1, the 100th press gives the same result as the first press, which is -0.25. Thus, the correct answer is A."
+    "hint": "Apply the key a few times starting from 5 and watch for a repeating cycle",
+    "big_hint": "The values cycle with period 3; find where 100 lands in the cycle",
+    "explanation": "Starting from 5: f(5) = 1/(1−5) = −0.25, f(−0.25) = 1/(1+0.25) = 0.8, f(0.8) = 1/(1−0.8) = 5. The values repeat with period 3. Since 100 = 3×33 + 1, the 100th press gives the same result as the first press, −0.25. Thus, A is the correct answer."
   },
   {
     "id": 21,
-    "type": "Combinatorics",
+    "type": "Combinatorics & Counting",
     "question": "How many subsets containing three different numbers can be selected from the set {89, 95, 99, 132, 166, 173} so that the sum of the three numbers is even?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "8",
@@ -331,14 +373,16 @@
       "24"
     ],
     "answer": 3,
-    "hint": "With only two even numbers available, an even sum must use two odd numbers and one even.",
-    "big_hint": "There are 4 odd and 2 even numbers; choose 2 of the 4 odds and 1 of the 2 evens.",
-    "explanation": "The set has 4 odd numbers (89, 95, 99, 173) and 2 even numbers (132, 166). A sum of three is even only with two odds and one even, since three evens is impossible with just two available. The count is C(4,2) \u00b7 C(2,1) = 6 \u00b7 2 = 12. Thus, the correct answer is D."
+    "hint": "With only two even numbers available, an even sum must use two odd numbers and one even",
+    "big_hint": "There are 4 odd and 2 even numbers; choose 2 of the 4 odds and 1 of the 2 evens",
+    "explanation": "The set has 4 odd numbers (89, 95, 99, 173) and 2 even numbers (132, 166). A sum of three is even only with two odds and one even, since three evens is impossible with just two available. The count is C(4,2) × C(2,1) = 6 × 2 = 12. Thus, D is the correct answer."
   },
   {
     "id": 22,
-    "type": "Geometry - Area",
+    "type": "Geometry & Area",
     "question": "The horizontal and vertical distances between adjacent points equal 1 unit. What is the area of triangle ABC? Express your answer as a common fraction.",
+    "image": "data/images/set_1996_images/amc8_1996_problem_22.png",
+    "image_alt": "A triangle ABC plotted on a unit grid, with A at (0,0), B at (3,2), and C at (4,3).",
     "options": [
       "1/4",
       "1/2",
@@ -347,14 +391,16 @@
       "5/4"
     ],
     "answer": 1,
-    "hint": "Assign coordinates to A, B, and C and use the determinant formula for area.",
-    "big_hint": "Alternatively use Pick's theorem: area = I + B/2 - 1 with I interior points and B boundary points.",
-    "explanation": "Taking A = (0,0), B = (3,2), C = (4,3), the determinant formula gives |3\u00b73 - 2\u00b74|/2 = |9-8|/2 = 1/2. Equivalently, by Pick's theorem with no interior lattice points (I=0) and 3 boundary points (B=3), the area is 0 + 3/2 - 1 = 1/2. Thus, the correct answer is B."
+    "hint": "Assign coordinates to A, B, and C and use the determinant formula for area",
+    "big_hint": "Alternatively use Pick's theorem: area = I + B/2 − 1, with I interior points and B boundary points",
+    "explanation": "Taking A=(0,0), B=(3,2), C=(4,3), the determinant formula gives ½|3·3 − 2·4| = ½|9−8| = ½. Equivalently, by Pick's theorem with no interior lattice points and 3 boundary points, the area is 0 + 3/2 − 1 = ½. Thus, B is the correct answer."
   },
   {
     "id": 23,
-    "type": "Algebra - Word Problem",
+    "type": "Algebra & Word Problems",
     "question": "The manager of a company planned to distribute a $50 bonus to each employee from the company fund, but the fund contained $5 less than what was needed. Instead the manager gave each employee a $45 bonus and kept the remaining $95 in the company fund. How many dollars were in the company fund before any bonuses were paid?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$945",
       "$950",
@@ -363,30 +409,34 @@
       "$995"
     ],
     "answer": 4,
-    "hint": "Let n be the number of employees; the fund equals 50n - 5 and also 45n + 95.",
-    "big_hint": "Set the two expressions for the fund equal to solve for n, then compute the fund.",
-    "explanation": "Let n be the number of employees. The fund is 50n - 5 (five dollars short of $50 each) and also 45n + 95. Setting 50n - 5 = 45n + 95 gives 5n = 100, so n = 20. The fund is 45 \u00b7 20 + 95 = 995. Thus, the correct answer is E."
+    "hint": "Let n be the number of employees; the fund equals 50n − 5 and also 45n + 95",
+    "big_hint": "Set the two expressions for the fund equal to solve for n, then compute the fund",
+    "explanation": "Let n be the number of employees. The fund is 50n − 5 (five dollars short of $50 each) and also 45n + 95. Setting 50n − 5 = 45n + 95 gives 5n = 100, so n = 20. The fund is 45 × 20 + 95 = 995. Thus, E is the correct answer."
   },
   {
     "id": 24,
-    "type": "Geometry - Angles",
-    "question": "The measure of angle B in triangle ABC is 50\u00b0. AD bisects angle BAC, and DC bisects angle BCA. What is the measure of angle ADC in degrees?",
+    "type": "Geometry & Angles",
+    "question": "The measure of angle ABC is 50°. AD bisects angle BAC, and DC bisects angle BCA. What is the measure of angle ADC in degrees?",
+    "image": "data/images/set_1996_images/amc8_1996_problem_24.png",
+    "image_alt": "Triangle ABC with angle B = 50°. Point D is inside the triangle, with AD bisecting angle BAC and DC bisecting angle BCA.",
     "options": [
-      "90\u00b0",
-      "100\u00b0",
-      "115\u00b0",
-      "122.5\u00b0",
-      "125\u00b0"
+      "90°",
+      "100°",
+      "115°",
+      "122.5°",
+      "125°"
     ],
     "answer": 2,
-    "hint": "In triangle ABC, angles BAC and BCA add to 180\u00b0 - 50\u00b0 = 130\u00b0.",
-    "big_hint": "The bisected halves at A and C add to 65\u00b0; use the angle sum in triangle ADC.",
-    "explanation": "In triangle ABC, \u2220BAC + \u2220BCA = 180\u00b0 - 50\u00b0 = 130\u00b0. The bisectors give \u2220DAC + \u2220DCA = 130\u00b0/2 = 65\u00b0. In triangle ADC, \u2220ADC = 180\u00b0 - 65\u00b0 = 115\u00b0. Thus, the correct answer is C."
+    "hint": "In triangle ABC, angles BAC and BCA add to 180° − 50° = 130°",
+    "big_hint": "The bisected halves at A and C add to 65°; use the angle sum in triangle ADC",
+    "explanation": "In triangle ABC, ∠BAC + ∠BCA = 180° − 50° = 130°. The bisectors give ∠DAC + ∠DCA = 130°/2 = 65°. In triangle ADC, ∠ADC = 180° − 65° = 115°. Thus, C is the correct answer."
   },
   {
     "id": 25,
-    "type": "Probability - Geometry",
+    "type": "Probability & Geometry",
     "question": "A point is chosen at random from within a circular region. What is the probability that the point is closer to the center of the region than it is to the boundary of the region? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/4",
       "1/3",
@@ -395,8 +445,8 @@
       "3/4"
     ],
     "answer": 0,
-    "hint": "A point is closer to the center than the boundary exactly when its distance from the center is less than half the radius.",
-    "big_hint": "Compare the area of the inner circle of radius r/2 to the whole circle of radius r.",
-    "explanation": "Take the radius to be r. A point at distance d from the center is closer to the center than to the boundary when d < r - d, i.e., d < r/2. The favorable region is a circle of radius r/2 with area \u03c0(r/2)\u00b2 = \u03c0r\u00b2/4 out of the total area \u03c0r\u00b2. The probability is (\u03c0r\u00b2/4)/(\u03c0r\u00b2) = 1/4. Thus, the correct answer is A."
+    "hint": "A point is closer to the center than the boundary exactly when its distance from the center is less than half the radius",
+    "big_hint": "Compare the area of the inner circle of radius r/2 to the whole circle of radius r",
+    "explanation": "Take the radius to be 1. A point at distance r from the center is closer to the center than to the boundary when r < 1−r, i.e. r < 1/2. The favorable region is a circle of radius 1/2 with area π(1/2)² = π/4, out of the total area π. The probability is (π/4)/π = 1/4. Thus, A is the correct answer."
   }
 ]

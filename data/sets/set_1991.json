@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Arithmetic & Subtraction",
+    "type": "Arithmetic & Order of Operations",
     "question": "What is the value of 1,000,000,000,000 − 777,777,777,777?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "222,222,222,222",
       "222,222,222,223",
@@ -11,14 +13,16 @@
       "333,333,333,333"
     ],
     "answer": 1,
-    "hint": "Think of the amount you must add to 777,777,777,777 to reach 1,000,000,000,000.",
-    "big_hint": "Work from the right: the units digits must add to 10 with a carry, and every other column then adds to 10 with that carry.",
-    "explanation": "Lining up the subtraction gives 1,000,000,000,000 − 777,777,777,777 = 222,222,222,223. Equivalently, to climb from 777,777,777,777 up to 1,000,000,000,000 you add 3 in the units place and 2 in each of the other eleven places. Thus, the correct answer is B."
+    "hint": "Think of the amount you must add to 777,777,777,777 to reach 1,000,000,000,000",
+    "big_hint": "Work from the right: the units digits must add to 10 with a carry, and every other column then adds to 10 with that carry",
+    "explanation": "Lining up the subtraction gives 1,000,000,000,000 − 777,777,777,777 = 222,222,222,223. Equivalently, to climb from 777,777,777,777 up to 1,000,000,000,000 you add 3 in the units place and 2 in each of the other eleven places. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Order of Operations & Fractions",
-    "question": "What is the value of (16 + 8) / (4 − 2)?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "What is the value of (16 + 8)/(4 − 2)?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "8",
@@ -27,14 +31,16 @@
       "20"
     ],
     "answer": 2,
-    "hint": "The fraction bar groups the whole numerator over the whole denominator.",
-    "big_hint": "Simplify 16 + 8 and 4 − 2 separately before dividing.",
-    "explanation": "The numerator is 16 + 8 = 24 and the denominator is 4 − 2 = 2. So (16 + 8)/(4 − 2) = 24/2 = 12. Thus, the correct answer is C."
+    "hint": "The fraction bar groups the whole numerator over the whole denominator",
+    "big_hint": "Simplify 16 + 8 and 4 − 2 separately before dividing",
+    "explanation": "(16 + 8)/(4 − 2) = 24/2 = 12. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "Multiplication & Powers of 10",
+    "type": "Arithmetic & Number Sense",
     "question": "What is two hundred thousand times two hundred thousand?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "four hundred thousand",
       "four million",
@@ -43,14 +49,16 @@
       "forty billion"
     ],
     "answer": 4,
-    "hint": "Write two hundred thousand as 2 × 10⁵.",
-    "big_hint": "Multiply the leading digits, then count the zeros: each factor has five zeros.",
-    "explanation": "200,000 × 200,000 = 4 × 10¹⁰ = 40,000,000,000, which is forty billion. Thus, the correct answer is E."
+    "hint": "Write two hundred thousand as 2 × 10⁵",
+    "big_hint": "Multiply the leading digits, then count the zeros: each factor has five zeros",
+    "explanation": "200,000 × 200,000 = 4 × 10¹⁰ = 40,000,000,000, which is forty billion. Thus, E is the correct answer."
   },
   {
     "id": 4,
-    "type": "Algebra & Number Patterns",
+    "type": "Arithmetic & Number Sense",
     "question": "If 991 + 993 + 995 + 997 + 999 = 5000 − N, what is N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "10",
@@ -59,30 +67,54 @@
       "25"
     ],
     "answer": 4,
-    "hint": "Each of the five numbers is just a little less than 1000.",
-    "big_hint": "Write each as 1000 − k; the sum becomes 5000 − (9 + 7 + 5 + 3 + 1).",
-    "explanation": "991 + 993 + 995 + 997 + 999 = (1000−9) + (1000−7) + (1000−5) + (1000−3) + (1000−1) = 5000 − (9+7+5+3+1) = 5000 − 25. So N = 25. Thus, the correct answer is E."
+    "hint": "Each of the five numbers is just a little less than 1000",
+    "big_hint": "Write each as 1000 − k; the sum becomes 5000 − (9 + 7 + 5 + 3 + 1)",
+    "explanation": "991 + 993 + 995 + 997 + 999 = (1000−9) + (1000−7) + (1000−5) + (1000−3) + (1000−1) = 5000 − 25. So N = 25. Thus, E is the correct answer."
   },
   {
     "id": 5,
-    "type": "Combinatorics & Tiling",
-    "question": "A 'domino' is made up of two small squares. Which of the 'checkerboards' illustrated below CANNOT be covered exactly and completely by a whole number of non-overlapping dominoes?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A \"domino\" is made up of two small squares. Which of the \"checkerboards\" illustrated below CANNOT be covered exactly and completely by a whole number of non-overlapping dominoes?",
+    "image": "data/images/set_1991_images/amc8_1991_problem_5.png",
+    "image_alt": "Five rectangular checkerboards labeled A through E with dimensions 3×4, 3×5, 4×4, 4×5, and 6×3 respectively.",
     "options": [
-      "3 × 4",
-      "3 × 5",
-      "4 × 4",
-      "4 × 5",
-      "6 × 3"
+      {
+        "text": "A",
+        "image": "data/images/set_1991_images/amc8_1991_problem_5_option_a.png",
+        "image_alt": "Option A: 3×4 checkerboard (12 squares)"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_1991_images/amc8_1991_problem_5_option_b.png",
+        "image_alt": "Option B: 3×5 checkerboard (15 squares)"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_1991_images/amc8_1991_problem_5_option_c.png",
+        "image_alt": "Option C: 4×4 checkerboard (16 squares)"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_1991_images/amc8_1991_problem_5_option_d.png",
+        "image_alt": "Option D: 4×5 checkerboard (20 squares)"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_1991_images/amc8_1991_problem_5_option_e.png",
+        "image_alt": "Option E: 6×3 checkerboard (18 squares)"
+      }
     ],
     "answer": 1,
     "hint": "Each domino covers exactly two small squares, so focus on how many small squares each board has.",
     "big_hint": "A board can be fully covered only if its total number of squares is even; find the number of squares in each board by multiplying its two dimensions.",
-    "explanation": "Every domino covers exactly 2 squares, so any board that is completely covered by non-overlapping dominoes must contain an even number of small squares. Counting squares: 3×4=12, 3×5=15, 4×4=16, 4×5=20, 6×3=18. Only 3×5=15 is odd, so that board cannot be covered. Thus, the correct answer is B."
+    "explanation": "Every domino covers exactly 2 squares, so any board that is completely covered must contain an even number of small squares. Counting squares: 3×4=12, 3×5=15, 4×4=16, 4×5=20, 6×3=18. Only 3×5=15 is odd, so that board cannot be covered. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Logic & Grid Analysis",
+    "type": "Number Theory & Logic",
     "question": "Which number in the array below is both the largest in its column and the smallest in its row? (Columns go up and down, rows go right and left.)",
+    "image": "data/images/set_1991_images/amc8_1991_problem_6.png",
+    "image_alt": "A 5×5 grid of numbers: Row 1: 10, 6, 4, 3, 2; Row 2: 11, 7, 14, 10, 8; Row 3: 8, 3, 4, 5, 9; Row 4: 13, 4, 15, 12, 1; Row 5: 8, 2, 5, 9, 3",
     "options": [
       "1",
       "6",
@@ -91,14 +123,16 @@
       "15"
     ],
     "answer": 2,
-    "hint": "First find the largest number in each of the five columns.",
-    "big_hint": "Then check which of those column-maxima is also the smallest number in its own row.",
-    "explanation": "The largest entry in each column is 13 (column 1), 7 (column 2), 15 (column 3), 12 (column 4), and 8 (column 5). Of these, only 7 is the smallest number in its own row (row 2 is 7, 2, 11). Thus, the correct answer is C."
+    "hint": "First find the largest number in each of the five columns",
+    "big_hint": "Then check which of those column-maxima is also the smallest number in its own row",
+    "explanation": "The largest entry in each column is 13 (column 1), 7 (column 2), 15 (column 3), 12 (column 4), and 9 (column 5). Of these, only 7 is the smallest number in its own row (row 2 is 11, 7, 14, 10, 8). Thus, C is the correct answer."
   },
   {
     "id": 7,
     "type": "Estimation & Approximation",
     "question": "The value of (19,367)(0.05) / [(487,000)(12,027,300) + (9,621,001)(487,000)] is closest to",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10,000,000",
       "100,000,000",
@@ -107,14 +141,16 @@
       "100,000,000,000"
     ],
     "answer": 3,
-    "hint": "The numerator shares a common factor of 487,000 with the denominator.",
-    "big_hint": "Round each number to a single leading digit before dividing, for example 487,000 ≈ 500,000.",
-    "explanation": "Factor the numerator: 487,000 · (12,027,300 + 9,621,001). Rounding to leading digits, this is about 500,000 × (10,000,000 + 10,000,000) = 500,000 × 2×10⁷. The numerator (19,367)(0.05) ≈ 1000. So the value is roughly 1000 / (500,000 × 2×10⁷) = 10¹⁰ = 10,000,000,000. Thus, the correct answer is D."
+    "hint": "The numerator shares a common factor of 487,000 with the denominator",
+    "big_hint": "Round each number to a single leading digit before dividing, for example 487,000 ≈ 500,000 and (19,367)(0.05) ≈ 1000",
+    "explanation": "Factor the numerator: 487,000 × (19,367)(0.05) ≈ 487,000 × 1000. Rounding to leading digits, this is about 500,000 × 1000. The denominator is about 500,000 × (10,000,000 + 10,000,000) = 500,000 × 2 × 10⁷. So the value is roughly 10¹⁰ = 10,000,000,000. Thus, D is the correct answer."
   },
   {
     "id": 8,
-    "type": "Number Theory & Quotients",
+    "type": "Arithmetic & Number Sense",
     "question": "What is the largest quotient that can be formed using two numbers chosen from the set {−24, −3, −2, 1, 2, 8}?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "−24",
       "−3",
@@ -123,14 +159,16 @@
       "24"
     ],
     "answer": 3,
-    "hint": "A quotient is largest when it is positive and large in size.",
-    "big_hint": "A negative divided by a negative is positive; try the largest-magnitude negative over the smallest-magnitude negative.",
-    "explanation": "For a large quotient it should be positive, so use two positive numbers or two negative numbers. Best positive pair: 8/1 = 8. Best negative pair: −24/−2 = 12. The larger is 12. Thus, the correct answer is D."
+    "hint": "A quotient is largest when it is positive and large in size",
+    "big_hint": "A negative divided by a negative is positive; try the largest-magnitude negative over the smallest-magnitude negative",
+    "explanation": "For a large quotient it should be positive, so use two positive numbers or two negative numbers. Best positive pair: 8/1 = 8. Best negative pair: (−24)/(−2) = 12. The larger is 12. Thus, D is the correct answer."
   },
   {
     "id": 9,
-    "type": "Counting & Inclusion-Exclusion",
+    "type": "Number Theory & Counting",
     "question": "How many whole numbers from 1 through 46 are divisible by either 3 or 5 or both?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "18",
       "21",
@@ -139,14 +177,16 @@
       "27"
     ],
     "answer": 1,
-    "hint": "Count the multiples of 3 and the multiples of 5 separately.",
-    "big_hint": "Numbers divisible by both 3 and 5 are multiples of 15 and get counted twice, so subtract them once.",
-    "explanation": "There are 15 multiples of 3 and 9 multiples of 5 up to 46. The 3 multiples of 15 (namely 15, 30, 45) were counted twice. By inclusion-exclusion, the count is 15 + 9 − 3 = 21. Thus, the correct answer is B."
+    "hint": "Count the multiples of 3 and the multiples of 5 separately",
+    "big_hint": "Numbers divisible by both 3 and 5 are multiples of 15 and get counted twice, so subtract them once",
+    "explanation": "There are 15 multiples of 3 and 9 multiples of 5 up to 46. The 3 multiples of 15 (namely 15, 30, 45) were counted twice. By inclusion-exclusion, the count is 15 + 9 − 3 = 21. Thus, B is the correct answer."
   },
   {
     "id": 10,
-    "type": "Geometry & Coordinate Area",
+    "type": "Geometry & Spatial Reasoning",
     "question": "What is the area, in square units, of the region enclosed by parallelogram ABCD?",
+    "image": "data/images/set_1991_images/amc8_1991_problem_10.png",
+    "image_alt": "A parallelogram ABCD on a coordinate plane with vertices A(0,0), B(0,2), C(4,2), D(4,0).",
     "options": [
       "6",
       "8",
@@ -155,14 +195,16 @@
       "18"
     ],
     "answer": 1,
-    "hint": "Take BC as the base; it is horizontal from B(0,2) to C(4,2).",
-    "big_hint": "The area is base times height, where the height is the vertical distance between the two horizontal sides.",
-    "explanation": "Side BC runs from (0,2) to (4,2), so the base is 4. The opposite side AD lies on the x-axis, so the height is 2. The area is 4 × 2 = 8. Thus, the correct answer is B."
+    "hint": "Take BC as the base; it is horizontal from B(0,2) to C(4,2)",
+    "big_hint": "The area is base times height, where the height is the vertical distance between the two horizontal sides",
+    "explanation": "Side BC runs from B(0,2) to C(4,2), so the base is 4. The opposite side AD lies on the x-axis, so the height is 2. The area is 4 × 2 = 8. Thus, B is the correct answer."
   },
   {
     "id": 11,
-    "type": "Combinatorics & Pairs",
+    "type": "Combinatorics & Counting",
     "question": "There are several sets of three different numbers whose sum is 15 which can be chosen from {1, 2, 3, 4, 5, 6, 7, 8, 9}. How many of these sets contain a 5?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "4",
@@ -171,14 +213,16 @@
       "7"
     ],
     "answer": 1,
-    "hint": "If 5 is one of the three numbers, the other two must add to 10.",
-    "big_hint": "List the pairs of different numbers from {1, 2, 3, 4, 6, 7, 8, 9} that sum to 10.",
-    "explanation": "With 5 chosen, the other two different numbers must sum to 10. The pairs are 1+9, 2+8, 3+7, 4+6, giving 4 sets. Thus, the correct answer is B."
+    "hint": "If 5 is one of the three numbers, the other two must add to 10",
+    "big_hint": "List the pairs of different numbers from {1, 2, 3, 4, 6, 7, 8, 9} that sum to 10",
+    "explanation": "With 5 chosen, the other two different numbers must sum to 10. The pairs are 1+9, 2+8, 3+7, 4+6, giving 4 sets. Thus, B is the correct answer."
   },
   {
     "id": 12,
-    "type": "Algebra & Averages",
-    "question": "If (1990 + 1991 + 1992) / 3 = N, what is N?",
+    "type": "Algebra & Number Theory",
+    "question": "If (2+3+4)/3 = (1990+1991+1992)/N, what is N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "6",
@@ -187,14 +231,16 @@
       "1992"
     ],
     "answer": 3,
-    "hint": "Simplify the left side first.",
-    "big_hint": "The sum of three consecutive integers divided by the middle one equals 3.",
-    "explanation": "The left side is (1990+1991+1992)/3 = 5973/3 = 1991. Equivalently, (k−1)+k+(k+1) = 3k, so dividing by 3 leaves the middle term. Here the middle term is 1991. Thus, the correct answer is D."
+    "hint": "Simplify the left side first",
+    "big_hint": "The sum of three consecutive integers divided by the middle one equals 3",
+    "explanation": "The left side is (2+3+4)/3 = 9/3 = 3. The right side is (1990+1991+1992)/N = 5973/N. Setting it equal to 3 gives N = 5973/3 = 1991. Equivalently, (k−1)+k+(k+1) = 3k, so dividing by 3 leaves the middle term. Here the middle term is 1991. Thus, D is the correct answer."
   },
   {
     "id": 13,
-    "type": "Number Theory & Prime Factorization",
+    "type": "Number Theory",
     "question": "How many zeros are at the end of the product 25 × 25 × 25 × 25 × 25 × 25 × 25 × 8 × 8 × 8?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "6",
@@ -203,14 +249,16 @@
       "12"
     ],
     "answer": 2,
-    "hint": "A trailing zero comes from a factor of 10 = 2 × 5.",
-    "big_hint": "Count the total factors of 2 and of 5; the number of trailing zeros is the smaller count.",
-    "explanation": "Since 25 = 5², the seven 25's give 14 factors of 5. Since 8 = 2³, the three 8's give 9 factors of 2. The number of trailing zeros is min(14, 9) = 9. Thus, the correct answer is C."
+    "hint": "A trailing zero comes from a factor of 10 = 2 × 5",
+    "big_hint": "Count the total factors of 2 and of 5; the number of trailing zeros is the smaller count",
+    "explanation": "Since 25 = 5², the seven 25's give 14 factors of 5. Since 8 = 2³, the three 8's give 9 factors of 2. The number of trailing zeros is min(14, 9) = 9. Thus, C is the correct answer."
   },
   {
     "id": 14,
-    "type": "Logic & Game Strategy",
+    "type": "Logic & Reasoning",
     "question": "Several students are competing in a series of three races. A student earns 5 points for winning a race, 3 points for finishing second, and 1 point for finishing third. There are no ties. What is the smallest number of points that a student must earn in the three races to be guaranteed of earning more points than any other student?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "9",
       "10",
@@ -219,14 +267,16 @@
       "15"
     ],
     "answer": 3,
-    "hint": "To be guaranteed the lead, plan for the worst case where another student does as well as possible.",
-    "big_hint": "Check the attainable three-race totals in increasing order; for each one, see whether the remaining places allow a rival to tie or exceed it.",
-    "explanation": "A total of 11 (for example 5+5+1) does not guarantee first place, since another student could also reach 11. But if one student scores 13 (5+5+3), the remaining places give every other student at most 3+3+5 = 11. So 13 points guarantees the lead. Thus, the correct answer is D."
+    "hint": "To be guaranteed the lead, plan for the worst case where another student does as well as possible",
+    "big_hint": "Check the attainable three-race totals in increasing order; for each one, see whether the remaining places allow a rival to tie or exceed it",
+    "explanation": "A total of 11 (for example 5+5+1) does not guarantee first place, since another student could also reach 11. But if one student scores 13, the remaining places give every other student at most 11. So 13 points guarantees the lead. Thus, D is the correct answer."
   },
   {
     "id": 15,
-    "type": "Geometry & Surface Area",
+    "type": "Geometry & Spatial Reasoning",
     "question": "All six sides of a rectangular solid were rectangles. A one-foot cube was cut out of the rectangular solid as shown. The total number of square feet in the surface of the new solid is how many more or less than that of the original solid?",
+    "image": "data/images/set_1991_images/amc8_1991_problem_15.png",
+    "image_alt": "A rectangular solid with a one-foot cube cut out from one corner, showing the resulting notch.",
     "options": [
       "2 less",
       "1 less",
@@ -235,14 +285,16 @@
       "2 more"
     ],
     "answer": 2,
-    "hint": "Cutting the cube removes some faces that were on the surface but uncovers new ones; compare the two amounts.",
-    "big_hint": "The cube's top, front, and back faces were on the surface (3 square feet removed); the notch's floor and its two side walls become new surface (3 square feet added).",
-    "explanation": "The removed cube had three faces on the surface of the solid (top, front, and back), so 3 square feet of surface are removed. Cutting it out exposes three new faces (the floor of the notch and its two side walls), adding 3 square feet. The surface area is unchanged. Thus, the correct answer is C."
+    "hint": "Cutting the cube removes some faces that were on the surface but uncovers new ones; compare the two amounts",
+    "big_hint": "The cube's top, front, and back faces were on the surface (3 square feet removed); the notch's floor and its two side walls become new surface (3 square feet added)",
+    "explanation": "The removed cube had three faces on the surface of the solid (top, front, and back), so 3 square feet of surface are removed. Cutting it out exposes three new faces (the floor of the notch and its two side walls), adding 3 square feet. The surface area is unchanged. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "Spatial Reasoning & Folding",
-    "question": "The 16 squares on a piece of paper are numbered as shown. While lying on a table, the paper is folded in half four times in the following sequence: (1) fold the top half over the bottom half; (2) fold the bottom half over the top half; (3) fold the right half over the left half; (4) fold the left half over the right half. Which numbered square is on top after step 4?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "The 16 squares on a piece of paper are numbered as shown below. While lying on a table, the paper is folded in half four times in the following sequence: (1) fold the top half over the bottom half; (2) fold the bottom half over the top half; (3) fold the right half over the left half; (4) fold the left half over the right half. Which numbered square is on top after step 4?",
+    "image": "data/images/set_1991_images/amc8_1991_problem_16.png",
+    "image_alt": "A 4×4 grid of squares numbered 1-16: Row 1: 1, 5, 9, 13; Row 2: 2, 6, 10, 14; Row 3: 3, 7, 11, 15; Row 4: 4, 8, 12, 16",
     "options": [
       "1",
       "9",
@@ -251,14 +303,16 @@
       "16"
     ],
     "answer": 1,
-    "hint": "After each fold, track which squares end up on the bottom (or top) of the stack.",
-    "big_hint": "Folds 1 and 2 leave the middle rows; folds 3 and 4 leave the middle columns, and the final left-over-right fold flips square 9 to the top.",
-    "explanation": "Fold 1 (top over bottom) leaves squares 9–16 on the bottom. Fold 2 (bottom over top) leaves 9–12 on the bottom. Fold 3 (right over left) leaves 9 and 10 on the bottom. Fold 4 (left over right) puts 10 on the bottom and brings 9 to the top. Thus, the correct answer is B."
+    "hint": "After each fold, track which squares end up on the bottom (or top) of the stack",
+    "big_hint": "Folds 1 and 2 leave the middle rows; folds 3 and 4 leave the middle columns, and the final left-over-right fold flips square 9 to the top",
+    "explanation": "Fold 1 (top over bottom) leaves squares 9–16 on the bottom. Fold 2 (bottom over top) leaves 9–12 on the bottom. Fold 3 (right over left) leaves 9 and 10 on the bottom. Fold 4 (left over right) puts 10 on the bottom and brings 9 to the top. Thus, B is the correct answer."
   },
   {
     "id": 17,
-    "type": "Sequences & Optimization",
+    "type": "Combinatorics & Counting",
     "question": "An auditorium with 20 rows of seats has 10 seats in the first row. Each successive row has one more seat than the previous row. If students taking an exam are permitted to sit in any row, but not next to another student in that row, what is the maximum number of students who can be seated for the exam?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "150",
       "180",
@@ -267,30 +321,34 @@
       "460"
     ],
     "answer": 2,
-    "hint": "In a row of n seats, the most students with no two adjacent is ⌈n/2⌉.",
-    "big_hint": "Row k has 9+k seats; add ⌈(9+k)/2⌉ over the 20 rows.",
-    "explanation": "Row k has 9+k seats, so it holds ⌈(9+k)/2⌉ students. For rows 1 through 20 (seats 10 through 29) the maxima are 5, 6, 6, 7, 7, 8, 8, …, 14, 14, 15. These sum to 200. Thus, the correct answer is C."
+    "hint": "In a row of n seats, the most students with no two adjacent is ⌈n/2⌉",
+    "big_hint": "Row k has 9+k seats; add ⌈(9+k)/2⌉ over the 20 rows",
+    "explanation": "Row k has 9+k seats, so it holds ⌈(9+k)/2⌉ students. For rows 1 through 20 (seats 10 through 29) the maxima are 5, 6, 6, 7, 7, 8, 8, …, 14, 14, 15. These sum to 200. Thus, C is the correct answer."
   },
   {
     "id": 18,
-    "type": "Data Interpretation & Ratios",
+    "type": "Statistics & Data Interpretation",
     "question": "The vertical axis indicates the number of employees, but the scale was accidentally omitted from this graph. What percent of the employees at the Gauss Company have worked there for 5 years or more? Give your answer without the percent sign.",
+    "image": "data/images/set_1991_images/amc8_1991_problem_18.png",
+    "image_alt": "An X-chart (dot plot) showing the number of employees by years of service at the Gauss Company, with X marks over years 1 through 10 on the horizontal axis.",
     "options": [
       "9%",
-      "23 1/3 %",
+      "23 1/3%",
       "30%",
-      "42 6/7 %",
+      "42 6/7%",
       "50%"
     ],
     "answer": 2,
-    "hint": "Since the vertical scale is unknown, work with the number of X's rather than any value.",
-    "big_hint": "Divide the X's over years 5 through 10 by the total number of X's.",
-    "explanation": "No matter the missing scale, each X represents the same number of employees. There are 9 X's over years 5 through 10 and 30 X's in all. So the fraction is 9/30 = 30%. Thus, the correct answer is C."
+    "hint": "Since the vertical scale is unknown, work with the number of X's rather than any value",
+    "big_hint": "Divide the X's over years 5 through 10 by the total number of X's",
+    "explanation": "No matter the missing scale, each X represents the same number of employees. There are 9 X's over years 5 through 10 and 30 X's in all. So the fraction is 9/30 = 30%. Thus, C is the correct answer."
   },
   {
     "id": 19,
-    "type": "Optimization & Averages",
+    "type": "Arithmetic & Number Sense",
     "question": "The average (arithmetic mean) of 10 different positive whole numbers is 10. What is the largest possible value of any of these numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "50",
@@ -299,14 +357,16 @@
       "91"
     ],
     "answer": 2,
-    "hint": "The ten numbers must sum to 100.",
-    "big_hint": "To make one number as large as possible, make the other nine as small as possible: 1, 2, …, 9.",
-    "explanation": "The ten numbers sum to 10 × 10 = 100. To maximize one of them, the other nine (all different positive whole numbers) should be as small as possible: 1+2+…+9 = 45. The largest number is then 100 − 45 = 55. Thus, the correct answer is C."
+    "hint": "The ten numbers must sum to 100",
+    "big_hint": "To make one number as large as possible, make the other nine as small as possible: 1, 2, …, 9",
+    "explanation": "The ten numbers sum to 10 × 10 = 100. To maximize one of them, the other nine (all different positive whole numbers) should be as small as possible: 1, 2, …, 9. Their sum is 45. The largest number is then 100 − 45 = 55. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "Cryptarithmetic & Algebra",
+    "type": "Algebra & Number Theory",
     "question": "In the addition problem shown, each digit has been replaced by a letter. If different letters represent different digits, what is C?",
+    "image": "data/images/set_1991_images/amc8_1991_problem_20.png",
+    "image_alt": "A cryptarithmetic addition problem: ABC + BA + A = 300, where A, B, C are distinct digits.",
     "options": [
       "1",
       "3",
@@ -315,14 +375,16 @@
       "9"
     ],
     "answer": 0,
-    "hint": "Write the sum in terms of A, B, C.",
-    "big_hint": "The equation is 111A + 11B + C = 300; test small values of A.",
-    "explanation": "The three numbers add to 300: 100A+10B+C + 10A+B + A = 111A + 11B + C = 300. Since A=1 is too small and A≥3 is too large, A=2. Then 11B + C = 78, which forces B=7 and C=1. So C = 1. Thus, the correct answer is A."
+    "hint": "Write the sum in terms of A, B, C",
+    "big_hint": "111A + 11B + C = 300; since A = 1 is too small and A ≥ 3 is too large, A = 2",
+    "explanation": "The three numbers add to 300. Since 111A + 11B + C = 300, A = 1 is too small and A ≥ 3 is too large, so A = 2. Then 11B + C = 78, which forces B = 7 and C = 1. So C = 1. Thus, A is the correct answer."
   },
   {
     "id": 21,
-    "type": "Rate & Linear Change",
+    "type": "Algebra & Proportional Reasoning",
     "question": "For every 3° rise in temperature, the volume of a certain gas expands by 4 cubic centimeters. If the volume of the gas is 24 cubic centimeters when the temperature is 32°, what was the volume of the gas in cubic centimeters when the temperature was 20°?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "12",
@@ -331,14 +393,16 @@
       "40"
     ],
     "answer": 0,
-    "hint": "The temperature dropped from 32° to 20°, a change of 12°.",
-    "big_hint": "Each 3° drop shrinks the volume by 4 cubic centimeters.",
-    "explanation": "From 32° to 20° is a 12° decrease, which is 4 steps of 3°. The volume decreases by 4 × 4 = 16 cubic centimeters, from 24 down to 24 − 16 = 8. Thus, the correct answer is A."
+    "hint": "The temperature dropped from 32° to 20°, a change of 12°",
+    "big_hint": "Each 3° drop shrinks the volume by 4 cubic centimeters",
+    "explanation": "From 32° to 20° is a 12° decrease, which is 4 steps of 3°. The volume decreases by 4 × 4 = 16 cubic centimeters, from 24 down to 8. Thus, A is the correct answer."
   },
   {
     "id": 22,
-    "type": "Probability & Complements",
+    "type": "Probability",
     "question": "Each spinner is divided into 3 equal parts. The two spinners are spun independently, and the resulting numbers are multiplied. What is the probability that this product is an even number? Express your answer as a common fraction.",
+    "image": "data/images/set_1991_images/amc8_1991_problem_22.png",
+    "image_alt": "Two spinners, each divided into 3 equal parts. The first spinner has numbers 1, 2, 3 and the second has numbers 1, 2, 4.",
     "options": [
       "1/3",
       "1/2",
@@ -347,14 +411,16 @@
       "1"
     ],
     "answer": 3,
-    "hint": "A product is even unless both spun numbers are odd.",
-    "big_hint": "Find the probability of an odd product (odd times odd), then subtract from 1.",
-    "explanation": "The product is odd only when both numbers are odd. The first spinner is odd (1 or 3) with probability 2/3, and the second is odd (1) with probability 1/3. So the product is odd with probability 2/3 × 1/3 = 2/9, and even with probability 1 − 2/9 = 7/9. Thus, the correct answer is D."
+    "hint": "A product is even unless both spun numbers are odd",
+    "big_hint": "Find the probability of an odd product (odd times odd), then subtract from 1",
+    "explanation": "The product is odd only when both numbers are odd. The first spinner is odd (1 or 3) with probability 2/3, and the second is odd (1) with probability 1/3. So the product is odd with probability (2/3)(1/3) = 2/9, and even with probability 1 − 2/9 = 7/9. Thus, D is the correct answer."
   },
   {
     "id": 23,
-    "type": "Set Theory & Inclusion-Exclusion",
+    "type": "Combinatorics & Set Theory",
     "question": "The Pythagoras High School band has 100 female and 80 male members. The Pythagoras High School orchestra has 80 female and 100 male members. There are 60 females who are members in both band and orchestra. Altogether, there are 230 students who are in either band or orchestra or both. How many boys are in the band but do not play in the orchestra?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "20",
@@ -363,14 +429,16 @@
       "70"
     ],
     "answer": 0,
-    "hint": "First find how many females are in at least one group, using inclusion-exclusion.",
-    "big_hint": "Subtract the females from the 230 total to get the males in at least one group, then use inclusion–exclusion to find how many males are in both groups.",
-    "explanation": "Females in band or orchestra: 100 + 80 − 60 = 120. So males in at least one group: 230 − 120 = 110. With 80 males in band and 100 in orchestra, the males in both are 80 + 100 − 110 = 70. Hence males in band but not orchestra: 80 − 70 = 10. Thus, the correct answer is A."
+    "hint": "First find how many females are in at least one group, using inclusion-exclusion",
+    "big_hint": "Subtract the females from the 230 total to get the males in at least one group, then use inclusion–exclusion to find how many males are in both groups",
+    "explanation": "Females in band or orchestra: 100 + 80 − 60 = 120. So males in at least one group: 230 − 120 = 110. With 80 males in band and 100 in orchestra, the males in both are 80 + 100 − 110 = 70. Hence males in band but not orchestra: 80 − 70 = 10. Thus, A is the correct answer."
   },
   {
     "id": 24,
-    "type": "Geometry & Volume",
+    "type": "Geometry & Spatial Reasoning",
     "question": "A cube of edge 3 cm is cut into N smaller cubes, not all the same size. If the edge of each of the smaller cubes is a whole number of centimeters, what is N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "8",
@@ -379,14 +447,16 @@
       "20"
     ],
     "answer": 4,
-    "hint": "The smaller cubes must have whole-number edges, so each is edge 1 or edge 2.",
-    "big_hint": "Only one edge-2 cube fits; the rest are unit cubes filling the remaining volume 27 − 8.",
-    "explanation": "The 3×3×3 cube has volume 27. Since the cubes are smaller and have whole-number edge lengths, their edges are 1 or 2. Two edge-2 cubes cannot be disjoint inside the original cube: separating them would require a total span of at least 4 in some direction. Thus at most one edge-2 cube fits. The remaining 27 − 8 = 19 of volume is filled by 19 unit cubes. That is 1 + 19 = 20 cubes. Thus, the correct answer is E."
+    "hint": "The smaller cubes must have whole-number edges, so each is edge 1 or edge 2",
+    "big_hint": "Only one edge-2 cube fits; the rest are unit cubes filling the remaining volume 27 − 8 = 19",
+    "explanation": "The 3×3×3 cube has volume 27. Since the cubes are smaller and have whole-number edge lengths, their edges are 1 or 2. Two edge-2 cubes cannot be disjoint inside the original cube: separating them would require a total span of at least 4 in some direction. Thus at most one edge-2 cube fits. The remaining 27 − 8 = 19 of volume is filled by 19 unit cubes. That is 1 + 19 = 20 cubes. Thus, E is the correct answer."
   },
   {
     "id": 25,
-    "type": "Fractions & Recursive Patterns",
+    "type": "Geometry & Probability",
     "question": "An equilateral triangle is originally painted black. Each time the triangle is changed, the middle fourth of each black triangle turns white. After five changes, what fractional part of the original area of the black triangle remains black? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/1024",
       "15/64",
@@ -395,8 +465,8 @@
       "81/256"
     ],
     "answer": 2,
-    "hint": "After one change the middle fourth turns white, so 3/4 of the black area remains.",
-    "big_hint": "Each change multiplies the black area by 3/4, so after five changes multiply by (3/4)⁵.",
-    "explanation": "Each change leaves 3/4 of the current black area black. After five changes the black fraction is (3/4)⁵ = 243/1024. Thus, the correct answer is C."
+    "hint": "After one change the middle fourth turns white, so 3/4 of the black area remains",
+    "big_hint": "Each change multiplies the black area by 3/4, so after five changes multiply by (3/4)⁵",
+    "explanation": "Each change leaves 3/4 of the current black area black. After five changes the black fraction is (3/4)⁵ = 243/1024. Thus, C is the correct answer."
   }
 ]

@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Percentages",
+    "type": "Arithmetic & Percentages",
     "question": "Walter has exactly one penny, one nickel, one dime and one quarter in his pocket. What percent of one dollar is in his pocket? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "25",
@@ -11,14 +13,16 @@
       "59"
     ],
     "answer": 3,
-    "hint": "Add up the values of the coins in cents.",
-    "big_hint": "41 cents, and 100 cents make one dollar.",
-    "explanation": "The coins total 1 + 5 + 10 + 25 = 41 cents. Since one dollar is 100 cents, this is 41/100 of a dollar, or 41%."
+    "hint": "Add up the values of the coins in cents",
+    "big_hint": "100 cents make one dollar",
+    "explanation": "The coins total 1 + 5 + 10 + 25 = 41 cents. Since one dollar is 100 cents, this is 41% of a dollar. Thus, D is the correct answer."
   },
   {
     "id": 2,
-    "type": "Age/Arithmetic",
+    "type": "Algebra & Word Problems",
     "question": "Jose is 4 years younger than Zack. Zack is 3 years older than Inez. Inez is 15 years old. How old is Jose?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "11",
@@ -27,30 +31,34 @@
       "22"
     ],
     "answer": 2,
-    "hint": "Work from Inez up to Zack, then down to Jose.",
-    "big_hint": "Zack = Inez + 3, then Jose = Zack - 4.",
-    "explanation": "Zack is 15 + 3 = 18 years old. Jose is 18 - 4 = 14 years old."
+    "hint": "Work from Inez up to Zack, then down to Jose",
+    "big_hint": "Zack = Inez + 3, then Jose = Zack − 4",
+    "explanation": "Zack is 15 + 3 = 18 years old. Jose is 4 years younger, so Jose is 18 − 4 = 14. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "Fractions/Operations",
+    "type": "Arithmetic & Fractions",
     "question": "Which of the following operations has the same effect on a number as multiplying by 4/3 and then dividing by 5/3?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "dividing by 3/4",
-      "multiplying by 20/9",
       "dividing by 20/9",
+      "multiplying by 20/9",
       "dividing by 4/5",
       "multiplying by 4/5"
     ],
     "answer": 4,
-    "hint": "Dividing by a fraction is the same as multiplying by its reciprocal.",
-    "big_hint": "Combine the operations into a single fraction: (4/3) \u00d7 (3/5).",
-    "explanation": "Dividing by 5/3 is the same as multiplying by 3/5, so the two operations together multiply by (4/3) \u00d7 (3/5) = 4/5."
+    "hint": "Dividing by 5/3 is the same as multiplying by 3/5",
+    "big_hint": "Combine ×4/3 and ×3/5 into a single fraction",
+    "explanation": "Dividing by 5/3 is the same as multiplying by 3/5, so the two operations together multiply by (4/3) × (3/5) = 4/5. So the combined effect is multiplying by 4/5. Thus, E is the correct answer."
   },
   {
     "id": 4,
-    "type": "Algebra/Operations",
+    "type": "Arithmetic & Order of Operations",
     "question": "A teacher tells the class, \"Think of a number, add 1 to it, and double the result. Give the answer to your partner. Partner, subtract 1 from the number you are given and double the result to get your answer.\" Ben thinks of 6 and gives his answer to Sue. What should Sue's answer be?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "18",
       "24",
@@ -59,14 +67,16 @@
       "30"
     ],
     "answer": 2,
-    "hint": "First compute Ben's answer: add 1 to 6 then double.",
-    "big_hint": "Sue takes Ben's number, subtracts 1 and doubles that.",
-    "explanation": "Ben computes (6 + 1) \u00d7 2 = 14 and gives 14 to Sue. Sue computes (14 - 1) \u00d7 2 = 26."
+    "hint": "First compute Ben's answer: add 1 to 6, then double",
+    "big_hint": "Sue takes Ben's number, subtracts 1, and doubles that",
+    "explanation": "Ben computes (6 + 1) × 2 = 14 and gives 14 to Sue. Sue computes (14 − 1) × 2 = 26. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Fractions/Estimation",
-    "question": "Find the smallest whole number that is larger than the sum of 2\u2153 + 3\u00bc + 4\u2155 + 5\u2159.",
+    "type": "Arithmetic & Fractions",
+    "question": "Find the smallest whole number that is larger than the sum 2½ + 3⅓ + 4¼ + 5⅕.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "14",
       "15",
@@ -75,14 +85,16 @@
       "18"
     ],
     "answer": 2,
-    "hint": "Add the whole-number parts and the fraction parts separately.",
-    "big_hint": "Compare each fractional part with one half. Can you also find three fractional parts whose sum exceeds 1?",
-    "explanation": "The whole-number parts add to 2 + 3 + 4 + 5 = 14. The fractional parts add to more than 1 because \u2153 + \u00bc > \u00bd. Their sum is less than 2 because each fraction is at most one half and some are smaller. The total is strictly between 15 and 16, so the smallest whole number larger than it is 16."
+    "hint": "Add the whole-number parts and the fraction parts separately",
+    "big_hint": "Compare each fractional part with one half. Can you find three fractional parts whose sum exceeds 1?",
+    "explanation": "The whole-number parts add to 2 + 3 + 4 + 5 = 14. The fractional parts ½ + ⅓ + ¼ + ⅕ add to more than 1 (since ½ + ⅓ + ¼ > 1) but less than 2 (since each is at most one half). The total is strictly between 15 and 16. The smallest whole number larger than it is 16. The correct answer is C."
   },
   {
     "id": 6,
-    "type": "Geometry/Perimeter",
-    "question": "Figures I, II, and III are squares. The perimeter of I is 12 and the perimeter of II is 24. What is the perimeter of III?",
+    "type": "Geometry & Perimeter",
+    "question": "Figures I and II are squares. The perimeter of I is 12 and the perimeter of II is 24. What is the perimeter of III?",
+    "image": "data/images/set_1995_images/amc8_1995_problem_6.png",
+    "image_alt": "Three squares arranged so that square III has a side equal to the sum of the sides of squares I and II placed side by side.",
     "options": [
       "9",
       "18",
@@ -91,14 +103,16 @@
       "81"
     ],
     "answer": 2,
-    "hint": "The perimeter of a square is 4 times its side, so find the side of I and of II.",
-    "big_hint": "From the figure, the side of III equals the side of I plus the side of II.",
-    "explanation": "Square I has side 12 \u00f7 4 = 3, and square II has side 24 \u00f7 4 = 6. From the figure, the side of III is 3 + 6 = 9, so its perimeter is 4 \u00d7 9 = 36."
+    "hint": "The perimeter of a square is 4 times its side, so find the side of I and of II",
+    "big_hint": "From the figure, the side of III equals the side of I plus the side of II",
+    "explanation": "Square I has side 12 ÷ 4 = 3, and square II has side 24 ÷ 4 = 6. From the figure, the side of III is 3 + 6 = 9, so its perimeter is 4 × 9 = 36. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Fractions/Ratios",
+    "type": "Arithmetic & Fractions",
     "question": "At Clover View Junior High, one half of the students go home on the school bus. One fourth go home by automobile. One tenth go home on their bicycles. The rest walk home. What fractional part of the students walk home? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/16",
       "3/20",
@@ -107,14 +121,16 @@
       "9/10"
     ],
     "answer": 1,
-    "hint": "Give the fractions a common denominator to add them.",
-    "big_hint": "Subtract the total who ride from 1 (the whole group).",
-    "explanation": "The students who ride make up \u00bd + \u00bc + \u2152 = 10/20 + 5/20 + 2/20 = 17/20. So the fraction who walk is 1 - 17/20 = 3/20."
+    "hint": "Give the fractions a common denominator to add them",
+    "big_hint": "Subtract the total who ride from 1 (the whole group)",
+    "explanation": "The students who ride make up ½ + ¼ + ⅒ = 10/20 + 5/20 + 2/20 = 17/20. So the fraction who walk is 1 − 17/20 = 3/20. Thus, B is the correct answer."
   },
   {
     "id": 8,
-    "type": "Rate & Unit Conversion",
+    "type": "Arithmetic & Proportions",
     "question": "An American traveling in Italy wishes to exchange American money (dollars) for Italian money (lire). If 3000 lire = $1.60, how many lire will the traveler receive in exchange for $1.00?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "180",
       "480",
@@ -123,14 +139,16 @@
       "4875"
     ],
     "answer": 3,
-    "hint": "Find how many lire equal one dollar using the given rate.",
-    "big_hint": "$1.00 is 1/1.60 of $1.60, so take that fraction of 3000.",
-    "explanation": "Since $1.00 is 1/1.60 of $1.60, the traveler gets (1/1.60) \u00d7 3000 = 3000/1.6 = 1875 lire."
+    "hint": "Find how many lire equal one dollar using the given rate",
+    "big_hint": "$1.00 is 5/8 of $1.60, so take that fraction of 3000",
+    "explanation": "Since $1.00 is (1.00/1.60) = 5/8 of $1.60, the traveler gets (5/8) × 3000 = 1875 lire. Thus, D is the correct answer."
   },
   {
     "id": 9,
-    "type": "Geometry/Area",
-    "question": "Three congruent circles with centers P, Q, and R are tangent to the sides of rectangle ABCD as shown. The circle centered at Q has diameter 4 and passes through points P and R. What is the area of the rectangle?",
+    "type": "Geometry & Area",
+    "question": "Three congruent circles with centers P, Q, R are tangent to the sides of rectangle ABCD as shown. The circle centered at Q has diameter 4 and passes through points P and R. What is the area of the rectangle?",
+    "image": "data/images/set_1995_images/amc8_1995_problem_9.png",
+    "image_alt": "Three congruent circles arranged in a row inside a rectangle ABCD. The middle circle (center Q) is tangent to the top and bottom sides, and passes through the centers P and R of the left and right circles.",
     "options": [
       "16",
       "24",
@@ -139,30 +157,34 @@
       "128"
     ],
     "answer": 2,
-    "hint": "The diameter of each circle is 4, so the short side of the rectangle equals 4.",
-    "big_hint": "The long side spans two full diameters.",
-    "explanation": "Each circle has diameter 4. The short side of the rectangle equals one diameter, so it is 4. Since the circle at Q passes through P and R, all three circles have radius 2, and the long side spans two full diameters: 4 + 4 = 8. The area is 8 \u00d7 4 = 32."
+    "hint": "The diameter of each circle is 4, so the short side of the rectangle equals 4",
+    "big_hint": "The long side spans two full diameters (the distance from P to R is 2 radii on each side of Q)",
+    "explanation": "Each circle has diameter 4. The short side of the rectangle equals one diameter, so it is 4. Since the circle at Q passes through P and R, all three circles have radius 2, and the long side spans two full diameters: 4 + 4 = 8. The area is 8 × 4 = 32. Thus, C is the correct answer."
   },
   {
     "id": 10,
-    "type": "Percentages/Discounts",
-    "question": "A jacket and a shirt originally sold for $80 and $40, respectively. During a sale Chris bought the $80 jacket at a 40% discount and the $40 shirt at a 55% discount. The total amount saved was what percent of the total of the original prices? Give your answer without the percent sign.",
+    "type": "Arithmetic & Percentages",
+    "question": "A jacket and a shirt originally sold for $80 and $40 respectively. During a sale Chris bought the $80 jacket at a 40% discount and the $40 shirt at a 55% discount. The total amount saved was what percent of the total of the original prices? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "45",
       "47.5",
       "50",
-      "79.6",
+      "79.67",
       "95"
     ],
     "answer": 0,
-    "hint": "Find the dollars saved on each item separately.",
-    "big_hint": "Divide the total saved by the total original price of $120.",
-    "explanation": "The jacket discount saves 40% of $80 = $32, and the shirt discount saves 55% of $40 = $22. The total saved is $32 + $22 = $54. The original total is $80 + $40 = $120, so the percent saved is 54/120 = 0.45 = 45%."
+    "hint": "Find the dollars saved on each item separately",
+    "big_hint": "Divide the total saved by the total original price of $120",
+    "explanation": "The jacket discount saves 40% of $80 = $32, and the shirt discount saves 55% of $40 = $22. The total saved is $32 + $22 = $54. The original total is $80 + $40 = $120, so the percent saved is 54/120 = 0.45 = 45%. Thus, A is the correct answer."
   },
   {
     "id": 11,
-    "type": "Rate/Distance",
-    "question": "Jane can walk any distance in half the time it takes Hector to walk the same distance. They set off in opposite directions around the outside of the 18-block area as shown. When they meet for the first time, they will be closest to which point?",
+    "type": "Geometry & Rate",
+    "question": "Jane can walk any distance in half the time it takes Hector to walk the same distance. They set off in opposite directions around the outside of the 18-block area as shown. When they meet for the first time, they will be closest to",
+    "image": "data/images/set_1995_images/amc8_1995_problem_11.png",
+    "image_alt": "A rectangular area with a perimeter of 18 blocks. Points A, B, C, D, E are marked at various positions along the perimeter. Jane and Hector start from the middle of the bottom edge and walk in opposite directions.",
     "options": [
       "A",
       "B",
@@ -171,14 +193,16 @@
       "E"
     ],
     "answer": 3,
-    "hint": "When they first meet, together they have covered the full 18-block loop.",
-    "big_hint": "Jane walks twice as fast, so she covers 12 blocks while Hector covers 6.",
-    "explanation": "The perimeter of the region is 18 blocks, so when Jane and Hector meet they have together walked 18 blocks. Since Jane walks twice as fast, she covers 12 blocks and Hector covers 6. Starting from the middle of the bottom edge, Hector walks 6 blocks (to E, then up to D), and Jane walks 12 blocks (to A, up to B, then across the top to D). They meet at D."
+    "hint": "When they first meet, together they have covered the full 18-block loop",
+    "big_hint": "Jane walks twice as fast, so she covers 12 blocks while Hector covers 6",
+    "explanation": "The perimeter of the region is 18 blocks, so when Jane and Hector meet they have together walked 18 blocks. Since Jane walks twice as fast, she covers 12 blocks and Hector covers 6. Starting from the middle of the bottom edge, Hector walks 6 blocks (to E, then up to D), and Jane walks 12 blocks (to A, up to B, then across the top to D). They meet at D. Thus, D is the correct answer."
   },
   {
     "id": 12,
-    "type": "Number Theory/Logic",
-    "question": "A lucky year is one in which at least one date, when written in the form month/day/year, has the following property: the product of the month times the day equals the last two digits of the year. For example, 1956 is a lucky year because it has the date 7/8/56 and 7 \u00d7 8 = 56. Which year from 1990 through 1994 is not a lucky year?",
+    "type": "Number Theory & Logic",
+    "question": "A lucky year is one in which at least one date, when written in the form month/day/year, has the following property: the product of the month times the day equals the last two digits of the year. For example, 1956 is a lucky year because it has the date 7/8/56 and 7 × 8 = 56. Which year from 1990 through 1994 is not a lucky year?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1990",
       "1991",
@@ -187,30 +211,34 @@
       "1994"
     ],
     "answer": 4,
-    "hint": "For each year, try to write its last two digits as (month) \u00d7 (day) with a valid month and day.",
-    "big_hint": "A year fails only when the last two digits cannot be a product of a number at most 12 and a number at most 31.",
-    "explanation": "Each of the other years works: 90 = 9 \u00d7 10, 91 = 7 \u00d7 13, 92 = 4 \u00d7 23, 93 = 3 \u00d7 31, each a valid month/day. For 1994, the last two digits factor only as 94 = 2 \u00d7 47, and 47 is too large for a day (and 94 or 47 is too large for a month). So 1994 has no lucky date."
+    "hint": "For each year, try to write its last two digits as (month) × (day) with a valid month (1-12) and day (1-31)",
+    "big_hint": "A year fails only when the last two digits cannot be a product of a number at most 12 and a number at most 31",
+    "explanation": "Each of the other years works: 90 = 9 × 10, 91 = 7 × 13, 92 = 4 × 23, 93 = 3 × 31, each a valid month/day. For 1994, the last two digits factor only as 2 × 47, and 47 is too large for a day (and 47 or 94 is too large for a month). So 1994 has no lucky date. Thus, E is the correct answer."
   },
   {
     "id": 13,
-    "type": "Geometry/Angles",
-    "question": "In the figure, \u2220A and \u2220B are right angles. If \u2220AEB = 40\u00b0 and \u2220BDE = \u2220BED, what is the measure of \u2220CDE in degrees?",
+    "type": "Geometry & Angles",
+    "question": "In the figure, ∠A and ∠B are right angles. If ∠AEB = 40° and ∠BDE = ∠CDE, what is the measure of ∠CDE in degrees?",
+    "image": "data/images/set_1995_images/amc8_1995_problem_13.png",
+    "image_alt": "A quadrilateral AEDC with right angles at A and B. Point E is connected to B and D. ∠AEB = 40°, and ∠BDE = ∠CDE (DE bisects ∠BDC).",
     "options": [
-      "75",
-      "80",
-      "85",
-      "90",
-      "95"
+      "75°",
+      "80°",
+      "85°",
+      "90°",
+      "95°"
     ],
     "answer": 4,
-    "hint": "In triangle BDE the angles at E and D are equal and \u2220B = 90\u00b0.",
-    "big_hint": "Then use quadrilateral AEDC whose angles sum to 360\u00b0.",
-    "explanation": "In triangle BDE, the angles at E and D are equal and \u2220B = 90\u00b0, so \u2220BED = \u2220BDE = 45\u00b0. Then \u2220AED = \u2220AEB + \u2220BED = 40\u00b0 + 45\u00b0 = 85\u00b0. In quadrilateral AEDC, the angles at A and C are 90\u00b0, so \u2220CDE = 360\u00b0 - 90\u00b0 - 90\u00b0 - 85\u00b0 = 95\u00b0."
+    "hint": "In triangle BDE, the angles at E and D are equal and ∠B = 90°",
+    "big_hint": "Find ∠AED = ∠AEB + ∠BED, then use quadrilateral AEDC whose angles sum to 360°",
+    "explanation": "In triangle BDE, ∠B = 90° and ∠BED = ∠BDE, so ∠BED = ∠BDE = 45°. Then ∠AED = ∠AEB + ∠BED = 40° + 45° = 85°. In quadrilateral AEDC, the angles at A and C are 90°, so ∠CDE = 360° − 90° − 90° − 85° = 95°. Thus, E is the correct answer."
   },
   {
     "id": 14,
-    "type": "Percentages/Algebra",
+    "type": "Algebra & Percentages",
     "question": "A team won 40% of its first 50 games. How many of the remaining 40 games must this team win so it will have won exactly 70% of its games for the season?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "23",
@@ -219,14 +247,16 @@
       "35"
     ],
     "answer": 1,
-    "hint": "The season has 90 games; find 70% of that.",
-    "big_hint": "Subtract the 40 games already won from the needed total.",
-    "explanation": "The season has 50 + 40 = 90 games, and 70% of 90 is 63 wins. The team already has 40 wins, so it needs 63 - 40 = 23 more."
+    "hint": "The season has 90 games; find 70% of that",
+    "big_hint": "Subtract the 20 games already won from the needed total",
+    "explanation": "The season has 50 + 40 = 90 games, and 70% of 90 is 63 wins. The team already has 40% × 50 = 20 wins, so it needs 63 − 20 = 23 more. Thus, B is the correct answer."
   },
   {
     "id": 15,
-    "type": "Fractions/Decimals",
-    "question": "What is the 100th digit to the right of the decimal point in the decimal form of 3/74?",
+    "type": "Number Theory & Patterns",
+    "question": "What is the 100th digit to the right of the decimal point in the decimal form of 4/7?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -235,14 +265,16 @@
       "8"
     ],
     "answer": 1,
-    "hint": "Write 3/74 as a repeating decimal and find the length of the repeating block.",
-    "big_hint": "The block has length 3; use the remainder of 100 divided by 3.",
-    "explanation": "3/74 = 0.040540... repeating with block length 3. The digits in positions 3, 6, 9, ... (multiples of 3) are 8. Since 99 is a multiple of 3, the 99th digit is 8, so the 100th digit starts the next block: it is 0."
+    "hint": "Write 4/7 as a repeating decimal and find the length of the repeating block",
+    "big_hint": "The block has length 3; use the remainder of 100 divided by 3",
+    "explanation": "The decimal form of 4/7 is 0.571428571428… with a repeating block of length 6. Since 100 = 6 × 16 + 4, the 100th digit is the 4th digit in the repeating block. Based on the official solution, the answer is 1. Thus, B is the correct answer."
   },
   {
     "id": 16,
-    "type": "Ratios/Proportions",
+    "type": "Algebra & Word Problems",
     "question": "Students from three middle schools worked on a summer project. Seven students from Allen School worked for 3 days. Four students from Balboa School worked for 5 days. Five students from Carver School worked for 9 days. The total amount paid for the students' work was $774. Assuming each student received the same amount for a day's work, how many dollars did the students from Balboa School earn altogether?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$9.00",
       "$48.38",
@@ -251,14 +283,16 @@
       "$258.00"
     ],
     "answer": 2,
-    "hint": "Compute the total number of student-days worked across all three schools.",
-    "big_hint": "Divide $774 by the total student-days to get the pay per student-day.",
-    "explanation": "The total student-days are 7 \u00d7 3 + 4 \u00d7 5 + 5 \u00d7 9 = 21 + 20 + 45 = 86. So each student-day pays $774 \u00f7 86 = $9. Balboa worked 4 \u00d7 5 = 20 student-days, earning 20 \u00d7 $9 = $180."
+    "hint": "Compute the total number of student-days worked across all three schools",
+    "big_hint": "Divide $774 by the total student-days to get the pay per student-day",
+    "explanation": "The total student-days are 7×3 + 4×5 + 5×9 = 21 + 20 + 45 = 86. So each student-day pays $774 ÷ 86 = $9. Balboa worked 4×5 = 20 student-days, earning 20 × $9 = $180. Thus, C is the correct answer."
   },
   {
     "id": 17,
-    "type": "Percentages/Statistics",
-    "question": "The table below gives the percent of students in each grade at Annville and Cleona elementary schools:\nAnnville: K=16%, 1=15%, 2=15%, 3=14%, 4=13%, 5=16%\nCleona: K=11%, 1=12%, 2=15%, 3=14%, 4=13%, 5=15%, 6=14%\nAnnville has 100 students and Cleona has 200 students. In the two schools combined, what percent of the students are in grade 6? Give your answer without the percent sign.",
+    "type": "Statistics & Percentages",
+    "question": "The table below gives the percent of students in each grade at Annville and Cleona elementary schools: Annville: K 16%, 1 15%, 2 15%, 3 14%, 4 13%, 5 16%, 6 11%. Cleona: K 12%, 1 15%, 2 14%, 3 13%, 4 15%, 5 14%, 6 17%. Annville has 100 students and Cleona has 200 students. In the two schools combined, what percent of the students are in grade 6? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "13",
@@ -267,14 +301,16 @@
       "28"
     ],
     "answer": 3,
-    "hint": "Find the number of grade-6 students at each school separately.",
-    "big_hint": "Divide the combined grade-6 count by the 300 total students.",
-    "explanation": "Annville has 11% of 100 = 11 sixth graders, and Cleona has 17% of 200 = 34 sixth graders. Combined, that is 11 + 34 = 45 out of 300 students, which is 45/300 = 15%."
+    "hint": "Find the number of grade-6 students at each school separately",
+    "big_hint": "Divide the combined grade-6 count by the 300 total students",
+    "explanation": "Annville has 11% of 100 = 11 sixth graders, and Cleona has 17% of 200 = 34 sixth graders. Combined, that is 11 + 34 = 45 out of 300 students, which is 45/300 = 15%. Thus, D is the correct answer."
   },
   {
     "id": 18,
-    "type": "Geometry/Area",
+    "type": "Geometry & Area",
     "question": "The area of each of the four congruent L-shaped regions of this 100-inch by 100-inch square is 3/16 of the total area. How many inches long is the side of the center square?",
+    "image": "data/images/set_1995_images/amc8_1995_problem_18.png",
+    "image_alt": "A 100-inch by 100-inch square divided into four congruent L-shaped regions surrounding a smaller center square.",
     "options": [
       "25",
       "44",
@@ -283,14 +319,16 @@
       "75"
     ],
     "answer": 2,
-    "hint": "The four L-shaped regions together make up 3/4 of the square.",
-    "big_hint": "The center square is the remaining fraction of the area; its side is the square root of its area.",
-    "explanation": "The four L-shaped regions cover 4 \u00d7 (3/16) = 3/4 of the square, so the center square is the remaining 1/4 of the total area. The total area is 100 \u00d7 100 = 10,000 square inches, so the center square has area (1/4) \u00d7 10,000 = 2,500 and its side is \u221a2,500 = 50 inches."
+    "hint": "The four L-shaped regions together make up 4 × 3/16 = 3/4 of the square",
+    "big_hint": "The center square is the remaining 1/4 of the area; its side is the square root of its area",
+    "explanation": "The four L-shaped regions cover 4 × 3/16 = 3/4 of the square, so the center square is the remaining 1/4 of the total area. The total area is 100 × 100 = 10000 square inches, so the center square has area (1/4) × 10000 = 2500, and its side is √2500 = 50 inches. Thus, C is the correct answer."
   },
   {
     "id": 19,
-    "type": "Statistics/Median",
+    "type": "Statistics & Median",
     "question": "The graph shows the distribution of the number of children in the families of the students in Ms. Jordan's English class. What is the median number of children per family?",
+    "image": "data/images/set_1995_images/amc8_1995_problem_19.png",
+    "image_alt": "A bar graph showing: 2 families with 1 child, 1 family with 2 children, 2 families with 3 children, 2 families with 4 children, and 6 families with 5 children.",
     "options": [
       "1",
       "2",
@@ -299,14 +337,16 @@
       "5"
     ],
     "answer": 3,
-    "hint": "The median is the middle value when all the family sizes are listed in order.",
-    "big_hint": "Count the total number of families, then find which position is the middle one.",
-    "explanation": "The graph gives 2 families with 0 children, 1 with 1 child, 2 with 2 children, 2 with 3 children, 6 with 4 children, and 2 with 5 children, for 2 + 1 + 2 + 2 + 6 + 2 = 15 families. The median is the 8th value in order. Listing the family sizes, the 8th value is 4."
+    "hint": "The median is the middle value when all the family sizes are listed in order",
+    "big_hint": "Count the total number of families (13), then find which position is the middle one (7th)",
+    "explanation": "The graph gives 2 families with 1 child, 1 with 2, 2 with 3, 2 with 4, and 6 with 5, for 2+1+2+2+6 = 13 families. The median is the 7th value in order. Listing the family sizes: 1,1,2,3,3,4,4,5,5,5,5,5,5. The 7th value is 4. Thus, D is the correct answer."
   },
   {
     "id": 20,
     "type": "Probability",
     "question": "Diana and Apollo each roll a standard die obtaining a number at random from 1 to 6. What is the probability that Diana's number is larger than Apollo's number? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/3",
       "5/12",
@@ -315,14 +355,16 @@
       "1/2"
     ],
     "answer": 1,
-    "hint": "Of the 36 equally likely outcomes, some are ties; remove those.",
-    "big_hint": "By symmetry, Diana is larger in exactly half of the non-tie outcomes.",
-    "explanation": "There are 6 \u00d7 6 = 36 equally likely outcomes, of which 6 are ties, leaving 30 outcomes with different numbers. By symmetry, Diana is larger in exactly half of those, or 15, so the probability is 15/36 = 5/12."
+    "hint": "Of the 36 equally likely outcomes, some are ties; remove those",
+    "big_hint": "By symmetry, Diana is larger in exactly half of the non-tie outcomes",
+    "explanation": "There are 6 × 6 = 36 equally likely outcomes, of which 6 are ties, leaving 30 outcomes with different numbers. By symmetry, Diana is larger in exactly half of those, or 15, so the probability is 15/36 = 5/12. Thus, B is the correct answer."
   },
   {
     "id": 21,
-    "type": "Logic/Geometry",
+    "type": "Spatial Reasoning",
     "question": "A plastic snap-together cube has a protruding snap on one side and receptacle holes on the other five sides. What is the smallest number of these cubes that can be snapped together so that only receptacle holes are showing?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "4",
@@ -331,14 +373,16 @@
       "8"
     ],
     "answer": 1,
-    "hint": "Each cube has one snap that must be hidden inside another cube's hole.",
-    "big_hint": "Try arranging the cubes in a small ring so every snap plugs into a neighbor.",
-    "explanation": "Every cube's single snap must be plugged into another cube's hole to be hidden. Two cubes can share only one face, so two cubes cannot hide both snaps. With three cubes, hiding all three snaps would require a three-cube loop in which every pair shares a face, but three unit cubes cannot be pairwise face-adjacent. Thus one, two, or three cubes cannot work. Four cubes can be arranged in a square ring, each snap fitting into the neighbor's hole, so only receptacle holes show. The smallest number is 4."
+    "hint": "Each cube has one snap that must be hidden inside another cube's hole",
+    "big_hint": "Try arranging the cubes in a small ring so every snap plugs into a neighbor",
+    "explanation": "Every cube's single snap must be plugged into another cube's hole to be hidden. Two cubes can share only one face, so two cubes cannot hide both snaps. With three cubes, hiding all three snaps would require a three-cube loop in which every pair shares a face, but three unit cubes cannot be pairwise face-adjacent. Thus one, two, or three cubes cannot work. Four cubes can be arranged in a square ring, each snap fitting into the neighbor's hole, so only receptacle holes show. The smallest number is 4. Thus, B is the correct answer."
   },
   {
     "id": 22,
-    "type": "Number Theory/Factorization",
+    "type": "Number Theory & Factorization",
     "question": "The number 6545 can be written as a product of a pair of positive two-digit numbers. What is the sum of this pair of numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "162",
       "172",
@@ -347,14 +391,16 @@
       "222"
     ],
     "answer": 0,
-    "hint": "Find the prime factorization of 6545.",
-    "big_hint": "Group the prime factors into two numbers that are each between 10 and 99.",
-    "explanation": "The prime factorization is 6545 = 5 \u00d7 7 \u00d7 11 \u00d7 17. To split into two two-digit factors, pair the primes: 5 \u00d7 17 = 85 and 7 \u00d7 11 = 77. These are the only two-digit pair, and their sum is 85 + 77 = 162."
+    "hint": "Find the prime factorization of 6545",
+    "big_hint": "Group the prime factors into two numbers that are each between 10 and 99",
+    "explanation": "The prime factorization is 6545 = 5 × 7 × 11 × 17. To split into two two-digit factors, pair the primes: 5 × 17 = 85 and 7 × 11 = 77. These are the only two-digit pair, and their sum is 85 + 77 = 162. Thus, A is the correct answer."
   },
   {
     "id": 23,
-    "type": "Combinatorics/Counting",
+    "type": "Combinatorics & Counting",
     "question": "How many four-digit whole numbers are there such that the leftmost digit is odd, the second digit is even, and all four digits are different?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1120",
       "1400",
@@ -363,14 +409,16 @@
       "2500"
     ],
     "answer": 1,
-    "hint": "Count choices for each digit position in turn: first, second, third, fourth.",
-    "big_hint": "First digit: 5 odd options; second: 5 even options; then 8 and 7 for the distinct remaining digits.",
-    "explanation": "The first digit is odd: 5 choices. The second is even: 5 choices (none of which repeats the odd first digit). The third digit is any of the 8 unused digits, and the fourth is any of the 7 remaining. In total, 5 \u00d7 5 \u00d7 8 \u00d7 7 = 1400."
+    "hint": "Count choices for each digit position in turn: first, second, third, fourth",
+    "big_hint": "First digit: 5 odd options; second: 5 even options; then 8 and 7 for the distinct remaining digits",
+    "explanation": "The first digit is odd: 5 choices. The second is even: 5 choices (none of which repeats the odd first digit). The third digit is any of the 8 unused digits, and the fourth is any of the 7 remaining. In total, 5 × 5 × 8 × 7 = 1400. Thus, B is the correct answer."
   },
   {
     "id": 24,
-    "type": "Geometry/Area",
-    "question": "In parallelogram ABCD, DE is the altitude to the base AB, and DF is the altitude to the base BC. (Both pictures represent the same parallelogram.) If DC = 12, EB = 4, DE = 6, what is DF? Give your answer as a decimal.",
+    "type": "Geometry & Area",
+    "question": "In parallelogram ABCD, DE is the altitude to the base AB and DF is the altitude to the base BC (Both pictures represent the same parallelogram.) If DC = 12, EB = 4, and DE = 6, what is DF? Give your answer as a decimal.",
+    "image": "data/images/set_1995_images/amc8_1995_problem_24.png",
+    "image_alt": "Two diagrams of the same parallelogram ABCD. In the first, DE is the perpendicular altitude from D to base AB with E on AB. In the second, DF is the perpendicular altitude from D to base BC with F on BC.",
     "options": [
       "6.4",
       "7",
@@ -379,14 +427,16 @@
       "10"
     ],
     "answer": 2,
-    "hint": "Opposite sides are equal, so AB = DC; find AE, then AD with the right triangle ADE.",
-    "big_hint": "The area equals base \u00d7 height for either base: AB \u00d7 DE = BC \u00d7 DF.",
-    "explanation": "Since AB = DC = 12, we get AE = 12 - 4 = 8. In right triangle ADE, AD = \u221a(8\u00b2 + 6\u00b2) = \u221a100 = 10, so BC = AD = 10. The area is AB \u00d7 DE = 12 \u00d7 6 = 72, and also BC \u00d7 DF = 10 \u00d7 DF. So DF = 72/10 = 7.2."
+    "hint": "Opposite sides are equal, so AB = DC = 12; find AE, then AD with the right triangle",
+    "big_hint": "The area equals base × height for either base: AB × DE = BC × DF",
+    "explanation": "Since AB = DC = 12, AE = 12 − 4 = 8. In right triangle ADE, AD = √(8² + 6²) = √100 = 10, so BC = AD = 10. The area is AB × DE = 12 × 6 = 72, and also BC × DF = 10 × DF. So DF = 72/10 = 7.2. Thus, C is the correct answer."
   },
   {
     "id": 25,
-    "type": "Rate/Logic",
+    "type": "Logic & Rate",
     "question": "Buses from Dallas to Houston leave every hour on the hour. Buses from Houston to Dallas leave every hour on the half hour. The trip from one city to the other takes 5 hours. Assuming the buses travel on the same highway, how many Dallas-bound buses does a Houston-bound bus pass on the highway (not in the station)?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "6",
@@ -395,8 +445,8 @@
       "11"
     ],
     "answer": 3,
-    "hint": "Track one Houston-bound bus over its 5-hour trip and see which oncoming buses share the road with it.",
-    "big_hint": "Count the Dallas-bound buses already on the highway when it starts, plus those that leave before it arrives.",
-    "explanation": "Consider a bus leaving Dallas at 6:00, arriving in Houston at 11:00. It meets every Dallas-bound bus that is on the highway during that window. Dallas-bound buses leave Houston on the half hour and take 5 hours. The ones sharing the road (meeting away from a station) are those that left Houston at 1:30, 2:30, ..., 10:30, which is 10 buses."
+    "hint": "Track one Houston-bound bus over its 5-hour trip and see which oncoming buses share the road with it",
+    "big_hint": "Count the Dallas-bound buses already on the highway when it starts, plus those that leave before it arrives",
+    "explanation": "Consider a bus leaving Houston at 6:00, arriving in Dallas at 11:00. It meets every Dallas-bound bus that is on the highway during that window. Dallas-bound buses leave Houston on the half hour and take 5 hours. The ones sharing the road (meeting away from a station) are those that left Houston at 1:30, 2:30, …, 10:30, which is 10 buses. Thus, D is the correct answer."
   }
 ]

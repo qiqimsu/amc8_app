@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Fractions & Number Sense",
+    "type": "Arithmetic & Fractions",
     "question": "Which of the following is the largest?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/3",
       "1/4",
@@ -11,30 +13,34 @@
       "7/24"
     ],
     "answer": 3,
-    "hint": "Compare the fractions using a common denominator or convert them to decimals.",
-    "big_hint": "Convert each fraction to 24ths: 1/3 = 8/24, 1/4 = 6/24, 3/8 = 9/24, 5/12 = 10/24, and 7/24.",
-    "explanation": "Rewriting all options with a common denominator of 24 gives 8/24, 6/24, 9/24, 10/24, and 7/24. Since 10/24 is the largest, 5/12 (D) is the largest fraction."
+    "hint": "Rewrite all five fractions over one common denominator",
+    "big_hint": "The least common denominator of these fractions is 24",
+    "explanation": "Over the common denominator 24, the fractions are 8/24, 6/24, 9/24, 10/24, and 7/24. The largest numerator is 10, so 5/12 is the largest. Thus, D is the correct answer."
   },
   {
     "id": 2,
-    "type": "Arithmetic & Series",
-    "question": "What is the value of 1/10 + 2/10 + 3/10 + 4/10 + 5/10 + 6/10 + 7/10 + 8/10 + 9/10 + 55/10?",
+    "type": "Arithmetic & Fractions",
+    "question": "What is the value of the following expression? 1/10 + 2/10 + 3/10 + 4/10 + 5/10 + 6/10 + 7/10 + 8/10 + 9/10 + 55/10",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "4",
+      "4½",
       "6.4",
       "9",
       "10",
       "11"
     ],
     "answer": 3,
-    "hint": "All terms share the same denominator, so add the numerators first.",
-    "big_hint": "The sum of the integers from 1 to 9 is 45, and adding 55 gives a numerator of 100.",
-    "explanation": "Because every fraction has a denominator of 10, we add the numerators: (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 55) / 10 = (45 + 55) / 10 = 100 / 10 = 10. Thus, the correct answer is D."
+    "hint": "All the terms share the denominator 10, so add the numerators first",
+    "big_hint": "1 + 2 + ⋯ + 9 = 45, and then add the 55",
+    "explanation": "The numerators sum to 1 + 2 + ⋯ + 9 + 55 = 45 + 55 = 100. So the total is 100/10 = 10. Thus, D is the correct answer."
   },
   {
     "id": 3,
-    "type": "Time & Scheduling",
+    "type": "Arithmetic & Time",
     "question": "Each day Maria must work 8 hours. This does not include the 45 minutes she takes for lunch. If she begins working at 7:25 A.M. and takes her lunch break at noon, then her working day will end at",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3:40 P.M.",
       "3:55 P.M.",
@@ -43,30 +49,54 @@
       "4:40 P.M."
     ],
     "answer": 2,
-    "hint": "Add 8 hours of work time and 45 minutes of lunch time to her start time of 7:25 A.M.",
-    "big_hint": "Eight hours after 7:25 A.M. is 3:25 P.M.; then add 45 minutes.",
-    "explanation": "Maria works 8 hours total plus a 45-minute lunch break, for a span of 8 hours and 45 minutes from 7:25 A.M. Adding 8 hours to 7:25 A.M. gives 3:25 P.M., and adding 45 minutes gives 4:10 P.M. Thus, the correct answer is C."
+    "hint": "The workday spans 8 hours of work plus the 45-minute lunch break",
+    "big_hint": "Add 8 hours to 7:25 A.M., then add 45 more minutes",
+    "explanation": "Eight hours after 7:25 A.M. is 3:25 P.M. Adding the 45-minute lunch break gives an ending time of 4:10 P.M. Thus, C is the correct answer."
   },
   {
     "id": 4,
-    "type": "Geometric Transformation",
-    "question": "Which of the following represents the result when the figure shown below is rotated clockwise 120° around its center? [Diagram-dependent]",
+    "type": "Geometry & Transformations",
+    "question": "Which of the following represents the result when the figure shown at the right is rotated clockwise 120° about its center?",
+    "image": "data/images/set_1994_images/amc8_1994_problem_4.png",
+    "image_alt": "A figure with three shapes arranged around a center: a triangle at the top, a square at the lower right, and a circle at the lower left.",
     "options": [
-      "Option A (diagram)",
-      "Option B (diagram)",
-      "Option C (diagram)",
-      "Option D (diagram)",
-      "Option E (diagram)"
+      {
+        "text": "A",
+        "image": "data/images/set_1994_images/amc8_1994_problem_4_option_a.png",
+        "image_alt": "Option A: rotated figure with triangle at lower left, circle at top, square at lower right"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_1994_images/amc8_1994_problem_4_option_b.png",
+        "image_alt": "Option B: rotated figure with circle at top, square at lower left, triangle at lower right"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_1994_images/amc8_1994_problem_4_option_c.png",
+        "image_alt": "Option C: rotated figure with square at top, triangle at lower left, circle at lower right"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_1994_images/amc8_1994_problem_4_option_d.png",
+        "image_alt": "Option D: rotated figure with triangle at top, circle at lower right, square at lower left"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_1994_images/amc8_1994_problem_4_option_e.png",
+        "image_alt": "Option E: rotated figure with circle at lower left, triangle at lower right, square at top"
+      }
     ],
     "answer": 1,
-    "hint": "A full circle is 360°, so 120° is one-third of a full turn.",
-    "big_hint": "Shift each of the three equally spaced shapes around the center by one position clockwise.",
-    "explanation": "A clockwise rotation of 120° is 1/3 of a full 360° turn, moving each shape one step clockwise around the center. According to the 1994 AMC 8 answer key, the correct choice is B."
+    "hint": "A clockwise turn of 120° moves each of the three shapes to the next position in the clockwise direction",
+    "big_hint": "The square must stay a square and the circle a circle; only their positions change",
+    "explanation": "A clockwise turn of 120° sends each shape to the next position clockwise: the triangle at the top moves to the lower right, the square at the lower right moves to the lower left, and the circle at the lower left moves to the top. The result therefore has a circle on top, a square at the lower left, and a triangle at the lower right. Thus, B is the correct answer."
   },
   {
     "id": 5,
-    "type": "Unit Conversion",
-    "question": "Given that 1 mile = 8 furlongs and 1 furlong = 40 rods, the number of rods in one mile is",
+    "type": "Arithmetic & Unit Conversion",
+    "question": "Given that 1 mile = 8 furlongs and 1 furlong = 40 rods, how many rods are in one mile?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "320",
@@ -75,14 +105,16 @@
       "5280"
     ],
     "answer": 1,
-    "hint": "Multiply the number of furlongs per mile by the number of rods per furlong.",
-    "big_hint": "Compute 8 × 40.",
-    "explanation": "Since 1 mile equals 8 furlongs and each furlong equals 40 rods, 1 mile contains 8 × 40 = 320 rods. Thus, the correct answer is B."
+    "hint": "Convert miles to furlongs, then furlongs to rods",
+    "big_hint": "One mile is 8 furlongs, and each furlong is 40 rods",
+    "explanation": "One mile is 8 furlongs, and each furlong is 40 rods, so one mile is 8 × 40 = 320 rods. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Number Theory & Units Digit",
-    "question": "The unit's digit (one's digit) of the product of any six consecutive positive whole numbers is",
+    "type": "Number Theory",
+    "question": "What is the units digit of the product of any six consecutive positive whole numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "2",
@@ -91,14 +123,16 @@
       "8"
     ],
     "answer": 0,
-    "hint": "Any set of six consecutive positive integers includes at least one multiple of 5 and at least one even number.",
-    "big_hint": "A multiple of 5 times an even number is a multiple of 10.",
-    "explanation": "Among any six consecutive positive integers, at least one integer is divisible by 5 and at least one is even. Their product is therefore divisible by 10, so its units digit is always 0. Thus, the correct answer is A."
+    "hint": "Among any six consecutive numbers there is at least one multiple of 5 and at least one even number",
+    "big_hint": "A multiple of 5 times an even number is a multiple of 10",
+    "explanation": "Any six consecutive whole numbers include at least one multiple of 5 and at least one even number, so their product is a multiple of 5 × 2 = 10. A multiple of 10 always ends in 0. Thus, A is the correct answer."
   },
   {
     "id": 7,
     "type": "Geometry & Angles",
-    "question": "If ∠A = 60°, ∠E = 40°, and ∠C = 30° in the intersecting-segment figure, then ∠BDC =",
+    "question": "If ∠A = 60°, ∠E = 40°, ∠C = 30°, what is the measure of ∠BDC in degrees?",
+    "image": "data/images/set_1994_images/amc8_1994_problem_7.png",
+    "image_alt": "A geometric figure with points A, B, C, D, E. Points A, B, C are collinear with D on segment EB. Triangle ABE has ∠A = 60° and ∠E = 40°. Triangle BDC has ∠C = 30°.",
     "options": [
       "40°",
       "50°",
@@ -107,14 +141,16 @@
       "80°"
     ],
     "answer": 1,
-    "hint": "Use the fact that the sum of interior angles in any triangle is 180°, along with vertical/supplementary angles.",
-    "big_hint": "First find ∠ABE = 180° - 60° - 40° = 80°, then find its supplement ∠CBD = 100°.",
-    "explanation": "In triangle ABE, ∠ABE = 180° - (60° + 40°) = 80°. Since ∠CBD is supplementary to ∠ABE, ∠CBD = 180° - 80° = 100°. Finally, in triangle BCD, ∠BDC = 180° - (100° + 30°) = 50°. Thus, the correct answer is B."
+    "hint": "In triangle ABE, the angles at A and E determine the angle ABE",
+    "big_hint": "Since A, B, C are collinear and D lies on EB, ∠DBC is the supplement of ∠ABE; then use triangle BDC",
+    "explanation": "In triangle ABE, ∠ABE = 180° − (60° + 40°) = 80°. Since A, B, C are collinear and D lies on segment EB, ∠DBC = 180° − 80° = 100°. In triangle BDC, ∠BDC = 180° − (100° + 30°) = 50°. Thus, B is the correct answer."
   },
   {
     "id": 8,
-    "type": "Combinatorics & Digits",
+    "type": "Number Theory & Counting",
     "question": "For how many three-digit whole numbers does the sum of the digits equal 25?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "4",
@@ -123,30 +159,34 @@
       "10"
     ],
     "answer": 2,
-    "hint": "The maximum sum of two digits is 9 + 9 = 18, so at least one digit must be 9.",
-    "big_hint": "Find all combinations of three single digits (0–9) with a non-zero hundreds digit that sum to 25, then count their permutations.",
-    "explanation": "Because the largest possible sum of two digits is 18, a three-digit number with digit sum 25 must include 9, leaving 25 - 9 = 16 for the other two digits. The digit sets are {7, 9, 9} (3 arrangements: 799, 979, 997) and {8, 8, 9} (3 arrangements: 889, 898, 988), giving 3 + 3 = 6 numbers in total. Thus, the correct answer is C."
+    "hint": "The largest possible digit sum is 27, so the digits must be close to all 9s",
+    "big_hint": "Find the digit combinations that sum to 25, then count how many arrangements each has",
+    "explanation": "Since the digits sum to 25 and the maximum is 27, at least one digit is 9. The possible digit sets are {9, 9, 7} and {9, 8, 8}. Each set has 3 distinct arrangements (997, 979, 799 and 988, 898, 889), giving 6 numbers in all. Thus, C is the correct answer."
   },
   {
     "id": 9,
-    "type": "Percentages & Word Problems",
-    "question": "A shopper buys a 100 dollar coat on sale for 20% off. An additional 5 dollars are taken off the sale price by using a discount coupon. A sales tax of 8% is paid on the final selling price. The total amount the shopper pays for the coat is",
+    "type": "Arithmetic & Percentages",
+    "question": "A shopper buys a $100 coat on sale for 20% off. An additional $5 is taken off the sale price by using a discount coupon. A sales tax of 8% is paid on the final selling price. How many dollars does the shopper pay in total? Give your answer as a whole number of dollars.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "81.00 dollars",
-      "81.40 dollars",
-      "82.00 dollars",
-      "82.08 dollars",
-      "82.40 dollars"
+      "$81.00",
+      "$81.40",
+      "$82.00",
+      "$82.08",
+      "$82.40"
     ],
     "answer": 0,
-    "hint": "Apply the 20% discount first, subtract the $5 coupon next, and then multiply by 1.08 for the 8% sales tax.",
-    "big_hint": "After 20% off and $5 off, the price before tax is $75.",
-    "explanation": "A 20% discount on $100 lowers the price to $80. Subtracting the $5 coupon gives a final selling price of $75. Adding 8% sales tax gives $75 × 1.08 = $81.00. Thus, the correct answer is A."
+    "hint": "Apply the 20% discount first, then subtract the $5 coupon",
+    "big_hint": "Multiply the resulting price by 1.08 to add the 8% tax",
+    "explanation": "The 20% discount lowers the price to $80, and the $5 coupon reduces it to $75. Adding 8% tax gives 1.08 × $75 = $81.00. Thus, A is the correct answer."
   },
   {
     "id": 10,
-    "type": "Number Theory & Divisors",
-    "question": "For how many positive integer values of N is the expression 36 / (N + 2) an integer?",
+    "type": "Number Theory & Divisibility",
+    "question": "For how many positive integer values of N (N > 0) is the expression 36/(N+2) an integer?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "8",
@@ -155,14 +195,16 @@
       "12"
     ],
     "answer": 0,
-    "hint": "For 36 / (N + 2) to be an integer, N + 2 must be a positive divisor of 36.",
-    "big_hint": "List all 9 positive divisors of 36, and exclude any values that make N ≤ 0.",
-    "explanation": "The positive divisors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, and 36 (9 divisors total). Setting N + 2 equal to each divisor gives N = d - 2. Since N must be a positive integer, N + 2 > 2, which excludes d = 1 (N = -1) and d = 2 (N = 0), leaving 9 - 2 = 7 values. Thus, the correct answer is A."
+    "hint": "36/(N+2) is an integer exactly when N+2 is a divisor of 36",
+    "big_hint": "Since N > 0, only divisors of 36 that are greater than 2 count",
+    "explanation": "The expression is an integer when N+2 divides 36. The divisors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36. Because N > 0, we need N+2 > 2, leaving the divisors 3, 4, 6, 9, 12, 18, 36: that is 7 values. Thus, A is the correct answer."
   },
   {
     "id": 11,
-    "type": "Logic & Two-Way Tables",
-    "question": "Last summer 100 students attended basketball camp. Of those attending, 52 were boys and 48 were girls. Also, 40 students were from Jonas Middle School and 60 were from Clay Middle School. Twenty of the girls were from Jonas Middle School. How many of the boys were from Clay Middle School?",
+    "type": "Logic & Sets",
+    "question": "Last summer 100 students attended basketball camp. Of those attending, 52 were boys and 48 were girls. Also, 40 students were from Jones Middle School and 60 were from Clay Middle School. Twenty of the girls were from Jones Middle School. How many of the boys were from Clay Middle School?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "32",
@@ -171,30 +213,34 @@
       "52"
     ],
     "answer": 1,
-    "hint": "Find how many girls were from Clay Middle School first, then subtract that from the total number of students from Clay Middle School.",
-    "big_hint": "Out of 48 girls, 20 are from Jonas, so 28 girls are from Clay. There are 60 total students from Clay.",
-    "explanation": "Since 48 girls attended camp and 20 were from Jonas Middle School, 48 - 20 = 28 girls were from Clay Middle School. Because 60 students total were from Clay Middle School, 60 - 28 = 32 boys were from Clay Middle School. Thus, the correct answer is B."
+    "hint": "First find how many girls came from Clay Middle School",
+    "big_hint": "Subtract the Clay girls from the 60 Clay students to get the Clay boys",
+    "explanation": "Since 48 girls attended and 20 were from Jones, 48 − 20 = 28 girls were from Clay. Clay had 60 students total, so the number of Clay boys is 60 − 28 = 32. Thus, B is the correct answer."
   },
   {
     "id": 12,
     "type": "Geometry & Area",
-    "question": "Each of the three large squares shown below is the same size. Segments that intersect the sides of the squares intersect at the midpoints of the sides. How do the shaded areas of these squares compare? [Diagram-dependent]",
+    "question": "Each of the three large squares shown is the same size. Segments that intersect the sides of the squares intersect at the midpoints of the sides. How do the shaded areas of these squares compare?",
+    "image": "data/images/set_1994_images/amc8_1994_problem_12.png",
+    "image_alt": "Three squares of equal size labeled I, II, and III. Square I is divided into 4 equal cells with 1 shaded. Square II is divided into 8 equal triangles with 2 shaded. Square III is divided into 16 equal triangles with 4 shaded.",
     "options": [
       "The shaded areas in all three are equal.",
       "Only the shaded areas of I and II are equal.",
       "Only the shaded areas of I and III are equal.",
       "Only the shaded areas of II and III are equal.",
-      "The shaded areas of I, II and III are all different."
+      "The shaded areas of I, II, and III are all different."
     ],
     "answer": 0,
-    "hint": "Compare the shaded region in each square to a standard fraction (such as 1/4) of the large square.",
-    "big_hint": "Each square's shaded region equals 1/4 of the area of the large square.",
-    "explanation": "Each of the three shaded regions equals 1/4 of the area of its large square (1/4 directly in II, 2 out of 8 equal triangles in I, and 4 out of 16 equal triangles in III). Therefore, the shaded areas in all three squares are equal (A)."
+    "hint": "Find what fraction of each large square is shaded by cutting each figure into equal smaller pieces",
+    "big_hint": "Divide square I into 4 equal cells, square II into 8 equal triangles, and square III into 16 equal triangles, then count the shaded pieces in each",
+    "explanation": "In square I, 1 of the 4 equal cells is shaded, so 1/4 of it is shaded. Square II breaks into 8 equal triangles with 2 shaded, and square III breaks into 16 equal triangles with 4 shaded; each of these equals 1/4. Since every figure has exactly 1/4 shaded, the shaded areas are all equal. Thus, A is the correct answer."
   },
   {
     "id": 13,
-    "type": "Fractions & Averages",
-    "question": "The number halfway between 1/6 and 1/4 is",
+    "type": "Arithmetic & Fractions",
+    "question": "What number is halfway between 1/6 and 1/4? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/10",
       "1/5",
@@ -203,46 +249,72 @@
       "5/12"
     ],
     "answer": 2,
-    "hint": "The number halfway between two values is their average: (a + b) / 2.",
-    "big_hint": "Write 1/6 and 1/4 with a common denominator of 12: 2/12 and 3/12.",
-    "explanation": "The number halfway between 1/6 and 1/4 is (1/6 + 1/4) / 2. Converting to twelfths gives (2/12 + 3/12) / 2 = (5/12) / 2 = 5/24. Thus, the correct answer is C."
+    "hint": "The number halfway between two numbers is their average",
+    "big_hint": "Add 1/6 and 1/4, then divide the sum by 2",
+    "explanation": "The number halfway between two values is their average: (1/6 + 1/4) ÷ 2. Since 1/6 + 1/4 = 2/12 + 3/12 = 5/12, the average is (5/12) ÷ 2 = 5/24. Thus, C is the correct answer."
   },
   {
     "id": 14,
-    "type": "Rates & Sharing",
-    "question": "Two children at a time can play pairball. For 90 minutes, with only two children playing at a time, five children take turns so that each one plays the same amount of time. The number of minutes each child plays is",
+    "type": "Arithmetic & Word Problems",
+    "question": "Two children at a time can play pairball. For 90 minutes, with only two children playing at one time, five children take turns so that each one plays the same amount of time. How many minutes does each child play?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "9",
       "10",
       "18",
-      "30",
+      "20",
       "36"
     ],
     "answer": 4,
-    "hint": "Find the total number of child-minutes of playing time during the 90-minute period.",
-    "big_hint": "Since 2 children play at once for 90 minutes, there are 2 × 90 = 180 child-minutes to share equally among 5 children.",
-    "explanation": "With 2 children playing at a time for 90 minutes, the total playing time accumulated across all children is 2 × 90 = 180 child-minutes. Dividing 180 minutes equally among 5 children gives 180 / 5 = 36 minutes each. Thus, the correct answer is E."
+    "hint": "With two children playing for the whole 90 minutes, the total playing time is 180 child-minutes",
+    "big_hint": "Divide the total playing time equally among the 5 children",
+    "explanation": "Two children play at every moment for 90 minutes, so the total playing time is 2 × 90 = 180 child-minutes. Split equally among 5 children, each plays 180/5 = 36 minutes. Thus, E is the correct answer."
   },
   {
     "id": 15,
-    "type": "Patterns & Modular Arithmetic",
-    "question": "If this grid path continues in the pattern starting at 0, 1, 2, 3, 4, 5, ..., which sequence of arrows goes from point 425 to point 427? [Diagram-dependent]",
+    "type": "Patterns & Logic",
+    "question": "If this path is to continue in the same pattern, then which sequence of arrows goes from point 425 to point 427?",
+    "image": "data/images/set_1994_images/amc8_1994_problem_15.png",
+    "image_alt": "A path of numbered points connected by arrows in a repeating pattern of period 4. Points are connected by up, right, down, left arrows in a cycle.",
     "options": [
-      "Sequence A (diagram)",
-      "Sequence B (diagram)",
-      "Sequence C (diagram)",
-      "Sequence D (diagram)",
-      "Sequence E (diagram)"
+      {
+        "text": "A",
+        "image": "data/images/set_1994_images/amc8_1994_problem_15_option_a.png",
+        "image_alt": "Option A: up arrow then right arrow"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_1994_images/amc8_1994_problem_15_option_b.png",
+        "image_alt": "Option B: right arrow then up arrow"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_1994_images/amc8_1994_problem_15_option_c.png",
+        "image_alt": "Option C: down arrow then left arrow"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_1994_images/amc8_1994_problem_15_option_d.png",
+        "image_alt": "Option D: left arrow then down arrow"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_1994_images/amc8_1994_problem_15_option_e.png",
+        "image_alt": "Option E: up arrow then left arrow"
+      }
     ],
     "answer": 0,
-    "hint": "Look for how the numbered grid points repeat every 4 steps.",
-    "big_hint": "Find the remainder when 425 is divided by 4, and match the step from 425 to 427 to the corresponding steps from 1 to 3.",
-    "explanation": "The numbered path repeats with period 4. Dividing 425 by 4 leaves a remainder of 1, so moving from 425 to 426 to 427 follows the same step pattern as moving from 1 to 2 to 3. According to the solution and answer key, the correct choice is A."
+    "hint": "The arrows repeat in a cycle of length 4, so a point's outgoing arrows depend only on its remainder when divided by 4",
+    "big_hint": "Since 425 and 427 leave remainders 1 and 3 when divided by 4, the arrows match those going from point 1 to point 3",
+    "explanation": "The pattern repeats every 4 points, so the arrows leaving a point depend only on its remainder upon division by 4. Because 425 = 4(106) + 1 and 427 = 4(106) + 3, the path from 425 to 427 looks just like the path from point 1 to point 3: from 1 it goes up to 2, then right to 3. Thus, A is the correct answer."
   },
   {
     "id": 16,
-    "type": "Geometry & Scaling",
+    "type": "Geometry & Proportions",
     "question": "The perimeter of one square is 3 times the perimeter of another square. The area of the larger square is how many times the area of the smaller square?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "3",
@@ -251,78 +323,108 @@
       "9"
     ],
     "answer": 4,
-    "hint": "If the perimeter is multiplied by 3, what happens to the side length?",
-    "big_hint": "The side length is also multiplied by 3, and area scales by the square of the side-length factor.",
-    "explanation": "If the perimeter of the larger square is 3 times that of the smaller square, its side length is also 3 times as long. Scaling a 2D area by a linear factor of 3 multiplies the area by 3² = 9. Thus, the correct answer is E."
+    "hint": "If the perimeter is 3 times as large, the side length is also 3 times as large",
+    "big_hint": "Area scales as the square of the ratio of side lengths",
+    "explanation": "A square's perimeter is proportional to its side, so the larger square has side length 3 times the smaller one. Area is the side squared, so the larger area is 3² = 9 times the smaller. Thus, E is the correct answer."
   },
   {
     "id": 17,
-    "type": "Volume & Arithmetic Series",
-    "question": "Pauline Bunyan can shovel snow at the rate of 20 cubic yards for the first hour, 19 cubic yards for the second, 18 for the third, etc., always shoveling one cubic yard less per hour than the previous hour. If her driveway is 4 yards wide, 10 yards long, and covered with snow 3 yards deep, then the number of hours it will take her to shovel it clean is closest to",
+    "type": "Arithmetic & Series",
+    "question": "Pauline Bunyan can shovel snow at the rate of 20 cubic yards for the first hour, 19 cubic yards for the second, 18 for the third, etc., always shoveling one cubic yard less per hour than the previous hour. If her driveway is 4 yards wide, 10 yards long, and covered with snow 3 yards deep, how many hours will she take to shovel it clean? Round to the nearest whole hour.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
       "6",
       "7",
-      "8"
+      "12"
     ],
     "answer": 3,
-    "hint": "First calculate the total volume of snow in cubic yards, then accumulate how much she shovels hour by hour.",
-    "big_hint": "Total volume = 4 × 10 × 3 = 120 cubic yards. Sum 20 + 19 + 18 + ... until reaching or passing 120.",
-    "explanation": "The volume of snow is 4 × 10 × 3 = 120 cubic yards. Over the first 7 hours she shovels 20 + 19 + 18 + 17 + 16 + 15 + 14 = 119 cubic yards, leaving just 1 cubic yard for the 8th hour (which takes 1/13 of an hour). Thus, the total time is just over 7 hours, which is closest to 7 (D)."
+    "hint": "First find the total volume of snow: 4 × 10 × 3",
+    "big_hint": "Add 20 + 19 + 18 + ⋯ hour by hour until the running total reaches the volume",
+    "explanation": "The volume of snow is 4 × 10 × 3 = 120 cubic yards. The amounts shoveled add up to 20 + 19 + 18 + 17 + 16 + 15 + 14 = 119 after 7 hours. In the eighth hour her rate is 13 cubic yards per hour, so the last cubic yard takes 1/13 hour. The exact time is therefore 7 + 1/13 hours, which is closest to 7. Thus, D is the correct answer."
   },
   {
     "id": 18,
-    "type": "Graphs & Distance-Time",
-    "question": "Mike leaves home and drives slowly east through city traffic. When he reaches the highway he drives east more rapidly until he reaches the shopping mall where he stops. He shops at the mall for an hour. Mike returns home by the same route as he came, driving west rapidly along the highway and then slowly through city traffic. Each graph shows the distance from home on the vertical axis versus the time elapsed since leaving home on the horizontal axis. Which graph is the best representation of Mike's trip? [Diagram-dependent]",
+    "type": "Graph Interpretation",
+    "question": "Mike leaves home and drives slowly east through city traffic. When he reaches the highway he drives east more rapidly until he reaches the shopping mall where he stops. He shops at the mall for an hour. Mike returns home by the same route as he came, driving west rapidly along the highway and then slowly through city traffic. Each graph shows the distance from home on the vertical axis versus the time elapsed since leaving home on the horizontal axis. Which graph is the best representation of Mike's trip?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "Graph A (diagram)",
-      "Graph B (diagram)",
-      "Graph C (diagram)",
-      "Graph D (diagram)",
-      "Graph E (diagram)"
+      {
+        "text": "A",
+        "image": "data/images/set_1994_images/amc8_1994_problem_18_option_a.png",
+        "image_alt": "Option A: distance-time graph with steep rise, flat top, steep fall"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_1994_images/amc8_1994_problem_18_option_b.png",
+        "image_alt": "Option B: distance-time graph with shallow rise then steep rise, flat top, steep fall then shallow fall"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_1994_images/amc8_1994_problem_18_option_c.png",
+        "image_alt": "Option C: distance-time graph with steep rise, flat top, shallow fall"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_1994_images/amc8_1994_problem_18_option_d.png",
+        "image_alt": "Option D: distance-time graph with shallow rise, flat top, shallow fall"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_1994_images/amc8_1994_problem_18_option_e.png",
+        "image_alt": "Option E: distance-time graph with steep rise, flat top, shallow fall then steep fall"
+      }
     ],
     "answer": 1,
-    "hint": "Note that distance from home is on the vertical axis—returning home brings that distance back toward 0.",
-    "big_hint": "Look for a graph that rises to a peak, stays flat during his 1-hour stop at the mall, and then descends back to 0.",
-    "explanation": "Because the vertical axis measures distance from home, Mike's distance increases while driving to the mall, remains constant (horizontal segment) during his one-hour stop at the mall, and decreases back to 0 on the return trip, with steeper slopes on the faster highway stretches. Graph B best represents this trip."
+    "hint": "Distance from home increases on the way out, stays constant during the hour of shopping, and decreases on the way back",
+    "big_hint": "Slow city driving is a gentle (shallow) slope and fast highway driving is a steep slope; the stop at the mall is a flat, horizontal segment",
+    "explanation": "On the way out Mike drives slowly (a shallow slope) then rapidly (a steep slope), so the distance rises slowly and then more steeply. During the hour at the mall the distance stays the same, a flat segment. On the return he drives rapidly (steep) then slowly (shallow), so the distance falls steeply and then more gently. Only the graph with a slow-then-fast rise, a flat top, and a fast-then-slow fall fits. Thus, B is the correct answer."
   },
   {
     "id": 19,
-    "type": "Geometry & Circles/Squares",
-    "question": "Around the outside of a 4 by 4 square, construct four semicircles with the four sides of the square as their diameters. Another square, ABCD, has its sides parallel to the corresponding sides of the original square, and each side of ABCD is tangent to one of the semicircles. The area of the square ABCD is",
+    "type": "Geometry & Area",
+    "question": "Around the outside of a 4 by 4 square, construct four semicircles with the four sides of the square as their diameters. Another square, ABCD, has its sides parallel to the corresponding sides of the original square, and each side of ABCD is tangent to one of the semicircles. What is the area of square ABCD?",
+    "image": "data/images/set_1994_images/amc8_1994_problem_19.png",
+    "image_alt": "A 4×4 square with four semicircles constructed outward on each side. A larger square ABCD surrounds the figure, with each side tangent to one semicircle.",
     "options": [
       "16",
       "32",
+      "36",
       "48",
-      "60",
       "64"
     ],
     "answer": 4,
-    "hint": "Find the radius of each semicircle, then find the side length of square ABCD.",
-    "big_hint": "Each semicircle has diameter 4, so its radius is 2. The side length of ABCD is 4 + 2 + 2 = 8.",
-    "explanation": "Each semicircle has diameter 4 and radius 4 / 2 = 2. Moving straight across square ABCD perpendicular to two opposite sides passes through a semicircle of radius 2, the 4-unit side of the inner square, and another semicircle of radius 2, so each side of ABCD has length 2 + 4 + 2 = 8. Its area is 8² = 64. Thus, the correct answer is E."
+    "hint": "Each semicircle has a side of the 4×4 square as its diameter, so its radius is 2",
+    "big_hint": "A side of ABCD equals the original side length plus two radii",
+    "explanation": "Each semicircle is built on a side of length 4, so its radius is 2. A semicircle bulges out from the middle of each side by that radius. Each side of ABCD is the original side plus two radii: 4 + 2(2) = 8. So the area of ABCD is 8² = 64. Thus, E is the correct answer."
   },
   {
     "id": 20,
-    "type": "Optimization & Fractions",
-    "question": "Let W, X, Y and Z be four different digits selected from the set {1, 2, 3, 4, 5, 6, 7, 8, 9}. If the sum W/X + Y/Z is to be as small as possible, then W/X + Y/Z must equal",
+    "type": "Arithmetic & Optimization",
+    "question": "Let W, X, Y, Z be four different digits selected from the set {1, 2, 3, 4, 5, 6, 7, 8, 9}. What is the smallest possible value of W/X + Y/Z? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "2/17",
-      "3/17",
+      "17/2",
+      "17/3",
       "17/72",
       "25/72",
       "13/36"
     ],
     "answer": 3,
-    "hint": "To make a sum of two fractions small, use small numerators and large denominators.",
-    "big_hint": "Try pairing the smallest numerators {1, 2} with the largest denominators {8, 9} as 1/8 + 2/9.",
-    "explanation": "To minimize W/X + Y/Z using distinct digits from {1, ..., 9}, choose small numerators 1 and 2 and large denominators 8 and 9. Pairing 1/8 + 2/9 = 9/72 + 16/72 = 25/72 gives a smaller sum than 1/9 + 2/8 = 26/72. Thus, the correct answer is D."
+    "hint": "To make each fraction small, use the smallest digits as numerators and the largest as denominators",
+    "big_hint": "Compare 1/8 + 2/9 with 1/9 + 2/8 to see which is smaller",
+    "explanation": "Small numerators and large denominators make small fractions, so use 1 and 2 as numerators and 8 and 9 as denominators. Pairing 1 with 8 and 2 with 9 gives 1/8 + 2/9 = 9/72 + 16/72 = 25/72, which is smaller than 1/9 + 2/8 = 8/72 + 18/72 = 26/72 = 13/36. So the minimum sum is 25/72. Thus, D is the correct answer."
   },
   {
     "id": 21,
-    "type": "Pigeonhole Principle",
-    "question": "A gumball machine contains 9 red, 7 white, and 8 blue gumballs. The least number of gumballs a person must buy to be sure of getting four gumballs of the same color is",
+    "type": "Combinatorics & Pigeonhole Principle",
+    "question": "A gumball machine contains 9 red, 7 white, and 8 blue gumballs. What is the least number of gumballs a person must buy to be sure of getting four of the same color?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",
@@ -331,14 +433,16 @@
       "18"
     ],
     "answer": 2,
-    "hint": "Consider the worst-case scenario where you get as many gumballs as possible without yet having four of any color.",
-    "big_hint": "You could get 3 red, 3 white, and 3 blue gumballs (9 total) without having 4 of one color.",
-    "explanation": "In the worst case, you draw 3 red, 3 white, and 3 blue gumballs, which is 9 gumballs with at most 3 of any single color. The very next (10th) gumball is guaranteed to give you 4 of that color. Thus, the correct answer is C."
+    "hint": "Consider the worst case: how many gumballs can you draw with at most three of each color?",
+    "big_hint": "Each color has at least three available, so you could draw three of each before the next one forces a fourth",
+    "explanation": "In the worst case, a person could draw 3 red, 3 white, and 3 blue, which is 9 gumballs, without yet having four of any color. The next (tenth) gumball must match one of these colors, giving four of that color. So 10 gumballs are needed. Thus, C is the correct answer."
   },
   {
     "id": 22,
     "type": "Probability",
-    "question": "The two wheels shown below are spun and the two resulting numbers are added. The probability that the sum is even is [Diagram-dependent]",
+    "question": "The two wheels shown at the right are spun independently. On each wheel the chance of landing on a sector is proportional to its angle. The two resulting numbers are added. What is the probability that the sum of the two numbers is even? Express your answer as a common fraction.",
+    "image": "data/images/set_1994_images/amc8_1994_problem_22.png",
+    "image_alt": "Two spinner wheels. The first wheel has three sectors: 1 (quarter circle), 2 (quarter circle), and 3 (half circle). The second wheel has three equal sectors: 4, 5, and 6 (each one-third of the circle).",
     "options": [
       "1/6",
       "1/4",
@@ -347,14 +451,16 @@
       "4/9"
     ],
     "answer": 3,
-    "hint": "A sum of two integers is even when both are even or both are odd.",
-    "big_hint": "Compute P(even + even) + P(odd + odd) using the sector areas/probabilities of the two wheels.",
-    "explanation": "The sum of two numbers is even if both are even or both are odd. From the first wheel (probabilities 1/4 even, 3/4 odd) and second wheel (probabilities 2/3 even, 1/3 odd), the probability of an even sum is (1/4)(2/3) + (3/4)(1/3) = 2/12 + 3/12 = 5/12. Thus, the correct answer is D."
+    "hint": "On the first wheel, 3 covers half and 1 and 2 each cover a quarter; the second wheel is divided into equal thirds",
+    "big_hint": "The sum is even when both numbers are even or both are odd",
+    "explanation": "On the first wheel, P(1) = 1/4, P(2) = 1/4, P(3) = 1/2. On the second wheel, each of 4, 5, 6 has probability 1/3. The sum is even when both numbers are odd or both are even. Both odd: the first is 1 or 3 and the second is 5, giving (1/4 + 1/2) × 1/3 = 1/4. Both even: the first is 2 and the second is 4 or 6, giving (1/4) × (2/3) = 1/6. The total probability is 1/4 + 1/6 = 5/12. Thus, D is the correct answer."
   },
   {
     "id": 23,
-    "type": "Cryptarithm & Place Value",
-    "question": "If X, Y and Z are different digits, then the largest possible 3-digit sum for XXX + YX + X has the form",
+    "type": "Number Theory & Logic",
+    "question": "If X and Y are different digits, then the largest possible 3-digit sum for XXX + YX + X has the form",
+    "image": null,
+    "image_alt": null,
     "options": [
       "XXY",
       "XYZ",
@@ -363,40 +469,44 @@
       "ZZY"
     ],
     "answer": 3,
-    "hint": "Write XXX + YX + X in terms of place values: 100X + 10X + X + 10Y + X + X.",
-    "big_hint": "Simplify to 113X + 10Y, and pick distinct digits X and Y to keep the sum a 3-digit number (less than 1000).",
-    "explanation": "Rewriting the sum by place value gives 111X + 11Y + X = 112X + 11Y? Wait: XXX = 111X, YX = 10Y + X, plus X gives 112X + 10Y (in the standard 1994 AMC 8 problem XXX + YX + X, X = 8 and Y = 9 yields 994, which has the form YYZ). Thus, the correct answer is D."
+    "hint": "Write the addition in columns; if X is too large the hundreds place carries and the answer gains a fourth digit",
+    "big_hint": "Take the largest X that keeps the sum to three digits, then choose Y to make the total as large as possible",
+    "explanation": "The hundreds digit of the sum comes from X plus any carry, so if X = 9 the sum would spill over into four digits. The largest allowed value is X = 8. To make the sum as large as possible, take Y = 9: 888 + 98 + 8 = 994. Its digits are 9, 9, 4; since 9 = Y and 4 = Z (a new digit), the sum has the form YYZ. Thus, D is the correct answer."
   },
   {
     "id": 24,
-    "type": "Counting & Casework",
+    "type": "Combinatorics & Logic",
     "question": "A 2 by 2 square is divided into four 1 by 1 squares. Each of the small squares is to be painted either green or red. In how many different ways can the painting be accomplished so that no green square shares its top or right side with any red square? There may be as few as zero or as many as four small green squares.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "6",
+      "7",
       "8",
-      "10",
-      "12"
+      "16"
     ],
     "answer": 1,
-    "hint": "Count valid colorings by the number of green squares (from 0 to 4).",
-    "big_hint": "Check each count of green squares: 0 green (1 way), 1 green (1 way), 2 green (2 ways), 3 green (1 way), 4 green (1 way).",
-    "explanation": "Counting by the number of green squares: 0 green gives 1 way; 1 green gives 1 way (top-right corner); 2 green gives 2 ways (top row or right column); 3 green gives 1 way (leaving bottom-left red); 4 green gives 1 way. In total, 1 + 1 + 2 + 1 + 1 = 6 ways. Thus, the correct answer is B."
+    "hint": "If a square is green, then the square directly above it and the square directly to its right must also be green",
+    "big_hint": "This forces the green squares to cluster toward the top-right; count by how many squares are green",
+    "explanation": "The rule says a green square cannot have a red square on its top or right side, so any green square forces the squares above and to its right to be green as well. The green squares must therefore cluster toward the top-right corner. The valid colorings are: all four red; only the top-right green; the whole top row green; the whole right column green; all green except the bottom-left; and all four green. That is 6 colorings. Thus, B is the correct answer."
   },
   {
     "id": 25,
-    "type": "Number Patterns & Digits",
-    "question": "Find the sum of the digits in the answer to (999...99 with 94 nines) × (444...44 with 94 fours).",
+    "type": "Number Theory & Patterns",
+    "question": "Find the sum of the digits in the answer to (999…999) × (444…444) where a string of 94 nines is multiplied by a string of 94 fours.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "846",
       "855",
-      "864",
-      "940",
-      "945"
+      "945",
+      "954",
+      "1072"
     ],
     "answer": 0,
-    "hint": "Test small cases first, such as 9 × 4 and 99 × 44.",
-    "big_hint": "9 × 4 = 36 (digit sum 9 = 1 × 9) and 99 × 44 = 4356 (digit sum 18 = 2 × 9).",
-    "explanation": "Testing small cases shows 9 × 4 = 36 (digit sum 3 + 6 = 9 = 1 × 9) and 99 × 44 = 4356 (digit sum 4 + 3 + 5 + 6 = 18 = 2 × 9). In general, multiplying n nines by n fours produces a number whose digit sum is 9n. For n = 94, the digit sum is 94 × 9 = 846. Thus, the correct answer is A."
+    "hint": "Write the number made of 94 nines as a power of ten minus one",
+    "big_hint": "Call the number made of 94 fours K. Split the product as (10⁹⁴ − 1)K = (K−1)·10⁹⁴ + (10⁹⁴ − K). What do corresponding digits in the two blocks add to?",
+    "explanation": "Let K be the number made of 94 fours. The number made of 94 nines is 10⁹⁴ − 1, so the product is (10⁹⁴ − 1)K = (K−1)·10⁹⁴ + (10⁹⁴ − K). The last 94 digits represent 10⁹⁴ − K, and the preceding 94 digits represent K − 1. Since 10⁹⁴ − K and K − 1 add to 10⁹⁴ − 1, corresponding digits in the two blocks add to 9. The sum of all the digits is 94 × 9 = 846. The correct answer is A."
   }
 ]
