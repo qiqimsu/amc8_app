@@ -130,10 +130,10 @@
           Music: Off
         </button>
         <button id="calculator-toggle" class="btn-secondary" type="button"
-          aria-controls="calculator-panel" aria-expanded="true">Hide calculator</button>
+          aria-controls="calculator-panel" aria-expanded="false">Show calculator</button>
         <span id="audio-status" class="audio-status" aria-live="polite"></span>
       </header>
-      <div class="quiz-layout">
+      <div class="quiz-layout calculator-hidden">
         <article class="card question-card">
           <span id="question-type" class="badge"></span>
           <h2 id="question-text"></h2>
@@ -147,7 +147,7 @@
           </div>
           <div id="support-content" class="support-content hidden" aria-live="polite"></div>
         </article>
-        <aside id="calculator-panel" class="card calculator-card" aria-label="Calculator">
+        <aside id="calculator-panel" class="card calculator-card" aria-label="Calculator" hidden>
           <h2>Calculator</h2>
           <output id="calculator-display" class="calculator-display" aria-live="polite">0</output>
           <div class="calculator-keypad">
