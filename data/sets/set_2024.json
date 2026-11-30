@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Modular Arithmetic",
-    "question": "What is the ones digit of $222{,}222 - 22{,}222 - 2{,}222 - 222 - 22 - 2$?",
+    "type": "Number Theory & Modular Arithmetic",
+    "question": "What is the ones digit of 2²² − 2² − 2²² − 2 − 2²² − 2² − 2?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "2",
@@ -11,14 +13,16 @@
       "8"
     ],
     "answer": 1,
-    "hint": "Only the ones digits affect the ones digit of the result.",
-    "big_hint": "Compute the ones digit of $2 - 2 - 2 - 2 - 2 - 2$.",
-    "explanation": "Only the ones digits matter. Modulo 10, the expression is $2 - 2 - 2 - 2 - 2 - 2 = -8 \\equiv 2 \\pmod{10}$. Therefore its ones digit is 2. Thus, B is the correct answer."
+    "hint": "Only the ones digits affect the ones digit of the result",
+    "big_hint": "Compute the ones digit of 2²² − 2² − 2²² − 2 − 2²² − 2² − 2",
+    "explanation": "Only the ones digits matter. Modulo 10, the expression is 2 − 2 − 2 − 2 − 2 − 2 = −8, and −8 ≡ 2 (mod 10). Therefore its ones digit is 2. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Decimal Arithmetic",
-    "question": "What is the value of this expression in decimal form? $\\frac{4}{1144} + \\frac{10}{44110} + \\frac{44}{1100}$",
+    "type": "Arithmetic & Fractions",
+    "question": "What is the value of this expression in decimal form? 11/44 + 44/110 + 1100/44",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6.4",
       "6.504",
@@ -27,14 +31,16 @@
       "6.94"
     ],
     "answer": 2,
-    "hint": "Simplify each fraction first.",
-    "big_hint": "$\\frac{4}{1144} = \\frac{4}{11}$, $\\frac{10}{44110} = \\frac{2.5}{11}$, and $\\frac{44}{1100} = \\frac{0.04}{11}$.",
-    "explanation": "We can simplify the fractions by taking out the common factor: $\\frac{4}{1144}$ simplifies to $\\frac{4}{11}$, $\\frac{10}{44110}$ simplifies to $\\frac{2.5}{11}$, and $\\frac{44}{1100}$ simplifies to $\\frac{0.04}{11}$. Therefore, we have $\\frac{4 + 2.5 + 0.04}{11} = \\frac{6.54}{11} = 6.54$. Thus, C is the correct answer."
+    "hint": "Simplify each fraction first",
+    "big_hint": "Simplify 11/44, 44/110, and 1100/44 separately",
+    "explanation": "We can simplify the fractions by taking out the common factor: 11/44 simplifies to 1/4, 44/110 simplifies to 2/5, and 1100/44 simplifies to 0.04. Therefore, we have 4 + 2.5 + 0.04 = 6.54. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "Geometry - Area",
-    "question": "Four squares of side length $4$, $7$, $9$, and $10$ units are arranged in increasing size order so that their left edges and bottom edges align. The squares alternate shaded and unshaded, as shown in the figure. What is the area of the visible shaded region in square units?",
+    "type": "Geometry & Area",
+    "question": "Four squares of side length 4, 7, 9, and 10 units are arranged in increasing size order so that their left edges and bottom edges align. The squares alternate shaded and unshaded, as shown in the figure. What is the area of the visible shaded region in square units?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_3.png",
+    "image_alt": "Four squares of side lengths 4, 7, 9, and 10 units arranged with left and bottom edges aligned, alternating shaded and unshaded.",
     "options": [
       "42",
       "45",
@@ -43,14 +49,16 @@
       "52"
     ],
     "answer": 4,
-    "hint": "Use shaded and unshaded nested square areas.",
-    "big_hint": "The visible shaded area is $10^2 - 9^2 + 7^2 - 4^2$.",
-    "explanation": "The visible shaded region is the part inside the $10 \\times 10$ square but outside the $9 \\times 9$ square, together with the part inside the $7 \\times 7$ square but outside the $4 \\times 4$ square. Its area is $10^2 - 9^2 + 7^2 - 4^2 = 100 - 81 + 49 - 16 = 52$. Thus, E is the correct answer."
+    "hint": "Use shaded and unshaded nested square areas",
+    "big_hint": "The visible shaded area is 10² − 9² + 7² − 4²",
+    "explanation": "The visible shaded region is the part inside the 10×10 square but outside the 9×9 square, together with the part inside the 7×7 square but outside the 4×4 square. Its area is 10² − 9² + 7² − 4² = 100 − 81 + 49 − 16 = 52. Thus, E is the correct answer."
   },
   {
     "id": 4,
-    "type": "Number Theory - Sum of Integers",
-    "question": "When Yunji added all the integers from $1$ to $9$, she mistakenly left out a number. Her incorrect sum turned out to be a square number. Which number did Yunji leave out?",
+    "type": "Number Theory & Perfect Squares",
+    "question": "When Yunji added all the integers from 1 to 9 she mistakenly left out a number. Her incorrect sum turned out to be a square number. Which number did Yunji leave out?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "6",
@@ -59,14 +67,16 @@
       "9"
     ],
     "answer": 4,
-    "hint": "The sum from $1$ to $9$ is $45$.",
-    "big_hint": "The incorrect sum must be a square below $45$.",
-    "explanation": "To find the number that Yunji left out, we need to find the sum of the integers from $1$ to $9$ and find its difference with the largest perfect square below the sum. We can calculate the sum of the integers from $1$ to $9$ as follows: $1 + \\ldots + 9 = \\frac{9(9+1)}{2} = 45$. The largest perfect square less than $45$ would be $36$, and $45 - 36 = 9$. Thus, E is the correct answer."
+    "hint": "The sum from 1 to 9 is 45",
+    "big_hint": "The incorrect sum must be a square below 45",
+    "explanation": "To find the number that Yunji left out, we need to find the sum of the integers from 1 to 9 and find its difference with the largest perfect square below the sum. We can calculate the sum of the integers from 1 to 9 as follows: 1 + … + 9 = ½(9)(9 + 1) = 45. The largest perfect square less than 45 would be 36, and 45 − 36 = 9. Thus, E is the correct answer."
   },
   {
     "id": 5,
-    "type": "Probability - Dice",
-    "question": "Aaliyah rolls two standard $6$-sided dice. She notices that the product of the two numbers rolled is a multiple of $6$. Which of the following integers cannot be the sum of the two numbers?",
+    "type": "Number Theory & Combinatorics",
+    "question": "Aaliyah rolls two standard 6-sided dice. She notices that the product of the two numbers rolled is a multiple of 6. Which of the following integers cannot be the sum of the two numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "6",
@@ -75,14 +85,16 @@
       "9"
     ],
     "answer": 1,
-    "hint": "A multiple of $6$ needs a factor of $2$ and a factor of $3$.",
-    "big_hint": "List the possible sums from dice products divisible by $6$.",
-    "explanation": "For the product to be a multiple of $6$, the two dice together must supply a factor of $2$ and a factor of $3$. The possible sums among the answer choices can occur as follows: $5 = 2 + 3$, $7 = 1 + 6$, $8 = 2 + 6$, $9 = 3 + 6$. There is no way to get sum $6$ while also having a product divisible by $6$: the pairs with sum $6$ are $(1,5)$, $(2,4)$, $(3,3)$, $(4,2)$, $(5,1)$, and none have product divisible by $6$. Thus, B is the correct answer."
+    "hint": "A multiple of 6 needs a factor of 2 and a factor of 3",
+    "big_hint": "List the possible sums from dice products divisible by 6",
+    "explanation": "For the product to be a multiple of 6, the two dice together must supply a factor of 2 and a factor of 3. The possible sums among the answer choices can occur as follows: 5 = 2 + 3, 7 = 1 + 6, 8 = 2 + 6, 9 = 3 + 6. There is no way to get sum 6 while also having a product divisible by 6: the pairs with sum 6 are (1,5), (2,4), (3,3), (4,2), (5,1), and none have product divisible by 6. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Geometry - Path Comparison",
+    "type": "Geometry & Spatial Reasoning",
     "question": "Sergei skated around an ice rink, gliding along different paths. The marked lines in the figures below show four of the paths labeled P, Q, R, and S. What is the sorted order of the four paths from shortest to longest?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_6.png",
+    "image_alt": "A stadium-shaped ice rink with four different skating paths labeled P, Q, R, and S drawn as distinct line patterns across the rink.",
     "options": [
       "P, Q, R, S",
       "P, R, S, Q",
@@ -91,14 +103,16 @@
       "R, S, P, Q"
     ],
     "answer": 3,
-    "hint": "Compare the path pieces: arcs are longer than their chords.",
+    "hint": "Compare the path pieces: arcs are longer than their chords",
     "big_hint": "Compare the straight parts of Paths P, S, and Q. How far up and across does each straight piece go?",
     "explanation": "Path R keeps the two straight sides of Path P but replaces the pieces of the semicircles with shorter chords. So R is shorter than P. Paths P and S use the same semicircular ends. Across the middle of the rink, P follows the two straight sides while S follows the two longer diagonals. So P is shorter than S. Paths S and Q also share the same ends. Split the two diagonals of S at their crossing into four pieces. Each straight piece of Q spans the same vertical distance as one of those pieces, but goes across the full width of the rink instead of half. So S is shorter than Q. The order is R, P, S, Q. The correct answer is D."
   },
   {
     "id": 7,
-    "type": "Tiling - Optimization",
-    "question": "A $3 \\times 7$ rectangle is covered without overlap by $21$ shapes of tiles: $2 \\times 2$, $1 \\times 4$, and $1 \\times 1$ shown below. What is the minimum possible number of $1 \\times 1$ tiles used?",
+    "type": "Combinatorics & Tiling",
+    "question": "A 3 × 7 rectangle is covered without overlap by 3 shapes of tiles: 2 × 2, 1 × 4, and 1 × 1, shown below. What is the minimum possible number of 1 × 1 tiles used?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_7.png",
+    "image_alt": "A 3 by 7 rectangle grid alongside three tile shapes: a 2 by 2 square, a 1 by 4 rectangle, and a 1 by 1 square.",
     "options": [
       "1",
       "2",
@@ -107,14 +121,16 @@
       "5"
     ],
     "answer": 4,
-    "hint": "The area left for non-unit tiles must be a multiple of $4$.",
+    "hint": "The area left for non-unit tiles must be a multiple of 4",
     "big_hint": "The long tiles must lie horizontally. What does that tell you about the parity of the cells covered by larger tiles in each row?",
-    "explanation": "Each larger tile covers $4$ cells. The board has $21$ cells, so the number of unit tiles is one more than a multiple of $4$. A $1 \\times 4$ tile cannot fit vertically in a board only $3$ rows tall. A larger tile therefore covers either $2$ or $4$ cells in each row it meets. Each row has $7$ cells, so each needs at least one unit tile. The smallest number at least three that is one more than a multiple of $4$ is $5$. The tiling below uses exactly $5$ unit tiles. The correct answer is E."
+    "explanation": "Each larger tile covers 4 cells. The board has 21 cells, so the number of unit tiles is one more than a multiple of 4. A 1×4 tile cannot fit vertically in a board only 3 rows tall. A larger tile therefore covers either 2 or 4 cells in each row it meets. Each row has 7 cells, so each needs at least one unit tile. The smallest number at least three that is one more than a multiple of 4 is 5. The tiling below uses exactly 5 unit tiles. The correct answer is E."
   },
   {
     "id": 8,
-    "type": "Combinatorics - Tree",
-    "question": "On Monday Taye has $\\$2$. Every day, he either gains $\\$3$ or doubles the amount of money he had on the previous day. How many different dollar amounts could Taye have on Thursday, $3$ days later?",
+    "type": "Combinatorics & Sequences",
+    "question": "On Monday Taye has $2. Every day, he either gains $3 or doubles the amount of money he had on the previous day. How many different dollar amounts could Taye have on Thursday, 3 days later?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "4",
@@ -123,14 +139,16 @@
       "7"
     ],
     "answer": 3,
-    "hint": "After each day, branch into adding $3$ or doubling.",
-    "big_hint": "List the amounts after Tuesday, then Wednesday, then Thursday.",
-    "explanation": "After Tuesday, Taye could have $5$ or $4$ dollars. After Wednesday, the possible amounts are $8$, $10$, $7$, $8$, $7$, $8$, $10$. So the distinct amounts are $7$, $8$, $10$. After Thursday, these can become $10$, $14$, $11$, $16$, $13$, $20$. These are $6$ distinct dollar amounts. Thus, D is the correct answer."
+    "hint": "After each day, branch into adding 3 or doubling",
+    "big_hint": "List the amounts after Tuesday, then Wednesday, then Thursday",
+    "explanation": "After Tuesday, Taye could have 5 or 4 dollars. After Wednesday, the possible amounts are 8, 10, 7, 8, so the distinct amounts are 7, 8, 10. After Thursday, these can become 10, 14, 11, 16, 13, 20. These are 6 distinct dollar amounts. Thus, D is the correct answer."
   },
   {
     "id": 9,
-    "type": "Ratio - Algebra",
+    "type": "Algebra & Ratios",
     "question": "All of the marbles in Maria's collection are red, green, or blue. Maria has half as many red marbles as green marbles and twice as many blue marbles as green marbles. Which of the following could be the total number of marbles in Maria's collection?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "24",
       "25",
@@ -139,14 +157,16 @@
       "28"
     ],
     "answer": 4,
-    "hint": "If red is $r$, then green is $2r$.",
-    "big_hint": "Blue is twice green, so the total is a multiple of $7$.",
-    "explanation": "We can let $r$ be the number of red marbles that Maria has. Since Maria has half as many red marbles as green, then we know that she has $2r$ green marbles. Moreover, since she has twice as many blue marbles as green, then she will have $2(2r) = 4r$ blue marbles. Adding these together gives us $r + 2r + 4r = 7r$, and so the answer must be a multiple of $7$. Among the answer choices, only $28$ is a multiple of $7$. Thus, E is the correct answer."
+    "hint": "If red is r, then green is 2r",
+    "big_hint": "Blue is twice green, so the total is a multiple of 7",
+    "explanation": "We can let r be the number of red marbles that Maria has. Since Maria has half as many red marbles as green, then we know that she has 2r green marbles. Moreover, since she has twice as many blue marbles as green, then she will have 4r blue marbles. Adding these together gives us r + 2r + 4r = 7r, and so the answer must be a multiple of 7. Among the answer choices, only 28 is a multiple of 7. Thus, E is the correct answer."
   },
   {
     "id": 10,
-    "type": "Rate & Unit Conversion",
-    "question": "In January $1980$, the Mauna Loa Observatory recorded carbon dioxide (CO$_2$) levels of $338$ ppm (parts per million). Over the years the average CO$_2$ reading has increased by about $1.515$ ppm each year. What is the expected CO$_2$ level in ppm in January $2030$? Round your answer to the nearest integer.",
+    "type": "Arithmetic & Estimation",
+    "question": "In January 1980 the Mauna Loa Observatory recorded carbon dioxide (CO₂) levels of 338 ppm (parts per million). Over the years the average CO₂ reading has increased by about 1.515 ppm each year. What is the expected CO₂ level in ppm in January 2030? Round your answer to the nearest integer.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "399",
       "414",
@@ -155,14 +175,16 @@
       "459"
     ],
     "answer": 1,
-    "hint": "There are $50$ years from January $1980$ to January $2030$.",
-    "big_hint": "Estimate $50 \\cdot 1.515$, then add the CO$_2$ level in $1980$.",
-    "explanation": "There are $50$ years between $1980$ and $2030$, so we can expect the CO$_2$ reading to increase by $50 \\cdot 1.515 = 75.75 \\approx 76$ ppm by $2030$. Since the CO$_2$ reading in $1980$ was $338$ ppm, then we will have $338 + 76 = 414$ ppm by $2030$. Thus, B is the correct answer."
+    "hint": "There are 50 years from January 1980 to January 2030",
+    "big_hint": "Estimate 50 × 1.515, then add the 1980 level",
+    "explanation": "There are 50 years between 1980 and 2030, so we can expect the CO₂ reading to increase by 50 × 1.515 ppm by 2030. Since the CO₂ reading in 1980 was 338 ppm, then we will have 338 + 76 = 414 ppm by 2030. Thus, B is the correct answer."
   },
   {
     "id": 11,
     "type": "Coordinate Geometry",
-    "question": "The coordinates of $A$ are $(5, 7)$ and $B$ are $(11, 7)$ with $y > 7$. The area of $\\triangle ABC$ is $12$. What is the value of $y$?",
+    "question": "The coordinates of △ABC are A(5, 7), B(11, 7), C(3, y), y > 7. The area of △ABC is 12. What is the value of y?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_11.png",
+    "image_alt": "A coordinate plane showing triangle ABC with vertices A(5, 7), B(11, 7), and C(3, y) where y is above 7.",
     "options": [
       "8",
       "9",
@@ -171,14 +193,16 @@
       "12"
     ],
     "answer": 3,
-    "hint": "Use $AB$ as the base of the triangle.",
-    "big_hint": "The height from $C$ to $AB$ is $y - 7$.",
-    "explanation": "Consider the base of the triangle to be $AB$ which has length $11 - 5 = 6$. Given that the area of the triangle is $12$, its height must be of length $\\frac{2 \\cdot 12}{6} = 4$. Since $y > 7$, then $y$ must be $7 + 4 = 11$. Thus, D is the correct answer."
+    "hint": "Use AB as the base of the triangle",
+    "big_hint": "The height from C to AB is y − 7",
+    "explanation": "Consider the base of the triangle to be AB, which has length 11 − 5 = 6. Given that the area of the triangle is 12, its height must be of length 12 = ½(6)(y − 7), so y − 7 = 4. Since y > 7, then y must be 7 + 4 = 11. Thus, D is the correct answer."
   },
   {
     "id": 12,
-    "type": "Algebra - System of Equations",
-    "question": "Rohan keeps a total of $90$ guppies in $4$ fish tanks.\n\u2022 There is $1$ more guppy in the $2^{nd}$ tank than in the $1^{st}$ tank.\n\u2022 There are $2$ more guppies in the $3^{rd}$ tank than in the $2^{nd}$ tank.\n\u2022 There are $3$ more guppies in the $4^{th}$ tank than in the $3^{rd}$ tank.\nHow many guppies are in the $4^{th}$ tank?",
+    "type": "Algebra & Systems of Equations",
+    "question": "Rohan keeps a total of 90 guppies in 4 fish tanks. There is 1 more guppy in the 2nd tank than in the 1st tank. There are 2 more guppies in the 3rd tank than in the 2nd tank. There are 3 more guppies in the 4th tank than in the 3rd tank. How many guppies are in the 4th tank?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "21",
@@ -187,14 +211,16 @@
       "26"
     ],
     "answer": 4,
-    "hint": "Write each tank amount in terms of the first tank.",
-    "big_hint": "The fourth tank has $6$ more guppies than the first.",
-    "explanation": "Let $x$ be the number of guppies in the $1^{st}$ tank. Hence, there are $x + 1$ guppies in the $2^{nd}$ tank, $x + 3$ guppies in the $3^{rd}$ tank, and $x + 6$ guppies in the $4^{th}$ tank. We then use the fact that there are a total of $90$ guppies in the $4$ tanks to find $x$: $x + (x+1) + (x+3) + (x+6) = 90$, so $4x + 10 = 90$, and $x = 20$. Note that we are not yet done since we are asked for the number of guppies in the $4^{th}$ tank and not the $1^{st}$. There are $x + 6 = 20 + 6 = 26$ guppies in the $4^{th}$ tank. Thus, E is the correct answer."
+    "hint": "Write each tank amount in terms of the first tank",
+    "big_hint": "The fourth tank has 6 more guppies than the first",
+    "explanation": "Let x be the number of guppies in the 1st tank. Hence, there are x+1 guppies in the 2nd tank, x+3 guppies in the 3rd tank, and x+6 guppies in the 4th tank. We then use the fact that there are a total of 90 guppies in the 4 tanks to find x: x + (x+1) + (x+3) + (x+6) = 90, so 4x + 10 = 90, x = 20. Note that we are not yet done since we are asked for the number of guppies in the 4th tank and not the 1st. There are x + 6 = 20 + 6 = 26 guppies in the 4th tank. Thus, E is the correct answer."
   },
   {
     "id": 13,
-    "type": "Combinatorics - Catalan Numbers",
-    "question": "Buzz Bunny is hopping up and down a set of stairs, one step at a time. In how many ways can Buzz start on the ground, make a sequence of $6$ hops, and end up back on the ground? (For example, one sequence of hops is up-up-down-down-up-down.)",
+    "type": "Combinatorics & Counting",
+    "question": "Buzz Bunny is hopping up and down a set of stairs, one step at a time. In how many ways can Buzz start on the ground, make a sequence of 6 hops, and end up back on the ground? (For example, one sequence of hops is up-up-down-down-up-down.)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
@@ -203,14 +229,16 @@
       "12"
     ],
     "answer": 1,
-    "hint": "The sequence must have three up hops and three down hops.",
-    "big_hint": "Buzz can never have more down hops than up hops at any point.",
-    "explanation": "Note that all sequences must start with up (U) and end with down (D), and that it should not be possible to go down more times than Buzz has gone up so far. Keeping this in mind, we can arrive at the following possible cases: UUUDDD, UUDUDD, UUDDUD, UDUDUD, UDUUDD, which is a total of five possible sequences. Thus, B is the correct answer."
+    "hint": "The sequence must have three up hops and three down hops",
+    "big_hint": "Buzz can never have more down hops than up hops at any point",
+    "explanation": "Note that all sequences must start with up and end with down, and that it should not be possible to go down more times than Buzz has gone up so far. Keeping this in mind, we can arrive at the following possible cases: UUUDDD, UUDUDD, UUDDUD, UDUDUD, UDUUDD, which is a total of five possible sequences. Thus, B is the correct answer."
   },
   {
     "id": 14,
-    "type": "Graph Theory - Shortest Path",
+    "type": "Graph Theory & Shortest Path",
     "question": "The one-way routes connecting towns A, M, C, X, Y, and Z are shown in the figure below (not drawn to scale). The distances in kilometers along each route are marked. Traveling along these routes, what is the shortest distance from A to Z in kilometers?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_14.png",
+    "image_alt": "A directed graph with six towns labeled A, M, C, X, Y, Z connected by one-way routes with distances in kilometers marked on each edge.",
     "options": [
       "28",
       "29",
@@ -219,14 +247,16 @@
       "32"
     ],
     "answer": 0,
-    "hint": "Track the shortest distance from A to each town.",
-    "big_hint": "Once a shortest distance to a town is known, use it to update outgoing routes.",
-    "explanation": "A systematic way of tracking the shortest overall distance to Z is to consider the shortest distance to get to each town from A. For instance, the shortest distance to get to town X from A is $5$ km, trivially. Then, for town M, going to town X first will be shorter compared to going directly from A, so the shortest path to town M has a length of $7$ km. For town Y, it will take us $15$ km if we come from town X and only $13$ km coming from M, so $13$ km is the length of shortest path to Y from A. Doing the same for town C will give us $18$ km as the shortest distance by coming from town M. Finally, for town Z, we can either come from town Y or C. The total distance if we come from each three towns respectively would be $30$, $28$, $32$. Hence, $28$ km is the shortest distance from A to Z. Thus, A is the correct answer."
+    "hint": "Track the shortest distance from A to each town",
+    "big_hint": "Once a shortest distance to a town is known, use it to update outgoing routes",
+    "explanation": "A systematic way of tracking the shortest overall distance to Z is to consider the shortest distance to get to each town from A. For instance, the shortest distance to get to town X from A is 5 km, trivially. Then, for town M, going to town X first will be shorter compared to going directly from A, so the shortest path to town M has a length of 7 km. For town Y, it will take us 15 km if we come from town X and only 13 km coming from M, so 13 km is the length of shortest path to Y from A. Doing the same for town C will give us 18 km as the shortest distance by coming from town Y. Finally, for town Z, we can either come from town Y, C, or M. The total distance if we come from each of the three towns respectively would be 30, 28, 32. Hence, 28 km is the shortest distance from A to Z. Thus, A is the correct answer."
   },
   {
     "id": 15,
-    "type": "Number Theory - Cryptarithmetic",
-    "question": "Let the letters F, L, Y, B, U, G represent distinct digits. Suppose $FLYFLY$ is the greatest number that satisfies the equation $8 \\cdot FLYFLY = BUGBUG$. What is the value of $FLY + BUG$?",
+    "type": "Number Theory & Cryptarithmetic",
+    "question": "Let the letters F, L, Y, B, U, G represent distinct digits. Suppose FLYFLY is the greatest number that satisfies the equation 8 · FLYFLY = BUGBUG. What is the value of FLY + BUG?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1089",
       "1098",
@@ -235,14 +265,16 @@
       "1125"
     ],
     "answer": 2,
-    "hint": "Note that $FLYFLY = 1001 \\cdot FLY$.",
-    "big_hint": "The equation reduces to $8 \\cdot FLY = BUG$.",
-    "explanation": "Firstly, note that $FLYFLY = 1001 \\cdot FLY$ and, similarly, $BUGBUG = 1001 \\cdot BUG$, so the equation can be simplified to $8 \\cdot FLY = BUG$. Because BUG has three digits, $FLY \\leq 124$. The largest possible three-digit number at most $124$ with distinct digits is $124$, but $8 \\cdot 124 = 992$ repeats a digit and also reuses the digit $2$. The next candidate is $123$, and $8 \\cdot 123 = 984$. The six digits $1, 2, 3, 9, 8, 4$ are all distinct, so $123$ is the greatest possible value of FLY. Hence, $FLY + BUG = 123 + 984 = 1107$. Thus, C is the correct answer."
+    "hint": "Use the repeating pattern to simplify the equation",
+    "big_hint": "The equation reduces to 8 · FLY = BUG",
+    "explanation": "Firstly, note that FLYFLY = 1001 · FLY and, similarly, BUGBUG = 1001 · BUG, so the equation can be simplified to 8 · FLY = BUG. Because BUG has three digits, FLY ≤ 124. The largest possible three-digit number at most 124 with distinct digits is 124, but 124 repeats a digit and also reuses the digit 2. The next candidate is 123, and 8 · 123 = 984. The six digits 1, 2, 3, 9, 8, 4 are all distinct, so 123 is the greatest possible value of FLY. Hence, FLY + BUG = 123 + 984 = 1107. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "Combinatorics - Pigeonhole",
-    "question": "Minh enters the numbers $1$ through $81$ into the cells of a $9 \\times 9$ grid in some order. She calculates the product of the numbers in each row and column. What is the least number of rows and columns that could have a product divisible by $3$?",
+    "type": "Combinatorics & Grid Optimization",
+    "question": "Minh enters the numbers 1 through 81 into the cells of a 9 × 9 grid in some order. She calculates the product of the numbers in each row and column. What is the least number of rows and columns that could have a product divisible by 3?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",
@@ -251,14 +283,16 @@
       "12"
     ],
     "answer": 3,
-    "hint": "Only multiples of $3$ make a row or column product divisible by $3$.",
-    "big_hint": "Cover the $27$ multiples of $3$ using as few rows and columns as possible.",
-    "explanation": "There are $27$ multiples of $3$ from $1$ through $81$. A row or column has product divisible by $3$ exactly when it contains at least one of these multiples. Suppose $r$ rows and $c$ columns have products divisible by $3$. Every multiple of $3$ must lie in one of those $r$ rows and also in one of those $c$ columns, or else it would create another marked row or column. Thus the $27$ multiples must fit in the $rc$ intersection cells. If $r + c \\leq 10$, then $rc \\leq 25$, which is too small. So at least $11$ rows and columns are needed. This can be done by placing $25$ multiples of $3$ in a $5 \\times 5$ block, then placing the remaining $2$ multiples in a sixth column within two of those same rows. Then exactly $6$ rows and $5$ columns are marked, for a total of $11$. Thus, D is the correct answer."
+    "hint": "Only multiples of 3 make a row or column product divisible by 3",
+    "big_hint": "Cover the 27 multiples of 3 using as few rows and columns as possible",
+    "explanation": "There are 27 multiples of 3 from 1 through 81. A row or column has product divisible by 3 exactly when it contains at least one of these multiples. Suppose r rows and c columns have products divisible by 3. Every multiple of 3 must lie in one of those r rows and also in one of those c columns, or else it would create another marked row or column. Thus the 27 multiples must fit in the rc intersection cells. If r + c ≤ 10, then rc ≤ 25, which is too small. So at least 11 rows and columns are needed. This can be done by placing 25 multiples of 3 in a 5 × 5 block, then placing the remaining 2 multiples in a sixth column within two of those same rows. Then exactly 6 rows and 5 columns are marked, for a total of 11. Thus, D is the correct answer."
   },
   {
     "id": 17,
-    "type": "Combinatorics - Counting",
-    "question": "A chess king is said to attack all the squares one step away from it, horizontally, vertically, or diagonally. For instance, a king on the center square of a $3 \\times 3$ grid attacks all $8$ other squares, as shown below. Suppose a white king and a black king are placed on different squares of a $3 \\times 3$ grid so that they do not attack each other. In how many ways can this be done?",
+    "type": "Combinatorics & Counting",
+    "question": "A chess king is said to attack all the squares one step away from it, horizontally, vertically, or diagonally. For instance, a king on the center square of a 3 × 3 grid attacks all 8 other squares, as shown below. Suppose a white king and a black king are placed on different squares of a 3 × 3 grid so that they do not attack each other. In how many ways can this be done?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_17.png",
+    "image_alt": "A 3 by 3 grid with a chess king on the center square and all 8 adjacent squares highlighted to show the king's attack range.",
     "options": [
       "20",
       "24",
@@ -267,14 +301,16 @@
       "32"
     ],
     "answer": 4,
-    "hint": "Count ordered placements for the white king first.",
-    "big_hint": "A corner allows $5$ safe black-king squares; an edge-center allows $3$.",
-    "explanation": "Count ordered placements by first choosing the square for the white king. If the white king is in the center, it attacks every other square, so there are $0$ choices for the black king. If the white king is in a corner, it attacks $3$ squares, so the black king has $9 - 1 - 3 = 5$ safe squares. There are $4$ corner choices, giving $4 \\cdot 5 = 20$ placements. If the white king is on an edge but not a corner, it attacks $5$ squares, so the black king has $9 - 1 - 5 = 3$ safe squares. There are $4$ such edge choices, giving $4 \\cdot 3 = 12$ placements. The total number of placements is $20 + 12 = 32$. Thus, E is the correct answer."
+    "hint": "Count ordered placements for the white king first",
+    "big_hint": "A corner allows 5 safe black-king squares; an edge-center allows 3",
+    "explanation": "Count ordered placements by first choosing the square for the white king. If the white king is in the center, it attacks every other square, so there are 0 choices for the black king. If the white king is in a corner, it attacks 3 squares, so the black king has 9 − 1 − 3 = 5 safe squares. There are 4 corner choices, giving 4 · 5 = 20 placements. If the white king is on an edge but not a corner, it attacks 5 squares, so the black king has 9 − 1 − 5 = 3 safe squares. There are 4 such edge choices, giving 4 · 3 = 12 placements. The total number of placements is 20 + 12 = 32. Thus, E is the correct answer."
   },
   {
     "id": 18,
-    "type": "Geometry - Circles",
-    "question": "Three concentric circles centered at O have radii of $1$, $2$, and $3$. Points B and C lie on the largest circle. The region between the two smaller circles is shaded, as is the portion of the region between the two larger circles bounded by central angle $\\angle BOC$ as shown in the figure below. Suppose the shaded and unshaded regions are equal in area. What is the measure of $\\angle BOC$ in degrees?",
+    "type": "Geometry & Area",
+    "question": "Three concentric circles centered at O have radii of 1, 2, and 3. Points B and C lie on the largest circle. The region between the two smaller circles is shaded, as is the portion of the region between the two larger circles bounded by central angle ∠BOC, as shown in the figure below. Suppose the shaded and unshaded regions are equal in area. What is the measure of ∠BOC in degrees?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_18.png",
+    "image_alt": "Three concentric circles centered at O with radii 1, 2, and 3. The annulus between radii 1 and 2 is fully shaded, and a sector of the annulus between radii 2 and 3 bounded by central angle BOC is shaded.",
     "options": [
       "108",
       "120",
@@ -283,14 +319,16 @@
       "150"
     ],
     "answer": 0,
-    "hint": "Compute the area of the shaded annulus between radii $1$ and $2$.",
+    "hint": "Compute the area of the shaded annulus between radii 1 and 2",
     "big_hint": "How much of the area of the whole disk should be shaded? Subtract the area of the fully shaded ring.",
-    "explanation": "The largest circle encloses an area of $9\\pi$, so the shaded area must be $\\frac{1}{2} \\cdot 9\\pi = \\frac{9\\pi}{2}$. The fully shaded ring accounts for $\\pi(2^2 - 1^2) = 3\\pi$, so the shaded piece of the outer ring has area $\\frac{9\\pi}{2} - 3\\pi = \\frac{3\\pi}{2}$. The outer ring has area $\\pi(3^2 - 2^2) = 5\\pi$. The shaded piece is therefore $\\frac{3\\pi/2}{5\\pi} = \\frac{3}{10}$ of that ring, and its angle is $\\frac{3}{10} \\cdot 360\u00b0 = 108\u00b0$. The correct answer is A."
+    "explanation": "The largest circle encloses an area of 9π, so the shaded area must be ½(9π). The fully shaded ring accounts for π(2² − 1²) = 3π, so the shaded piece of the outer ring has area ½(9π) − 3π. The outer ring has area π(3² − 2²) = 5π. The shaded piece is therefore (9π/2 − 3π)/5π = 3/10 of that ring, and its angle is (3/10) · 360° = 108°. The correct answer is A."
   },
   {
     "id": 19,
-    "type": "Optimization - Inequalities",
-    "question": "Jordan owns $15$ pairs of sneakers. Three fifths of the pairs are red and the rest are white. Two thirds of the pairs are high-top and the rest are low-top. The red high-top sneakers make up a fraction of the collection. What is the least possible value of this fraction? Express your answer as a common fraction.",
+    "type": "Combinatorics & Optimization",
+    "question": "Jordan owns 15 pairs of sneakers. Three fifths of the pairs are red and the rest are white. Two thirds of the pairs are high-top and the rest are low-top. The red high-top sneakers make up a fraction of the collection. What is the least possible value of this fraction? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1/5",
@@ -299,14 +337,16 @@
       "2/5"
     ],
     "answer": 2,
-    "hint": "There are $9$ red pairs and $10$ high-top pairs.",
-    "big_hint": "To minimize red high-tops, make as many white pairs high-top as possible.",
-    "explanation": "Jordan has $\\frac{3}{5} \\cdot 15 = 9$ pairs of red sneakers and $10$ pairs of white sneakers. Moreover, $\\frac{2}{3} \\cdot 15 = 10$ are high-top and $5$ are low-top. If we want to minimize the number of red high-top sneakers, then we can set all $10$ white sneakers to be high-top, leaving $9 - 6 = 4$ red sneakers as high-top. Hence, the fraction of red high-top sneakers would be $\\frac{4}{15}$. Thus, C is the correct answer."
+    "hint": "There are 9 red pairs and 10 high-top pairs",
+    "big_hint": "To minimize red high-tops, make as many white pairs high-top as possible",
+    "explanation": "Jordan has 9 pairs of red sneakers and 6 pairs of white sneakers. Moreover, 10 are high-top and 5 are low-top. If we want to minimize the number of red high-top sneakers, then we can set all 6 white sneakers to be high-top, leaving 10 − 6 = 4 red sneakers as high-top. Hence, the fraction of red high-top sneakers would be 4/15. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "Geometry - Cube",
-    "question": "Any three vertices of the cube PQRSTUVW shown in the figure below, can be connected to form a triangle. (For example, vertices P, Q, and R can be connected to form isosceles $\\triangle PQR$.) How many of these triangles are equilateral and contain P as a vertex?",
+    "type": "Geometry & 3D Reasoning",
+    "question": "Any three vertices of the cube PQRSTUVW shown in the figure below can be connected to form a triangle. (For example, vertices P, Q, and R can be connected to form isosceles △PQR.) How many of these triangles are equilateral and contain P as a vertex?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_20.png",
+    "image_alt": "A cube with vertices labeled P, Q, R, S, T, U, V, W, showing edges and face diagonals.",
     "options": [
       "0",
       "1",
@@ -316,13 +356,15 @@
     ],
     "answer": 3,
     "hint": "The segments from P to other vertices have three possible lengths. Which of those lengths could give three equal sides?",
-    "big_hint": "Look at the three vertices a face diagonal away from P.",
+    "big_hint": "Look at the three vertices a face diagonal away from P",
     "explanation": "From P, segments to other vertices are cube edges, face diagonals, or the one space diagonal. Two cube edges from P meet at a right angle, and there are not two space diagonals from P. Thus the sides of the triangle from P must be face diagonals. The three vertices a face diagonal away are R, T, and V. Every pair of them is also joined by a face diagonal. Any two therefore make an equilateral triangle with P, giving three triangles. The correct answer is D."
   },
   {
     "id": 21,
-    "type": "Ratio - Algebra",
-    "question": "A group of frogs (called an army) is living in a tree. A frog turns green when in the shade and turns yellow when in the sun. Initially, the ratio of green to yellow frogs was $3:1$. Then $5$ green frogs moved to the sunny side and $3$ yellow frogs moved to the shady side. Now the ratio is $4:1$. What is the difference between the number of green frogs and yellow frogs now?",
+    "type": "Algebra & Ratios",
+    "question": "A group of frogs (called an army) is living in a tree. A frog turns green when in the shade and turns yellow when in the sun. Initially, the ratio of green to yellow frogs was 3:1. Then 3 green frogs moved to the sunny side and 5 yellow frogs moved to the shady side. Now the ratio is 4:1. What is the difference between the number of green frogs and yellow frogs now?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "12",
@@ -331,14 +373,16 @@
       "24"
     ],
     "answer": 4,
-    "hint": "Let the initial yellow count be $y$.",
-    "big_hint": "After the moves, green changes by $-2$ and yellow changes by $+2$.",
-    "explanation": "We can let $g$ be the number of green frogs and $y$ be the number of yellow frogs. Initially, we have $g = 3y$. Then, after some frogs moved, we have the following proportion: $\\frac{g-5}{y+3} = \\frac{4}{1}$, so $g - 5 = 4(y + 3)$, which gives $g = 4y + 17$. Substituting $3y$ for $g$ will allow us to determine the number of yellow frogs originally: $3y = 4y - 8$, so $y = 10$. Hence, there were $10$ yellow frogs and $3 \\cdot 10 = 30$ green frogs initially. After some frogs moved, we now have $10 + 3 - 5 = 8$ yellow frogs and $30 + 5 - 3 = 32$ green frogs, giving us a difference of $32 - 8 = 24$ between the number of green and yellow frogs. Thus, E is the correct answer."
+    "hint": "Let the initial yellow count be y",
+    "big_hint": "After the moves, green changes by +2 and yellow changes by −2",
+    "explanation": "We can let g be the number of green frogs and y be the number of yellow frogs. Initially, we have g = 3y. Then, after some frogs moved, we have the following proportion: (g + 3 − 5)/(y + 5 − 3) = 4/1. Substituting g = 3y for g will allow us to determine the number of yellow frogs originally (y = 10). Hence, there were 10 yellow frogs and 30 green frogs initially. After some frogs moved, we now have 10 + 3 − 5 = 8 yellow frogs and 30 + 5 − 3 = 32 green frogs, giving us a difference of 32 − 8 = 24 between the number of green and yellow frogs. Thus, E is the correct answer."
   },
   {
     "id": 22,
-    "type": "Geometry - Volume/Area Equivalence",
-    "question": "A roll of tape is $4$ inches in diameter and is wrapped around a ring that is $2$ inches in diameter. A cross section of the tape is shown in the figure below. The tape is $0.015$ inches thick. If the tape is completely unrolled, approximately how long would it be? Round your answer to the nearest $100$ inches.",
+    "type": "Geometry & Area",
+    "question": "A roll of tape is 4 inches in diameter and is wrapped around a ring that is 2 inches in diameter. A cross section of the tape is shown in the figure below. The tape is 0.015 inches thick. If the tape is completely unrolled, approximately how long would it be? Round your answer to the nearest 100 inches.",
+    "image": "data/images/set_2024_images/amc8_2024_problem_22.png",
+    "image_alt": "A cross-section view of tape wrapped around a circular ring, showing an annular shape with outer radius 2 inches and inner radius 1 inch.",
     "options": [
       "300",
       "600",
@@ -347,14 +391,16 @@
       "1800"
     ],
     "answer": 1,
-    "hint": "The tape occupies an annulus with outer radius $2$ and inner radius $1$.",
-    "big_hint": "Area of tape cross-section equals thickness times total length.",
-    "explanation": "The tape occupies an annulus with outer radius $2$ inches and inner radius $1$ inch, so its cross-sectional area is $\\pi(2^2 - 1^2) = 3\\pi$. When unrolled, this same cross section is a rectangle of thickness $0.015$ inches and length $L$. Thus $0.015L = 3\\pi$, so $L = \\frac{200\\pi}{1} \\approx 628$. Rounded to the nearest $100$ inches, this is $600$ inches. Thus, B is the correct answer."
+    "hint": "The tape occupies an annulus with outer radius 2 and inner radius 1",
+    "big_hint": "Area of tape cross-section equals thickness times total length",
+    "explanation": "The tape occupies an annulus with outer radius 2 inches and inner radius 1 inch, so its cross-sectional area is π(2² − 1²) = 3π. When unrolled, this same cross section is a rectangle of thickness 0.015 inches and length L. Thus 0.015L = 3π, so L = 200π ≈ 628 inches. Rounded to the nearest 100 inches, this is 600 inches. Thus, B is the correct answer."
   },
   {
     "id": 23,
-    "type": "Geometry - Grid Lines",
-    "question": "Rodrigo has a very large piece of graph paper. First he draws a line segment connecting point $(0, 4)$ to point $(2, 0)$ and colors the $4$ cells whose interiors intersect the segment, as shown below. Next, Rodrigo draws a line segment connecting point $(2000, 3000)$ to point $(5000, 8000)$. Again he colors the cells whose interiors intersect the segment. How many cells will he color this time?",
+    "type": "Geometry & Grid Counting",
+    "question": "Rodrigo has a very large piece of graph paper. First he draws a line segment connecting point (0, 4) to point (2, 0) and colors the 4 cells whose interiors intersect the segment, as shown below. Next, Rodrigo draws a line segment connecting point (2000, 3000) to point (5000, 8000). Again he colors the cells whose interiors intersect the segment. How many cells will he color this time?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_23.png",
+    "image_alt": "A grid of square cells with a line segment drawn from point (0, 4) to point (2, 0), with the 4 intersected cells colored.",
     "options": [
       "6000",
       "6500",
@@ -363,30 +409,34 @@
       "8000"
     ],
     "answer": 2,
-    "hint": "Break the long segment into identical pieces with endpoints at grid intersections.",
-    "big_hint": "In a piece that goes $3$ across and $5$ up, count how many times it crosses an interior grid line. How many new cells does each crossing add?",
-    "explanation": "The segment goes $3000$ units right and $5000$ units up. Split it into $1000$ identical pieces, each going $3$ right and $5$ up. A piece has no interior grid intersection because $3$ and $5$ are relatively prime. On each piece, start in one cell and enter a new one at each of the $2$ vertical and $4$ horizontal grid lines crossed before the endpoint. That gives $1 + 2 + 4 = 7$ cells per piece. Consecutive pieces share only a grid corner, and the segment never returns to a cell it has left. Rodrigo colors $1000 \\cdot 7 = 7000$ cells. The correct answer is C."
+    "hint": "Break the long segment into identical pieces with endpoints at grid intersections",
+    "big_hint": "In a piece that goes 3 across and 5 up, count how many times it crosses an interior grid line. How many new cells does each crossing add?",
+    "explanation": "The segment goes 3000 units right and 5000 units up. Split it into 1000 identical pieces, each going 3 right and 5 up. A piece has no interior grid intersection because 3 and 5 are relatively prime. On each piece, start in one cell and enter a new one at each of the 3 vertical and 5 horizontal grid lines crossed before the endpoint. That gives 1 + 2 + 4 = 7 cells per piece. Consecutive pieces share only a grid corner, and the segment never returns to a cell it has left. Rodrigo colors 1000 · 7 = 7000 cells. The correct answer is C."
   },
   {
     "id": 24,
-    "type": "Geometry - Area",
-    "question": "Jean made a piece of stained glass art in the shape of two mountains, as shown in the figure below. One mountain peak is $8$ feet high and the other peak is $12$ feet high. Each peak forms a $90\u00b0$ angle, and the straight sides of the mountains form $45\u00b0$ angles with the ground. The artwork has an area of $183$ square feet. The sides of the mountains meet at an intersection point near the center of the artwork, $h$ feet above the ground. What is the value of $h$?",
+    "type": "Geometry & Area",
+    "question": "Jean made a piece of stained glass art in the shape of two mountains, as shown in the figure below. One mountain peak is 8 feet high and the other peak is 12 feet high. Each peak forms a 90° angle, and the straight sides of the mountains form 45° angles with the ground. The artwork has an area of 183 square feet. The sides of the mountains meet at an intersection point near the center of the artwork, h feet above the ground. What is the value of h?",
+    "image": "data/images/set_2024_images/amc8_2024_problem_24.png",
+    "image_alt": "Two overlapping mountain shapes (right isosceles triangles) with peaks at 8 and 12 feet, sides at 45-degree angles to the ground, meeting at an intersection point h feet above the ground.",
     "options": [
       "4",
       "5",
-      "$4\\sqrt{2}$",
+      "4√2",
       "6",
-      "$5\\sqrt{2}$"
+      "5√2"
     ],
     "answer": 1,
-    "hint": "Each mountain is built from a $45\u00b0-45\u00b0-90\u00b0$ triangle.",
-    "big_hint": "Add the two large triangle areas and subtract the overlap.",
-    "explanation": "Each mountain is a $45\u00b0-45\u00b0-90\u00b0$ triangle. A right isosceles triangle with height $x$ has area $x^2$, since its two perpendicular sides each have length $x$. The two large mountains have areas $8^2 = 64$ and $12^2 = 144$. Their overlap is also a $45\u00b0-45\u00b0-90\u00b0$ triangle with height $h$, so its area is $h^2$. Thus $64 + 144 - h^2 = 183$, so $h^2 = 25$, and $h = 5$. Thus, B is the correct answer."
+    "hint": "Each mountain is built from a 45°-45°-90° triangle",
+    "big_hint": "Add the two large triangle areas and subtract the overlap",
+    "explanation": "Each mountain is a 45°-45°-90° triangle. A right isosceles triangle with height x has area x²/2, since its two perpendicular sides each have length x. The two large mountains have areas 8²/2 = 64 and 12²/2 = 144. Their overlap is also a 45°-45°-90° triangle with height h, so its area is h²/2. Thus 64 + 144 − h²/2 = 183, so h² = 25 and h = 5. Thus, B is the correct answer."
   },
   {
     "id": 25,
-    "type": "Probability - Combinatorics",
-    "question": "A small airplane has $4$ rows of seats with $3$ seats in each row. Eight passengers have boarded the plane and are distributed randomly among the seats, with every set of eight occupied seats equally likely. A married couple is next to board. What is the probability there will be $2$ adjacent seats in the same row for the couple? Express your answer as a common fraction.",
+    "type": "Probability & Combinatorics",
+    "question": "A small airplane has 4 rows of seats with 3 seats in each row. Eight passengers have boarded the plane and are distributed randomly among the seats, with every set of eight occupied seats equally likely. A married couple is next to board. What is the probability there will be 2 adjacent seats in the same row for the couple? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8/15",
       "32/55",
@@ -395,8 +445,8 @@
       "8/11"
     ],
     "answer": 2,
-    "hint": "Count the four empty seats after the first eight passengers board.",
-    "big_hint": "Use the complement: no row has two adjacent empty seats.",
-    "explanation": "After the first $8$ passengers sit, there are $4$ empty seats among the $12$ seats, so there are $\\binom{12}{4} = 495$ equally likely sets of empty seats. Count the complement, where no row has two adjacent empty seats. In a row of three seats, the possible empty-seat patterns with no adjacent empty seats have sizes $0$, $1$, and $2$, with $1$, $3$, and $1$ choices respectively. So we need the coefficient of $x^4$ in $(1 + 3x + x^2)^4$. This coefficient is $\\binom{4}{0} \\cdot 3^4 + \\binom{4}{1} \\cdot 3^3 \\cdot 3 + \\binom{4}{2} \\cdot 3^2 = 81 + 108 + 6 = 195$. Therefore the probability that at least one row has adjacent empty seats is $\\frac{495 - 195}{495} = \\frac{300}{495} = \\frac{20}{33}$. Thus, C is the correct answer."
+    "hint": "Count the four empty seats after the first eight passengers board",
+    "big_hint": "Use the complement: no row has two adjacent empty seats",
+    "explanation": "After the first 8 passengers sit, there are 4 empty seats among the 12 seats, so there are C(12,4) = 495 equally likely sets of empty seats. Count the complement, where no row has two adjacent empty seats. In a row of three seats, the possible empty-seat patterns with no adjacent empty seats have sizes 0, 1, 2, 1, 3, 1 with 1, 3, 1 choices respectively. So we need the coefficient of x⁴ in (1 + 3x + x²)⁴. This coefficient is 3 + 4·3·3 + C(4,2)·(24) = 81 + 108 + 6 = 195. Therefore the probability that at least one row has adjacent empty seats is (495 − 195)/495 = 300/495 = 20/33. Thus, C is the correct answer."
   }
 ]
