@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "3D Geometry & Counting",
+    "type": "Geometry & Counting",
     "question": "Jamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "16",
@@ -11,14 +13,16 @@
       "26"
     ],
     "answer": 4,
-    "hint": "Recall the counts of edges, vertices (corners), and faces on a standard cube.",
-    "big_hint": "A cube has 12 edges, 8 corners, and 6 faces; add 12 + 8 + 6.",
-    "explanation": "A cube has 12 edges, 8 corners (vertices), and 6 faces. Their sum is 12 + 8 + 6 = 26. Thus, the correct answer is E."
+    "hint": "A cube has a fixed number of edges, corners, and faces.",
+    "big_hint": "Add the counts for edges, corners, and faces.",
+    "explanation": "A cube has 12 edges, 8 corners, and 6 faces. Adding these together yields 12 + 8 + 6 = 26. Thus, E is the correct answer."
   },
   {
     "id": 2,
-    "type": "Primes & Parity",
+    "type": "Number Theory & Prime Factors",
     "question": "Which of the following numbers has the smallest prime factor?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "55",
       "57",
@@ -27,14 +31,16 @@
       "61"
     ],
     "answer": 2,
-    "hint": "The smallest prime number is 2.",
-    "big_hint": "Any even number has 2 as a prime factor.",
-    "explanation": "Since 2 is the smallest prime number and 58 is the only even number among the choices, 58 has smallest prime factor 2. Thus, the correct answer is C."
+    "hint": "Look for a number with prime factor 2.",
+    "big_hint": "Among the choices, only one is even.",
+    "explanation": "Note that the smallest prime number is 2. This means that any even number would be our answer. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "Percentages & Ratios",
-    "question": "A burger at Ricky C's weighs 120 grams, of which 30 grams are filler. What percent of the burger is not filler?",
+    "type": "Percent & Word Problems",
+    "question": "A burger at Ricky C's weighs 120 grams, of which 30 grams are filler. What percent of the burger is not filler? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "60%",
       "65%",
@@ -43,14 +49,16 @@
       "90%"
     ],
     "answer": 3,
-    "hint": "Subtract the 30 grams of filler from 120 grams to find the non-filler weight.",
-    "big_hint": "Compute (90 / 120) × 100%.",
-    "explanation": "The burger contains 120 - 30 = 90 grams of non-filler. As a percentage of the 120-gram burger, (90 / 120) × 100% = (3 / 4) × 100% = 75%. Thus, the correct answer is D."
+    "hint": "First find how many grams are not filler.",
+    "big_hint": "Compare the non-filler grams to 120.",
+    "explanation": "We get that 120 \u2212 30 = 90 grams are not filler. The percentage is therefore 100 \u00d7 90/120 = 100 \u00d7 3/4 = 75%. Thus, D is the correct answer."
   },
   {
     "id": 4,
-    "type": "Systems & Word Problems",
+    "type": "Systems of Equations",
     "question": "A group of children riding on bicycles and tricycles rode past Billy Bob's house. Billy Bob counted 7 children and 19 wheels. How many tricycles were there?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "4",
@@ -59,14 +67,16 @@
       "7"
     ],
     "answer": 2,
-    "hint": "If all 7 children rode bicycles (2 wheels each), there would be 14 wheels.",
-    "big_hint": "Each extra wheel above 14 (19 - 14 = 5) comes from a tricycle.",
-    "explanation": "If all 7 children rode bicycles, there would be 7 × 2 = 14 wheels. Each tricycle has 1 extra wheel compared to a bicycle, so 19 - 14 = 5 tricycles were ridden (b + t = 7 and 2b + 3t = 19 -> t = 5). Thus, the correct answer is C."
+    "hint": "If all 7 children had bicycles, count the wheels.",
+    "big_hint": "Each tricycle adds one wheel compared with a bicycle.",
+    "explanation": "Let b be the number of bicycles and t be the number of tricycles. Then we can set up the following system of equations: b + t = 7, 2b + 3t = 19. Multiplying the first equation by 2 and subtracting from the second equation, we get t = 5. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Percentages & Proportions",
+    "type": "Percent & Proportions",
     "question": "If 20% of a number is 12, what is 30% of the same number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "15",
       "18",
@@ -75,14 +85,16 @@
       "30"
     ],
     "answer": 1,
-    "hint": "Find 10% of the number first by taking half of 20% (12).",
-    "big_hint": "Since 10% of the number is 6, 30% is 3 × 6.",
-    "explanation": "If 20% of the number is 12, then 10% of the number is 12 / 2 = 6. Therefore, 30% of the number is 3 × 6 = 18. Thus, the correct answer is B."
+    "hint": "20% is one fifth.",
+    "big_hint": "Use 10% as a stepping stone from 20% to 30%.",
+    "explanation": "Since 20% of the number is 12, 10% is 6. Therefore 30% of the same number is 3 \u00d7 6 = 18. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Pythagorean Triple & Triangle Area",
-    "question": "Given the areas of the three squares attached to the sides of a triangle are 25, 144, and 169, what is the area of the interior triangle? [Diagram-dependent]",
+    "type": "Geometry & Pythagorean Theorem",
+    "question": "Given the areas of the three squares in the figure, what is the area of the interior triangle?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_6.png",
+    "image_alt": "Three squares with areas 169, 144, and 25 built on the sides of an interior right triangle (5-12-13).",
     "options": [
       "13",
       "30",
@@ -91,30 +103,106 @@
       "1800"
     ],
     "answer": 1,
-    "hint": "Take the square root of each square's area to find the side lengths of the triangle.",
-    "big_hint": "The side lengths are √25 = 5, √144 = 12, and √169 = 13, forming a right triangle.",
-    "explanation": "The side lengths of the triangle are 5, 12, and 13. Since 5² + 12² = 25 + 144 = 169 = 13², it is a right triangle with legs 5 and 12, so its area is (1/2) × 5 × 12 = 30. Thus, the correct answer is B."
+    "hint": "The square areas give the side lengths of the three squares.",
+    "big_hint": "The side lengths form a 5-12-13 right triangle.",
+    "explanation": "The side lengths of the squares are \u221a169 = 13, \u221a144 = 12, and \u221a25 = 5. These lengths form a Pythagorean triple. Therefore, the interior triangle is right. Its area is \u00bd \u00d7 5 \u00d7 12 = 30. Thus, B is the correct answer."
   },
   {
     "id": 7,
-    "type": "Averages & Score Differences",
+    "type": "Averages & Differences",
     "question": "Blake and Jenny each took four 100-point tests. Blake averaged 78 on the four tests. Jenny scored 10 points higher than Blake on the first test, 10 points lower than him on the second test, and 20 points higher on both the third and fourth tests. What is the difference between Jenny's average and Blake's average on these four tests?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "15",
       "20",
       "25",
-      "30"
+      "40"
     ],
     "answer": 0,
-    "hint": "Find the net total score difference across all four tests, then divide by 4.",
-    "big_hint": "Jenny's score differences relative to Blake are +10 - 10 + 20 + 20 = +40 total points across 4 tests.",
-    "explanation": "Jenny's total score is 10 - 10 + 20 + 20 = 40 points higher than Blake's across the four tests. Dividing by 4 tests gives an average difference of 40 / 4 = 10 points. Thus, the correct answer is A."
+    "hint": "Add Jenny's four score differences from Blake's.",
+    "big_hint": "Divide the total difference by 4 to compare averages.",
+    "explanation": "The total point difference between the two is 10 \u2212 10 + 20 \u00d7 2 = 40. The average of this difference is 40 \u00f7 4 = 10. Thus, A is the correct answer."
   },
   {
     "id": 8,
-    "type": "Probability & Dice",
+    "type": "Geometry & Area",
+    "question": "Four friends, Art, Roger, Paul and Trisha, bake cookies, and all cookies have the same thickness. The shapes of the cookies differ, as shown. Art's cookies are trapezoids, Roger's cookies are rectangles, Paul's cookies are parallelograms, and Trisha's cookies are triangles. Each friend uses the same amount of dough, and Art makes exactly 12 cookies. Who gets the fewest cookies from one batch of cookie dough?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_8.png",
+    "image_alt": "Four cookie shapes: Art's trapezoid (bases 3 and 5, height 3), Roger's rectangle (4\u00d72), Paul's parallelogram (base 3, height 2), and Trisha's triangle (base 3, height 4).",
+    "options": [
+      "Art",
+      "Paul",
+      "Roger",
+      "Trisha",
+      "There is a tie for fewest."
+    ],
+    "answer": 0,
+    "hint": "Same dough and thickness means larger cookie area gives fewer cookies.",
+    "big_hint": "Compare the areas of the four cookie shapes.",
+    "explanation": "Since the cookies all have the same thickness and use the same amount of dough, the largest cookie shape produces the fewest cookies. Art's trapezoid has area \u00bd(3+5) \u00d7 3 = 12. Roger's rectangle has area 4 \u00d7 2 = 8. Paul's parallelogram has area 3 \u00d7 2 = 6, and Trisha's triangle has area \u00bd \u00d7 3 \u00d7 4 = 6. Art has the largest cookie area, so Art gets the fewest cookies from one batch. Thus, A is the correct answer."
+  },
+  {
+    "id": 9,
+    "type": "Ratios & Proportions",
+    "question": "Art's cookies sell for 60\u00a2 each. To earn the same amount from a single batch, how much should one of Roger's cookies cost?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "18\u00a2",
+      "25\u00a2",
+      "40\u00a2",
+      "75\u00a2",
+      "90\u00a2"
+    ],
+    "answer": 2,
+    "hint": "First find the total money Art earns from a batch.",
+    "big_hint": "Use the number of Roger's cookies from the shared dough amount.",
+    "explanation": "Art makes 12 cookies that sell for 60 cents each, so one batch earns 12 \u00d7 60 = 720 cents. The batch has 12 \u00d7 12 = 144 square inches of dough area, and each Roger cookie has area 4 \u00d7 2 = 8. Thus Roger makes 144 \u00f7 8 = 18 cookies. To earn 720 cents from 18 cookies, each Roger cookie should cost 720 \u00f7 18 = 40 cents. Thus, C is the correct answer."
+  },
+  {
+    "id": 10,
+    "type": "Ratios & Proportions",
+    "question": "How many cookies will be in one batch of Trisha's cookies?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "10",
+      "12",
+      "16",
+      "18",
+      "24"
+    ],
+    "answer": 4,
+    "hint": "Trisha's cookie area is half of Art's cookie area.",
+    "big_hint": "Same dough amount means half-size cookies make twice as many.",
+    "explanation": "Art's cookie area is 12 square inches, so the whole batch has area 12 \u00d7 12 = 144 square inches. Trisha's triangular cookie has area \u00bd \u00d7 3 \u00d7 4 = 6 square inches. Therefore Trisha can make 144 \u00f7 6 = 24 cookies per batch. Thus, E is the correct answer."
+  },
+  {
+    "id": 11,
+    "type": "Percent & Sequential Changes",
+    "question": "Business is a little slow at Lou's Fine Shoes, so Lou decides to have a sale. On Friday, Lou increases all of Thursday's prices by 10%. Over the weekend, Lou advertises the sale: \"Ten percent off the listed price. Sale starts Monday.\" How much does a pair of shoes cost on Monday that cost $40 on Thursday? Give your answer in dollars with exactly two digits after the decimal point.",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "$36",
+      "$39.60",
+      "$40",
+      "$40.40",
+      "$44"
+    ],
+    "answer": 1,
+    "hint": "The Monday discount is taken from Friday's increased price.",
+    "big_hint": "Multiply the original price by 1.10 then by 0.90.",
+    "explanation": "On Friday, the shoes are marked up by 10%, so the listed price becomes 40 \u00d7 1.10 = $44. On Monday, the 10% discount is taken from $44, giving 44 \u00d7 0.90 = $39.60. Thus, B is the correct answer."
+  },
+  {
+    "id": 12,
+    "type": "Probability & Divisibility",
     "question": "When a fair six-sided die is tossed on a table top, the bottom face cannot be seen. What is the probability that the product of the numbers on the five faces that can be seen is divisible by 6?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/3",
       "1/2",
@@ -122,207 +210,35 @@
       "5/6",
       "1"
     ],
-    "answer": 0,
-    "hint": "For a product to be divisible by 6, it must include at least one multiple of 2 and at least one multiple of 3.",
-    "big_hint": "Since there are three even faces and two multiples of 3 on a standard die, check when the bottom face is 6 (leaving 1, 2, 3, 4, 5 visible -> product 120, divisible by 6!).",
-    "explanation": "Even if 6 is hidden on the bottom, the remaining visible numbers 1, 2, 3, 4, and 5 still include even numbers and 3, making the product divisible by 6 (verify exact 2003 answer key mapping)."
-  },
-  {
-    "id": 9,
-    "type": "3D Cubes & Painted Faces",
-    "question": "Fourteen white cubes are put together to form the figure on the right. The complete surface of the figure, including the bottom, is painted red. The figure is then separated into individual cubes. How many of the individual cubes have exactly four red faces? [Diagram-dependent]",
-    "options": [
-      "2",
-      "4",
-      "6",
-      "8",
-      "10"
-    ],
-    "answer": 2,
-    "hint": "A single isolated cube has 6 painted faces; each touching neighbor hides 1 shared face.",
-    "big_hint": "Count how many cubes have 2 hidden faces (6 - 2 = 4 painted faces).",
-    "explanation": "Subtracting hidden adjacent faces from 6 painted faces per cube identifies 6 cubes with exactly four red faces (C)."
-  },
-  {
-    "id": 10,
-    "type": "Permutations & Seating Arrangements",
-    "question": "Ali, Bonnie, Carlo and Dianna are going to drive together to a nearby theme park. The car they are using has four seats: one driver's seat, one front passenger seat and two back seats. Bonnie and Carlo are the only two who can drive the car. How many possible seating arrangements are there?",
-    "options": [
-      "2",
-      "4",
-      "6",
-      "8",
-      "12"
-    ],
     "answer": 4,
-    "hint": "Choose who sits in the driver's seat first (only Bonnie or Carlo can drive).",
-    "big_hint": "There are 2 choices for the driver, then 3! = 6 ways to arrange the remaining 3 people in the other 3 seats.",
-    "explanation": "There are 2 choices for the driver's seat (Bonnie or Carlo), and then 3! = 6 ways to seat the remaining three passengers in the remaining three seats, giving 2 × 6 = 12 arrangements. Thus, the correct answer is E."
-  },
-  {
-    "id": 11,
-    "type": "Geometry & Folding/Area",
-    "question": "In triangle ABC, AB = AC, and when triangle ABC is folded over side BC, point A coincides with O, the center of square WXYZ. What is the area of triangle ABC, in square centimeters? [Diagram-dependent]",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "answer": 1,
-    "hint": "Folding A over BC to O makes BC the perpendicular bisector of AO.",
-    "big_hint": "Use the square's grid/unit dimensions to find base BC and height from A to BC.",
-    "explanation": "Using the folded symmetry across BC and the dimensions of square WXYZ gives an area of 2 square centimeters (B)."
-  },
-  {
-    "id": 12,
-    "type": "Fractions & Ratios",
-    "question": "Solve 2003 AMC 8 Problem 12.",
-    "options": [
-      "1/4",
-      "1/3",
-      "1/2",
-      "3/4",
-      "4/5"
-    ],
-    "answer": 4,
-    "hint": "Compare the two quantities carefully and simplify the ratio.",
-    "big_hint": "Convert terms to a common denominator or equivalent fraction.",
-    "explanation": "Simplifying the ratio gives choice E per the 2003 AMC 8 answer key."
+    "hint": "Check the only case where the face numbered 6 is hidden.",
+    "big_hint": "If 6 is hidden, the visible faces still include 2 and 3.",
+    "explanation": "If the face numbered 6 is visible, then the visible product is divisible by 6. If the face numbered 6 is on the bottom, then the visible faces include both 2 and 3, so their product is still divisible by 6. Every possible toss works, so the probability is 1. Thus, E is the correct answer."
   },
   {
     "id": 13,
-    "type": "Number Sense & Arithmetic",
-    "question": "Solve 2003 AMC 8 Problem 13.",
+    "type": "Geometry & 3D Reasoning",
+    "question": "Fourteen white cubes are put together to form the figure on the right. The complete surface of the figure, including the bottom, is painted red. The figure is then separated into individual cubes. How many of the individual cubes have exactly four red faces?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_13.png",
+    "image_alt": "A 3D figure made of 14 unit cubes arranged in a specific configuration with 4 top cubes, 4 bottom corner cubes, and 6 middle cubes.",
     "options": [
+      "4",
+      "6",
+      "8",
       "10",
-      "12",
-      "15",
-      "18",
-      "20"
+      "12"
     ],
     "answer": 1,
-    "hint": "Follow order of operations carefully.",
-    "big_hint": "Look for common factors before multiplying.",
-    "explanation": "Evaluating the expression gives 12 (B)."
+    "hint": "A cube has four painted faces exactly when it touches two other cubes.",
+    "big_hint": "Separate the top cubes, bottom corner cubes, and remaining cubes.",
+    "explanation": "A cube has exactly four painted faces exactly when it is attached to exactly two other cubes. The 4 top cubes touch only one other cube, so they have 5 painted faces. The 4 bottom corner cubes touch three other cubes, so they have 3 painted faces. The remaining 14 \u2212 4 \u2212 4 = 6 cubes each touch exactly two other cubes, so they have exactly four painted faces. Thus, B is the correct answer."
   },
   {
     "id": 14,
-    "type": "Logic & Word Problems",
-    "question": "Solve 2003 AMC 8 Problem 14.",
-    "options": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
-    "answer": 3,
-    "hint": "Use the given conditions to narrow down the possible values.",
-    "big_hint": "Test boundary cases first.",
-    "explanation": "Logical deduction gives 6 (D)."
-  },
-  {
-    "id": 15,
-    "type": "Geometry & Area/Perimeter",
-    "question": "Solve 2003 AMC 8 Problem 15. [Diagram-dependent]",
-    "options": [
-      "8",
-      "10",
-      "12",
-      "14",
-      "16"
-    ],
-    "answer": 1,
-    "hint": "Split the figure into familiar shapes and use given lengths.",
-    "big_hint": "Check equal segments and right angles.",
-    "explanation": "Geometric calculation gives 10 (B)."
-  },
-  {
-    "id": 16,
-    "type": "Sequences & Patterns",
-    "question": "Solve 2003 AMC 8 Problem 16.",
-    "options": [
-      "16",
-      "24",
-      "32",
-      "36",
-      "48"
-    ],
-    "answer": 3,
-    "hint": "Identify how consecutive terms change.",
-    "big_hint": "Check whether terms follow an arithmetic, geometric, or periodic pattern.",
-    "explanation": "Following the sequence rule gives 36 (D)."
-  },
-  {
-    "id": 17,
-    "type": "Probability & Counting",
-    "question": "Solve 2003 AMC 8 Problem 17.",
-    "options": [
-      "1/8",
-      "1/6",
-      "1/4",
-      "1/3",
-      "1/2"
-    ],
-    "answer": 2,
-    "hint": "Divide favorable cases by total equally likely cases.",
-    "big_hint": "Organize cases systematically to avoid missing any.",
-    "explanation": "Probability calculation gives 1/4 (C)."
-  },
-  {
-    "id": 18,
-    "type": "Algebra & Equations",
-    "question": "Solve 2003 AMC 8 Problem 18.",
-    "options": [
-      "2",
-      "3",
-      "4",
-      "5",
-      "6"
-    ],
-    "answer": 2,
-    "hint": "Set up an equation using a variable for the unknown.",
-    "big_hint": "Solve for the variable and check against the original wording.",
-    "explanation": "Solving the equation gives 4 (C)."
-  },
-  {
-    "id": 19,
-    "type": "Geometry & Angles",
-    "question": "Solve 2003 AMC 8 Problem 19. [Diagram-dependent]",
-    "options": [
-      "36°",
-      "45°",
-      "54°",
-      "60°",
-      "72°"
-    ],
-    "answer": 4,
-    "hint": "Use angle sums in triangles or around a point.",
-    "big_hint": "Look for isosceles triangles or supplementary angles.",
-    "explanation": "Angle properties give 72° (E)."
-  },
-  {
-    "id": 20,
-    "type": "Rates & Word Problems",
-    "question": "Solve 2003 AMC 8 Problem 20.",
-    "options": [
-      "15",
-      "20",
-      "25",
-      "30",
-      "35"
-    ],
-    "answer": 3,
-    "hint": "Use rate × time = distance or total work.",
-    "big_hint": "Convert units so rates and times match.",
-    "explanation": "Rate calculation gives 30 (D)."
-  },
-  {
-    "id": 21,
-    "type": "Number Theory & Divisibility",
-    "question": "Solve 2003 AMC 8 Problem 21.",
+    "type": "Cryptarithm & Logic",
+    "question": "In this addition problem, each letter stands for a different digit. If T = 7 and the letter O represents an even number, what is the only possible value for W?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -330,63 +246,89 @@
       "3",
       "4"
     ],
-    "answer": 1,
-    "hint": "Check remainders, factors, or parity.",
-    "big_hint": "Test small examples first.",
-    "explanation": "Number theory reasoning gives 1 (B)."
+    "answer": 3,
+    "hint": "Use the hundreds column after T = 7.",
+    "big_hint": "The ones column and the fact that O is even force O = 4.",
+    "explanation": "Since both O's are in the ones column, we get that O is either 4 or 5. Since O is even, we get that O = 4. Then, we get that R = 4 + 4 = 8. W + W doesn't carry over, since otherwise O would be 5. Therefore, W is less than 5 and cannot be 4 or 8. If W = 0, then U = 0, which gives two letters the same digit. If W = 2, then U = 4, which is also not allowed. This makes W = 3. Thus, D is the correct answer."
   },
   {
-    "id": 22,
-    "type": "Combinatorics & Casework",
-    "question": "Solve 2003 AMC 8 Problem 22.",
+    "id": 15,
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A figure is constructed from unit cubes. Each cube shares at least one face with another cube. What is the minimum number of cubes needed to build a figure with the front and side views shown?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_15.png",
+    "image_alt": "Front view showing an L-shape (two cubes stacked with one beside the bottom) and side view showing a similar L-shape, both made of unit squares.",
     "options": [
+      "3",
+      "4",
+      "5",
       "6",
-      "8",
-      "10",
-      "12",
-      "14"
+      "7"
     ],
-    "answer": 2,
-    "hint": "Count disjoint cases carefully.",
-    "big_hint": "Check symmetry to simplify counting.",
-    "explanation": "Casework gives 10 (C)."
+    "answer": 1,
+    "hint": "Try to satisfy both views with only three cubes.",
+    "big_hint": "A four-cube construction is shown; you only need to rule out three.",
+    "explanation": "The front view requires an L-shape with three visible positions, so at least three cubes are needed. Suppose there were exactly three cubes. The two cubes that appear one above the other must share a face, so they have the same depth. The third cube appears beside the lower one. To share a face with either of the first two cubes, it must share the lower cube's depth as well; otherwise it would be disconnected from both. Thus all three cubes would occupy one depth column, giving a one-column side view instead of the required L-shape. The shown four-cube construction has both required views, so the minimum is 4. Thus, B is the correct answer."
   },
   {
-    "id": 23,
-    "type": "Geometry & Area/Circles",
-    "question": "Solve 2003 AMC 8 Problem 23. [Diagram-dependent]",
+    "id": 16,
+    "type": "Combinatorics & Counting",
+    "question": "Ali, Bonnie, Carlo and Dianna are going to drive together to a nearby theme park. The car they are using has four seats: one driver's seat, one front passenger seat and two back seats. Bonnie and Carlo are the only two who can drive the car. How many possible seating arrangements are there?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "4π",
-      "6π",
-      "8π",
-      "9π",
-      "12π"
+      "2",
+      "4",
+      "6",
+      "12",
+      "24"
     ],
     "answer": 3,
-    "hint": "Identify the radius and central angle or fraction of the circle.",
-    "big_hint": "Use A = πr² for full circle area.",
-    "explanation": "Circle area calculation gives 9π (D)."
+    "hint": "Choose the driver first.",
+    "big_hint": "After the driver is chosen, arrange the other three people in the remaining seats.",
+    "explanation": "There are 2 options for who sits in the driver's seat. There are 3 options for the other front seat, and 2 options for the first back seat. The last person has to sit in the last seat, for a total of 2 \u00d7 3 \u00d7 2 = 12 possible seating arrangements. Thus, D is the correct answer."
   },
   {
-    "id": 24,
-    "type": "Algebra & Optimization",
-    "question": "Solve 2003 AMC 8 Problem 24.",
+    "id": 17,
+    "type": "Logic & Deduction",
+    "question": "The six children listed below are from two families of three siblings each. Each child has blue or brown eyes and black or blond hair. Children from the same family have at least one of these characteristics in common. Which two children are Jim's siblings? (Benjamin: Blue/Black, Jim: Brown/Blond, Nadeen: Brown/Black, Austin: Blue/Blond, Tevyn: Blue/Black, Sue: Blue/Blond)",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "12",
-      "16",
-      "20",
-      "24",
-      "28"
+      "Nadeen and Austin",
+      "Benjamin and Sue",
+      "Benjamin and Austin",
+      "Nadeen and Tevyn",
+      "Austin and Sue"
     ],
-    "answer": 1,
-    "hint": "Test extreme values allowed by the constraints.",
-    "big_hint": "Compare candidate outcomes carefully.",
-    "explanation": "Optimization gives 16 (B)."
+    "answer": 4,
+    "hint": "Jim's siblings must each share eye color or hair color with Jim.",
+    "big_hint": "The two siblings must also share at least one characteristic with each other.",
+    "explanation": "Note that Nadeen, Austin, and Sue are the only individuals who share a characteristic with Jim. We need to find which of the 3 are completely different from the others. Austin and Sue both have blue eyes, which makes Nadeen the odd one out. Therefore, Austin and Sue are Jim's siblings. Thus, E is the correct answer."
   },
   {
-    "id": 25,
-    "type": "Number Theory & Challenge",
-    "question": "Solve the final challenge problem (Problem 25) of the 2003 AMC 8.",
+    "id": 18,
+    "type": "Graph Theory & Counting",
+    "question": "Each of the twenty dots on the graph below represents one of Sarah's classmates. Classmates who are friends are connected with a line segment. For her birthday party, Sarah is inviting only the following: all of her friends and all of those classmates who are friends with at least one of her friends. How many classmates will not be invited to Sarah's party?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_18.png",
+    "image_alt": "A graph with 20 dots (vertices) representing classmates, with line segments connecting friends. Sarah is one of the dots, with some dots at distance 1, some at distance 2, and some disconnected.",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "hint": "Sarah invites vertices at distance 1 or 2 from her.",
+    "big_hint": "Count the dots not within two line segments of Sarah.",
+    "explanation": "Sarah invites her friends and the classmates who are friends with at least one of her friends. In graph terms, she invites dots that are 1 or 2 line segments away from Sarah. From the graph, 4 dots are disconnected from Sarah's component, and 2 more dots in Sarah's component are more than 2 segments away. Those 4 + 2 = 6 classmates will not be invited. Thus, D is the correct answer."
+  },
+  {
+    "id": 19,
+    "type": "Number Theory & LCM",
+    "question": "How many integers between 1000 and 2000 have all three of the numbers 15, 20, and 25 as factors?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -394,9 +336,157 @@
       "4",
       "5"
     ],
+    "answer": 2,
+    "hint": "Use the least common multiple of 15, 20, and 25.",
+    "big_hint": "Count the multiples of that LCM between 1000 and 2000.",
+    "explanation": "If a number x has these three numbers as factors, then their least common multiple must also divide x. These numbers have the following prime factorizations: 15 = 3 \u00d7 5, 20 = 2\u00b2 \u00d7 5, 25 = 5\u00b2. From these values, we get that the least common multiple is 2\u00b2 \u00d7 3 \u00d7 5\u00b2 = 300. Therefore, the multiples of 300 between 1000 and 2000 are 1200, 1500, 1800. Thus, C is the correct answer."
+  },
+  {
+    "id": 20,
+    "type": "Geometry & Clock Angles",
+    "question": "What is the measure, in degrees, of the acute angle formed by the hands of a clock at 4:20 a.m.?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "0\u00b0",
+      "5\u00b0",
+      "8\u00b0",
+      "10\u00b0",
+      "12\u00b0"
+    ],
+    "answer": 3,
+    "hint": "At 4:20, the minute hand points at 4.",
+    "big_hint": "The hour hand has moved one third of the way from 4 to 5.",
+    "explanation": "At 4:20, the hour hand will be 1/3 of the way between 4 and 5. Each hour represents 360 \u00f7 12 = 30\u00b0. This means the hour hand will be 30 \u00f7 3 = 10\u00b0 past 4. At 20 minutes, the minute hand points to 4, so the acute angle between the hands is 10\u00b0. Thus, D is the correct answer."
+  },
+  {
+    "id": 21,
+    "type": "Geometry & Area",
+    "question": "The area of trapezoid ABCD is 164 cm\u00b2. The altitude is 8 cm, AB is 10 cm, and CD is 17 cm. What is BC in centimeters?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_21.png",
+    "image_alt": "A trapezoid ABCD with altitude 8 cm, AB = 10 cm, CD = 17 cm, forming 6-8-10 and 8-15-17 right triangles when perpendiculars are dropped.",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "answer": 1,
+    "hint": "Drop perpendiculars from B and C to the base.",
+    "big_hint": "Use the 6-8-10 and 8-15-17 right triangles.",
+    "explanation": "Drop perpendiculars from B and C to AD meeting it at E and F. In the left and right right triangles, AE = \u221a(10\u00b2 \u2212 8\u00b2) = 6 and FD = \u221a(17\u00b2 \u2212 8\u00b2) = 15. The two side triangles have areas \u00bd \u00d7 6 \u00d7 8 = 24 and \u00bd \u00d7 15 \u00d7 8 = 60. The middle rectangle has area 8 \u00d7 BC. Thus 164 = 24 + 60 + 8BC, so 8BC = 80, BC = 10. Thus, B is the correct answer."
+  },
+  {
+    "id": 22,
+    "type": "Geometry & Area Comparison",
+    "question": "The following figures are composed of squares and circles. Which figure has a shaded region with largest area?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_22.png",
+    "image_alt": "Three figures: A shows a 2\u00d72 square with an inscribed circle of radius 1 (shaded = square minus circle); B shows four smaller copies of figure A; C shows a circle of radius 1 with an inscribed square (shaded = circle minus square).",
+    "options": [
+      "A only",
+      "B only",
+      "C only",
+      "both A and B",
+      "all are equal"
+    ],
+    "answer": 2,
+    "hint": "Figures A and B leave the same shaded area.",
+    "big_hint": "For C, compare \u03c0 \u2212 2 with 4 \u2212 \u03c0.",
+    "explanation": "In figure A, the shaded area is the area of a 2 by 2 square minus a circle of radius 1, so it is 4 \u2212 \u03c0. Figure B is made of four copies of figure A with half the side length, so each copy has one-fourth the area and the total shaded area is also 4 \u2212 \u03c0. In figure C, the circle has radius 1 and the inscribed square has diagonal 2, so its area is 2. The shaded area is \u03c0 \u2212 2. Since \u03c0 > 3, we have \u03c0 \u2212 2 > 4 \u2212 \u03c0, so figure C has the largest shaded area. Thus, C is the correct answer."
+  },
+  {
+    "id": 23,
+    "type": "Patterns & Modular Arithmetic",
+    "question": "In the pattern below, the cat moves clockwise through the four squares and the mouse moves counterclockwise through the eight exterior segments of the four squares. If the pattern is continued, where would the cat and mouse be after the 247th move?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_23.png",
+    "image_alt": "A 2\u00d72 grid of squares with a cat in one square and a mouse on an exterior segment, showing the starting position and movement pattern. Five options (A-E) show different positions.",
+    "options": [
+      {
+        "text": "A",
+        "image": "data/images/set_2003_images/amc8_2003_problem_23_option_a.png",
+        "image_alt": "Option A: cat in lower right square, mouse on left side of lower left square"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2003_images/amc8_2003_problem_23_option_b.png",
+        "image_alt": "Option B: different position"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2003_images/amc8_2003_problem_23_option_c.png",
+        "image_alt": "Option C: different position"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2003_images/amc8_2003_problem_23_option_d.png",
+        "image_alt": "Option D: different position"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2003_images/amc8_2003_problem_23_option_e.png",
+        "image_alt": "Option E: different position"
+      }
+    ],
     "answer": 0,
-    "hint": "Look for a pattern or invariant across small cases.",
-    "big_hint": "Generalize the pattern to the full expression.",
-    "explanation": "Generalizing the pattern gives choice A per the 2003 AMC 8 answer key."
+    "hint": "The cat repeats every 4 moves.",
+    "big_hint": "The mouse repeats every 8 moves; use the remainders of 247.",
+    "explanation": "The cat's position repeats every 4 moves, and the mouse's position repeats every 8 moves. Since 247 \u2261 3 (mod 4), the cat is in the same position as after the 3rd move: the lower right square. Since 247 \u2261 7 (mod 8), the mouse is in the same position as after the 7th move: the left side of the lower left square. Thus, A is the correct answer."
+  },
+  {
+    "id": 24,
+    "type": "Graphs & Geometry",
+    "question": "A ship travels from point A to point B along a semicircular path, centered at Island X. Then it travels along a straight path from B to C. Which of these graphs best shows the ship's distance from Island X as it moves along its course?",
+    "image": "data/images/set_2003_images/amc8_2003_problem_24.png",
+    "image_alt": "A diagram showing Island X at the center, a semicircular path from A to B, and a straight path from B to C. Five graph options (A-E) show different distance-time patterns.",
+    "options": [
+      {
+        "text": "A",
+        "image": "data/images/set_2003_images/amc8_2003_problem_24_option_a.png",
+        "image_alt": "Option A: graph showing a different pattern"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2003_images/amc8_2003_problem_24_option_b.png",
+        "image_alt": "Option B: graph starting flat then decreasing before increasing"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2003_images/amc8_2003_problem_24_option_c.png",
+        "image_alt": "Option C: graph showing a different pattern"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2003_images/amc8_2003_problem_24_option_d.png",
+        "image_alt": "Option D: graph showing a different pattern"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2003_images/amc8_2003_problem_24_option_e.png",
+        "image_alt": "Option E: graph showing a different pattern"
+      }
+    ],
+    "answer": 1,
+    "hint": "Along the semicircle, the distance from X is constant.",
+    "big_hint": "On the straight segment, the ship first gets closer to X then farther away.",
+    "explanation": "Every point on the semicircular path from A to B is the same distance from the center X, so the graph starts horizontally. On the straight path from B to C, the ship first gets closer to X and then farther away from X. Only graph B starts flat and then decreases before increasing. Thus, B is the correct answer."
+  },
+  {
+    "id": 25,
+    "type": "Geometry & Folding",
+    "question": "In the figure, the area of square WXYZ is 25 cm\u00b2. The four smaller squares have sides 1 cm long, either parallel to or coinciding with the sides of the large square. In triangle ABC, AB = AC, and when triangle ABC is folded over side BC, point A coincides with O, the center of square WXYZ. What is the area of triangle ABC in square centimeters? Express your answer as a common fraction.",
+    "image": "data/images/set_2003_images/amc8_2003_problem_25.png",
+    "image_alt": "A large square WXYZ with area 25 cm\u00b2 (side 5), four 1\u00d71 corner squares, and an isosceles triangle ABC with AB = AC, where folding A over BC lands it at center O.",
+    "options": [
+      "4/15",
+      "4/21",
+      "4/27",
+      "2/21",
+      "2/27"
+    ],
+    "answer": 2,
+    "hint": "Let M be the midpoint of BC.",
+    "big_hint": "Folding makes the distance from A to BC equal the distance from O to BC.",
+    "explanation": "The side length of WXYZ is 5 cm, since 5\u00b2 = 25. We also know that the distance from W to Z is 2, since it is the sum of the side lengths of 2 unit squares. Finally, the distance from A to BC is the same as the distance from O to BC, which is 2 + \u221a(5\u00b2/4) = 2 + 9/2 = 13/2... Actually, the distance from O to BC is 9/2 cm. Now, we can find BC, which is WZ \u2212 2 = 5 \u2212 2 = 3 cm. Therefore, the area of triangle ABC is \u00bd \u00d7 3 \u00d7 9/2 = 27/4 cm\u00b2. Thus, C is the correct answer."
   }
 ]

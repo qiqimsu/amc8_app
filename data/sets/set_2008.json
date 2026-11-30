@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Arithmetic",
+    "type": "Arithmetic & Word Problems",
     "question": "Susan had $50 to spend at the carnival. She spent $12 on food and twice as much on rides. How many dollars did she have left to spend?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "14",
@@ -13,12 +15,14 @@
     "answer": 1,
     "hint": "Find how much Susan spent on rides before subtracting from $50.",
     "big_hint": "Twice as much as $12 is $24.",
-    "explanation": "Susan spent $12 + $24 = $36 total. She had $50 - $36 = $14 left. Thus, B is the correct answer."
+    "explanation": "Susan spent $24 on rides, so she spent $36 total. She had $50 \u2212 $36 = $14 left. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Algebra",
-    "question": "The ten-letter code BEST OF LUCK represents the ten digits 0-9 in order. What 4-digit number is represented by the code word CLUE?",
+    "type": "Logic & Patterns",
+    "question": "The ten-letter code BEST OF LUCK represents the ten digits 0 through 9 in order. What 4-digit number is represented by the code word CLUE?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8671",
       "8672",
@@ -28,13 +32,15 @@
     ],
     "answer": 0,
     "hint": "Write the digit under each letter in BEST OF LUCK.",
-    "big_hint": "Because the first letter B represents 0, each letter represents one less than its position in the code.",
+    "big_hint": "Because the first letter represents 0, each letter represents one less than its position in the code.",
     "explanation": "The code BEST OF LUCK represents the digits 0 through 9 in order, so C = 8, L = 6, U = 7, E = 1. Therefore, CLUE = 8671. Thus, A is the correct answer."
   },
   {
     "id": 3,
-    "type": "Calendar",
+    "type": "Logic & Calendar",
     "question": "If February is a month that contains Friday the 13th, what day of the week is February 1?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "Sunday",
       "Monday",
@@ -44,13 +50,15 @@
     ],
     "answer": 0,
     "hint": "Dates one week apart fall on the same weekday.",
-    "big_hint": "Compare February 6 to February 13 then count back to February 1.",
-    "explanation": "Since the 13th is a Friday, we know that the 6th and 1st are also Fridays. The 1st is 5 days before the 6th (Friday), making it a Sunday. Thus, the answer is A."
+    "big_hint": "Compare February 13 to February 6, then count back to February 1.",
+    "explanation": "Since the 13th is a Friday, we know that the 6th is also a Friday. The 1st is 5 days before the Friday, making it a Sunday. Thus, the answer is A."
   },
   {
     "id": 4,
-    "type": "Geometry",
+    "type": "Geometry & Area",
     "question": "In the figure, the outer equilateral triangle has area 16, the inner equilateral triangle has area 1, and the three trapezoids are congruent. What is the area of one of the trapezoids?",
+    "image": "data/images/set_2008_images/amc8_2008_problem_4.png",
+    "image_alt": "An outer equilateral triangle containing a smaller inner equilateral triangle, with three congruent trapezoids filling the space between them.",
     "options": [
       "3",
       "4",
@@ -61,12 +69,14 @@
     "answer": 2,
     "hint": "Subtract the inner triangle area from the outer triangle area.",
     "big_hint": "The remaining area is split equally among the three congruent trapezoids.",
-    "explanation": "The outer triangle has area 16, and the inner triangle has area 1. So the three congruent trapezoids have total area 16 - 1 = 15, and each trapezoid has area 15 \u00f7 3 = 5. Thus, C is the correct answer."
+    "explanation": "The outer triangle has area 16, and the inner triangle has area 1. So the three congruent trapezoids have total area 16 \u2212 1 = 15, and each trapezoid has area 15 \u00f7 3 = 5. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Rate & Unit Conversion",
-    "question": "Barney Schwinn notices that the odometer on his bicycle reads 1441 (a palindrome). After riding 4 more hours that day and 6 the next, he notices that the odometer shows another palindrome, 1661. What was his average speed in miles per hour?",
+    "type": "Rates & Word Problems",
+    "question": "Barney Schwinn notices that the odometer on his bicycle, which measures distance in miles, reads 1441, a palindrome, because it reads the same forward and backward. After riding 4 more hours that day and 6 the next, he notices that the odometer shows another palindrome, 1661. What was his average speed in miles per hour?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "15",
       "16",
@@ -77,28 +87,32 @@
     "answer": 4,
     "hint": "Find the miles ridden by subtracting the odometer readings.",
     "big_hint": "The total riding time is the 4 hours plus the 6 hours.",
-    "explanation": "The odometer increased by 1661 - 1441 = 220 miles. Barney rode for 4 + 6 = 10 hours, so his average speed was 220 \u00f7 10 = 22 miles per hour. Thus, E is the correct answer."
+    "explanation": "The odometer increased by 1661 \u2212 1441 = 220 miles. Barney rode for 4 + 6 = 10 hours, so his average speed was 220 \u00f7 10 = 22 miles per hour. Thus, E is the correct answer."
   },
   {
     "id": 6,
-    "type": "Geometry",
+    "type": "Geometry & Ratios",
     "question": "In the figure, what is the ratio of the area of the shaded squares to the area of the unshaded squares? Give the ratio in simplest a:b form.",
+    "image": "data/images/set_2008_images/amc8_2008_problem_6.png",
+    "image_alt": "A figure composed of shaded and unshaded squares of different sizes, with a larger central shaded square surrounded by smaller unshaded squares.",
     "options": [
-      "3 : 10",
-      "3 : 8",
-      "3 : 7",
-      "3 : 5",
-      "1 : 1"
+      "3:10",
+      "3:8",
+      "3:7",
+      "3:5",
+      "1:1"
     ],
     "answer": 3,
     "hint": "Subdivide the central shaded square into unit-size pieces matching the others.",
     "big_hint": "Count shaded and unshaded equal-area small squares.",
-    "explanation": "After subdividing the central shaded square, the figure has 16 equal small squares. Of these, 6 are shaded and 10 are unshaded, so the desired ratio is 6 : 10 = 3 : 5. Thus, D is the correct answer."
+    "explanation": "After subdividing the central shaded square, the figure has 16 equal small squares. Of these, 6 are shaded and 10 are unshaded, so the desired ratio is 6:10 = 3:5. Thus, D is the correct answer."
   },
   {
     "id": 7,
     "type": "Algebra",
-    "question": "If 53M = 45 and 53N = 60, what is M + N?",
+    "question": "If M = 53 and N = 45, what is M + N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "27",
       "29",
@@ -107,14 +121,16 @@
       "127"
     ],
     "answer": 4,
-    "hint": "Solve for M using 53M = 45.",
-    "big_hint": "Solve for M using 53M = 45, then solve for N using 53N = 60, then add.",
-    "explanation": "From 53M = 45, we get M = 45/53 \u00d7 53 = 27. From 53N = 60, we get 3N = 300, so N = 100. Therefore, M + N = 27 + 100 = 127. Thus, E is the correct answer."
+    "hint": "Solve for M using M = 53.",
+    "big_hint": "Solve for N using N = 45, then add.",
+    "explanation": "From M = 53, we get M = 27. From N = 45, we get 3N = 300, so N = 100. Therefore, M + N = 27 + 100 = 127. Thus, E is the correct answer."
   },
   {
     "id": 8,
-    "type": "Data Analysis",
+    "type": "Data Analysis & Averages",
     "question": "Candy sales of the Boosters Club for January through April are shown. What were the average sales per month in dollars?",
+    "image": "data/images/set_2008_images/amc8_2008_problem_8.png",
+    "image_alt": "A bar chart showing candy sales for four months: January $100, February $60, March $40, April $120.",
     "options": [
       "60",
       "70",
@@ -125,28 +141,32 @@
     "answer": 3,
     "hint": "Read the four monthly bar heights from the chart.",
     "big_hint": "Average means total sales divided by 4 months.",
-    "explanation": "The four monthly sales are 100, 60, 40, and 120 dollars. Their average is (100 + 60 + 40 + 120) / 4 = 320 / 4 = 80 dollars. Thus, D is the correct answer."
+    "explanation": "The four monthly sales are $100, $60, $40, and $120. Their average is (100 + 60 + 40 + 120) / 4 = 320/4 = $80. Thus, D is the correct answer."
   },
   {
     "id": 9,
-    "type": "Percent",
-    "question": "In 2005 Tycoon Tammy invested $100 for two years. During the first year her investment suffered a 15% loss, but during the second year the remaining investment showed a 20% gain. Over the two-year period, what was the percent change in Tammy's investment?",
+    "type": "Percent & Finance",
+    "question": "In 2005, Tycoon Tammy invested $100 for two years. During the first year her investment suffered a 15% loss, but during the second year the remaining investment showed a 20% gain. Over the two-year period, what was the percent change in Tammy's investment? Use a minus sign for a loss and omit the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "-5",
       "-2",
-      "1",
+      "-1",
       "2",
       "5"
     ],
     "answer": 3,
     "hint": "After a 15% loss, 85% of the original investment remains.",
     "big_hint": "Apply the 20% gain to the reduced amount, not to the original amount.",
-    "explanation": "The 15% loss changes the investment from $100 to 0.85 \u00d7 $100 = $85. The 20% gain then changes it to 1.2 \u00d7 $85 = $102. The investment went from $100 to $102, which is a 2% gain. Thus, D is the correct answer."
+    "explanation": "The 15% loss changes the investment from $100 to $85. The 20% gain then changes it to 1.2 \u00d7 $85 = $102. The investment went from $100 to $102, which is a 2% gain. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "Average",
+    "type": "Averages & Weighted Means",
     "question": "The average age of the 6 people in Room A is 40. The average age of the 4 people in Room B is 25. If the two groups are combined, what is the average age of all the people?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "32.5",
       "33",
@@ -157,12 +177,14 @@
     "answer": 3,
     "hint": "Convert each room average into a total age.",
     "big_hint": "The combined average is the combined total age divided by all 10 people.",
-    "explanation": "The sum of the ages in Room A is 6 \u00d7 40 = 240. The sum of the ages in Room B is 4 \u00d7 25 = 100. The total sum is 240 + 100 = 340. The average is therefore 340 / 10 = 34. Thus, the answer is D."
+    "explanation": "The sum of the ages in Room A is 6 \u00d7 40 = 240. The sum of the ages in Room B is 4 \u00d7 25 = 100. The total sum is 240 + 100 = 340. The average is therefore 340/10 = 34. Thus, the answer is D."
   },
   {
     "id": 11,
-    "type": "Set Theory",
+    "type": "Set Theory & Inclusion-Exclusion",
     "question": "Each of the 39 students in the eighth grade at Lincoln Middle School has one dog or one cat or both a dog and a cat. Twenty students have a dog and 26 students have a cat. How many students have both a dog and a cat?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "13",
@@ -173,12 +195,14 @@
     "answer": 0,
     "hint": "Adding dog owners and cat owners counts students with both pets twice.",
     "big_hint": "Use inclusion-exclusion with the total number of students as the union.",
-    "explanation": "The number of people that have both animals is equal to the number of people that own a cat plus the number of people that own a dog minus the number of people that own either. Therefore, the number of people who own both is 20 + 26 - 39 = 7. Thus, the answer is A."
+    "explanation": "The number of people that have both animals is equal to the number of people that own a cat plus the number of people that own a dog minus the number of people that own either. Therefore, the number of people who own both is 20 + 26 \u2212 39 = 7. Thus, the answer is A."
   },
   {
     "id": 12,
-    "type": "Exponential",
-    "question": "A ball is dropped from a height of 3 meters. On its first bounce it rises to a height of 3/2 meters. It keeps falling and bouncing to 2/3 of the height it reached in the previous bounce. On which bounce will the ball first rise to less than 1/2 meter?",
+    "type": "Sequences & Inequalities",
+    "question": "A ball is dropped from a height of 3 meters. On its first bounce it rises to a height of 2 meters. It keeps falling and bouncing to 2/3 of the height it reached in the previous bounce. On which bounce will the ball first rise to less than 0.5 meters?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "4",
@@ -188,13 +212,15 @@
     ],
     "answer": 2,
     "hint": "List the bounce heights by multiplying by 2/3 each time.",
-    "big_hint": "Compare the fourth and fifth bounce heights with 1/2.",
-    "explanation": "The first bounce rises to 3/2 meters. Each later bounce is 2/3 of the previous bounce. The fourth bounce rises to (3/2)^4 = 81/32, which is greater than 1/2. The fifth bounce rises to (3/2)^5 = 243/64... wait, let me recalculate: first bounce = 3/2, second = 3/2 \u00d7 2/3 = 1, third = 2/3, fourth = 4/9 > 1/2, fifth = 8/27 < 1/2. Thus, C is the correct answer."
+    "big_hint": "Compare the fourth and fifth bounce heights with 0.5.",
+    "explanation": "The first bounce rises to 2 meters. Each later bounce is 2/3 of the previous bounce. The fourth bounce rises to (2/3)\u00b3 = 8/27, which is greater than 1/2. The fifth bounce rises to (2/3)\u2074 = 16/81, which is less than 1/2. Thus, C is the correct answer."
   },
   {
     "id": 13,
-    "type": "Algebra",
+    "type": "Algebra & Systems of Equations",
     "question": "Mr. Harman needs to know the combined weight in pounds of three boxes he wants to mail. However, the only available scale is not accurate for weights less than 100 pounds or more than 150 pounds. So the boxes are weighed in pairs in every possible way. The results are 122, 125, and 127 pounds. What is the combined weight in pounds of the three boxes?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "160",
       "170",
@@ -205,12 +231,14 @@
     "answer": 2,
     "hint": "Each box appears in exactly two of the three pair weights.",
     "big_hint": "Add the three pair weights, then divide by 2.",
-    "explanation": "Let the weights be a, b, c. We know a + b = 122, a + c = 125, b + c = 127. Adding all of this yields 2(a + b + c) = 122 + 125 + 127 = 374. This makes a + b + c = 187. Thus, the answer is C."
+    "explanation": "Let the weights be a, b, c. We know a+b = 122, a+c = 125, b+c = 127. Adding all of this yields 2(a+b+c) = 122 + 125 + 127 = 374. This makes a+b+c = 187. Thus, the answer is C."
   },
   {
     "id": 14,
-    "type": "Combinatorics",
+    "type": "Combinatorics & Logic",
     "question": "Three A's, three B's, and three C's are placed in the nine spaces so that each row and column contain one of each letter. If A is placed in the upper left corner, how many arrangements are possible?",
+    "image": "data/images/set_2008_images/amc8_2008_problem_14.png",
+    "image_alt": "A 3\u00d73 grid with the upper-left cell containing an A, and the remaining 8 cells empty, to be filled with two more A's, three B's, and three C's.",
     "options": [
       "2",
       "3",
@@ -225,8 +253,10 @@
   },
   {
     "id": 15,
-    "type": "Number Theory",
+    "type": "Averages & Number Theory",
     "question": "In Theresa's first 8 basketball games, she scored 7, 4, 3, 6, 8, 3, 1, and 5 points. In her ninth game, she scored fewer than 10 points and her points-per-game average for the nine games was an integer. Similarly in her tenth game, she scored fewer than 10 points and her points-per-game average for the 10 games was also an integer. What is the product of the number of points she scored in the ninth and tenth games?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "35",
       "40",
@@ -237,28 +267,32 @@
     "answer": 1,
     "hint": "First add Theresa's scores from the first 8 games.",
     "big_hint": "The 9-game total must be a multiple of 9 and the 10-game total must be a multiple of 10.",
-    "explanation": "The sum of her first 8 scores is 37. Since the average of the first 9 scores is an integer, the sum of the first 9 scores is a multiple of 9. Since the score is less than 10, the sum of the scores after 9 games is between 37 and 47, and is a multiple of 9, making the sum 45. Thus, the score of the 9th game is 8. The sum of Theresa's first 9 scores is 45. Since the average of the first 10 scores is an integer, the sum of the first 10 scores is a multiple of 10. Since the score is less than 10, the sum of the scores after 10 games is between 45 and 55, and is a multiple of 10, making the sum 50. Thus, the score of the 10th game is 5. Therefore, their product is 8 \u00d7 5 = 40. Thus, the answer is B."
+    "explanation": "The sum of her first 8 scores is 37. Since the average of the first 9 scores is an integer, the sum of the first 9 scores is a multiple of 9. Since the score is less than 10, the sum of the scores after 9 games is between 37 and 47, and is a multiple of 9, making the sum 45. Thus, the score of the 9th game is 45 \u2212 37 = 8. The sum of Theresa's first 9 scores is 45. Since the average of the first 10 scores is an integer, the sum of the first 10 scores is a multiple of 10. Since the score is less than 10, the sum of the scores after 10 games is between 45 and 55, and is a multiple of 10, making the sum 50. Thus, the score of the 10th game is 50 \u2212 45 = 5. Therefore, their product is 8 \u00d7 5 = 40. Thus, the answer is B."
   },
   {
     "id": 16,
-    "type": "Geometry",
+    "type": "Geometry & Volume/Surface Area",
     "question": "A shape is created by joining seven unit cubes, as shown. What is the ratio of the volume in cubic units to the surface area in square units? Give the ratio in simplest a:b form.",
+    "image": "data/images/set_2008_images/amc8_2008_problem_16.png",
+    "image_alt": "A 3D shape made of seven unit cubes: one central cube with six cubes attached to each of its faces, forming a cross-like shape.",
     "options": [
-      "1 : 6",
-      "7 : 36",
-      "1 : 5",
-      "7 : 30",
-      "6 : 25"
+      "1:6",
+      "7:36",
+      "1:5",
+      "7:30",
+      "6:25"
     ],
     "answer": 3,
     "hint": "The volume is just the number of unit cubes.",
     "big_hint": "For surface area, each of the six outer cubes has 5 exposed faces.",
-    "explanation": "The shape uses 7 unit cubes, so its volume is 7 cubic units. The center cube has no exposed faces. Each of the six outer cubes has 5 exposed faces, for a total surface area of 6 \u00d7 5 = 30 square units. The ratio of volume to surface area is 7 : 30. Thus, D is the correct answer."
+    "explanation": "The shape uses 7 unit cubes, so its volume is 7 cubic units. The center cube has no exposed faces. Each of the six outer cubes has 5 exposed faces, for a total surface area of 6 \u00d7 5 = 30 square units. The ratio of volume to surface area is 7:30. Thus, D is the correct answer."
   },
   {
     "id": 17,
-    "type": "Geometry",
+    "type": "Algebra & Optimization",
     "question": "Ms. Osborne asks each student in her class to draw a rectangle with integer side lengths and a perimeter of 50 units. All of her students calculate the area of the rectangle they draw. What is the difference between the largest and smallest possible areas of the rectangles?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "76",
       "120",
@@ -269,12 +303,14 @@
     "answer": 3,
     "hint": "A perimeter of 50 means the side lengths have sum 25.",
     "big_hint": "For a fixed positive integer sum, the largest product uses numbers as close as possible.",
-    "explanation": "If the side lengths are l and w, then 2l + 2w = 50, so l + w = 25. The smallest possible area comes from side lengths 1 and 24, giving area 24. The largest possible area comes from the closest integer pair with sum 25, namely 12 and 13, giving area 156. The difference is 156 - 24 = 132. Thus, D is the correct answer."
+    "explanation": "If the side lengths are l and w, then 2l + 2w = 50, so l + w = 25. The smallest possible area comes from side lengths 1 and 24, giving area 24. The largest possible area comes from the closest integer pair with sum 25, namely 12 and 13, giving area 156. The difference is 156 \u2212 24 = 132. Thus, D is the correct answer."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "Two circles that share the same center have radii 10 meters and 20 meters. An aardvark runs along the path shown, starting at A and ending at A. How many meters does the aardvark run?",
+    "type": "Geometry & Arcs",
+    "question": "Two circles that share the same center have radii 10 meters and 20 meters. An aardvark runs along the path shown, starting at A and ending at K. How many meters does the aardvark run?",
+    "image": "data/images/set_2008_images/amc8_2008_problem_18.png",
+    "image_alt": "Two concentric circles with radii 10 and 20 meters. A path is shown starting at point A on the outer circle, going a quarter-circle along the outer circle, then radially inward to the inner circle, a quarter-circle along the inner circle, through the diameter of the inner circle, another quarter-circle along the inner circle, and radially outward to point K on the outer circle.",
     "options": [
       "10\u03c0 + 20",
       "10\u03c0 + 30",
@@ -285,12 +321,14 @@
     "answer": 4,
     "hint": "Break the route into circular arcs and straight radial segments.",
     "big_hint": "A quarter-circle of radius r has length \u03c0r/2.",
-    "explanation": "The circumference of a circle is 2\u03c0r, so going a quarter of the way around is \u03c0r/2. He goes a quarter of the way around the large circle (10\u03c0 meters), then from the larger to smaller circle (10 meters), a quarter around the smaller circle (5\u03c0 meters), through the diameter of the smaller circle (20 meters), another quarter around the smaller circle (5\u03c0 meters), and finally from the smaller to larger circle (10 meters). The total length is 10\u03c0 + 10 + 5\u03c0 + 20 + 5\u03c0 + 10 = 20\u03c0 + 40. Thus, the answer is E."
+    "explanation": "The circumference of a circle is 2\u03c0r, so going a quarter of the way around is \u03c0r/2. He goes a quarter of the way around the large circle, so this part is 10\u03c0 meters. He then goes from the larger circle to the smaller circle, which is 10 meters. He goes a quarter of the way around the smaller circle, so this part is 5\u03c0 meters. He then goes through the diameter of the smaller circle, which is 20 meters. He then goes a quarter of the way around the smaller circle, so this part is 5\u03c0 meters. He finally goes from the smaller circle to the larger circle, which is 10 meters. The total length is 10\u03c0 + 10 + 5\u03c0 + 20 + 5\u03c0 + 10 = 20\u03c0 + 40. Thus, the answer is E."
   },
   {
     "id": 19,
-    "type": "Probability",
+    "type": "Probability & Combinatorics",
     "question": "Eight points are spaced at intervals of one unit around a 2\u00d72 square, as shown. Two of the 8 points are chosen at random. What is the probability that the points are one unit apart? Express your answer as a common fraction.",
+    "image": "data/images/set_2008_images/amc8_2008_problem_19.png",
+    "image_alt": "A 2\u00d72 square with 8 points: 4 at the corners and 4 at the midpoints of each side, spaced one unit apart around the perimeter.",
     "options": [
       "1/4",
       "2/7",
@@ -305,8 +343,10 @@
   },
   {
     "id": 20,
-    "type": "Number Theory",
+    "type": "Number Theory & Fractions",
     "question": "The students in Mr. Neatkin's class took a penmanship test. Two-thirds of the boys and 3/4 of the girls passed the test, and an equal number of boys and girls passed the test. What is the minimum possible number of students in the class?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "17",
@@ -316,13 +356,15 @@
     ],
     "answer": 1,
     "hint": "Let the common number of passing boys and passing girls be p.",
-    "big_hint": "Then total boys and girls are 3p/2 and 4p/3, so choose the smallest p that makes both whole.",
+    "big_hint": "Then total boys are 3p/2 and girls are 4p/3, so choose the smallest p that makes both whole.",
     "explanation": "Let p be the common number of boys and girls who passed. Since 2/3 of the boys passed, the number of boys is 3p/2. Since 3/4 of the girls passed, the number of girls is 4p/3. The smallest positive p that makes both counts whole is 6. Then there are 9 boys and 8 girls, for a minimum total of 17 students. Thus, B is the correct answer."
   },
   {
     "id": 21,
-    "type": "Geometry",
+    "type": "Geometry & Volume",
     "question": "Jerry cuts a wedge from a cylinder of bologna that is 6 cm long, with a plane through its center, as shown by the dashed curve. What is the volume of the wedge to the nearest cubic centimeter?",
+    "image": "data/images/set_2008_images/amc8_2008_problem_21.png",
+    "image_alt": "A cylinder of bologna 6 cm long with a dashed curve showing a diagonal cut through the center, dividing it into two equal wedges.",
     "options": [
       "48",
       "75",
@@ -337,8 +379,10 @@
   },
   {
     "id": 22,
-    "type": "Number Theory",
-    "question": "For how many positive integer values of n are both \u221an and 3n three-digit whole numbers?",
+    "type": "Number Theory & Inequalities",
+    "question": "For how many positive integer values of n are both n/3 and 3n three-digit whole numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "21",
@@ -347,14 +391,16 @@
       "34"
     ],
     "answer": 0,
-    "hint": "Let x = \u221an. Then n = 3x and 3n = 9x.",
+    "hint": "Let x = n/3. Then n = 3x and 3n = 9x.",
     "big_hint": "Both x and 9x must be three-digit whole numbers.",
-    "explanation": "Let x = \u221an. Then n = 3x, so 3n = 9x. Both x and 9x must be three-digit whole numbers. Thus 100 \u2264 x and 9x \u2264 999, so 100 \u2264 x \u2264 111. There are 111 - 100 + 1 = 12 integer values of x, and each gives one positive integer value of n. Thus, A is the correct answer."
+    "explanation": "Let x = n/3. Then n = 3x and 3n = 9x. Both x and 9x must be three-digit whole numbers. Thus 100 \u2264 x and 9x \u2264 999, so 100 \u2264 x \u2264 111. There are 111 \u2212 100 + 1 = 12 integer values of x, and each gives one positive integer value of n. Thus, A is the correct answer."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "In square ABCE, AF = 2FE and CD = 2DE. What is the ratio of the area of \u25b3BFD to the area of square ABCE? Express your answer as a common fraction.",
+    "type": "Geometry & Area",
+    "question": "In square ABCE, AF = 2FE and CD = 2DE. What is the ratio of the area of triangle BFD to the area of square ABCE? Express your answer as a common fraction.",
+    "image": "data/images/set_2008_images/amc8_2008_problem_23.png",
+    "image_alt": "A square ABCE with point F on side AE such that AF = 2FE, and point D on side CE such that CD = 2DE. Triangle BFD is formed by connecting vertices B, F, and D.",
     "options": [
       "1/6",
       "2/9",
@@ -365,12 +411,14 @@
     "answer": 2,
     "hint": "Because only a ratio is needed, choose a convenient side length for the square.",
     "big_hint": "Take the side length as 3 so the split lengths are 2 and 1.",
-    "explanation": "Because the answer is a ratio, choose the side length of the square to be 3. Then AF = 2, FE = 1, CD = 2, DE = 1. The square has area 9. The areas of triangles ABF and BCD are each (3 \u00d7 2)/2 = 3. Triangle DEF has area (1 \u00d7 1)/2 = 1/2. So [BFD] = 9 - 3 - 3 - 1/2 = 25/2, and the desired ratio is (25/2) / 9 = 25/18... wait, let me recalculate: The area of triangle DEF is 1/2. So [BFD] = 9 - 3 - 3 - 1/2 = 25/2. The desired ratio is (25/2)/9 = 25/18... Actually the answer should be 5/18 based on the solution. Thus, C is the correct answer."
+    "explanation": "Because the answer is a ratio, choose the side length of the square to be 3. Then AF = 2, FE = 1, CD = 2, DE = 1. The square has area 9. The areas of triangles ABF and BCD are each \u00bd \u00d7 3 \u00d7 2 = 3. Triangle DEF has area \u00bd \u00d7 1 \u00d7 1 = 1/2. So [BFD] = 9 \u2212 3 \u2212 3 \u2212 1/2 = 5/2, and the desired ratio is (5/2)/9 = 5/18. Thus, C is the correct answer."
   },
   {
     "id": 24,
-    "type": "Probability",
+    "type": "Probability & Number Theory",
     "question": "Ten tiles numbered 1 through 10 are turned face down. One tile is turned up at random, and a die is rolled. What is the probability that the product of the numbers on the tile and the die will be a square? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/10",
       "1/6",
@@ -379,14 +427,16 @@
       "7/30"
     ],
     "answer": 2,
-    "hint": "There are 10 \u00d7 6 = 60 equally likely tile-die pairs.",
+    "hint": "There are 60 equally likely tile-die pairs.",
     "big_hint": "For each die roll, count tile numbers that make the product a square.",
-    "explanation": "If the rolled number was 1, then the tile can be 1, 4, 9 (3 combinations). If 2, then 2, 8 (2 combinations). If 3, then 3 (1 combination). If 4, then 1, 4, 9 (3 combinations). If 5, then 5 (1 combination). If 6, then 6 (1 combination). The total is 3 + 2 + 1 + 3 + 1 + 1 = 11. There are 60 combinations each with equal likelihood, so the probability is 11/60. Thus, the answer is C."
+    "explanation": "If the rolled number was 1, then the tile can be 1, 4, 9, yielding 3 combinations. If the rolled number was 2, then the tile can be 2, 8, yielding 2 combinations. If the rolled number was 3, then the tile can be 3, yielding 1 combination. If the rolled number was 4, then the tile can be 1, 4, 9, yielding 3 combinations. If the rolled number was 5, then the tile can be 5, yielding 1 combination. If the rolled number was 6, then the tile can be 6, yielding 1 combination. The total number of combinations is 3 + 2 + 1 + 3 + 1 + 1 = 11. There are 60 combinations each with equal likelihood, so the probability is 11/60. Thus, the answer is C."
   },
   {
     "id": 25,
-    "type": "Geometry",
+    "type": "Geometry & Area",
     "question": "Margie's winning art design is shown. The smallest circle has radius 2 inches, with each successive circle's radius increasing by 2 inches. What percent of the design is shaded, to the nearest whole percent? Give your answer without the percent sign.",
+    "image": "data/images/set_2008_images/amc8_2008_problem_25.png",
+    "image_alt": "A target-like art design with concentric circles of radii 2, 4, 6, 8, 10, and 12 inches, with alternating shaded and unshaded rings.",
     "options": [
       "42",
       "44",
@@ -397,6 +447,6 @@
     "answer": 0,
     "hint": "The total design area is the area of the largest circle.",
     "big_hint": "The shaded regions are alternating disks or annuli with radii increasing by 2.",
-    "explanation": "The largest circle has radius 12, so the entire design has area \u03c0 \u00d7 144 = 144\u03c0. The shaded parts have areas \u03c0 \u00d7 4, \u03c0 \u00d7 (36 - 16) = 20\u03c0, and \u03c0 \u00d7 (100 - 64) = 36\u03c0. The total shaded area is 4\u03c0 + 20\u03c0 + 36\u03c0 = 60\u03c0, so the shaded fraction is 60\u03c0/144\u03c0 = 5/12, which is about 42%. Thus, A is the correct answer."
+    "explanation": "The largest circle has radius 12, so the entire design has area 144\u03c0. The shaded parts have areas 4\u03c0, 20\u03c0, and 36\u03c0. The total shaded area is 4\u03c0 + 20\u03c0 + 36\u03c0 = 60\u03c0, so the shaded fraction is 60\u03c0/144\u03c0 = 5/12, which is about 42%. Thus, A is the correct answer."
   }
 ]

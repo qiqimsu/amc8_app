@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Rate & Unit Conversion",
-    "question": "Theresa's parents have agreed to buy her tickets to see her favorite band if she spends an average of 10 hours per week helping around the house for 6 weeks. For the first 5 weeks she helps around the house for 8, 11, 7, 12 and 10 hours. How many hours must she work for the final week to earn the tickets?",
+    "type": "Averages & Word Problems",
+    "question": "Theresa's parents have agreed to buy her tickets to see her favorite band if she spends an average of 10 hours per week helping around the house for 6 weeks. For the first 5 weeks she helps around the house for 8, 11, 7, 12, and 10 hours. How many hours must she work for the final week to earn the tickets?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "9",
       "10",
@@ -13,15 +15,17 @@
     "answer": 3,
     "hint": "Find the total number of hours needed over all six weeks.",
     "big_hint": "Compare that total with the hours Theresa already worked in the first five weeks.",
-    "explanation": "During the first 5 weeks, Theresa works for a total of 8 + 11 + 7 + 12 + 10 = 48 hours. She promised to work 10 \u00b7 6 = 60 hours in all. This means that she has to work 60 - 48 = 12 hours during the final week to earn the tickets."
+    "explanation": "During the first 5 weeks, Theresa works for a total of 8 + 11 + 7 + 12 + 10 = 48 hours. She promised to work 10 \u00d7 6 = 60 hours in all. This means that she has to work 60 \u2212 48 = 12 hours during the final week to earn the tickets. Thus, D is the correct answer."
   },
   {
     "id": 2,
-    "type": "Ratios & Proportions",
+    "type": "Data Analysis & Ratios",
     "question": "650 students were surveyed about their pasta preferences. The choices were lasagna, manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti? Express your answer as a common fraction.",
+    "image": "data/images/set_2007_images/amc8_2007_problem_2.png",
+    "image_alt": "A bar graph showing pasta preferences of 650 students: lasagna, manicotti (100), ravioli, and spaghetti (250).",
     "options": [
       "5/2",
-      "1/2",
+      "2/1",
       "4/5",
       "3/5",
       "2/5"
@@ -29,12 +33,14 @@
     "answer": 4,
     "hint": "Read the spaghetti and manicotti bar heights from the graph.",
     "big_hint": "The requested ratio is spaghetti to manicotti, in that order.",
-    "explanation": "There are 250 students who preferred spaghetti and 100 that preferred manicotti. The ratio is therefore 250/100 = 5/2."
+    "explanation": "There are 250 students who preferred spaghetti and 100 that preferred manicotti. The ratio is therefore 250/100 = 5/2. Thus, E is the correct answer."
   },
   {
     "id": 3,
     "type": "Number Theory",
     "question": "What is the sum of the two smallest prime factors of 250?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "5",
@@ -45,12 +51,14 @@
     "answer": 2,
     "hint": "Factor 250 into primes.",
     "big_hint": "Only distinct prime factors matter when looking for the two smallest prime factors.",
-    "explanation": "We can prime factorize 250 to get 250 = 2 \u00b7 5\u00b3. From this, we can see that 250 only has two prime factors: 2 and 5. The sum of these is 7."
+    "explanation": "We can prime factorize 250 to get 250 = 2 \u00d7 5\u00b3. From this, we can see that 250 only has two prime factors: 2 and 5. The sum of these is 7. Thus, C is the correct answer."
   },
   {
     "id": 4,
-    "type": "Combinatorics",
+    "type": "Combinatorics & Counting",
     "question": "A haunted house has six windows. In how many ways can Georgie the Ghost enter the house by one window and leave by a different window?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "15",
@@ -61,12 +69,14 @@
     "answer": 3,
     "hint": "Choose the entrance window first.",
     "big_hint": "After the entrance is chosen, the exit has one fewer option.",
-    "explanation": "Georgie has 6 options for which window he enters through. He, however, only has 5 options for the exit since it must be different from the entrance. The total number of paths is therefore 6 \u00b7 5 = 30."
+    "explanation": "Georgie has 6 options for which window he enters through. He, however, only has 5 options for the exit since it must be different from the entrance. The total number of paths is therefore 6 \u00d7 5 = 30. Thus, D is the correct answer."
   },
   {
     "id": 5,
-    "type": "Linear Equations",
+    "type": "Arithmetic & Word Problems",
     "question": "Chandler wants to buy a $500 mountain bike. For his birthday, his grandparents send him $50, his aunt sends him $35 and his cousin gives him $15. He earns $16 per week for his paper route. He will use all of his birthday money and all of the money he earns from his paper route. In how many weeks will he be able to buy the mountain bike?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "24",
       "25",
@@ -77,12 +87,14 @@
     "answer": 1,
     "hint": "First add the birthday money Chandler already has.",
     "big_hint": "Divide the remaining cost by the weekly paper-route earnings.",
-    "explanation": "The total amount of birthday money Chandler gets is 50 + 35 + 15 = 100 dollars. Therefore, he still needs 500 - 100 = 400 dollars. This can be earned in 400 \u00f7 16 = 25 weeks through his paper route."
+    "explanation": "The total amount of birthday money Chandler gets is 50 + 35 + 15 = 100 dollars. Therefore, he still needs 500 \u2212 100 = 400 dollars. This can be earned in 400 \u00f7 16 = 25 weeks through his paper route. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Percentages",
+    "type": "Percent & Rates",
     "question": "The average cost of a long-distance call in the USA in 1985 was 41 cents per minute, and the average cost of a long-distance call in the USA in 2005 was 7 cents per minute. What is the percent decrease in the cost per minute of a long-distance call? Round to the nearest multiple of ten percent. Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "17",
@@ -93,12 +105,14 @@
     "answer": 4,
     "hint": "Percent decrease is decrease divided by the original amount.",
     "big_hint": "The decrease is from 41 cents to 7 cents, so compare 34 to 41.",
-    "explanation": "The decrease in cost is 41 - 7 = 34 cents per minute. The percent decrease is 100 \u00b7 (34/41)%, which is a little more than 80%, so the closest answer is 80."
+    "explanation": "The decrease in cost is 41 \u2212 7 = 34 cents per minute. The percent decrease is 100 \u00d7 34/41%, which is a little more than 80%, so the closest answer is 80. Thus, E is the correct answer."
   },
   {
     "id": 7,
     "type": "Averages",
     "question": "The average age of 5 people in a room is 30 years. An 18-year-old person leaves the room. What is the average age of the four remaining people?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "25",
       "26",
@@ -109,12 +123,14 @@
     "answer": 3,
     "hint": "Convert the original average into a total age.",
     "big_hint": "Subtract the age of the person who leaves before dividing by the remaining number of people.",
-    "explanation": "Initially, the total age of everyone in the room is 5 \u00b7 30 = 150 years. After the person leaves, the total age is 150 - 18 = 132. With 4 people remaining, the average age becomes 132/4 = 33."
+    "explanation": "Initially, the total age of everyone in the room is 5 \u00d7 30 = 150 years. After the person leaves, the total age is 150 \u2212 18 = 132. With 4 people remaining, the average age becomes 132/4 = 33. Thus, D is the correct answer."
   },
   {
     "id": 8,
-    "type": "Geometry",
-    "question": "In trapezoid ABCD, AD is perpendicular to DC and AD = AB = 3, DC = 6. E is on DC and BE is parallel to AD. Find the area of triangle BEC. Give your answer as a decimal.",
+    "type": "Geometry & Area",
+    "question": "In trapezoid ABCD, AD is perpendicular to DC and AD = AB = 3, DC = 6. In addition, E is on DC and BE is parallel to AD. Find the area of triangle BEC. Give your answer as a decimal.",
+    "image": "data/images/set_2007_images/amc8_2007_problem_8.png",
+    "image_alt": "A trapezoid ABCD with AD perpendicular to DC, AD = AB = 3, DC = 6. Point E is on DC such that BE is parallel to AD, forming triangle BEC.",
     "options": [
       "3",
       "4.5",
@@ -125,12 +141,14 @@
     "answer": 1,
     "hint": "Figure out the base and height of triangle BEC.",
     "big_hint": "Since ABED is a square, DE and BE are both 3.",
-    "explanation": "We know that EC = DC - DE = 6 - 3 = 3. We also know that BE = AD = 3. Therefore, the area of triangle BEC is (1/2) \u00b7 3 \u00b7 3 = 4.5."
+    "explanation": "We know that EC = DC \u2212 DE = 6 \u2212 3 = 3. We also know that BE = AD = 3. Therefore, the area of triangle BEC is \u00bd \u00d7 3 \u00d7 3 = 4.5. Thus, B is the correct answer."
   },
   {
     "id": 9,
-    "type": "Logic & Deduction",
+    "type": "Logic & Puzzles",
     "question": "To complete the grid below, each of the digits 1 through 4 must occur once in each row and once in each column. What number will occupy the lower right-hand square?",
+    "image": "data/images/set_2007_images/amc8_2007_problem_9.png",
+    "image_alt": "A 3\u00d73 grid (part of a 4\u00d74 Latin square) with some cells filled: top row has 1, 4, _, _; second row has 3, 1, 2, _; third row has 1, 4, _, _.",
     "options": [
       "1",
       "2",
@@ -141,12 +159,14 @@
     "answer": 1,
     "hint": "Use the row and column restrictions to force entries one at a time.",
     "big_hint": "Start with the last square in the second row, then move to the top-right square.",
-    "explanation": "The last square in the second row must be 4, since that row already contains 1 and 3, and the last column already contains 2. Then the top-right square must be 3, since the top row already contains 1 and 2, and the last column contains 4 and 2. This forces the 2 to be in the bottom-right square."
+    "explanation": "The last square in the second row must be 4, since that row already contains 3 and 1, and the last column already contains 1. Then the top-right square must be 2, since the top row already contains 1 and 4, and the last column already contains 1 and 4. This forces the 2 to be in the bottom-right square. Thus, B is the correct answer."
   },
   {
     "id": 10,
-    "type": "Number Theory",
-    "question": "For any positive integer n define f(n) to be the sum of the positive factors of n. For example, f(12) = 1 + 2 + 3 + 4 + 6 + 12 = 28. Find f(f(11)).",
+    "type": "Number Theory & Functions",
+    "question": "For any positive integer n, define f(n) to be the sum of the positive factors of n. For example, f(6) = 1 + 2 + 3 + 6 = 12. Find f(f(11)).",
+    "image": null,
+    "image_alt": null,
     "options": [
       "13",
       "20",
@@ -155,14 +175,16 @@
       "30"
     ],
     "answer": 3,
-    "hint": "Apply the operation once to 11 first.",
+    "hint": "Apply the boxed operation once to 11 first.",
     "big_hint": "Then apply the same sum-of-factors operation to the result.",
-    "explanation": "First, we find that f(11) = 1 + 11 = 12 since 11 is prime. Then we need to find f(12). The factors of 12 are 1, 2, 3, 4, 6, 12. Adding these yields 28."
+    "explanation": "First, we find that f(11) = 1 + 11 = 12, since 11 is prime. Then we need to find f(12). The factors of 12 are 1, 2, 3, 4, 6, 12. Adding these yields 1 + 2 + 3 + 4 + 6 + 12 = 28. Thus, D is the correct answer."
   },
   {
     "id": 11,
-    "type": "Logic & Deduction",
-    "question": "Tiles I and II are translated so one tile coincides with each of the rectangles A, B, C, D. In the final arrangement, the two numbers on any side common to two adjacent tiles must be the same. Which of the tiles is translated to Rectangle IV?",
+    "type": "Logic & Spatial Reasoning",
+    "question": "Tiles I, II, III, and IV are translated so one tile coincides with each of the rectangles A, B, C, and D. In the final arrangement, the two numbers on any side common to two adjacent tiles must be the same. Which of the tiles is translated to Rectangle C?",
+    "image": "data/images/set_2007_images/amc8_2007_problem_11.png",
+    "image_alt": "Four numbered tiles (I, II, III, IV) and four rectangles (A, B, C, D) arranged in a 2\u00d72 grid, with numbers on tile edges that must match when adjacent.",
     "options": [
       "I",
       "II",
@@ -172,29 +194,33 @@
     ],
     "answer": 3,
     "hint": "Look for edge numbers that appear on only one tile.",
-    "big_hint": "The 0 and 5 force the placement of Tile III before deciding which tile is in D.",
-    "explanation": "Only Tile III has a 0 on an edge, so Tile III must be placed in A or C, where that edge can be on the outside. Tile III also has a 5 on its right edge, and no other tile has a 5. Therefore Tile III must be placed in C, with its 5 on the outside. The only tile that can match the 5 on the left edge of Tile III is Tile IV, so Tile IV is placed in D."
+    "big_hint": "The 0 and 5 force the placement of Tile III before deciding which tile is in C.",
+    "explanation": "Only Tile III has a 0 on an edge, so Tile III must be placed in C or D, where that edge can be on the outside. Tile III also has a 5 on its right edge, and no other tile has a 5. Therefore Tile III must be placed in D, with its 5 on the outside. The only tile that can match the 5 on the left edge of Tile III is Tile I, so Tile I is placed in C. Thus, D is the correct answer."
   },
   {
     "id": 12,
-    "type": "Geometry",
-    "question": "A unit hexagram is composed of a regular hexagon of side length 1 and its 6 equilateral triangular extensions, as shown in the diagram. What is the ratio of the area of the extensions to the area of the original hexagon? Give the ratio in simplest form.",
+    "type": "Geometry & Area",
+    "question": "A unit hexagram is composed of a regular hexagon of side length 1 and its 6 equilateral triangular extensions, as shown in the diagram. What is the ratio of the area of the extensions to the area of the original hexagon? Give the ratio in simplest a:b form.",
+    "image": "data/images/set_2007_images/amc8_2007_problem_12.png",
+    "image_alt": "A hexagram (six-pointed star) composed of a central regular hexagon with side length 1 and six equilateral triangles extending from each side.",
     "options": [
-      "1 : 1",
-      "6 : 5",
-      "3 : 2",
-      "2 : 1",
-      "3 : 1"
+      "1:1",
+      "6:5",
+      "3:2",
+      "2:1",
+      "3:1"
     ],
     "answer": 0,
     "hint": "Divide the regular hexagon into six congruent equilateral triangles.",
     "big_hint": "Each exterior triangle shares a side with one of the six interior triangles.",
-    "explanation": "Note that we can split the hexagon into 6 congruent equilateral triangles as follows. Since each of them share an edge with an exterior triangle, all the triangles are congruent. Therefore, the ratio of areas is 1 : 1."
+    "explanation": "Note that we can split the hexagon into 6 congruent equilateral triangles. Since each of them share an edge with an exterior triangle, all the triangles are congruent. Therefore, the ratio of areas is 1:1. Thus, A is the correct answer."
   },
   {
     "id": 13,
-    "type": "Set Theory",
-    "question": "Sets A and B shown in the Venn diagram have the same number of elements. Their union has 2007 elements and their intersection has 1001 elements. Find the number of elements in A.",
+    "type": "Set Theory & Venn Diagrams",
+    "question": "Sets A and B, shown in the Venn diagram, have the same number of elements. Their union has 2007 elements and their intersection has 1001 elements. Find the number of elements in A.",
+    "image": "data/images/set_2007_images/amc8_2007_problem_13.png",
+    "image_alt": "A Venn diagram showing two overlapping circles labeled A and B, with their intersection region highlighted.",
     "options": [
       "503",
       "1006",
@@ -204,13 +230,15 @@
     ],
     "answer": 2,
     "hint": "Let each set have x elements.",
-    "big_hint": "Use |A \u222a B| = |A| + |B| - |A \u2229 B|.",
-    "explanation": "Let x be the number of elements in each A and B. Also let y be the number of elements in their intersection. The conditions give us that 2x - y = 2007 and y = 1001. Plugging y into the first equation yields 2x - 1001 = 2007, so 2x = 3008, x = 1504."
+    "big_hint": "Use |A \u222a B| = |A| + |B| \u2212 |A \u2229 B|.",
+    "explanation": "Let x be the number of elements in each of A and B. Also let y be the number of elements in their intersection. The conditions give us that 2x \u2212 y = 2007 and y = 1001. Plugging y into the first equation yields 2x \u2212 1001 = 2007, so 2x = 3008, x = 1504. Thus, C is the correct answer."
   },
   {
     "id": 14,
-    "type": "Geometry",
+    "type": "Geometry & Pythagorean Theorem",
     "question": "The base of isosceles triangle ABC is 24 and its area is 60. What is the length of one of the congruent sides?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "8",
@@ -221,44 +249,70 @@
     "answer": 2,
     "hint": "Draw the altitude from the top vertex to the base.",
     "big_hint": "In an isosceles triangle, that altitude splits the base into two equal parts.",
-    "explanation": "Construct BD as the altitude from B to AC. Then 60 = (1/2) \u00b7 BD \u00b7 24, which gives us that BD = 5. From this, we apply the Pythagorean Theorem on triangle ABD: AB = \u221a(5\u00b2 + 12\u00b2) = \u221a(25 + 144) = \u221a169 = 13."
+    "explanation": "Construct BD as the altitude from B to AC. Then 60 = \u00bd \u00d7 BD \u00d7 24, which gives us that BD = 5. From this, we apply the Pythagorean Theorem on triangle ABD: AB = \u221a(5\u00b2 + 12\u00b2) = \u221a169 = 13. Thus, C is the correct answer."
   },
   {
     "id": 15,
-    "type": "Inequalities",
-    "question": "Let a, b, c be numbers with 0 < a < b < c. Which of the following is impossible?",
+    "type": "Inequalities & Logic",
+    "question": "Let a, b, and c be numbers with 0 < a < b < c. Which of the following is impossible?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "a + c < b",
       "a \u00b7 b < c",
       "a + b < c",
       "a \u00b7 c < b",
-      "a/c < b"
+      "c/b = a"
     ],
     "answer": 0,
     "hint": "Use the fact that b < c and a > 0.",
     "big_hint": "For the other choices, one counterexample is enough to show they are possible.",
-    "explanation": "We know that b < c and a > 0. Adding these two inequalities together yields b < c + a. This shows that A is impossible, and therefore the right answer."
+    "explanation": "We know that b < c and a > 0. Adding these two inequalities together yields b < c + a. This shows that a + c < b is impossible, and therefore the right answer. To ensure that this is correct, we can show that the other options are possible: B and C: a = 1, b = 2, c = 4; D: a = 1/3, b = 1/2, c = 1; E: a = 1/2, b = 1, c = 2. Thus, A is the correct answer."
   },
   {
     "id": 16,
-    "type": "Graphs & Coordinate Geometry",
-    "question": "Amanda Reckonwith draws five circles with radii 1, 2, 3, 4, 5. Then for each circle she plots the point (C, A) where C is its circumference and A is its area. Which of the following could be her graph?",
+    "type": "Graphs & Functions",
+    "question": "Amanda Reckonwith draws five circles with radii 1, 2, 3, 4, and 5. Then for each circle she plots the point (C, A), where C is its circumference and A is its area. Which of the following could be her graph?",
+    "image": "data/images/set_2007_images/amc8_2007_problem_16.png",
+    "image_alt": "Five scatter plot options (A through E) showing different patterns of 5 points, where the x-axis is circumference and y-axis is area.",
     "options": [
-      "Graph A",
-      "Graph B",
-      "Graph C",
-      "Graph D",
-      "Graph E"
+      {
+        "text": "A",
+        "image": "data/images/set_2007_images/amc8_2007_problem_16_option_a.png",
+        "image_alt": "Option A: points showing an increasing quadratic (parabolic) pattern"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2007_images/amc8_2007_problem_16_option_b.png",
+        "image_alt": "Option B: points showing a linear pattern"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2007_images/amc8_2007_problem_16_option_c.png",
+        "image_alt": "Option C: points showing a decreasing pattern"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2007_images/amc8_2007_problem_16_option_d.png",
+        "image_alt": "Option D: points showing a random scatter"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2007_images/amc8_2007_problem_16_option_e.png",
+        "image_alt": "Option E: points showing a logarithmic pattern"
+      }
     ],
     "answer": 0,
     "hint": "Write circumference and area in terms of the radius.",
     "big_hint": "As the circumference grows linearly with radius, the area grows quadratically.",
-    "explanation": "The circumferences of circles with radii 1 through 5 are 2\u03c0, 4\u03c0, 6\u03c0, 8\u03c0, 10\u03c0. Their respective areas are \u03c0, 4\u03c0, 9\u03c0, 16\u03c0, 25\u03c0. As C increases by equal amounts, A increases more and more quickly, so the points form an increasing quadratic pattern. Only graph A has that shape."
+    "explanation": "The circumferences of circles with radii 1 through 5 are 2\u03c0, 4\u03c0, 6\u03c0, 8\u03c0, 10\u03c0. Their respective areas are \u03c0, 4\u03c0, 9\u03c0, 16\u03c0, 25\u03c0. As C increases by equal amounts, A increases more and more quickly, so the points form an increasing quadratic pattern. Only graph A has that shape. Thus, A is the correct answer."
   },
   {
     "id": 17,
-    "type": "Percentages",
+    "type": "Percent & Mixtures",
     "question": "A mixture of 30 liters of paint is 25% red tint, 30% yellow tint and 45% water. Five liters of yellow tint are added to the original mixture. What is the percent of yellow tint in the new mixture? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "25",
       "35",
@@ -269,12 +323,14 @@
     "answer": 2,
     "hint": "Find the original number of liters of yellow tint.",
     "big_hint": "After adding yellow tint, both the yellow amount and the total mixture amount change.",
-    "explanation": "The amount of yellow tint in the original mixture is 0.3 \u00d7 30 = 9 liters. Adding 5 liters results in a total of 14 liters of yellow tint. The new mixture has a total of 35 liters, so the percent of yellow tint is 100 \u00b7 (14/35) = 40%."
+    "explanation": "The amount of yellow tint in the original mixture is 0.3 \u00d7 30 = 9 liters. Adding 5 liters results in a total of 14 liters of yellow tint. The new mixture has a total of 35 liters, so the percent of yellow tint is 100 \u00d7 14/35 = 100 \u00d7 2/5 = 40%. Thus, C is the correct answer."
   },
   {
     "id": 18,
-    "type": "Number Theory",
-    "question": "The product of the two-digit numbers 303, 030, 303, ..., 030, 303 and 505, 050, 505, ..., 050, 505 has thousands digit A and units digit B. What is A + B?",
+    "type": "Number Theory & Large Numbers",
+    "question": "The product of the two 99-digit numbers 303,030,303,\u2026,030,303 and 505,050,505,\u2026,050,505 has thousands digit A and units digit B. What is A + B?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "5",
@@ -284,13 +340,15 @@
     ],
     "answer": 3,
     "hint": "Only the last four digits can affect the thousands and units digits.",
-    "big_hint": "Reduce each n-digit number to its last four digits before multiplying.",
-    "explanation": "Only the last four digits can affect the thousands digit and units digit of the product. The two numbers end in 0303 and 0505, so it is enough to compute 303 \u00b7 505. Since 303 \u00b7 505 = 153015, the last four digits of the full product are 3015. This gives A = 3 and B = 5, so A + B = 8."
+    "big_hint": "Reduce each 99-digit number to its last four digits before multiplying.",
+    "explanation": "Only the last four digits can affect the thousands digit and units digit of the product. The two numbers end in 0303 and 0505, so it is enough to compute 303 \u00d7 505. Since 303 \u00d7 505 = 153015, the last four digits of the full product are 3015. This gives A = 3 and B = 5, so A + B = 8. Thus, D is the correct answer."
   },
   {
     "id": 19,
-    "type": "Algebra",
+    "type": "Algebra & Number Theory",
     "question": "Pick two consecutive positive integers whose sum is less than 100. Square both of those integers and then find the difference of the squares. Which of the following could be the difference?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "64",
@@ -299,14 +357,16 @@
       "131"
     ],
     "answer": 2,
-    "hint": "Let the consecutive integers be x and x + 1.",
+    "hint": "Let the consecutive integers be x and x+1.",
     "big_hint": "The difference of their squares simplifies to the sum of the two integers.",
-    "explanation": "Let the consecutive positive integers be x and x + 1. Their sum is 2x + 1, which is less than 100. The difference of their squares is (x + 1)\u00b2 - x\u00b2 = (x + 1 + x)(x + 1 - x) = 2x + 1. So the difference must be an odd number less than 100. Among the choices, 79 is the only possibility, and it occurs for 39 and 40."
+    "explanation": "Let the consecutive positive integers be x and x+1. Their sum is 2x+1, which is less than 100. The difference of their squares is (x+1)\u00b2 \u2212 x\u00b2 = (x+1+x)(x+1\u2212x) = 2x+1. So the difference must be an odd number less than 100. Among the choices, 79 is the only possibility, and it occurs for x = 39 and x+1 = 40. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "Linear Equations",
+    "type": "Algebra & Word Problems",
     "question": "Before district play, the Unicorns had won 45% of their basketball games. During district play, they won six more games and lost two, to finish the season having won half their games. How many games did the Unicorns play in all?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "48",
       "50",
@@ -317,28 +377,32 @@
     "answer": 0,
     "hint": "Let x be the number of games before district play.",
     "big_hint": "Write an equation comparing total wins after district play with half of all games played.",
-    "explanation": "Let x be the number of games the Unicorns had played before district play. Then they had won 0.45x games before district play and 0.45x + 6 games after district play. In total, they played x + 8 games. The problem statement tells us that 0.45x + 6 = (x + 8)/2. Solving gives 0.45x + 6 = 0.5x + 4, so 2 = 0.05x, x = 40. Therefore, the Unicorns played 40 + 8 = 48 games in all."
+    "explanation": "Let x be the number of games the Unicorns had played before district play. Then they had won 0.45x games before district play and 0.45x + 6 games after district play. In total, they played x + 8 games. The problem statement tells us that 0.45x + 6 = \u00bd(x + 8). Solving gives 0.45x + 6 = 0.5x + 4, so 2 = 0.05x, x = 40. Therefore, the Unicorns played 40 + 8 = 48 games in all. Thus, A is the correct answer."
   },
   {
     "id": 21,
     "type": "Probability",
     "question": "Two cards are drawn at random without replacement from a deck of four red cards labeled A, B, C, D and four green cards labeled A, B, C, D. A winning pair is two of the same color or two of the same letter. What is the probability of drawing a winning pair? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
+      "2/7",
       "3/8",
       "1/2",
-      "5/8",
       "4/7",
       "5/8"
     ],
     "answer": 3,
     "hint": "After the first card is drawn, count favorable second cards.",
     "big_hint": "The same-color cards and same-letter card do not overlap after the first card is removed.",
-    "explanation": "After drawing the first card, there are 7 left. 3 of them have the same color, and 1 of them has the same letter. Therefore, there are 4 out of 7 possibilities that result in a winning pair. The probability of drawing a pair is then 4/7."
+    "explanation": "After drawing the first card, there are 7 left. 3 of them have the same color, and 1 of them has the same letter. Therefore, there are 4 out of 7 possibilities that result in a winning pair. The probability of drawing a pair is then 4/7. Thus, D is the correct answer."
   },
   {
     "id": 22,
-    "type": "Geometry",
+    "type": "Geometry & Spatial Reasoning",
     "question": "A lemming sits at a corner of a square with side length 10 meters. The lemming runs 6.2 meters along a diagonal toward the opposite corner. It stops, makes a 90\u00b0 right turn and runs 2 more meters. A scientist measures the shortest distance between the lemming and each side of the square. What is the average of these four distances in meters?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "4.5",
@@ -349,12 +413,14 @@
     "answer": 2,
     "hint": "For any point inside a square, distances to opposite sides add to the side length.",
     "big_hint": "Apply that idea to both pairs of opposite sides.",
-    "explanation": "Based on the lengths given in the problem, the lemming is still in the square after it stops. Since the lemming is still in the square, the sum of the distances to the horizontal sides is 10 meters and the same for the vertical sides. Therefore, the 4 distances sum to 20 meters, making the average 5 meters."
+    "explanation": "Based on the lengths given in the problem, the lemming is still in the square after it stops. Since the lemming is still in the square, the sum of the distances to the horizontal sides is 10 meters and the same for the vertical sides. Therefore, the 4 distances sum to 20 meters, making the average 20 \u00f7 4 = 5 meters. Thus, C is the correct answer."
   },
   {
     "id": 23,
-    "type": "Geometry",
-    "question": "What is the area of the shaded pinwheel shown in the 5 \u00d7 5 grid?",
+    "type": "Geometry & Area",
+    "question": "What is the area of the shaded pinwheel shown in the 5\u00d75 grid?",
+    "image": "data/images/set_2007_images/amc8_2007_problem_23.png",
+    "image_alt": "A 5\u00d75 grid with a shaded pinwheel pattern in the center, formed by four triangular blades around a central square.",
     "options": [
       "4",
       "6",
@@ -365,12 +431,14 @@
     "answer": 1,
     "hint": "It is easier to subtract the unshaded area from the whole grid.",
     "big_hint": "The unshaded part consists of four corner squares and four congruent triangles.",
-    "explanation": "We can find the area of the shaded part by subtracting the area of the unshaded part from the whole area. There are 4 squares with side length 1 contributing 1 each to the unshaded area, for a total of 4. There are also 4 triangles with base 3 and height 1. This contributes a total area of 4 \u00b7 (1/2) \u00b7 3 \u00b7 1 = 6. The total unshaded area is therefore 4 + 6 = 10. The total area is 5\u00b2 = 25, and subtracting the unshaded area yields 25 - 19 = 6 as the area of the shaded region."
+    "explanation": "We can find the area of the shaded part by subtracting the area of the unshaded part from the whole area. There are 4 squares with side length 1, contributing 1 each to the unshaded area, for a total of 4. There are also 4 triangles with base 3 and height 5/2. This contributes a total area of 4 \u00d7 \u00bd \u00d7 3 \u00d7 5/2 = 15. The total unshaded area is therefore 4 + 15 = 19. The total area is 5\u00b2 = 25, and subtracting the unshaded area yields 25 \u2212 19 = 6 as the area of the shaded region. Thus, B is the correct answer."
   },
   {
     "id": 24,
-    "type": "Probability",
-    "question": "A bag contains four pieces of paper, each labeled with one of the digits 1, 2, 3 or 4, with no repeats. Three of these pieces are drawn at random, one at a time without replacement, to construct a three-digit number. What is the probability that the three-digit number is a multiple of 3? Express your answer as a common fraction.",
+    "type": "Probability & Number Theory",
+    "question": "A bag contains four pieces of paper, each labeled with one of the digits 1, 2, 3, or 4, with no repeats. Three of these pieces are drawn at random, one at a time without replacement, to construct a three-digit number. What is the probability that the three-digit number is a multiple of 3? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/4",
       "1/3",
@@ -381,12 +449,14 @@
     "answer": 2,
     "hint": "A number is divisible by 3 exactly when its digit sum is divisible by 3.",
     "big_hint": "Instead of ordering the three drawn digits, look at which digit is left out.",
-    "explanation": "Recall that a number is divisible by 3 if the sum of its digits is divisible by 3. The only triples of distinct digits from {1, 2, 3, 4} whose sum is divisible by 3 are (1, 2, 3) and (2, 3, 4). This means the constructed number is a multiple of 3 exactly when either 1 or 4 is left in the bag. Each of these events has probability 1/4, for a total probability of 2 \u00b7 (1/4) = 1/2."
+    "explanation": "Recall that a number is divisible by 3 if the sum of its digits is divisible by 3. The only triples of distinct digits from 1, 2, 3, 4 whose sum is divisible by 3 are (1, 2, 3) and (2, 3, 4). This means the constructed number is a multiple of 3 exactly when either 1 or 4 is left in the bag. Each of these events has probability 1/4, for a total probability of 2 \u00d7 1/4 = 1/2. Thus, C is the correct answer."
   },
   {
     "id": 25,
-    "type": "Probability",
+    "type": "Probability & Geometry",
     "question": "On the dart board shown in the figure below, the outer circle has radius 6 and the inner circle has radius 3. Three radii divide each circle into three congruent regions, with point values shown. The probability that a dart will hit a given region is proportional to the area of the region. When two darts hit this board independently, the score is the sum of the point values of the regions hit. What is the probability that the score is odd? Express your answer as a common fraction.",
+    "image": "data/images/set_2007_images/amc8_2007_problem_25.png",
+    "image_alt": "A dart board with an outer circle of radius 6 and inner circle of radius 3, divided into three sectors each. The outer ring regions are labeled 1, 2, 1 and the inner circle regions are labeled 2, 1, 2.",
     "options": [
       "17/36",
       "35/72",
@@ -396,7 +466,7 @@
     ],
     "answer": 1,
     "hint": "An odd score comes from one dart landing on a 1-region and the other on a 2-region.",
-    "big_hint": "Compute the total area-weighted probability of landing on 1 then of landing on 2.",
-    "explanation": "The area of the outer circle is \u03c0 \u00b7 6\u00b2 = 36\u03c0, and the area of the inner circle is \u03c0 \u00b7 3\u00b2 = 9\u03c0. Therefore, the area of the outer ring is 36\u03c0 - 9\u03c0 = 27\u03c0. This means that the probability of hitting an outer segment is 27\u03c0/36\u03c0 = 3/4. Similarly, the probability of hitting an inner segment is 9\u03c0/36\u03c0 = 1/4. Summing over all possibilities, the probability of hitting a 1 is (3/4) \u00b7 (1/3) + (1/4) \u00b7 (1/3) = 5/12. Similarly, the probability of hitting a 2 is (3/4) \u00b7 (1/3) + (1/4) \u00b7 (1/3) = 7/12. The only way to get an odd score is to hit one 1 and one 2. The probability of hitting these numbers in either order is 2 \u00b7 (5/12) \u00b7 (7/12) = 70/144 = 35/72."
+    "big_hint": "Compute the total area-weighted probability of landing on 1, then of landing on 2.",
+    "explanation": "The area of the outer circle is 36\u03c0 and the area of the inner circle is 9\u03c0. Therefore, the area of the outer ring is 27\u03c0. This means that the probability of hitting an outer segment is 9\u03c0/36\u03c0 = 1/4. Similarly, the probability of hitting an inner segment is 3\u03c0/36\u03c0 = 1/12. Summing over all possibilities, the probability of hitting a 1 is 1/4 + 1/12 = 1/3. Similarly, the probability of hitting a 2 is 2/4 + 1/12 = 5/12. The only way to get an odd score is to hit one 1 and one 2. The probability of hitting these numbers in either order is 2 \u00d7 1/3 \u00d7 5/12 = 35/72. Thus, B is the correct answer."
   }
 ]

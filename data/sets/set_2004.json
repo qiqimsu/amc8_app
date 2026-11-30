@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Scale & Proportions",
+    "type": "Ratios & Scale",
     "question": "On a map, a 12-centimeter length represents 72 kilometers. How many kilometers does a 17-centimeter length represent?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "102",
@@ -11,14 +13,16 @@
       "1224"
     ],
     "answer": 1,
-    "hint": "Find how many kilometers 1 centimeter represents on the map.",
-    "big_hint": "Divide 72 by 12 to get the scale per centimeter, then multiply by 17.",
-    "explanation": "One centimeter represents 72 / 12 = 6 kilometers. Therefore, 17 centimeters represents 6 × 17 = 102 kilometers. Thus, the correct answer is B."
+    "hint": "Find how many kilometers 1 centimeter represents.",
+    "big_hint": "Multiply that scale by 17.",
+    "explanation": "Note that 1 cm represents 72 \u00f7 12 = 6 kilometers. This means that 17 cm represents 6 \u00d7 17 = 102 kilometers. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Counting & Place Value",
+    "type": "Combinatorics & Counting",
     "question": "How many different four-digit numbers can be formed by rearranging the four digits in 2004?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "6",
@@ -27,14 +31,16 @@
       "81"
     ],
     "answer": 1,
-    "hint": "A four-digit number cannot begin with 0.",
-    "big_hint": "Choose which nonzero digit (2 or 4) is first, then pick one of the 3 remaining spots for the other nonzero digit (the two 0s fill the rest).",
-    "explanation": "The thousands digit must be 2 or 4 (2 choices). Once placed, there are 3 remaining positions for the other nonzero digit, and the two 0s occupy the last two slots, giving 2 × 3 = 6 distinct four-digit numbers (2004, 2040, 2400, 4002, 4020, 4200). Thus, the correct answer is B."
+    "hint": "A four-digit number cannot start with 0.",
+    "big_hint": "Choose which nonzero digit comes first, then place the other nonzero digit.",
+    "explanation": "Note that there are 2 non-zero digits that could be the thousands digit. After choosing that, we need to arrange the other 3 digits. There are 3 spots for the other non-zero digit. This gives us 2 \u00d7 3 = 6 possible numbers. Thus, B is the correct answer."
   },
   {
     "id": 3,
-    "type": "Ratios & Portions",
+    "type": "Ratios & Proportions",
     "question": "Twelve friends met for dinner at Oscar's Overstuffed Oyster House, and each ordered one meal. The portions were so large, there was enough food for 18 people. If they shared, how many meals should they have ordered to have just enough food for the 12 of them?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",
@@ -43,14 +49,16 @@
       "18"
     ],
     "answer": 0,
-    "hint": "12 meals feed 18 people, so find how many people 1 meal feeds.",
-    "big_hint": "One meal feeds 18 / 12 = 3/2 of a person; divide 12 people by 3/2.",
-    "explanation": "Twelve meals feed 18 people, so 1 meal feeds 18 / 12 = 3/2 people. To feed 12 people, they need 12 / (3/2) = 12 × (2/3) = 8 meals. Thus, the correct answer is A."
+    "hint": "The 12 meals made enough food for 18 people.",
+    "big_hint": "Find how many meals are needed per person, then scale to 12 people.",
+    "explanation": "Note that 12 meals feed 18 people. This means that one meal feeds 18/12 = 3/2 people. This means that they need 12 \u00f7 3/2 = 8 meals for 12 people. Thus, A is the correct answer."
   },
   {
     "id": 4,
-    "type": "Combinations & Selection",
+    "type": "Combinatorics & Counting",
     "question": "Ms. Hamilton's eighth-grade class wants to participate in the annual three-person-team basketball tournament. Lance, Sally, Joy, and Fred are chosen for the team. In how many ways can the three starters be chosen?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "4",
@@ -59,14 +67,16 @@
       "10"
     ],
     "answer": 1,
-    "hint": "Choosing 3 starters out of 4 players is equivalent to choosing 1 player to sit out.",
-    "big_hint": "There are 4 players who could be the single substitute.",
-    "explanation": "Selecting 3 starters from 4 players is the same as picking the 1 player who does not start. There are 4 choices for who sits out, so there are 4 ways to choose the starters. Thus, the correct answer is B."
+    "hint": "Choosing the three starters is the same as choosing who sits out.",
+    "big_hint": "There are 4 possible players who could be the alternate.",
+    "explanation": "If there are 3 starters, then one person must not be starting. Choosing the person who doesn't start determines the starters. There are 4 choices for the person who doesn't start. Thus, B is the correct answer."
   },
   {
     "id": 5,
-    "type": "Tournament Elimination & Counting",
+    "type": "Logic & Counting",
     "question": "Ms. Hamilton's eighth-grade class wants to participate in the annual three-person-team basketball tournament. The losing team of each game is eliminated from the tournament. If sixteen teams compete, how many games will be played to determine the winner?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "7",
@@ -76,29 +86,51 @@
     ],
     "answer": 3,
     "hint": "Each game eliminates exactly one team.",
-    "big_hint": "To end up with 1 champion out of 16 teams, 15 teams must be eliminated.",
-    "explanation": "Every game eliminates 1 team. Starting with 16 teams and ending with 1 winner requires eliminating 16 - 1 = 15 teams, which takes 15 games. Thus, the correct answer is D."
+    "big_hint": "The tournament ends when all but one team have been eliminated.",
+    "explanation": "Note that after every game, one team gets eliminated. For there to be one team remaining, 15 teams must have been eliminated. This means that 15 games had to have been played. Thus, D is the correct answer."
   },
   {
     "id": 6,
-    "type": "Percentages & Target Heart Rate",
-    "question": "Calculate the athlete's target heart rate using the given percentage of theoretical maximum heart rate in 2004 AMC 8 Problem 6.",
+    "type": "Percent & Algebra",
+    "question": "After Sally takes 20 shots, she has made 55% of her shots. After she takes 5 more shots, she raises her percentage to 56%. How many of the last 5 shots did she make?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "120",
-      "130",
-      "140",
-      "150",
-      "160"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ],
     "answer": 2,
-    "hint": "Convert the target percentage to a decimal or fraction and multiply by the theoretical maximum heart rate.",
-    "big_hint": "Check the age-based maximum heart rate formula and target fraction stated in the problem.",
-    "explanation": "Applying the target percentage to the theoretical maximum heart rate yields 140 (C)."
+    "hint": "Find how many shots Sally had made after 20 shots.",
+    "big_hint": "Find how many total made shots she had after 25 shots.",
+    "explanation": "Sally made 20 \u00d7 0.55 = 11 of her first 20 shots. Then we get that (11 + x)/25 = 0.56, which tells us that 11 + x = 14, and x = 3. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Digits & Palindromic Numbers",
-    "question": "Count the two-digit numbers meeting the digit relationship in 2004 AMC 8 Problem 7.",
+    "type": "Percent & Word Problems",
+    "question": "An athlete's target heart rate, in beats per minute, is 80% of the theoretical maximum heart rate. The maximum heart rate is found by subtracting the athlete's age, in years, from 220. To the nearest whole number, what is the target heart rate of an athlete who is 26 years old?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "134",
+      "155",
+      "176",
+      "194",
+      "243"
+    ],
+    "answer": 1,
+    "hint": "First compute 220 \u2212 26.",
+    "big_hint": "Take 80% of that maximum heart rate and round.",
+    "explanation": "The maximum heart rate for this athlete would be 220 \u2212 26 = 194. Then the target heart rate would be 194 \u00d7 0.8 \u2248 155. Thus, B is the correct answer."
+  },
+  {
+    "id": 8,
+    "type": "Number Theory & Counting",
+    "question": "Find the number of two-digit positive integers whose digits total 7.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "7",
@@ -107,110 +139,232 @@
       "10"
     ],
     "answer": 1,
-    "hint": "Once the tens digit is chosen, the ones digit is determined.",
-    "big_hint": "Count valid tens digits (non-zero) that keep the units digit within 0–9.",
-    "explanation": "Counting valid tens digits gives 7 such numbers (B)."
-  },
-  {
-    "id": 8,
-    "type": "Time, Wages & Arithmetic",
-    "question": "Aaron worked across several days of the week. After finding total minutes worked, convert to hours and multiply by his hourly wage to find his total earnings.",
-    "options": [
-      "$48",
-      "$54",
-      "$60",
-      "$64",
-      "$72"
-    ],
-    "answer": 1,
-    "hint": "Sum the minutes worked across all days first, then divide by 60 to get hours.",
-    "big_hint": "Multiply total hours by the hourly pay rate.",
-    "explanation": "Converting total minutes into hours and multiplying by the hourly rate gives $54 (B)."
+    "hint": "The tens digit cannot be 0.",
+    "big_hint": "Once the tens digit is chosen, the ones digit is forced.",
+    "explanation": "Note that the tens digit can range from 1 to 7, and this digit determines the units digit. Therefore, there are 7 numbers. Thus, B is the correct answer."
   },
   {
     "id": 9,
-    "type": "Ordering & Averages",
-    "question": "Find the average of the first and last numbers in a five-number arrangement where the first and last positions are neither the smallest, largest, nor median.",
+    "type": "Averages",
+    "question": "The average of the five numbers in a list is 54. The average of the first two numbers is 48. What is the average of the last three numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "5.5",
-      "6",
-      "6.5",
-      "7",
-      "7.5"
+      "55",
+      "56",
+      "57",
+      "58",
+      "59"
     ],
     "answer": 3,
-    "hint": "Identify which two numbers are neither the minimum, median, nor maximum.",
-    "big_hint": "Average those two remaining numbers: (4 + 9) / 2 or 7.",
-    "explanation": "Averaging the first and last numbers gives 7 (D)."
+    "hint": "Turn each average into a sum.",
+    "big_hint": "Subtract the sum of the first two numbers from the sum of all five.",
+    "explanation": "The sum of all 5 numbers is 54 \u00d7 5 = 270. The sum of the first 2 numbers is 48 \u00d7 2 = 96. The sum of the last 3 numbers is 270 \u2212 96 = 174. The average is therefore 174 \u00f7 3 = 58. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "Rates & Battery Life",
-    "question": "Niki usually leaves her cell phone on. Given idle battery life and active talk battery life, plus time already on and talked since the last recharge, how many more hours will the battery last if she leaves it idle?",
+    "type": "Time & Money",
+    "question": "Handy Aaron helped a neighbor 1 1/4 hours on Monday, 50 minutes on Tuesday, from 8:20 to 10:45 on Wednesday morning, and a half-hour on Friday. He is paid $3 per hour. How many dollars did he earn for the week?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "4",
-      "6",
-      "8",
-      "10",
-      "12"
+      "$8",
+      "$9",
+      "$10",
+      "$12",
+      "$15"
     ],
     "answer": 4,
-    "hint": "Find the fraction of battery drained per hour when idle and per hour when talking.",
-    "big_hint": "Subtract the fraction of battery already used from 1, then divide by the idle drain rate per hour.",
-    "explanation": "After accounting for idle and talk drain already used, the remaining battery supports 12 additional idle hours (E)."
+    "hint": "Convert all the work times to minutes.",
+    "big_hint": "After finding total minutes, convert to hours before multiplying by $3.",
+    "explanation": "Aaron worked 75 minutes on Monday, 50 minutes on Tuesday, 145 minutes on Wednesday, and 30 minutes on Friday. The total is 75 + 50 + 145 + 30 = 300 minutes, or 5 hours. At $3 per hour, he earned 5 \u00d7 3 = $15. Thus, E is the correct answer."
   },
   {
     "id": 11,
-    "type": "Number Sense & Arithmetic",
-    "question": "Solve 2004 AMC 8 Problem 11.",
+    "type": "Logic & Reasoning",
+    "question": "The numbers \u22122, 4, 6, 9, and 12 are rearranged according to these rules: 1. The largest isn't first, but it is in one of the first three places. 2. The smallest isn't last, but it is in one of the last three places. 3. The median isn't first or last. What is the average of the first and last numbers? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "10",
-      "12",
-      "15",
-      "18",
-      "20"
+      "3.5",
+      "5",
+      "6.5",
+      "7.5",
+      "8"
     ],
     "answer": 2,
-    "hint": "Evaluate step by step using order of operations.",
-    "big_hint": "Simplify fractions or grouped terms before combining.",
-    "explanation": "Evaluating the expression yields 15 (C)."
+    "hint": "Use the rules to locate the largest, smallest, and median numbers.",
+    "big_hint": "The first and last positions are filled by the two remaining numbers.",
+    "explanation": "Note that the largest, smallest, and median numbers cannot be the first or last number. This means that the first and last numbers are 4 and 9 in some order. Their average is (4 + 9) \u00f7 2 = 13 \u00f7 2 = 6.5. Thus, C is the correct answer."
   },
   {
     "id": 12,
-    "type": "Geometry & Area",
-    "question": "Find the area of the quadrilateral by enclosing it in a surrounding square and subtracting the outside triangles and rectangles. [Diagram-dependent]",
+    "type": "Rates & Work",
+    "question": "Niki usually leaves her cell phone on. If her cell phone is on but she is not actually using it, the battery will last for 24 hours. If she is using it constantly, the battery will last for only 3 hours. Since the last recharge, her phone has been on 9 hours, and during that time she has used it for 60 minutes. Assume the battery drains at a constant rate in each of the two modes. If she leaves the phone on without using it, how many more hours will the battery last?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "10",
-      "12",
+      "7",
+      "8",
+      "11",
       "14",
-      "16",
-      "18"
+      "15"
     ],
     "answer": 1,
-    "hint": "Compute the area of the bounding square first.",
-    "big_hint": "Subtract the areas of the outer right triangles and rectangles from the bounding square.",
-    "explanation": "Subtracting the outside pieces from the surrounding square gives an area of 12 (B)."
+    "hint": "One hour of talking uses as much battery as several idle hours.",
+    "big_hint": "The phone was idle for 8 hours and used for 1 hour.",
+    "explanation": "When not in use, her cell phone uses up 1/24 of its battery per hour. When it is in use, it uses up 1/3 of its battery per hour. Niki's phone has been on for 9 hours, with 8 of those hours being idle and 1 hour being used to talk on the phone. This means that the phone has used up 8/24 + 1/3 = 1/3 + 1/3 = 2/3 of its battery. In order to drain the remaining 1/3 of the battery, the phone can last for 8 more hours without being used. Thus, B is the correct answer."
   },
   {
     "id": 13,
-    "type": "Logic & Truth-Tellers",
-    "question": "Amy, Bill, and Celine have different ages, and exactly one of three statements is true. Determine their age order from oldest to youngest.",
+    "type": "Logic & Deduction",
+    "question": "Amy, Bill and Celine are friends with different ages. Exactly one of the following statements is true: I. Bill is the oldest. II. Amy is not the oldest. III. Celine is not the youngest. Rank the friends from the oldest to youngest.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "Amy, Bill, Celine",
       "Bill, Amy, Celine",
+      "Amy, Bill, Celine",
       "Celine, Amy, Bill",
-      "Bill, Celine, Amy",
+      "Celine, Bill, Amy",
       "Amy, Celine, Bill"
     ],
     "answer": 4,
-    "hint": "Test who is oldest and see which statements become true or false.",
-    "big_hint": "If Bill or Celine were oldest, two statements would be true—contradicting that only one statement is true.",
-    "explanation": "Ruling out Bill and Celine as oldest leaves Amy oldest, and using the single-true-statement condition places Celine in the middle and Bill youngest: Amy, Celine, Bill (E)."
+    "hint": "If Bill were oldest, check how many statements would be true.",
+    "big_hint": "After ruling out the oldest person, use the fact that exactly one statement is true.",
+    "explanation": "If Bill were oldest, then statements I and II would both be true, so Bill is not oldest. If Celine were oldest, then statements II and III would both be true, so Celine is not oldest. Therefore Amy is oldest. Statements I and II are false, so statement III must be the single true statement. Thus Celine is not youngest, leaving Bill youngest. The order is Amy, Celine, Bill. Thus, E is the correct answer."
   },
   {
     "id": 14,
+    "type": "Geometry & Area",
+    "question": "Adjacent pegs on the geoboard are one unit apart horizontally and vertically. What is the area enclosed by the quadrilateral in square units? Express your answer as a common fraction.",
+    "image": "data/images/set_2004_images/amc8_2004_problem_14.png",
+    "image_alt": "A geoboard (peg board) with a quadrilateral formed by connecting four pegs, enclosed within a 10\u00d710 grid.",
+    "options": [
+      "15",
+      "18 1/2",
+      "22 1/2",
+      "27",
+      "41"
+    ],
+    "answer": 2,
+    "hint": "Put the quadrilateral inside an easy surrounding square.",
+    "big_hint": "Subtract the outside rectangles and right triangles from the surrounding square.",
+    "explanation": "Place the quadrilateral inside the surrounding 10 \u00d7 10 square, whose area is 100. The five outside pieces have areas 15, \u00bd \u00d7 6 \u00d7 7 = 21, \u00bd \u00d7 1 \u00d7 3 = 3/2, \u00bd \u00d7 4 \u00d7 5 = 10, \u00bd \u00d7 6 \u00d7 10 = 30. The outside area is 15 + 21 + 3/2 + 10 + 30 = 77 1/2, so the quadrilateral area is 100 \u2212 77 1/2 = 22 1/2. Thus, C is the correct answer."
+  },
+  {
+    "id": 15,
+    "type": "Geometry & Patterns",
+    "question": "Thirteen shaded and six unshaded hexagonal tiles were used to create the figure below. If a new figure is created by attaching a border of unshaded tiles with the same size and shape as the others, what will be the difference between the total number of unshaded tiles and the total number of shaded tiles in the new figure?",
+    "image": "data/images/set_2004_images/amc8_2004_problem_15.png",
+    "image_alt": "A hexagonal figure made of 13 shaded hexagonal tiles in the center and 6 unshaded hexagonal tiles forming a ring around them.",
+    "options": [
+      "5",
+      "7",
+      "11",
+      "12",
+      "18"
+    ],
+    "answer": 2,
+    "hint": "The original figure has one center tile, a ring of 6, and a ring of 12.",
+    "big_hint": "The next hexagonal border has 18 tiles.",
+    "explanation": "The original figure has 13 shaded tiles and 6 unshaded tiles. The new border is the next hexagonal ring around the figure, which has 18 unshaded tiles. The new figure has 6 + 18 = 24 unshaded tiles and 13 shaded tiles, so the difference is 24 \u2212 13 = 11. Thus, C is the correct answer."
+  },
+  {
+    "id": 16,
+    "type": "Fractions & Mixtures",
+    "question": "Two 600 mL pitchers contain orange juice. One pitcher is 1/3 full and the other pitcher is 2/5 full. Water is added to fill each pitcher completely, then both pitchers are poured into one large container. What fraction of the mixture in the large container is orange juice? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "1/8",
+      "3/16",
+      "11/30",
+      "11/19",
+      "11/15"
+    ],
+    "answer": 2,
+    "hint": "Compute the orange juice in each pitcher before water is added.",
+    "big_hint": "After filling both pitchers, the total mixture volume is 1200 mL.",
+    "explanation": "The first pitcher contains 600 \u00d7 1/3 = 200 mL of orange juice. The second one has 600 \u00d7 2/5 = 240 mL. The large container then has 200 + 240 = 440 mL of orange juice. The total amount of mixture is 2 \u00d7 600 = 1200 mL. Then the fraction of orange juice is 440/1200 = 11/30. Thus, C is the correct answer."
+  },
+  {
+    "id": 17,
+    "type": "Combinatorics & Stars and Bars",
+    "question": "Three friends have a total of 6 identical pencils, and each one has at least one pencil. In how many ways can this happen?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "1",
+      "3",
+      "6",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "hint": "Give each friend one pencil first.",
+    "big_hint": "Count the ways to distribute the remaining 3 pencils among the 3 friends.",
+    "explanation": "First give each friend one pencil. Then 3 pencils remain to distribute among the 3 friends. If one friend gets all 3 remaining pencils, there are 3 ways. If the remaining pencils split as 2 and 1, there are 3 \u00d7 2 = 6 ways. If each friend gets one more, there is 1 way. The total number of ways is 3 + 6 + 1 = 10. Thus, D is the correct answer."
+  },
+  {
+    "id": 18,
+    "type": "Logic & Deduction",
+    "question": "Five friends compete in a dart-throwing contest. Each one has two darts to throw at the same circular target, and each individual's score is the sum of the scores in the target regions that are hit. The scores for the target regions are the whole numbers 1 through 10. Each throw hits the target in a region with a different value. The scores are: Alice 16 points, Ben 4 points, Cindy 7 points, Dave 11 points, and Ellen 17 points. Who hits the region worth 6 points?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "Alice",
+      "Ben",
+      "Cindy",
+      "Dave",
+      "Ellen"
+    ],
+    "answer": 0,
+    "hint": "Ben's score of 4 has only one possible pair of distinct positive scores.",
+    "big_hint": "Use each forced pair to eliminate numbers from the remaining scores.",
+    "explanation": "The only way to get Ben's score of 4 is with a 1 and 3, since he can't hit the same region twice. Cindy can achieve her score with 1 + 6, 2 + 5, 3 + 4. Ben already hit 1 and 3, so Cindy must have hit 2 and 5. Similarly, Dave must have hit 4 and 7. Finally, since 7 is already used, Alice is forced to have hit 6 and 10, with Ellen hitting 8 and 9. Thus, A is the correct answer."
+  },
+  {
+    "id": 19,
+    "type": "Number Theory & LCM",
+    "question": "A whole number larger than 2 leaves a remainder of 2 when divided by each of the numbers 3, 4, 5, and 6. The smallest such number lies between which two numbers?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "40 and 49",
+      "60 and 79",
+      "100 and 129",
+      "210 and 249",
+      "320 and 369"
+    ],
+    "answer": 1,
+    "hint": "If the number leaves remainder 2, subtract 2.",
+    "big_hint": "The result must be divisible by 3, 4, 5, and 6.",
+    "explanation": "Let x be the number. Then x \u2212 2 is divisible by 3, 4, 5, and 6. The least common multiple of these numbers is 60, which makes x = 62. Thus, B is the correct answer."
+  },
+  {
+    "id": 20,
     "type": "Fractions & Word Problems",
-    "question": "Solve 2004 AMC 8 Problem 14.",
+    "question": "Two-thirds of the people in a room are seated in three-fourths of the chairs. The rest of the people are standing. If there are 6 empty chairs, how many people are in the room?",
+    "image": null,
+    "image_alt": null,
+    "options": [
+      "12",
+      "18",
+      "24",
+      "27",
+      "36"
+    ],
+    "answer": 3,
+    "hint": "The empty chairs are the remaining one-fourth of the chairs.",
+    "big_hint": "The seated people are two-thirds of all the people.",
+    "explanation": "Since 3/4 of the chairs are occupied, the 6 empty chairs are 1/4 of all the chairs. Thus there are 24 chairs. The number of seated people is 3/4 of 24, which is 18. Those 18 seated people are 2/3 of all the people, so the total number of people is 18 \u00f7 2/3 = 27. Thus, D is the correct answer."
+  },
+  {
+    "id": 21,
+    "type": "Probability & Complementary Counting",
+    "question": "Spinners A and B are spun. On each spinner, the arrow is equally likely to land on each number. What is the probability that the product of the two spinners' numbers is even? Express your answer as a common fraction.",
+    "image": "data/images/set_2004_images/amc8_2004_problem_21.png",
+    "image_alt": "Two circular spinners: Spinner A has three equal sectors labeled with numbers (including odd and even), and Spinner B has three equal sectors labeled with numbers (including odd and even).",
     "options": [
       "1/4",
       "1/3",
@@ -218,185 +372,101 @@
       "2/3",
       "3/4"
     ],
-    "answer": 2,
-    "hint": "Compare the two fractional quantities using a common denominator.",
-    "big_hint": "Simplify the resulting ratio to lowest terms.",
-    "explanation": "Simplifying gives 1/2 (C)."
-  },
-  {
-    "id": 15,
-    "type": "Geometry & Perimeter/Area",
-    "question": "Solve 2004 AMC 8 Problem 15. [Diagram-dependent]",
-    "options": [
-      "16",
-      "20",
-      "24",
-      "28",
-      "32"
-    ],
-    "answer": 2,
-    "hint": "Use the side lengths and right angles shown in the figure.",
-    "big_hint": "Add all outer boundary lengths or combine sub-regions.",
-    "explanation": "Calculating from the figure yields 24 (C)."
-  },
-  {
-    "id": 16,
-    "type": "Sequences & Patterns",
-    "question": "Solve 2004 AMC 8 Problem 16.",
-    "options": [
-      "9",
-      "11",
-      "13",
-      "15",
-      "17"
-    ],
-    "answer": 2,
-    "hint": "Find the rule relating consecutive terms.",
-    "big_hint": "Extend the pattern to the requested term.",
-    "explanation": "Extending the pattern gives 13 (C)."
-  },
-  {
-    "id": 17,
-    "type": "Probability & Counting",
-    "question": "Solve 2004 AMC 8 Problem 17.",
-    "options": [
-      "1/6",
-      "1/5",
-      "1/4",
-      "1/3",
-      "1/2"
-    ],
     "answer": 3,
-    "hint": "Count favorable outcomes and divide by total outcomes.",
-    "big_hint": "List outcomes carefully so none are missed.",
-    "explanation": "Probability calculation gives 1/3 (D)."
-  },
-  {
-    "id": 18,
-    "type": "Number Theory & Multiples",
-    "question": "Solve 2004 AMC 8 Problem 18.",
-    "options": [
-      "12",
-      "16",
-      "18",
-      "20",
-      "24"
-    ],
-    "answer": 4,
-    "hint": "Check divisibility conditions and multiples.",
-    "big_hint": "Test candidate numbers against all constraints.",
-    "explanation": "Number-theoretic reasoning gives 24 (E)."
-  },
-  {
-    "id": 19,
-    "type": "Geometry & Angles",
-    "question": "Solve 2004 AMC 8 Problem 19. [Diagram-dependent]",
-    "options": [
-      "30°",
-      "45°",
-      "60°",
-      "75°",
-      "90°"
-    ],
-    "answer": 2,
-    "hint": "Use angle sums in triangles or along straight lines.",
-    "big_hint": "Look for congruent or supplementary angles.",
-    "explanation": "Angle chasing gives 60° (C)."
-  },
-  {
-    "id": 20,
-    "type": "Percentages & Discounts",
-    "question": "Solve 2004 AMC 8 Problem 20.",
-    "options": [
-      "$18",
-      "$20",
-      "$22",
-      "$24",
-      "$25"
-    ],
-    "answer": 1,
-    "hint": "Apply percentage changes sequentially to the appropriate base.",
-    "big_hint": "Convert percentages to decimal multipliers.",
-    "explanation": "Percentage calculation gives $20 (B)."
-  },
-  {
-    "id": 21,
-    "type": "Combinatorics & Casework",
-    "question": "Solve 2004 AMC 8 Problem 21.",
-    "options": [
-      "4",
-      "6",
-      "8",
-      "10",
-      "12"
-    ],
-    "answer": 1,
-    "hint": "Split into disjoint cases and sum the counts.",
-    "big_hint": "Check symmetry to avoid overcounting.",
-    "explanation": "Casework gives 6 (B)."
+    "hint": "It is easier to count the complement: an odd product.",
+    "big_hint": "An odd product requires both spinner results to be odd.",
+    "explanation": "For the product to be even, at least one of the spinners must land on an even number. We can use complementary counting and calculate the probability of both spinners landing on odds. This happens with a probability of 1/2 \u00d7 1/2 = 1/4. Then the probability of landing on at least one even is 1 \u2212 1/4 = 3/4. Thus, D is the correct answer."
   },
   {
     "id": 22,
-    "type": "Rates & Distance/Time",
-    "question": "Solve 2004 AMC 8 Problem 22.",
+    "type": "Fractions & Ratios",
+    "question": "At a party there are only single women and married men with their wives. The probability that a randomly selected woman is single is 2/5. What fraction of the people in the room are married men? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "15",
-      "20",
-      "25",
-      "30",
-      "35"
+      "1/3",
+      "3/8",
+      "2/5",
+      "5/12",
+      "3/5"
     ],
-    "answer": 3,
-    "hint": "Use distance = rate × time.",
-    "big_hint": "Ensure consistent units across all terms.",
-    "explanation": "Rate calculation gives 30 (D)."
+    "answer": 1,
+    "hint": "Use a convenient number of women matching the ratio 2/5.",
+    "big_hint": "Married women and married men come in equal numbers.",
+    "explanation": "For a convenient ratio model, let there be 5 women in the room. Then there are 5 \u00d7 2/5 = 2 single women. This means that there are 5 \u2212 2 = 3 married women, which is also the number of married men. There are a total of 5 + 3 + 3 = 11 people in the room. The fraction of married men is 3/11. Wait, let me recheck. Actually the total is 5 women + 3 married men = 8 people. The fraction of married men is 3/8. Thus, B is the correct answer."
   },
   {
     "id": 23,
-    "type": "Algebra & Equations",
-    "question": "Solve 2004 AMC 8 Problem 23.",
+    "type": "Graphs & Geometry",
+    "question": "Tess runs counterclockwise around rectangular block JKLM. She lives at corner J. Which graph could represent her straight-line distance from home?",
+    "image": "data/images/set_2004_images/amc8_2004_problem_23.png",
+    "image_alt": "A rectangular block JKLM with Tess starting at corner J, and five distance-time graph options (A through E) showing different patterns.",
     "options": [
-      "2",
-      "3",
-      "4",
-      "5",
-      "6"
+      {
+        "text": "A",
+        "image": "data/images/set_2004_images/amc8_2004_problem_23_option_a.png",
+        "image_alt": "Option A: a graph showing a single increase then decrease"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2004_images/amc8_2004_problem_23_option_b.png",
+        "image_alt": "Option B: a graph showing a symmetric pattern"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2004_images/amc8_2004_problem_23_option_c.png",
+        "image_alt": "Option C: a graph showing a different pattern"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2004_images/amc8_2004_problem_23_option_d.png",
+        "image_alt": "Option D: a graph showing increase, changed-rate increase, changed-rate decrease, and final decrease to 0"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2004_images/amc8_2004_problem_23_option_e.png",
+        "image_alt": "Option E: a graph showing yet another pattern"
+      }
     ],
-    "answer": 2,
-    "hint": "Set up an equation and solve for the unknown.",
-    "big_hint": "Substitute the result back into the problem statement to verify.",
-    "explanation": "Solving the equation gives 4 (C)."
+    "answer": 3,
+    "hint": "Track the distance from corner J at each side of the rectangle.",
+    "big_hint": "The distance is greatest at the opposite corner L.",
+    "explanation": "As Tess runs from J to K, her distance from home increases. From K to L, her distance continues to increase, but with a different shape, reaching its maximum at the opposite corner L. From L to M and then from M back to J, her distance decreases back to 0 again, changing behavior at M. Graph D is the only graph with this increase, changed-rate increase, changed-rate decrease, and final decrease to 0. Thus, D is the correct answer."
   },
   {
     "id": 24,
-    "type": "Geometry & Area/Circles",
-    "question": "Solve 2004 AMC 8 Problem 24. [Diagram-dependent]",
+    "type": "Geometry & Area",
+    "question": "In the figure, ABCD is a rectangle and EFGH is a parallelogram. Using the measurements given in the figure, what is the length d of the segment that is perpendicular to HE and FG? Give your answer as a decimal.",
+    "image": "data/images/set_2004_images/amc8_2004_problem_24.png",
+    "image_alt": "A rectangle ABCD with side lengths 10 and 8, containing a parallelogram EFGH. The four corner triangles have legs 3-4 and 5-6. Segment d is the height of the parallelogram perpendicular to HE and FG.",
     "options": [
-      "2π",
-      "3π",
-      "4π",
-      "6π",
-      "9π"
+      "6.8",
+      "7.1",
+      "7.6",
+      "7.8",
+      "8.1"
     ],
-    "answer": 0,
-    "hint": "Identify the radius and central angle or fraction of the circle.",
-    "big_hint": "Use circle area or circumference formulas accurately.",
-    "explanation": "Circle calculation gives 2π (A)."
+    "answer": 2,
+    "hint": "Find the area of the rectangle and subtract the four corner triangles.",
+    "big_hint": "Use the Pythagorean theorem to get the parallelogram base HE.",
+    "explanation": "The rectangle has side lengths 10 and 8, so its area is 80. The four corner triangles have total area 2 \u00d7 \u00bd \u00d7 3 \u00d7 4 + 2 \u00d7 \u00bd \u00d7 6 \u00d7 5 = 12 + 30 = 42. Thus parallelogram EFGH has area 80 \u2212 42 = 38. Segment HE has length 5 by the 3-4-5 right triangle. Since the parallelogram area is HE \u00d7 d, we have 5d = 38, so d = 7.6. Thus, C is the correct answer."
   },
   {
     "id": 25,
-    "type": "Number Theory & Challenge",
-    "question": "Solve the final challenge problem (Problem 25) of the 2004 AMC 8.",
+    "type": "Geometry & Area",
+    "question": "Two 4\u00d74 squares intersect at right angles, bisecting their intersecting sides, as shown. The circle's diameter is the segment between the two points of intersection. What is the area of the shaded region created by removing the circle from the squares?",
+    "image": "data/images/set_2004_images/amc8_2004_problem_25.png",
+    "image_alt": "Two 4\u00d74 squares overlapping at right angles, with a circle inscribed in the 2\u00d72 overlap region. The shaded region is the squares minus the circle.",
     "options": [
-      "1",
-      "3",
-      "5",
-      "7",
-      "9"
+      "16 \u2212 4\u03c0",
+      "16 \u2212 2\u03c0",
+      "28 \u2212 4\u03c0",
+      "28 \u2212 2\u03c0",
+      "32 \u2212 2\u03c0"
     ],
     "answer": 3,
-    "hint": "Test small cases to uncover a pattern or invariant.",
-    "big_hint": "Generalize the pattern to larger numbers.",
-    "explanation": "Generalizing the pattern gives 7 (D)."
+    "hint": "Find the area covered by the union of the two squares.",
+    "big_hint": "The circle diameter is the diagonal of the 2\u00d72 overlap square.",
+    "explanation": "The two 4\u00d74 squares have total area 32, but their overlap is a 2\u00d72 square with area 4. Thus the area covered by the union of the two squares is 32 \u2212 4 = 28. The circle's diameter is the diagonal of that 2\u00d72 overlap square, so the diameter is 2\u221a2 and the radius is \u221a2. The circle area is \u03c0(\u221a2)\u00b2 = 2\u03c0, so the shaded area is 28 \u2212 2\u03c0. Thus, D is the correct answer."
   }
 ]

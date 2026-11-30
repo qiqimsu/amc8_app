@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Estimation & Money",
+    "type": "Arithmetic & Estimation",
     "question": "Mindy made three purchases for $1.98, $5.04, and $9.89. What was her total, to the nearest dollar?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$10",
       "$15",
@@ -13,12 +15,14 @@
     "answer": 3,
     "hint": "Start by adding the nearest whole-dollar amounts.",
     "big_hint": "For each price, find the change in cents from the rounded amount to the actual price.",
-    "explanation": "The three prices are close to $2, $5, and $10, which add to $17. Compared with those whole-dollar amounts, the prices are 2 cents lower, 4 cents higher, and 11 cents lower, respectively. The net adjustment is -2 + 4 - 11 = -9 cents. The exact total is $16.91, which rounds to $17."
+    "explanation": "The three prices are close to $2, $5, $10, which add to $17. Compared with those whole-dollar amounts, the prices are 2 cents lower, 4 cents higher, and 11 cents lower, respectively. The net adjustment is \u22122 + 4 \u2212 11 = \u22129 cents. The exact total is $16.91, which rounds to $17. The correct answer is D."
   },
   {
     "id": 2,
-    "type": "Basic Counting",
-    "question": "On the AMC 8 contest Billy answers 13 questions correctly, answers 7 questions incorrectly and doesn't answer the last 5. The contest awards 1 point for each correct answer and no points for incorrect or unanswered questions. What is his score?",
+    "type": "Arithmetic & Scoring",
+    "question": "On the AMC 8 contest, Billy answers 13 questions correctly, answers 7 questions incorrectly and doesn't answer the last 5. The contest awards 1 point for each correct answer and no points for incorrect or unanswered questions. What is his score?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "6",
@@ -29,12 +33,14 @@
     "answer": 2,
     "hint": "On the AMC 8, only correct answers add to the score.",
     "big_hint": "Incorrect and blank answers do not change the number of correct answers.",
-    "explanation": "Since the AMC 8 only awards 1 point for each correct question, Billy will get 13 points."
+    "explanation": "Since the AMC 8 only awards 1 point for each correct question, Billy will get 13 points. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "Rate",
+    "type": "Rates & Unit Rates",
     "question": "Elisa swims laps in the pool. When she first started, she completed 10 laps in 25 minutes. Now, she can finish 12 laps in 24 minutes. By how many minutes has she improved her lap time? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/2",
       "3/4",
@@ -44,13 +50,15 @@
     ],
     "answer": 0,
     "hint": "Find Elisa's minutes per lap before and after the improvement.",
-    "big_hint": "Compare 25/10 minutes per lap with 24/12 minutes per lap.",
-    "explanation": "Initially, Elisa swam one lap in 25/10 = 2.5 minutes. Now she swims one lap in 24/12 = 2 minutes. Therefore, she improved her lap time by 2.5 - 2 = 0.5 = 1/2 minute."
+    "big_hint": "Compare 2.5 minutes per lap with 2 minutes per lap.",
+    "explanation": "Initially, Elisa swam one lap in 25/10 = 2.5 minutes. Now she swims one lap in 24/12 = 2 minutes. Therefore, she improved her lap time by 2.5 \u2212 2 = 0.5 = 1/2 minute. Thus, A is the correct answer."
   },
   {
     "id": 4,
-    "type": "Fraction & Transformation",
-    "question": "Initially, a spinner points west. Chenille moves it clockwise 2 1/4 revolutions and then counterclockwise 3 3/4 revolutions. In what direction does the spinner point after the two moves?",
+    "type": "Geometry & Rotations",
+    "question": "Initially, a spinner points west. Chenille moves it clockwise 1 1/4 revolutions and then counterclockwise 3/4 revolutions. In what direction does the spinner point after the two moves?",
+    "image": "data/images/set_2006_images/amc8_2006_problem_4.png",
+    "image_alt": null,
     "options": [
       "North",
       "East",
@@ -61,12 +69,14 @@
     "answer": 1,
     "hint": "Whole revolutions do not change the final direction.",
     "big_hint": "After removing whole turns, compare a clockwise quarter-turn with a counterclockwise three-quarter-turn.",
-    "explanation": "If the spinner goes 2 1/4 revolutions clockwise and 3 3/4 revolutions counterclockwise, it goes 1 1/2 revolutions counterclockwise. This means that the spinner will be pointing east."
+    "explanation": "If the spinner goes 1 1/4 revolutions clockwise and 3/4 revolutions counterclockwise, it goes 1/2 revolutions counterclockwise. This means that the spinner will be pointing east. Thus, B is the correct answer."
   },
   {
     "id": 5,
-    "type": "Geometry - Square Area",
-    "question": "Points A, B, C and D are midpoints of the sides of the larger square. If the larger square has area 60, what is the area of the smaller square?",
+    "type": "Geometry & Area",
+    "question": "Points A, B, C, and D are midpoints of the sides of the larger square. If the larger square has area 60, what is the area of the smaller square?",
+    "image": "data/images/set_2006_images/amc8_2006_problem_5.png",
+    "image_alt": "A larger square with points A, B, C, D at the midpoints of each side, connected to form a smaller rotated square inside.",
     "options": [
       "15",
       "20",
@@ -77,12 +87,14 @@
     "answer": 3,
     "hint": "The four corner triangles around the smaller square are congruent.",
     "big_hint": "Those four outside triangles can be rearranged to cover the smaller square.",
-    "explanation": "Note that we can fold all the triangles in to perfectly cover the smaller square. This means that area of the smaller square is half the area of the larger square. This makes the area of the smaller square 60 \u00f7 2 = 30."
+    "explanation": "Note that we can fold all the triangles in to perfectly cover the smaller square. This means that the area of the smaller square is half the area of the larger square. This makes the area of the smaller square 60 \u00f7 2 = 30. Thus, D is the correct answer."
   },
   {
     "id": 6,
-    "type": "Perimeter",
-    "question": "The letter T is formed by placing two 2\u00d74 inch rectangles next to each other, as shown. What is the perimeter of the T, in inches?",
+    "type": "Geometry & Perimeter",
+    "question": "The letter T is formed by placing two 2 x 4 inch rectangles next to each other, as shown. What is the perimeter of the T, in inches?",
+    "image": "data/images/set_2006_images/amc8_2006_problem_6.png",
+    "image_alt": "A letter T shape formed by two 2 x 4 inch rectangles: one horizontal on top and one vertical below, overlapping at the center.",
     "options": [
       "12",
       "16",
@@ -93,12 +105,14 @@
     "answer": 2,
     "hint": "Start with the perimeters of the two rectangles separately.",
     "big_hint": "The shared interior segments are counted in the separate perimeters but not in the outside perimeter.",
-    "explanation": "If we found the total perimeter of the two rectangles separately, we would have gotten 2(2+4) = 2\u00b72\u00b76 = 24. In the letter T, their intersection removes a piece of length 2 from each of the rectangles. Therefore, the perimeter of the T is 24 - 2\u00b72 = 20."
+    "explanation": "If we found the total perimeter of the two rectangles separately, we would have gotten 2(2(2+4)) = 2 \u00d7 2 \u00d7 6 = 24. In the letter T, we can see that their intersection removes a piece of length 2 from each of the rectangles. Therefore, the perimeter of the T is 24 \u2212 2 \u00d7 2 = 20. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Circle Properties",
+    "type": "Geometry & Circles",
     "question": "Circle X has a radius of \u03c0. Circle Y has a circumference of 8\u03c0. Circle Z has an area of 9\u03c0. List the circles in order from smallest to largest radius.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "X, Y, Z",
       "Z, X, Y",
@@ -109,12 +123,14 @@
     "answer": 1,
     "hint": "Convert all three pieces of information into radii.",
     "big_hint": "Use C = 2\u03c0r for circle Y and A = \u03c0r\u00b2 for circle Z.",
-    "explanation": "Using C = 2\u03c0r, the radius of Y is 8\u03c0 \u00f7 (2\u03c0) = 4. Using A = \u03c0r\u00b2, the radius of Z is \u221a(9\u03c0 \u00f7 \u03c0) = 3. As \u03c0 is greater than 3 and less than 4, the correct order is Z, X, Y."
+    "explanation": "Recall that C = 2\u03c0r and A = \u03c0r\u00b2. Using these formulas we get that the radius of Y is 8\u03c0 \u00f7 (2\u03c0) = 4. We also get that the radius of Z is \u221a(9\u03c0 \u00f7 \u03c0) = 3. As \u03c0 is greater than 3 and less than 4, the correct order is Z, X, Y. Thus, the answer is B."
   },
   {
     "id": 8,
-    "type": "Data Interpretation & Percentage",
+    "type": "Data Analysis & Percent",
     "question": "The table shows some of the results of a survey by radio station KAMC. What percentage of the males surveyed listen to the station? Give your answer without the percent sign.",
+    "image": "data/images/set_2006_images/amc8_2008_problem_8.png",
+    "image_alt": "A survey results table showing: Total surveyed 200, Females 96, Males 104; Male listeners 78, Male non-listeners 26.",
     "options": [
       "39",
       "48",
@@ -125,12 +141,14 @@
     "answer": 4,
     "hint": "Use the totals to fill in the number of males surveyed.",
     "big_hint": "Find the male listeners by subtracting the male non-listeners from the male total.",
-    "explanation": "The total number of males surveyed is 200 - 96 = 104. Of those males, 26 do not listen, so 104 - 26 = 78 males listen. The desired percentage is (78/104) \u00b7 100% = 75%."
+    "explanation": "The total number of males surveyed is the total number surveyed minus the number of females surveyed: 200 \u2212 96 = 104. Of those males, 26 do not listen, so 104 \u2212 26 = 78 males listen. The desired percentage is 100 \u00d7 78/104% = 75%. Thus, E is the correct answer."
   },
   {
     "id": 9,
-    "type": "Telescoping Product",
-    "question": "What is the product of 3/2 \u00d7 4/3 \u00d7 5/4 \u00d7 ... \u00d7 2006/2005?",
+    "type": "Algebra & Telescoping Products",
+    "question": "What is the product of 2/3 \u00d7 3/4 \u00d7 4/5 \u00d7 \u22ef \u00d7 2005/2006?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "1002",
@@ -141,28 +159,52 @@
     "answer": 2,
     "hint": "Most adjacent numerators and denominators cancel.",
     "big_hint": "After cancellation, only the first denominator and the last numerator remain.",
-    "explanation": "Note that the numerator of every fraction cancels with the denominator of the following fraction. This leaves two numbers: 2006/2 = 1003."
+    "explanation": "Note that the numerator of every fraction cancels with the denominator of the following fraction. This leaves two numbers: 2005/2 = 1003. Thus, C is the correct answer."
   },
   {
     "id": 10,
-    "type": "Coordinate Geometry & Factors",
-    "question": "Jorge's teacher asks him to plot all the ordered pairs (w,l) of positive integers for which w is the width and l is the length of a rectangle with area 12. What should his graph look like?",
+    "type": "Graphs & Coordinate Geometry",
+    "question": "Jorge's teacher asks him to plot all the ordered pairs (w, l) of positive integers for which w is the width and l is the length of a rectangle with area 12. What should his graph look like?",
+    "image": "data/images/set_2006_images/amc8_2006_problem_10.png",
+    "image_alt": "Five scatter plot options (A through E) showing different patterns of points on a coordinate plane with positive integer coordinates.",
     "options": [
-      "(1,12), (2,6), (3,4), (4,3), (6,2), (12,1)",
-      "(1,12), (2,6), (3,4), (4,3), (6,2), (12,1) in increasing order",
-      "Only points on a curve",
-      "All integer points in a region",
-      "Points forming a line"
+      {
+        "text": "A",
+        "image": "data/images/set_2006_images/amc8_2006_problem_10_option_a.png",
+        "image_alt": "Option A: six points forming a decreasing hyperbola-like pattern"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2006_images/amc8_2006_problem_10_option_b.png",
+        "image_alt": "Option B: points forming a linear pattern"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2006_images/amc8_2006_problem_10_option_c.png",
+        "image_alt": "Option C: points forming an increasing pattern"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2006_images/amc8_2006_problem_10_option_d.png",
+        "image_alt": "Option D: points scattered randomly"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2006_images/amc8_2006_problem_10_option_e.png",
+        "image_alt": "Option E: points forming a different pattern"
+      }
     ],
     "answer": 0,
     "hint": "List the positive integer factor pairs of 12.",
-    "big_hint": "Remember that (w,l) and (l,w) are different plotted points when the factors differ.",
-    "explanation": "The positive integer factor pairs (w,l) with wl = 12 are (1,12), (2,6), (3,4), (4,3), (6,2), and (12,1). These points form a decreasing set of six points."
+    "big_hint": "Remember that (w, l) and (l, w) are different plotted points when the factors differ.",
+    "explanation": "The positive integer factor pairs (w, l) with wl = 12 are (1, 12), (2, 6), (3, 4), (4, 3), (6, 2), (12, 1). These points form a decreasing set of six points, and only graph A matches them. Thus, A is the correct answer."
   },
   {
     "id": 11,
-    "type": "Digits & Perfect Squares",
+    "type": "Number Theory & Counting",
     "question": "How many two-digit numbers have digits whose sum is a perfect square?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "13",
       "16",
@@ -173,12 +215,14 @@
     "answer": 2,
     "hint": "The largest possible digit sum is 18.",
     "big_hint": "Count the two-digit numbers whose digit sums are 1, 4, 9, and 16.",
-    "explanation": "There is 1 number whose digit sum is 1: 10. There are 4 numbers whose digit sum is 4: 13, 22, 31, and 40. There are 9 numbers whose digit sum is 9: 18, 27, 36, 45, 54, 63, 72, 81, and 90. There are 3 numbers whose digit sum is 16: 79, 88, and 97. Therefore, there are 1 + 4 + 9 + 3 = 17 numbers."
+    "explanation": "There is 1 number whose digit sum is 1: 10. There are 4 numbers whose digit sum is 4: 13, 22, 31, 40. There are 9 numbers whose digit sum is 9: 18, 27, 36, 45, 54, 63, 72, 81, 90. There are 3 numbers whose digit sum is 16: 79, 88, 97. Therefore, there are 17 numbers that satisfy the problem statement. Thus, C is the correct answer."
   },
   {
     "id": 12,
-    "type": "Weighted Average & Percentage",
+    "type": "Weighted Averages & Percent",
     "question": "Antonette gets 70% on a 10-problem test, 80% on a 20-problem test and 90% on a 30-problem test. If the three tests are combined into one 60-problem test, what percent is her overall score, rounded to the nearest whole percent? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "40",
       "77",
@@ -189,12 +233,14 @@
     "answer": 3,
     "hint": "Convert each test percentage into a number of correct answers.",
     "big_hint": "This is a weighted average by number of problems, not a plain average of the three percentages.",
-    "explanation": "Antonette got 0.7\u00b710 = 7 questions right on the first test. Similarly, she got 0.8\u00b720 = 16 and 0.9\u00b730 = 27 problems right on her second and third tests. Adding these up yields 50 correct questions. Her score on the combined test would have been 100\u00b7(50/60) = 83\u2153%, closest to 83%."
+    "explanation": "Antonette got 0.7 \u00d7 10 = 7 questions right on the first test. Similarly, she got 0.8 \u00d7 20 = 16 and 0.9 \u00d7 30 = 27 problems right on her second and third tests. Adding these up yields 50 correct questions. Her score on the combined test would have been 100 \u00d7 50/60%, closest to 83%. Thus, D is the correct answer."
   },
   {
     "id": 13,
-    "type": "Distance Rate and Time",
-    "question": "Cassie leaves Escanaba at 8:30 AM heading for Marquette on her bike. She bikes at a uniform rate of 12 miles per hour. Brian leaves Marquette at 9:00 AM heading for Escanaba on his bike. He bikes at a uniform rate of 16 miles per hour. They both bike on the same 62-mile route between Escanaba and Marquette. At what time in the morning do they meet?",
+    "type": "Rates & Meeting Problems",
+    "question": "Cassie leaves Escanaba at 8:30 AM heading for Marquette on her bike. She bikes at a uniform rate of 12 miles per hour. Brian leaves Marquette at 9:00 AM heading for Escanaba on his bike. He bikes at a uniform rate of 16 miles per hour. They both bike on the same 62-mile route between Escanaba and Marquette. At what time in the morning do they meet? Use a colon between the hour and the two-digit minute. Omit a.m.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10:00",
       "10:15",
@@ -205,12 +251,14 @@
     "answer": 3,
     "hint": "First account for Cassie's half-hour head start.",
     "big_hint": "After Brian starts, the distance between them closes at the sum of their speeds.",
-    "explanation": "By the time Brian starts biking, Cassie has already traveled (1/2)\u00b712 = 6 miles. This means that Cassie and Brian are then 62 - 6 = 56 miles apart. Together, they close the distance at 12 + 16 = 28 miles per hour. This means that they meet 56 \u00f7 28 = 2 hours after 9:00 AM, which is 11:00 AM."
+    "explanation": "By the time Brian starts biking, Cassie has already traveled \u00bd \u00d7 12 = 6 miles. This means that Cassie and Brian are then 62 \u2212 6 = 56 miles apart. Together, they close the distance at 12 + 16 = 28 miles per hour. This means that they meet 56 \u00f7 28 = 2 hours after 9:00 AM. This means that they meet at 11:00 AM. Thus, D is the correct answer."
   },
   {
     "id": 14,
-    "type": "Rate & Distributive Property",
-    "question": "The students in Mrs. Reed's English class are reading the same 760-page novel. Alice reads a page in 20 seconds, Bob reads a page in 45 seconds and Chandra reads a page in 30 seconds. If Bob and Chandra both read the whole book, Bob will spend how many more seconds reading than Chandra?",
+    "type": "Rates & Word Problems",
+    "question": "The students in Mrs. Reed's English class are reading the same 760-page novel. Three friends, Alice, Bob and Chandra, are in the class. Alice reads a page in 20 seconds, Bob reads a page in 45 seconds and Chandra reads a page in 30 seconds. If Bob and Chandra both read the whole book, Bob will spend how many more seconds reading than Chandra?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7,600",
       "11,400",
@@ -221,12 +269,14 @@
     "answer": 1,
     "hint": "Compare Bob and Chandra by seconds per page.",
     "big_hint": "Bob takes the same extra number of seconds on each of the 760 pages.",
-    "explanation": "Bob will take 760\u00b745 seconds to read the book, and Chandra will take 760\u00b730 seconds. The difference is 760(45 - 30) = 760\u00b715 = 11,400 seconds."
+    "explanation": "Bob will take 760 \u00d7 45 seconds to read the book, and Chandra will take 760 \u00d7 30 seconds. The difference between the time they spent reading is 760 \u00d7 45 \u2212 760 \u00d7 30 = 760(45 \u2212 30) = 760 \u00d7 15 = 11,400 seconds. Thus, B is the correct answer."
   },
   {
     "id": 15,
-    "type": "Ratio & Linear Equation",
-    "question": "Chandra and Bob decide to 'team read' the novel. Chandra will read from page 1 to a certain page and Bob will read from the next page through page 760, finishing the book. When they are through they will tell each other about the part they read. What is the last page that Chandra should read so that she and Bob spend the same amount of time reading the novel?",
+    "type": "Algebra & Rates",
+    "question": "Chandra and Bob, who each have a copy of the book, decide that they can save time by 'team reading' the novel. In this scheme, Chandra will read from page 1 to a certain page and Bob will read from the next page through page 760, finishing the book. When they are through they will tell each other about the part they read. What is the last page that Chandra should read so that she and Bob spend the same amount of time reading the novel?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "425",
       "444",
@@ -237,12 +287,14 @@
     "answer": 2,
     "hint": "Let x be the number of pages Chandra reads.",
     "big_hint": "Set Chandra's time for x pages equal to Bob's time for the remaining pages.",
-    "explanation": "Let x be the number of pages that Chandra will read. Then Bob will read 760 - x pages. For them to read for the same amount of time: 30x = 45(760 - x), so 75x = 45\u00b7760, giving x = 456."
+    "explanation": "Let x be the number of pages that Chandra will read. Then Bob will read 760 \u2212 x pages. For them to read for the same amount of time, 30x = 45(760 \u2212 x). Thus 30x = 45 \u00d7 760 \u2212 45x, so 75x = 45 \u00d7 760, x = 3 \u00d7 760/5 = 3 \u00d7 152 = 456. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "Ratio & Proportion",
+    "type": "Ratios & Rates",
     "question": "Before Chandra and Bob start reading, Alice says she would like to team read with them. If they divide the book into three sections so that each reads for the same length of time, how many seconds will each have to read?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6400",
       "6600",
@@ -253,12 +305,14 @@
     "answer": 4,
     "hint": "Compare how many pages each person reads in the same amount of time.",
     "big_hint": "A common time such as 180 seconds makes all three page counts whole numbers.",
-    "explanation": "If all 3 individuals read the same amount of time, then the number of pages Bob, Chandra, and Alice will read will be in the ratio 4:6:9 respectively. This means that they will read 160, 240, and 360 pages respectively. Bob will take 45\u00b7160 = 7200 seconds to read his portion."
+    "explanation": "If all 3 individuals read the same amount of time, then the number of pages Bob, Chandra, and Alice will read will be in the ratio 3:4:6 respectively. This means that they will read 160, 240, 360 pages respectively. Since they all read for the same amount of time, we can just calculate how long it takes for Bob to read his portion. Bob will take 45 \u00d7 160 = 7200 seconds to read his portion. Thus, E is the correct answer."
   },
   {
     "id": 17,
     "type": "Probability & Parity",
-    "question": "Jeff rotates spinners P, Q and R and adds the resulting numbers. What is the probability that his sum is an odd number? Express your answer as a common fraction.",
+    "question": "Jeff rotates spinners P, Q, and R and adds the resulting numbers. What is the probability that his sum is an odd number? Express your answer as a common fraction.",
+    "image": "data/images/set_2006_images/amc8_2006_problem_17.png",
+    "image_alt": "Three circular spinners: P has three equal sectors labeled with even numbers, Q has three equal sectors labeled with odd numbers, and R has three equal sectors with mixed odd and even numbers.",
     "options": [
       "1/4",
       "1/3",
@@ -269,12 +323,14 @@
     "answer": 1,
     "hint": "Track only odd and even values, not the exact sums.",
     "big_hint": "Spinner Q always gives an even number, and spinner R always gives an odd number.",
-    "explanation": "Spinner Q always lands on an even number, so it does not change the parity of the total. Spinner R always lands on an odd number. For the full sum to be odd, the number from spinner P must be even. Only one of the three equal sectors of spinner P contains an even number. Therefore the probability is 1/3."
+    "explanation": "Spinner Q always lands on an even number, so it does not change the parity of the total. Spinner R always lands on an odd number. For the full sum to be odd, the number from spinner P must be even. Only one of the three equal sectors of spinner P contains an even number. Therefore the probability is 1/3. Thus, B is the correct answer."
   },
   {
     "id": 18,
-    "type": "Cube Geometry & Surface Area",
+    "type": "Geometry & Surface Area",
     "question": "A cube with 3-inch edges is made using 27 cubes with 1-inch edges. Nineteen of the smaller cubes are white and eight are black. If the eight black cubes are placed at the corners of the larger cube, what fraction of the surface area of the larger cube is white? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/9",
       "1/4",
@@ -285,12 +341,14 @@
     "answer": 3,
     "hint": "Look at one face of the large cube.",
     "big_hint": "Each face has four corner unit squares from black corner cubes and five other unit squares.",
-    "explanation": "Since each face has the same black and white surface area, we can analyze what fraction of one side is white. On one side, there are 9 unit squares. 4 of them are black. This means that 5/9 of each face is white."
+    "explanation": "Since each face has the same black and white surface area, we can analyze what fraction of one side is white. On one side, there are 9 unit squares. 4 of them are black. This means that 5/9 of each face is white. Thus, D is the correct answer."
   },
   {
     "id": 19,
-    "type": "Congruence & Isosceles Triangle",
+    "type": "Geometry & Congruence",
     "question": "Triangle ABC is an isosceles triangle with AB = BC. Point D is the midpoint of both BC and AE, and CE is 11 units long. Triangle ABD is congruent to triangle ECD. What is the length of BD? Give your answer as a decimal.",
+    "image": "data/images/set_2006_images/amc8_2006_problem_19.png",
+    "image_alt": "An isosceles triangle ABC with AB = BC, point D as midpoint of BC, and point E such that CE = 11. Triangles ABD and ECD are congruent.",
     "options": [
       "4",
       "4.5",
@@ -299,14 +357,16 @@
       "6"
     ],
     "answer": 3,
-    "hint": "Use the congruent triangles to relate EC and AB.",
+    "hint": "Use the congruent triangles to relate AB and EC.",
     "big_hint": "Then use AB = BC and the fact that D is the midpoint of BC.",
-    "explanation": "By the congruency condition, we know that AB = EC = 11. Also from the isosceles condition, we know that BC = AB = 11. Since D is the midpoint of BC, we know that BD = BC \u00f7 2 = 5.5."
+    "explanation": "By the congruency condition, we know that AB = EC = 11. Also from the isosceles condition, we know that BC = AB = 11. Since D is the midpoint of BC, we know that BD = BC \u00f7 2 = 5.5. Thus, D is the correct answer."
   },
   {
     "id": 20,
-    "type": "Combinations & Counting",
+    "type": "Combinatorics & Logic",
     "question": "A singles tournament had six players. Each player played every other player only once, with no ties. If Helen won 4 games, Ines won 3 games, Janet won 2 games, Kendra won 2 games and Lara won 2 games, how many games did Monica win?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -317,12 +377,14 @@
     "answer": 2,
     "hint": "Count how many games are played in a six-player round robin.",
     "big_hint": "Every game has exactly one winner, so total wins equal total games.",
-    "explanation": "In every match, there was exactly one winner. There are 6\u00b75\u00f72 = 15 games and therefore 15 wins. There are already 4 + 3 + 2 + 2 + 2 = 13 wins accounted for, so Monica won 15 - 13 = 2 games."
+    "explanation": "In every match, there was exactly one winner. There are 6 \u00d7 5 \u00f7 2 = 15 games and therefore 15 wins. There are already 4 + 3 + 2 + 2 + 2 = 13 wins accounted for, so Monica won 15 \u2212 13 = 2 games. Thus, C is the correct answer."
   },
   {
     "id": 21,
-    "type": "Volume & Rectangular Prism",
+    "type": "Volume & Displacement",
     "question": "An aquarium has a rectangular base that measures 100 cm by 40 cm and has a height of 50 cm. The aquarium is filled with water to a depth of 37 cm. A rock with volume 1000 cm\u00b3 is then placed in the aquarium and completely submerged. By how many centimeters does the water level rise? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0.25",
       "0.5",
@@ -333,12 +395,14 @@
     "answer": 0,
     "hint": "A submerged object raises the water by its own volume.",
     "big_hint": "Divide the rock's volume by the base area of the aquarium.",
-    "explanation": "The base area of the aquarium is 100\u00b740 = 4000 cm\u00b2. The submerged rock displaces 1000 cm\u00b3 of water, so the water level rises by 1000 \u00f7 4000 = 0.25 cm."
+    "explanation": "The base area of the aquarium is 100 \u00d7 40 = 4000 cm\u00b2. The submerged rock displaces 1000 cm\u00b3 of water, so the water level rises by 1000 \u00f7 4000 = 0.25 cm. Thus, A is the correct answer."
   },
   {
     "id": 22,
-    "type": "Optimization",
+    "type": "Algebra & Optimization",
     "question": "Three different one-digit positive integers are placed in the bottom row of cells. Numbers in adjacent cells are added and the sum is placed in the cell above them. In the second row, continue the same process to obtain a number in the top cell. What is the difference between the largest and smallest numbers possible in the top cell?",
+    "image": "data/images/set_2006_images/amc8_2006_problem_22.png",
+    "image_alt": "A number pyramid with three cells in the bottom row, two cells in the middle row (each the sum of adjacent bottom cells), and one cell at the top (the sum of the two middle cells).",
     "options": [
       "16",
       "24",
@@ -349,12 +413,14 @@
     "answer": 3,
     "hint": "Write the three bottom entries as a, b, and c.",
     "big_hint": "The middle bottom entry is counted twice in the top number.",
-    "explanation": "If the lower cells contain a, b, and c, the middle row will have a+b and b+c. This means that the top row will have a + 2b + c. To minimize this, put b = 1 in the middle and 2 and 3 in the outer cells. This yields a top number of 7. To maximize it, put b = 9 in the middle and 7 and 8 in the outer cells. This yields a top number of 33. The desired difference is 33 - 7 = 26."
+    "explanation": "If the lower cells contain a, b, c, the middle row will have a+b and b+c. This means that the top row will have a+2b+c. To minimize this, put b = 1 in the middle and 2 and 3 in the outer cells. This yields a top number of 7. To maximize it, put b = 9 in the middle and 7 and 8 in the outer cells. This yields a top number of 33. The desired difference is 33 \u2212 7 = 26. Thus, D is the correct answer."
   },
   {
     "id": 23,
-    "type": "Modular Arithmetic",
+    "type": "Number Theory & Remainders",
     "question": "A box contains gold coins. If the coins are equally divided among six people, four coins are left over. If the coins are equally divided among five people, three coins are left over. If the box holds the smallest number of coins that meets these two conditions, how many coins are left when equally divided among seven people?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -365,12 +431,14 @@
     "answer": 0,
     "hint": "List small numbers that leave remainder 4 when divided by 6.",
     "big_hint": "Equivalently, adding two coins would make the number divisible by both 5 and 6.",
-    "explanation": "The positive integers that leave a remainder of 4 when divided by 6 are 4, 10, 16, 22, 28, 34, 40, ... The positive integers that leave a remainder of 3 when divided by 5 are 3, 8, 13, 18, 23, 28, 33, ... From this, we can see that the smallest number of coins that work is 28. This leaves a remainder of 0 when divided by 7."
+    "explanation": "The positive integers that leave a remainder of 4 when divided by 6 are 4, 10, 16, 22, 28, 34, 40, \u22ef. The positive integers that leave a remainder of 3 when divided by 5 are 3, 8, 13, 18, 23, 28, 33, \u22ef. From this, we can see that the smallest number of coins that work is 28. This leaves a remainder of 0 when divided by 7. Thus, A is the correct answer."
   },
   {
     "id": 24,
-    "type": "Cryptarithm & Place Value",
-    "question": "In the multiplication problem below A, B, C, D are different digits. What is A + B?\n   ABA\n\u00d7  CD\n-----\n  CDCD",
+    "type": "Cryptarithm & Logic",
+    "question": "In the multiplication problem below, A, B, C, D are different digits. What is A + B?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -379,14 +447,16 @@
       "9"
     ],
     "answer": 0,
-    "hint": "Write CDCD as 100\u00b7CD + CD.",
-    "big_hint": "Since CDCD is nonzero, divide the equation by the two-digit number CDCD.",
-    "explanation": "Note that CDCD = 101\u00b7CD. This forces ABA = 101. Then A = 1, B = 0, and A + B = 1."
+    "hint": "Write CDCD as 100 \u00d7 CD + CD.",
+    "big_hint": "Since CD is nonzero, divide the equation by the two-digit number CD.",
+    "explanation": "Note that CDCD = 100 \u00d7 CD + CD = 101 \u00d7 CD. This forces ABA = 101. A = 1, B = 0, A + B = 1. Thus, A is the correct answer."
   },
   {
     "id": 25,
-    "type": "Prime Numbers & Parity",
+    "type": "Logic & Number Theory",
     "question": "Barry wrote 6 different numbers, one on each side of 3 cards, and laid the cards on a table, as shown. The sums of the two numbers on each of the three cards are equal. The three numbers on the hidden sides are prime numbers. What is the average of the hidden prime numbers?",
+    "image": "data/images/set_2006_images/amc8_2006_problem_25.png",
+    "image_alt": "Three cards laid on a table showing visible numbers 44, 38, and 59 on their top sides, with hidden prime numbers on the bottom sides.",
     "options": [
       "13",
       "14",
@@ -397,6 +467,6 @@
     "answer": 1,
     "hint": "The common card sum must have the same parity for all three visible numbers.",
     "big_hint": "Use the fact that 2 is the only even prime.",
-    "explanation": "The common sum must be odd. If the common sum were even, then the hidden numbers behind 44 and 38 would both have to be even primes, but there is only one even prime. So the prime hidden behind the odd visible number 59 must be 2, making the common sum 59 + 2 = 61. The other two hidden primes are 61 - 44 = 17 and 61 - 38 = 23. The average of the hidden primes is (2 + 17 + 23)/3 = 14."
+    "explanation": "The common sum must be odd. If the common sum were even, then the hidden numbers behind 44 and 38 would both have to be even primes, but there is only one even prime. So the prime hidden behind the odd visible number 59 must be 2, making the common sum 59 + 2 = 61. The other two hidden primes are 61 \u2212 44 = 17 and 61 \u2212 38 = 23. The average of the hidden primes is (2 + 17 + 23)/3 = 14. Thus, B is the correct answer."
   }
 ]

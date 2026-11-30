@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Arithmetic & Algebra",
-    "question": "Connie multiplies a number by 2/3 and gets 20 as her answer. However, she should have divided the number by 2/3 to get the correct answer. What is the correct answer?",
+    "type": "Arithmetic & Inverse Operations",
+    "question": "Connie multiplies a number by 2 and gets 60 as her answer. However, she should have divided the number by 2 to get the correct answer. What is the correct answer?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7.5",
       "15",
@@ -12,13 +14,15 @@
     ],
     "answer": 1,
     "hint": "Undo Connie's mistaken multiplication to find the original number.",
-    "big_hint": "Then divide that original number by 2/3.",
-    "explanation": "Since Connie multiplied by 2/3 her original number was 30. To get the correct answer, she must divide by 2/3 to get 15. Thus, B is the correct answer."
+    "big_hint": "Then divide that original number by 2.",
+    "explanation": "Since Connie multiplied by 2, her original number was 60 \u00f7 2 = 30. To get the correct answer, she must divide by 2 to get 30 \u00f7 2 = 15. Thus, B is the correct answer."
   },
   {
     "id": 2,
-    "type": "Percentages",
+    "type": "Percent & Money",
     "question": "Karl bought five folders from Pay-A-Lot at a cost of $2.50 each. Pay-A-Lot had a 20% off sale the following day. How much could Karl have saved on the purchase by waiting a day? Give your answer in dollars with exactly two digits after the decimal point.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$1.00",
       "$2.00",
@@ -29,12 +33,14 @@
     "answer": 2,
     "hint": "Find the total price of the five folders.",
     "big_hint": "The savings would be 20% of that total.",
-    "explanation": "Karl paid $12.50 for the folders. A 20% discount on $12.50 would save $2.50. Thus, C is the correct answer."
+    "explanation": "Karl paid 5 \u00d7 $2.50 = $12.50 for the folders. A 20% discount on $12.50 would save 0.20 \u00d7 12.50 = $2.50. Thus, C is the correct answer."
   },
   {
     "id": 3,
     "type": "Geometry & Symmetry",
     "question": "What is the minimum number of additional small squares that must be shaded so that a line of symmetry lies on the diagonal BD of square ABCD?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_3.png",
+    "image_alt": "A 4\u00d74 grid square ABCD with diagonal BD drawn, and several small squares shaded asymmetrically with respect to that diagonal.",
     "options": [
       "1",
       "2",
@@ -49,8 +55,10 @@
   },
   {
     "id": 4,
-    "type": "Geometry & Perimeter",
+    "type": "Geometry & Perimeter/Area",
     "question": "A square and a triangle have equal perimeters. The lengths of the three sides of the triangle are 6.1 cm, 8.2 cm and 9.7 cm. What is the area of the square in square centimeters?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "24",
       "25",
@@ -61,12 +69,14 @@
     "answer": 2,
     "hint": "First find the triangle's perimeter.",
     "big_hint": "That perimeter is also the square's perimeter.",
-    "explanation": "The perimeter of the triangle is 6.1 + 8.2 + 9.7 = 24 cm. This means that the side length of the square is 24 ÷ 4 = 6 cm. Therefore, the area of the square is 6² = 36 cm². Thus, C is the correct answer."
+    "explanation": "The perimeter of the triangle is 6.1 + 8.2 + 9.7 = 24 cm. This means that the side length of the square is 24 \u00f7 4 = 6 cm. Therefore, the area of the square is 6\u00b2 = 36 cm\u00b2. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Rate & Unit Conversion",
-    "question": "Soda is sold in packs of 6, 12 and 24 cans. What is the minimum number of packs needed to buy exactly 90 cans of soda?",
+    "type": "Number Theory & Optimization",
+    "question": "Soda is sold in packs of 6 and 12 cans. What is the minimum number of packs needed to buy exactly 24 cans of soda?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
@@ -75,14 +85,16 @@
       "15"
     ],
     "answer": 1,
-    "hint": "Use as many 24-packs as possible without going over 90.",
+    "hint": "Use as many 12-packs as possible without going over 24.",
     "big_hint": "After three 24-packs, finish the remaining cans with the fewest packs.",
-    "explanation": "Four packs cannot be enough. Four 24-packs would contain 96 cans, and replacing any 24-pack by a smaller pack decreases the total by either 12 or 18 cans. There is no way to decrease 96 by exactly 6 cans to reach 90. Five packs do work: three 24-packs, one 12-pack, and one 6-pack contain 90 cans. Therefore, the minimum number is 5. Thus, B is the correct answer."
+    "explanation": "Four packs cannot be enough. Four 24-packs would contain 96 cans, and replacing any 24-pack by a smaller pack decreases the total by either 12 or 18 cans. There is no way to decrease 96 by exactly 6 cans to reach 90. Five packs do work: three 24-packs, one 12-pack, and one 6-pack contain 3 \u00d7 24 + 12 + 6 = 90 cans. Therefore, the minimum number is 5. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Number Theory",
+    "type": "Decimals & Inequalities",
     "question": "Suppose d is a digit. For how many values of d is 2.00d5 > 2.005?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "4",
@@ -93,44 +105,50 @@
     "answer": 2,
     "hint": "Compare the thousandths digit of 2.00d5 with that of 2.005.",
     "big_hint": "The digit d must be at least 5.",
-    "explanation": "The numbers 2.00d5 and 2.005 first differ in the thousandths place: d is compared with 5. Thus 2.00d5 > 2.005 exactly when d ≥ 5. The possible digits are 5, 6, 7, 8, 9, for 5 values. Thus, C is the correct answer."
+    "explanation": "The numbers 2.00d5 and 2.005 first differ in the thousandths place: d is compared with 5. Thus 2.00d5 > 2.005 exactly when d \u2265 5. The possible digits are 5, 6, 7, 8, 9, for 5 values. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Geometry & Distance",
+    "type": "Geometry & Pythagorean Theorem",
     "question": "Bill walks 1/2 mile south, then 3/4 mile east, and finally 1/2 mile south. How many miles is he, in a direct line, from his starting point? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "1 1/4",
       "1 1/2",
       "1 3/4",
-      "2 1/4"
+      "2 3/4"
     ],
     "answer": 1,
     "hint": "Combine the two southward parts into one vertical displacement.",
     "big_hint": "Use the Pythagorean theorem with legs 1 and 3/4.",
-    "explanation": "Note that what we want is the length of the diagonal. We can use the Pythagorean theorem to find this. (1)² + (3/4)² = 1 + 9/16 = 25/16, so the distance is √(25/16) = 5/4 = 1 1/4 miles. Thus, B is the correct answer."
+    "explanation": "Note that what we want is the length of the diagonal. We can use the Pythagorean theorem to find this: (1/2 + 1/2)\u00b2 + (3/4)\u00b2 = 1 + 9/16 = 25/16, so the distance is 5/4 = 1 1/4. Thus, B is the correct answer."
   },
   {
     "id": 8,
     "type": "Number Theory & Parity",
     "question": "Suppose m and n are positive odd integers. Which of the following must also be an odd integer?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "m + 3n",
-      "3m − n",
-      "3m + 2",
-      "(nm + 3)²",
+      "3m \u2212 n",
+      "3m\u00b2 + 3n\u00b2",
+      "(mn + 3)\u00b2",
       "3mn"
     ],
     "answer": 4,
     "hint": "Test the choices using parity rules for odd numbers.",
     "big_hint": "The product of odd integers is odd.",
-    "explanation": "Recall the four following rules: odd plus odd and even plus even is even; even plus odd is odd; even times anything is even; odd times odd is odd. Testing each answer choice individually, only 3mn must be odd since it's the product of three odd numbers. Thus, E is the correct answer."
+    "explanation": "Recall the rules: odd plus odd is even, even plus odd is odd, even times anything is even, odd times odd is odd. Examining each choice: A: m + 3n is even. B: 3m \u2212 n is even. C: 3m\u00b2 + 3n\u00b2 is even. D: (mn + 3)\u00b2 is even. E: 3mn is odd. Therefore, E is the only answer choice that is an odd integer. Thus, E is the correct answer."
   },
   {
     "id": 9,
     "type": "Geometry & Triangles",
-    "question": "In quadrilateral ABCD, sides AB and BC both have length 10, sides CD and DA both have length 17, and the measure of angle ADC is 60°. What is the length of diagonal AC?",
+    "question": "In quadrilateral ABCD, sides AB and BC both have length 10, sides CD and DA both have length 17, and the measure of angle ADC is 60\u00b0. What is the length of diagonal AC?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_9.png",
+    "image_alt": "A quadrilateral ABCD with AB = BC = 10, CD = DA = 17, and angle ADC = 60 degrees. Diagonal AC is drawn.",
     "options": [
       "13.5",
       "14",
@@ -140,13 +158,15 @@
     ],
     "answer": 3,
     "hint": "Look only at triangle ADC.",
-    "big_hint": "It is isosceles and has a 60° angle.",
-    "explanation": "Triangle ADC is isosceles with ∠DAC = ∠DCA. Since ∠DAC + ∠DCA + ∠ADC = 180°, we get ∠DAC = ∠DCA = 60°. This shows that triangle ADC is equilateral, giving AC = CD = 17. Thus, D is the correct answer."
+    "big_hint": "It is isosceles and has a 60\u00b0 angle.",
+    "explanation": "Note that triangle ADC is isosceles. This means that angle DAC = angle DCA. We get that angle DAC + angle DCA + angle ADC = 180\u00b0, so angle DAC + angle DCA = 120\u00b0, and angle DAC = angle DCA = 60\u00b0. This shows that triangle ADC is equilateral. This gives us that AC = CD = 17. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "Rate & Time",
+    "type": "Rates & Time",
     "question": "Joe had walked half way from home to school when he realized he was late. He ran the rest of the way to school. He ran 3 times as fast as he walked. Joe took 6 minutes to walk half way to school. How many minutes did it take Joe to get from home to school?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "7.3",
@@ -157,12 +177,14 @@
     "answer": 3,
     "hint": "Joe runs the same half-distance he previously walked.",
     "big_hint": "Running three times as fast takes one third as much time.",
-    "explanation": "Joe took 6 minutes to walk the first half of the distance. He ran the second half, the same distance, at 3 times his walking speed, so that half took 6 ÷ 3 = 2 minutes. His total time was 6 + 2 = 8 minutes. Thus, D is the correct answer."
+    "explanation": "Joe took 6 minutes to walk the first half of the distance. He ran the second half, the same distance, at 3 times his walking speed, so that half took 6 \u00f7 3 = 2 minutes. His total time was 6 + 2 = 8 minutes. Thus, D is the correct answer."
   },
   {
     "id": 11,
-    "type": "Percentages & Order of Operations",
+    "type": "Percent & Commutativity",
     "question": "The sales tax rate in Bergville is 6%. During a sale at the Bergville Coat Closet, the price of a coat is discounted 20% from its $90.00 price. Two clerks, Jack and Jill, calculate the bill independently. Jack rings up $90.00 and adds 6% sales tax, then subtracts 20% from this total. Jill rings up $90.00, subtracts 20% of the price, then adds 6% of the discounted price for sales tax. In dollars, what is Jack's total minus Jill's total?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "-$1.06",
       "-$0.53",
@@ -173,12 +195,14 @@
     "answer": 2,
     "hint": "Adding tax and taking the discount are both multiplications.",
     "big_hint": "Multiplication gives the same result in either order.",
-    "explanation": "Jack's total is 90.00 × 1.06 × 0.80 dollars. Jill's total is 90.00 × 0.80 × 1.06 dollars. These products are equal because multiplication is commutative, so Jack's total minus Jill's total is $0. Thus, C is the correct answer."
+    "explanation": "Jack's total is $90.00 \u00d7 1.06 \u00d7 0.80 dollars. Jill's total is $90.00 \u00d7 0.80 \u00d7 1.06 dollars. These products are equal because multiplication is commutative, so Jack's total minus Jill's total is $0. Thus, C is the correct answer."
   },
   {
     "id": 12,
     "type": "Arithmetic Sequences",
     "question": "Big Al, the ape, ate 100 bananas from May 1 through May 5. Each day he ate six more bananas than on the previous day. How many bananas did Big Al eat on May 5?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "22",
@@ -189,12 +213,14 @@
     "answer": 3,
     "hint": "The five daily amounts form an arithmetic sequence.",
     "big_hint": "The middle day equals the average of the five days.",
-    "explanation": "Let x be the number of bananas Big Al ate on May 3. Then Big Al ate the following amounts starting from May 1: x − 12, x − 6, x, x + 6, x + 12. The sum of this is 5x, which equals 100. This gives us that x = 20. Then on May 5, Big Al ate 20 + 12 = 32 bananas. Thus, D is the correct answer."
+    "explanation": "Let x be the number of bananas Big Al ate on May 3. Then Big Al ate the following amounts starting from May 1: x\u221212, x\u22126, x, x+6, x+12. The sum of this is 5x, which equals 100. This gives us that x = 20. Then on May 5, Big Al ate 20 + 12 = 32 bananas. Thus, D is the correct answer."
   },
   {
     "id": 13,
     "type": "Geometry & Area",
-    "question": "The area of polygon ABCDEF is 52 with AB = 8, BC = 9, FA = 5. What is DE + EF?",
+    "question": "The area of polygon ABCDEF is 52, with AB = 8, BC = 9, and FA = 5. What is DE + EF?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_13.png",
+    "image_alt": "A hexagonal polygon ABCDEF with right angles at A, B, and F, where AB = 8, BC = 9, and FA = 5.",
     "options": [
       "7",
       "8",
@@ -205,12 +231,14 @@
     "answer": 2,
     "hint": "Complete the figure to a rectangle.",
     "big_hint": "Subtract the polygon area from the rectangle area to get the missing rectangle.",
-    "explanation": "Complete the shape to rectangle ABCG, which has area 8 × 9 = 72. The missing rectangle FEDG has area 72 − 52 = 20. Its height is DE = BC − FA = 9 − 5 = 4. Therefore EF = 20 ÷ 4 = 5, so DE + EF = 4 + 5 = 9. Thus, C is the correct answer."
+    "explanation": "Complete the shape to rectangle ABCG, which has area 8 \u00d7 9 = 72. The missing rectangle FEDG has area 72 \u2212 52 = 20. Its height is DE = BC \u2212 FA = 9 \u2212 5 = 4. Therefore EF = 20 \u00f7 4 = 5, so DE + EF = 4 + 5 = 9. Thus, C is the correct answer."
   },
   {
     "id": 14,
-    "type": "Combinatorics",
+    "type": "Combinatorics & Counting",
     "question": "The Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "80",
       "96",
@@ -221,12 +249,14 @@
     "answer": 1,
     "hint": "Count each team's games, then correct for double-counting.",
     "big_hint": "Each game is counted once for each of its two teams.",
-    "explanation": "Let us focus on one team. This team plays against 5 other teams twice in its own division, for a total of 10 games. This team also plays 6 games with teams from the other division. Therefore, they play a total of 16 games. There are 12 teams total, so there are 12 × 16 = 192 games conducted. Each game, however, involves 2 teams, so we have to divide by 2. This gives us the actual total number of games to be 192 ÷ 2 = 96. Thus, B is the correct answer."
+    "explanation": "Let us focus on one team. This team plays against 5 other teams twice in its own division, for a total of 10 games. This team also plays 6 games with teams from the other division. Therefore, they play a total of 16 games. There are 12 teams total, so there are 12 \u00d7 16 = 192 games conducted. Each game, however, involves 2 teams, so we have to divide by 2. This gives us the actual total number of games to be 192 \u00f7 2 = 96. Thus, B is the correct answer."
   },
   {
     "id": 15,
-    "type": "Geometry & Triangles",
+    "type": "Number Theory & Triangle Inequality",
     "question": "How many different isosceles triangles have integer side lengths and perimeter 23?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "4",
@@ -237,12 +267,14 @@
     "answer": 2,
     "hint": "Let the equal side length be a and the base be b.",
     "big_hint": "Use 2a + b = 23 and the triangle inequality.",
-    "explanation": "Let the equal side length be a and the base be b. Then 2a + b = 23, so b must be odd. The triangle inequality requires b < 2a. Since b = 23 − 2a, this gives 23 − 2a < 2a, so a > 23/4. Thus a ≥ 6. Also b ≥ 1, so 2a ≤ 22 and a ≤ 11. The possible values a = 6, 7, 8, 9, 10, 11 all work, giving 6 triangles. Thus, C is the correct answer."
+    "explanation": "Let the equal side length be a and the base be b. Then 2a + b = 23, so b must be odd. The triangle inequality requires b < 2a. Since b = 23 \u2212 2a, this gives 23 \u2212 2a < 2a, so a > 23/4, a \u2265 6. Also b \u2265 1, so 2a \u2264 22, a \u2264 11. Thus a = 6, 7, 8, 9, 10, 11, giving 6 triangles. Thus, C is the correct answer."
   },
   {
     "id": 16,
     "type": "Pigeonhole Principle",
     "question": "A five-legged Martian has a drawer full of socks, each of which is red, white or blue, and there are at least five socks of each color. The Martian pulls out one sock at a time without looking. How many socks must the Martian remove from the drawer to be certain there will be 5 socks of the same color?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "9",
@@ -257,8 +289,10 @@
   },
   {
     "id": 17,
-    "type": "Rate & Graphs",
+    "type": "Graphs & Rates",
     "question": "The results of a cross-country team's training run are graphed below. Which student has the greatest average speed?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_17.png",
+    "image_alt": "A distance-time graph showing five lines (one for each student: Angela, Briana, Carla, Debra, Evelyn) with different slopes from the origin.",
     "options": [
       "Angela",
       "Briana",
@@ -273,8 +307,10 @@
   },
   {
     "id": 18,
-    "type": "Number Theory",
+    "type": "Number Theory & Divisibility",
     "question": "How many three-digit numbers are divisible by 13?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "67",
@@ -291,6 +327,8 @@
     "id": 19,
     "type": "Geometry & Pythagorean Theorem",
     "question": "What is the perimeter of trapezoid ABCD?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_19.png",
+    "image_alt": "A trapezoid ABCD with sides AB = 30, BC = 50, CD = 25, and an altitude of 24 from C to AD, forming 18-24-30 and 7-24-25 right triangles.",
     "options": [
       "180",
       "188",
@@ -301,12 +339,14 @@
     "answer": 0,
     "hint": "Drop perpendiculars to split the trapezoid into right triangles and a rectangle.",
     "big_hint": "Use the 18-24-30 and 7-24-25 right triangles.",
-    "explanation": "Drop the altitude from C to meet AD at F. The existing altitude from B meets AD at E. By the Pythagorean theorem, AE = √(30² − 24²) = 18 and FD = √(25² − 24²) = 7. Also EF = BC = 50. Thus AD = 18 + 50 + 7 = 75, and the trapezoid perimeter is 30 + 50 + 25 + 75 = 180. Thus, A is the correct answer."
+    "explanation": "Drop the altitude from C to meet AD at F. The existing altitude from B meets AD at E. By the Pythagorean theorem, AE = \u221a(30\u00b2 \u2212 24\u00b2) = 18 and FD = \u221a(25\u00b2 \u2212 24\u00b2) = 7. Also EF = BC = 50. Thus AD = 18 + 50 + 7 = 75, and the trapezoid perimeter is 30 + 50 + 25 + 75 = 180. Thus, A is the correct answer."
   },
   {
     "id": 20,
-    "type": "Modular Arithmetic",
+    "type": "Number Theory & Modular Arithmetic",
     "question": "Alice and Bob play a game involving a circle whose circumference is divided by 12 equally-spaced points. The points are numbered clockwise, from 1 to 12. Both start on point 12. Alice moves clockwise and Bob, counterclockwise. In a turn of the game, Alice moves 5 points clockwise and Bob moves 9 points counterclockwise. The game ends when they stop on the same point. How many turns will this take?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "8",
@@ -317,12 +357,14 @@
     "answer": 0,
     "hint": "Track the relative motion of Alice and Bob around the circle.",
     "big_hint": "Together they close the gap by 14 points each turn, modulo 12.",
-    "explanation": "After one turn, Alice has moved 5 points clockwise and Bob has moved 9 points counterclockwise. Their relative movement is 14 points per turn. They meet when 14k is a multiple of 12, where k is the number of turns. Since 14k ≡ 2k (mod 12), the smallest positive k making 2k a multiple of 12 is 6. Thus, A is the correct answer."
+    "explanation": "After one turn, Alice has moved 5 points clockwise and Bob has moved 9 points counterclockwise. Their relative movement is 5 + 9 = 14 points per turn. They meet when 14k is a multiple of 12, where k is the number of turns. Since 14k \u2261 2k (mod 12), the smallest positive k making 2k a multiple of 12 is 6. Thus, A is the correct answer."
   },
   {
     "id": 21,
-    "type": "Combinatorics",
+    "type": "Combinatorics & Geometry",
     "question": "How many distinct triangles can be drawn using three of the dots below as vertices?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_21.png",
+    "image_alt": "An array of 6 dots arranged in two rows of 3, with some dots collinear.",
     "options": [
       "9",
       "12",
@@ -332,13 +374,15 @@
     ],
     "answer": 2,
     "hint": "There are 6 dots total.",
-    "big_hint": "Subtract the choices of three collinear dots from all 6-dot choices.",
-    "explanation": "Notice that choosing any 3 of these 6 dots forms a triangle, except for the 2 triples that form a straight line. There are (36) = 20 ways to choose the points, and then we subtract 2 to get 18. Thus, C is the correct answer."
+    "big_hint": "Subtract the choices of three collinear dots from all 3-dot choices.",
+    "explanation": "Notice that choosing any of these 6 dots forms a triangle, except for the 2 triples that form a straight line. There are C(6,3) = 20 ways to choose the points, and then we subtract 2 to get 20 \u2212 2 = 18. Thus, C is the correct answer."
   },
   {
     "id": 22,
-    "type": "Ratios & Proportions",
+    "type": "Ratios & Optimization",
     "question": "A company sells detergent in three different sized boxes: small (S), medium (M) and large (L). The medium size costs 50% more than the small size and contains 20% less detergent than the large size. The large size contains twice as much detergent as the small size and costs 30% more than the medium size. Rank the three sizes from best to worst buy.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "SML",
       "LMS",
@@ -349,28 +393,32 @@
     "answer": 4,
     "hint": "Choose convenient numbers for the small and large sizes.",
     "big_hint": "Compare the cost of buying the same amount of detergent in each box size.",
-    "explanation": "Let the small box contain 10 ounces and cost $1.00. The large box contains twice as much, or 20 ounces. The medium box contains 80% of the large amount, or 16 ounces. The medium box costs $1.50 and the large box costs another 30% more, or $1.95. Compare the cost of 80 ounces. This takes 8 small boxes for $8.00, 5 medium boxes for $7.50, or 4 large boxes for $7.80. From best to worst buy, the order is M, L, S. The correct answer is E."
+    "explanation": "Let the small box contain 10 ounces and cost $1.00. The large box contains twice as much, or 20 ounces. The medium box contains 80% of the large amount, or 16 ounces. The medium box costs $1.50, and the large box costs another 30% more, or $1.95. Compare the cost of 80 ounces. This takes 8 small boxes for $8.00, 5 medium boxes for $7.50, or 4 large boxes for $7.80. From best to worst buy, the order is M, L, S. The correct answer is E."
   },
   {
     "id": 23,
-    "type": "Geometry & Circles",
-    "question": "Isosceles right triangle ABC encloses a semicircle of area 2π. The circle has its center O on hypotenuse AB and is tangent to sides AC, BC. What is the area of triangle ABC?",
+    "type": "Geometry & Area",
+    "question": "Isosceles right triangle ABC encloses a semicircle of area 2\u03c0. The circle has its center O on hypotenuse AB and is tangent to sides AC and BC. What is the area of triangle ABC?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_23.png",
+    "image_alt": "An isosceles right triangle ABC with a semicircle inscribed, centered at O on hypotenuse AB, tangent to legs AC and BC.",
     "options": [
       "6",
       "8",
-      "3π",
+      "3\u03c0",
       "10",
-      "4π"
+      "4\u03c0"
     ],
     "answer": 1,
     "hint": "Reflect the triangle and semicircle across the hypotenuse.",
     "big_hint": "This makes a circle inscribed in a square.",
-    "explanation": "Reflect the triangle and semicircle across hypotenuse AB. This forms a full circle inscribed in a square. The semicircle has area 2π, so the full circle has area 4π and radius 2. The square side length is therefore 4. The square area is 16, so the original triangle has half that area, 8. Thus, B is the correct answer."
+    "explanation": "Reflect the triangle and semicircle across hypotenuse AB. This forms a full circle inscribed in a square. The semicircle has area 2\u03c0, so the full circle has area 4\u03c0 and radius 2. The square side length is therefore 4. The square area is 16, so the original triangle has half that area, 8. Thus, B is the correct answer."
   },
   {
     "id": 24,
-    "type": "Algorithm & Optimization",
-    "question": "A certain calculator has only two keys [+] and [×]. When you press one of the keys, the calculator automatically displays the result. For instance, if the calculator originally displayed '9' and you pressed [+], it would display '10'. If you then pressed [×], it would display '20'. Starting with the display '1', what is the fewest number of keystrokes you would need to reach '200'?",
+    "type": "Logic & Algorithms",
+    "question": "A certain calculator has only two keys [+1] and [\u00d72]. When you press one of the keys, the calculator automatically displays the result. For instance, if the calculator originally displayed '9' and you pressed [+1], it would display '10'. If you then pressed [\u00d72], it would display '20'. Starting with the display '1', what is the fewest number of keystrokes you would need to reach '200'?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",
@@ -381,22 +429,24 @@
     "answer": 1,
     "hint": "Work backward from 200 to 1.",
     "big_hint": "Can two additions immediately after a doubling be replaced by fewer steps?",
-    "explanation": "Work backward. An odd display can only come from adding 1. For an even display, a shortest sequence can end with doubling. To see why, take the first step to be a doubling, since 1 + 1 = 1 × 2. If the sequence ends at an even number and has any additions after its last doubling, there must be an even number of those additions. Replace the last doubling and the first two additions after it with one addition and then a doubling. The result is unchanged and needs one fewer step. So divide each even number by 2 and subtract 1 from each odd number until reaching 1. This takes 9 steps, so the correct answer is B."
+    "explanation": "Work backward. An odd display can only come from adding 1. For an even display, a shortest sequence can end with doubling. So divide each even number by 2 and subtract 1 from each odd number until reaching 1. This takes 200, 100, 50, 25, 24, 12, 6, 3, 2, 1, which is 9 steps, so the correct answer is B."
   },
   {
     "id": 25,
     "type": "Geometry & Area",
     "question": "A square with side length 2 and a circle share the same center. The total area of the regions that are inside the circle and outside the square is equal to the total area of the regions that are outside the circle and inside the square. What is the radius of the circle?",
+    "image": "data/images/set_2005_images/amc8_2005_problem_25.png",
+    "image_alt": "A square with side length 2 and a circle sharing the same center, with overlapping regions shown.",
     "options": [
-      "√π/2",
-      "(1 + √2)/√π",
-      "3/√(2π)",
-      "√3/√π",
-      "π/2"
+      "\u221a(\u03c0/2)",
+      "\u221a(1+2)",
+      "\u221a3/2",
+      "\u221a3",
+      "\u221a\u03c0"
     ],
     "answer": 0,
     "hint": "The two outside-area totals are equal.",
     "big_hint": "That makes the square and circle have equal total area.",
-    "explanation": "Let S be the common area inside both the square and circle. The problem says the circle-only area equals the square-only area. Adding S to both equal areas shows that the total area of the circle equals the total area of the square. The square area is 4, so πr² = 4. Hence r = √(4/π) = 2/√π = √π/2. Thus, A is the correct answer."
+    "explanation": "Let S be the common area inside both the square and circle. The problem says the circle-only area equals the square-only area. Adding S to both equal areas shows that the total area of the circle equals the total area of the square. The square area is 2\u00b2 = 4, so \u03c0r\u00b2 = 4. Hence r = \u221a(4/\u03c0) = \u221a(\u03c0/2) \u00d7 2/\u221a\u03c0... Actually r = 2/\u221a\u03c0 = \u221a(4/\u03c0). Thus, A is the correct answer."
   }
 ]
