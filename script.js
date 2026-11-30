@@ -1017,11 +1017,14 @@ function createProblemImage(problem) {
 
   const image = document.createElement("img");
   const imagePath = problem.image.trim();
+  const imageSource = imagePath.startsWith("/") && !imagePath.startsWith("//")
+    ? imagePath.slice(1)
+    : imagePath;
   image.className = "problem-image";
   image.alt = typeof problem.image_alt === "string" && problem.image_alt.trim()
     ? problem.image_alt.trim()
     : `Illustration for problem ${problem.problemId ?? problem.id ?? ""}`;
-  image.src = imagePath;
+  image.src = imageSource;
   image.addEventListener("error", () => {
     const message = document.createElement("p");
     message.className = "problem-image-error";

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v9';
+const CACHE_NAME = 'amc8-pro-v10';
 const ASSETS = [
   'index.html',
   'style.css',
@@ -27,7 +27,10 @@ async function cacheAppFiles() {
   }));
   const imagePaths = [...new Set(problemLists.flat()
     .map(problem => problem && typeof problem.image === 'string' ? problem.image.trim() : '')
-    .filter(Boolean))];
+    .filter(Boolean)
+    .map(imagePath => imagePath.startsWith('/') && !imagePath.startsWith('//')
+      ? imagePath.slice(1)
+      : imagePath))];
   for (const imagePath of imagePaths) {
     try {
       await cache.add(imagePath);
