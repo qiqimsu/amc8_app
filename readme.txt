@@ -22,6 +22,10 @@ rejects a selected set if any problem has no options or an invalid answer index.
 Problem entries may include optional "hint" and "big_hint" strings alongside
 "explanation". The quiz disables the corresponding button when a field is empty
 or absent.
+Problem entries may include an optional "image" string containing an
+app-relative image path (for example, "data/images/amc8_2023_problem_2.png")
+and an optional "image_alt" description. The image is shown in quiz, answer
+review, and saved test review; include the file in the app for offline use.
 Problem types are read from the selected sets. Type filters start selected and
 can be adjusted before starting a test.
 Problem-level filters group problems by ID: 1-10, 11-20, 21-25, and Other.

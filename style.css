@@ -525,6 +525,23 @@ button {
   margin: 18px 0;
 }
 
+.question-media:empty {
+  display: none;
+}
+
+.problem-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 460px;
+  margin: 16px auto;
+  object-fit: contain;
+}
+
+.problem-image-error {
+  color: var(--danger);
+}
+
 .options-list {
   display: grid;
   gap: 10px;

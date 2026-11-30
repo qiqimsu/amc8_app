@@ -3,6 +3,8 @@
     "id": 1,
     "type": "Arithmetic & Order of Operations",
     "question": "What is the value of the following expression? (8 × 4 + 2) − (8 + 4 × 2)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "6",
@@ -19,6 +21,8 @@
     "id": 2,
     "type": "Geometry & Spatial Reasoning",
     "question": "A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures?",
+    "image": "/data/images/amc8_2023_problem_2.svg",
+    "image_alt": "A square with two fold lines (horizontal and vertical midlines) and a red dashed diagonal cut line in the bottom-right quarter.",
     "options": [
       "A",
       "B",
@@ -34,7 +38,9 @@
   {
     "id": 3,
     "type": "Rate & Unit Conversion",
-    "question": "Wind chill is a measure of how cold people feel when exposed to wind outside. A good estimate for wind chill can be found using this calculation: W = T − 0.7 · S where W represents the wind chill, T represents air temperature measured in degrees Fahrenheit (°F), and S represents wind speed measured in miles per hour (mph). Suppose the air temperature is 36°F and the wind speed is 18 mph. Which of the following is closest to the approximate wind chill?",
+    "question": "Wind chill is a measure of how cold people feel when exposed to wind outside. A good estimate for wind chill can be found using this calculation: W = T − 0.7 · S, where W represents the wind chill, T represents air temperature measured in degrees Fahrenheit (°F), and S represents wind speed measured in miles per hour (mph). Suppose the air temperature is 36°F and the wind speed is 18 mph. Which of the following is closest to the approximate wind chill?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "18",
       "23",
@@ -51,6 +57,8 @@
     "id": 4,
     "type": "Number Theory & Patterns",
     "question": "The numbers from 1 to 49 are arranged in a spiral pattern on a square grid, beginning at the center. The first few numbers have been entered into the grid below. Consider the four numbers that will appear in the shaded squares, on the same diagonal as the number 7. How many of these four numbers are prime?",
+    "image": "/data/images/amc8_2023_problem_4.svg",
+    "image_alt": "A 7×7 grid with numbers arranged in a spiral pattern from the center. Four cells on the diagonal containing 7 are shaded gray.",
     "options": [
       "0",
       "1",
@@ -67,6 +75,8 @@
     "id": 5,
     "type": "Ratios & Proportions",
     "question": "A lake contains 250 trout, along with a variety of other fish. When a marine biologist catches and releases a sample of 180 fish from the lake, 30 are identified as trout. Assume that the ratio of trout to the total number of fish is the same in both the sample and the lake. How many fish are there in the lake?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1250",
       "1500",
@@ -83,6 +93,8 @@
     "id": 6,
     "type": "Exponents & Optimization",
     "question": "The digits 2, 0, 2, and 3 are placed in the expression below, one digit per box. What is the maximum possible value of the expression? □^□ · □^□",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "8",
@@ -99,6 +111,8 @@
     "id": 7,
     "type": "Coordinate Geometry",
     "question": "A rectangle, with sides parallel to the x-axis and y-axis, has opposite vertices located at (15, 3) and (16, 5). A line is drawn through points A(0, 0) and B(3, 1). Another line is drawn through points C(0, 10) and D(2, 9). How many points on the rectangle lie on at least one of the two lines?",
+    "image": "/data/images/amc8_2023_problem_7.svg",
+    "image_alt": "Coordinate plane with a blue rectangle from (15,3) to (16,5), a red line y=x/3, a green line y=10−x/2, and the intersection point (15,5) marked.",
     "options": [
       "0",
       "1",
@@ -115,6 +129,8 @@
     "id": 8,
     "type": "Logic & Deduction",
     "question": "Lola, Lolo, Tiya, and Tiyo participated in a ping pong tournament. Each player competed against each of the other three players exactly twice. Shown below are the win-loss records for the players. The numbers 1 and 0 represent a win or loss, respectively. For example, Lola won five matches and lost the fourth match. What was Tiyo's win-loss record?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "000101",
       "001001",
@@ -131,6 +147,8 @@
     "id": 9,
     "type": "Graphs & Data Interpretation",
     "question": "Malaika is skiing on a mountain. The graph below shows her elevation, in meters, above the base of the mountain as she skis along a trail. In total, how many seconds does she spend at an elevation between 4 and 7 meters?",
+    "image": "/data/images/amc8_2023_problem_9.svg",
+    "image_alt": "A line graph showing elevation (y-axis, 0-10m) versus time in seconds (x-axis, 0-14s). Dashed reference lines at 4m and 7m. The curve oscillates between these levels in three separate intervals.",
     "options": [
       "6",
       "8",
@@ -147,6 +165,8 @@
     "id": 10,
     "type": "Fractions & Percentages",
     "question": "Harold made a plum pie to take on a picnic. He was able to eat only 1/4 of the pie, and he left the rest for his friends. A moose came by and ate 1/3 of what Harold left behind. After that, a porcupine ate 1/3 of what the moose left behind. How much of the original pie still remained after the porcupine left? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/12",
       "1/6",
@@ -163,6 +183,8 @@
     "id": 11,
     "type": "Rate & Unit Conversion",
     "question": "NASA's Perseverance Rover was launched on July 30, 2020. After traveling 292,526,838 miles, it landed on Mars in Jezero Crater about 6.5 months later. Which of the following is closest to the Rover's average interplanetary speed in miles per hour?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6,000",
       "12,000",
@@ -179,6 +201,8 @@
     "id": 12,
     "type": "Geometry & Area",
     "question": "The figure below shows a large unshaded circle with a number of smaller unshaded and shaded circles in its interior. What fraction of the interior of the large unshaded circle is shaded? Express your answer as a common fraction.",
+    "image": "/data/images/amc8_2023_problem_12.svg",
+    "image_alt": "A large circle (radius 6) containing a medium shaded circle (radius 4) with two white circles (radius 2) inside it, and three small shaded circles (radius 1) at the bottom.",
     "options": [
       "1/4",
       "11/36",
@@ -195,6 +219,8 @@
     "id": 13,
     "type": "Ratios & Proportions",
     "question": "Along the route of a bicycle race, 7 water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also 2 repair stations evenly spaced between the start and finish lines. The 3rd water station is located 1/8 mile after the 1st repair station. How long is the race in miles?",
+    "image": "/data/images/amc8_2023_problem_13.svg",
+    "image_alt": "A horizontal line from Start to Finish with 7 blue dots (water stations) evenly spaced creating 8 gaps, and 2 red dots (repair stations) evenly spaced creating 3 gaps. The 3rd water station is marked just after the 1st repair station.",
     "options": [
       "8",
       "16",
@@ -205,12 +231,14 @@
     "answer": 3,
     "hint": "Seven water stations divide the race into 8 equal gaps",
     "big_hint": "Two repair stations divide the race into 3 equal gaps",
-    "explanation": "The 3rd water station is located 3/8 of the way along the race (the water stations split the race up into 8 equal spaces). The first repair station is located 1/3 of the way along the race. The distance between the stations is 3/8 − 1/3 = 1/24 of the race length. This distance is 1/8 mile, so the race is 24 · 1/8 = 3 miles... wait, let me recalculate: 1/24 of the race = 1/8 mile, so the race is (1/8) / (1/24) = 24/8 × 3 = 48 miles. Thus, D is the correct answer."
+    "explanation": "The 3rd water station is located 3/8 of the way along the race (the water stations split the race up into 8 equal spaces). The first repair station is located 1/3 of the way along the race. The distance between the stations is 3/8 − 1/3 = 1/24 of the race length. This distance is 1/8 mile, so the race is (1/8) ÷ (1/24) = 24/8 × 3 = 48 miles. Thus, D is the correct answer."
   },
   {
     "id": 14,
     "type": "Optimization & Logic",
     "question": "Nicolas is planning to send a package to his friend Anton, who is a stamp collector. To pay for the postage, Nicolas would like to cover the package with a large number of stamps. Suppose he has a collection of 5-cent, 10-cent, and 25-cent stamps, with exactly 20 of each type. What is the greatest number of stamps Nicolas can use to make exactly $7.10 in postage? (Note: The amount $7.10 corresponds to 710 cents. One dollar is worth 100 cents.)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "45",
       "46",
@@ -227,6 +255,8 @@
     "id": 15,
     "type": "Rate & Unit Conversion",
     "question": "Viswam walks half a mile to get to school each day. His route consists of 10 city blocks of equal length and he takes one minute to walk each block. Today, after walking 3 blocks, Viswam discovers that he has to make a detour, walking 5 blocks of equal length instead of 1 block to reach the next corner. From the time he starts his detour, at what speed, in miles per hour, must Viswam walk in order to arrive at school at his usual time? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "4.2",
@@ -242,7 +272,9 @@
   {
     "id": 16,
     "type": "Patterns & Sequences",
-    "question": "The letters P, Q, and R are entered into a 20 × 20 table according to the pattern shown below. How many P's, Q's, and R's will appear in the completed table? Pattern: PQRPQRPQRPQR... (repeating)",
+    "question": "The letters P, Q, and R are entered into a 20 × 20 table according to the pattern shown below. How many P's, Q's, and R's will appear in the completed table?",
+    "image": "/data/images/amc8_2023_problem_16.svg",
+    "image_alt": "A 7×7 portion of a 20×20 table showing the repeating P, Q, R pattern where each row shifts by one letter. Green = P, pink = Q, blue = R.",
     "options": [
       "132P 134Q 134R",
       "133P 133Q 134R",
@@ -259,6 +291,8 @@
     "id": 17,
     "type": "Geometry & Spatial Reasoning",
     "question": "A regular octahedron has eight equilateral triangle faces with four faces meeting at each vertex. Jun will make the regular octahedron shown in the figure by folding the piece of paper below. Which numbered face will end up to the right of the shaded region Q?",
+    "image": "/data/images/amc8_2023_problem_17.svg",
+    "image_alt": "A net of a regular octahedron made of 8 equilateral triangles. The top triangle is shaded gray and labeled Q. Below it are triangles labeled 6, 7, 1 in a row, then 2, 3, 4, 5 in the bottom row.",
     "options": [
       "1",
       "2",
@@ -275,6 +309,8 @@
     "id": 18,
     "type": "Number Theory & Modular Arithmetic",
     "question": "Greta Grasshopper sits on a long line of lily pads in a pond. From any lily pad, Greta can jump 5 pads to the right or 3 pads to the left. What is the fewest number of jumps Greta must make to reach the lily pad located 2023 pads to the right of her starting position?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "405",
       "407",
@@ -291,6 +327,8 @@
     "id": 19,
     "type": "Geometry & Similarity",
     "question": "An equilateral triangle is placed inside a larger equilateral triangle so that the region between them can be divided into three congruent trapezoids, as shown below. The side length of the inner triangle is 2/3 the side length of the larger triangle. What is the ratio of the area of one trapezoid to the area of the inner triangle? Give the ratio in the form a : b, where a and b are relatively prime positive integers.",
+    "image": "/data/images/amc8_2023_problem_19.svg",
+    "image_alt": "A large equilateral triangle containing a smaller inner equilateral triangle (2/3 the side length). The region between them is divided into three congruent gray trapezoids.",
     "options": [
       "1 : 3",
       "3 : 8",
@@ -307,6 +345,8 @@
     "id": 20,
     "type": "Statistics & Number Properties",
     "question": "Two integers are inserted into the list 3, 3, 8, 11, 28 to double its range. The mode and median remain unchanged. What is the maximum possible sum of the two additional numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "56",
       "57",
@@ -323,6 +363,8 @@
     "id": 21,
     "type": "Combinatorics & Partitioning",
     "question": "Alina writes the numbers 1, 2, ..., 9 on separate cards, one number per card. She wishes to divide the cards into 3 groups of 3 cards so that the sum of the numbers in each group will be the same. In how many ways can this be done?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -339,6 +381,8 @@
     "id": 22,
     "type": "Sequences & Number Theory",
     "question": "In a sequence of positive integers, each term after the second is the product of the previous two terms. The sixth term in the sequence is 4000. What is the first term?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -355,6 +399,8 @@
     "id": 23,
     "type": "Probability & Combinatorics",
     "question": "Each square in a 3 × 3 grid is randomly filled with one of the 4 shaded-and-unshaded tiles shown below. Choose a tile independently for each square, with all four tiles equally likely. What is the probability that the tiling will contain a large shaded diamond in one of the smaller 2 × 2 grids? Express your answer as a common fraction. Below is an example of such a tiling.",
+    "image": "/data/images/amc8_2023_problem_23.svg",
+    "image_alt": "A 3×3 grid with four tile types (shaded and unshaded patterns) and an example tiling showing a large shaded diamond in a 2×2 subgrid highlighted with a red dashed border.",
     "options": [
       "1/1024",
       "1/256",
@@ -371,6 +417,8 @@
     "id": 24,
     "type": "Geometry & Similarity",
     "question": "Isosceles triangle ABC has equal side lengths AB and BC. In the figures below, segments are drawn parallel to AC so that the shaded portions of △ABC have the same area. The heights of the two unshaded portions are 11 and 5 units, respectively. What is the height h of △ABC? Give your answer as a decimal.",
+    "image": "/data/images/amc8_2023_problem_24.svg",
+    "image_alt": "Two diagrams of isosceles triangle ABC with segments parallel to AC. Left: unshaded top portion has height 11. Right: unshaded bottom portion has height 5. Shaded portions are equal in area.",
     "options": [
       "14.6",
       "14.8",
@@ -387,6 +435,8 @@
     "id": 25,
     "type": "Number Theory & Inequalities",
     "question": "Fifteen integers a₁, a₂, a₃, ..., a₁₅ are arranged in order on a number line. The integers are equally spaced and have the property that 1 ≤ a₁ ≤ 10, 13 ≤ a₈ ≤ 20, and 241 ≤ a₁₅ ≤ 250. What is the sum of the digits of a₁₄?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",

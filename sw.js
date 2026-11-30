@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v8';
+const CACHE_NAME = 'amc8-pro-v9';
 const ASSETS = [
   'index.html',
   'style.css',
@@ -18,6 +18,23 @@ async function cacheAppFiles() {
     .filter(set => set.available !== false)
     .map(set => set.filePath);
   await cache.addAll(setPaths);
+
+  const problemLists = await Promise.all(setPaths.map(async (setPath) => {
+    const response = await cache.match(setPath);
+    if (!response) throw new Error(`Problem set ${setPath} was not cached.`);
+    const data = await response.json();
+    return Array.isArray(data) ? data : data?.questions || [];
+  }));
+  const imagePaths = [...new Set(problemLists.flat()
+    .map(problem => problem && typeof problem.image === 'string' ? problem.image.trim() : '')
+    .filter(Boolean))];
+  for (const imagePath of imagePaths) {
+    try {
+      await cache.add(imagePath);
+    } catch (error) {
+      console.error(`Unable to cache problem image "${imagePath}".`, error);
+    }
+  }
 }
 
 self.addEventListener('install', (event) => {
@@ -41,7 +58,8 @@ self.addEventListener('fetch', (event) => {
   const requestUrl = new URL(event.request.url);
   const isAppData =
     requestUrl.pathname.endsWith('/data/index.json') ||
-    requestUrl.pathname.includes('/data/sets/');
+    requestUrl.pathname.includes('/data/sets/') ||
+    requestUrl.pathname.includes('/data/images/');
   const isAppAsset =
     requestUrl.pathname.endsWith('/') ||
     requestUrl.pathname.endsWith('/index.html') ||

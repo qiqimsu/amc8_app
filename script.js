@@ -457,14 +457,16 @@ document.getElementById("start-test").addEventListener("click", async () => {
           problem.options.length === 0 ||
           !Number.isInteger(problem.answer) ||
           problem.answer < 0 ||
-          problem.answer >= problem.options.length
+          problem.answer >= problem.options.length ||
+          (problem.image !== undefined && typeof problem.image !== "string") ||
+          (problem.image_alt !== undefined && typeof problem.image_alt !== "string")
         )
         .map(({ id }) => id);
 
       if (invalidIds.length > 0) {
         throw new Error(
           `${set.displayName} has invalid problem data for IDs ${invalidIds.join(", ")}. ` +
-          "Each problem needs options and a valid answer index."
+          "Each problem needs options and a valid answer index; image and image_alt must be strings when provided."
         );
       }
       return problems;
@@ -563,6 +565,10 @@ function renderProblem() {
     `Problem ${currentIndex + 1}/${roundProblems.length}`;
   document.getElementById("question-type").textContent = problem.type || "Problem";
   document.getElementById("question-text").textContent = problem.question || problem.text || "";
+  const questionMedia = document.getElementById("question-media");
+  questionMedia.replaceChildren();
+  const problemImage = createProblemImage(problem);
+  if (problemImage) questionMedia.appendChild(problemImage);
   const supportContent = document.getElementById("support-content");
   supportContent.textContent = "";
   supportContent.classList.add("hidden");
@@ -1000,8 +1006,30 @@ function renderReview(container, answers) {
       <p><strong>Correct answer:</strong> ${problem.options?.[problem.answer] ?? "Unavailable"}</p>
       <div class="explanation"><strong>Explanation:</strong> ${problem.explanation || "No explanation provided."}</div>
     `;
+    const problemImage = createProblemImage(problem);
+    if (problemImage) item.querySelector("h3").after(problemImage);
     container.appendChild(item);
   });
+}
+
+function createProblemImage(problem) {
+  if (typeof problem.image !== "string" || !problem.image.trim()) return null;
+
+  const image = document.createElement("img");
+  const imagePath = problem.image.trim();
+  image.className = "problem-image";
+  image.alt = typeof problem.image_alt === "string" && problem.image_alt.trim()
+    ? problem.image_alt.trim()
+    : `Illustration for problem ${problem.problemId ?? problem.id ?? ""}`;
+  image.src = imagePath;
+  image.addEventListener("error", () => {
+    const message = document.createElement("p");
+    message.className = "problem-image-error";
+    message.setAttribute("role", "status");
+    message.textContent = `Unable to load problem image: ${imagePath}`;
+    image.replaceWith(message);
+  }, { once: true });
+  return image;
 }
 
 function saveCurrentSession() {
@@ -1023,6 +1051,8 @@ function saveCurrentSession() {
       problemId: answer.problem.problemId ?? answer.problem.id ?? null,
       problemSetId: answer.problem.problemSetId || null,
       problemSetName: answer.problem.problemSetName || null,
+      image: answer.problem.image || null,
+      image_alt: answer.problem.image_alt || null,
       explanation: answer.problem.explanation || "",
     })),
   };
@@ -1280,6 +1310,8 @@ function showHistoryDetail(history, index) {
       options: answer.options,
       answer: answer.correctIndex,
       explanation: answer.explanation,
+      image: answer.image,
+      image_alt: answer.image_alt,
     },
     selectedIndex: answer.selectedIndex,
     correct: answer.correct,
@@ -1300,6 +1332,8 @@ function showHistoryAnswer(answer) {
       options: answer.options,
       answer: answer.correctIndex,
       explanation: answer.explanation,
+      image: answer.image,
+      image_alt: answer.image_alt,
     },
     selectedIndex: answer.selectedIndex,
     correct: answer.correct,

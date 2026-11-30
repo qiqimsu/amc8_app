@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <!-- Large triangle -->
+  <polygon points="110,15 15,185 205,185" fill="none" stroke="black" stroke-width="2"/>
+  <!-- Inner triangle (2/3 size, centered at centroid) -->
+  <!-- Centroid: (110, 128.3) -->
+  <!-- Inner vertices: scaled 2/3 from centroid -->
+  <polygon points="110,62 47,155 173,155" fill="white" stroke="black" stroke-width="1.5"/>
+  <!-- Shade trapezoids -->
+  <polygon points="110,15 15,185 47,155 110,62" fill="#ddd" stroke="black" stroke-width="0.5"/>
+  <polygon points="110,15 205,185 173,155 110,62" fill="#ddd" stroke="black" stroke-width="0.5"/>
+  <polygon points="15,185 205,185 173,155 47,155" fill="#ddd" stroke="black" stroke-width="0.5"/>
+  <text x="110" y="120" text-anchor="middle" font-size="11" font-family="sans-serif">inner</text>
+  <text x="110" y="205" text-anchor="middle" font-size="10" font-family="sans-serif" fill="#666">3 congruent trapezoids (gray)</text>
+</svg>
