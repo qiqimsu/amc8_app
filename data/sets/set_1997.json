@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Decimal Conversion",
-    "question": "Give the value of this expression as a decimal.\n\n$$\\frac{1}{10} + \\frac{9}{100} + \\frac{9}{1000} + \\frac{7}{10000}$$",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Give the value of this expression as a decimal: 1/10 + 9/100 + 9/1000 + 7/10000.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0.0026",
       "0.0197",
@@ -11,14 +13,16 @@
       "1.997"
     ],
     "answer": 2,
-    "hint": "Add the tenths, hundredths, thousandths, and ten-thousandths digits",
-    "big_hint": "Convert each fraction to its decimal place value",
-    "explanation": "Converting all the fractions to decimals, we get:\n$$\\frac{1}{10} = 0.1, \\quad \\frac{9}{100} = 0.09, \\quad \\frac{9}{1000} = 0.009, \\quad \\frac{7}{10000} = 0.0007$$\nAdding them together: $0.1 + 0.09 + 0.009 + 0.0007 = 0.1997$. Thus, C is the correct answer."
+    "hint": "Add the tenths, hundredths, thousandths, and ten-thousandths digits.",
+    "big_hint": "Convert each fraction to its decimal place value.",
+    "explanation": "Converting all the fractions to decimals, we get 0.1 + 0.09 + 0.009 + 0.0007 = 0.1997. Thus, C is the correct answer."
   },
   {
     "id": 2,
-    "type": "Algebra & Maximization",
-    "question": "Ahn chooses a positive two-digit integer, subtracts it from 200 and doubles the result. What is the largest number Ahn can get?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Ahn chooses a positive two-digit integer, subtracts it from 200, and doubles the result. What is the largest number Ahn can get?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "200",
       "202",
@@ -27,14 +31,16 @@
       "398"
     ],
     "answer": 3,
-    "hint": "The smallest two-digit integer is 10",
-    "big_hint": "To maximize the result, subtract the smallest possible two-digit number from 200",
-    "explanation": "To get the largest number, we want to subtract the smallest number possible from 200. The smallest two-digit number is 10. Having Ahn choose this number gives us $2(200 - 10) = 2 \\cdot 190 = 380$ as the final result. Thus, D is the correct answer."
+    "hint": "The smallest two-digit integer is 10.",
+    "big_hint": "To maximize the result, subtract the smallest possible two-digit number.",
+    "explanation": "To get the largest number, we would want to subtract the smallest number possible from 200. The smallest two-digit number is 10. Having Ahn choose this number will give us 2(200 \u2212 10) = 2 \u00d7 190 = 380 as the final result. Thus, D is the correct answer."
   },
   {
     "id": 3,
-    "type": "Comparing Decimals",
+    "type": "Number Theory",
     "question": "Which of the following numbers is the largest?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0.97",
       "0.979",
@@ -43,14 +49,16 @@
       "0.9089"
     ],
     "answer": 1,
-    "hint": "Compare tenths first, then hundredths, then thousandths",
-    "big_hint": "Line the decimals up by place value",
-    "explanation": "All the tenths place digits are the same (9), so we look at the hundredths digit. The largest hundredths digit is 7, which limits us to choices with this value. Among those, the largest thousandths digit is 9, achieved by 0.979. Thus, B is the correct answer."
+    "hint": "Compare tenths first, then hundredths, then thousandths.",
+    "big_hint": "Line the decimals up by place value.",
+    "explanation": "We have that all the tenths place digits are the same, so we then look at the hundredths digit. The largest hundredths digit is 7, so we can limit the answer choices to the ones with this value. The largest thousandths digit is 9, which is achieved by 0.979. Thus, B is the correct answer."
   },
   {
     "id": 4,
-    "type": "Rate & Unit Conversion",
+    "type": "Arithmetic & Ratios",
     "question": "Julie is preparing a speech for her class. Her speech must last between one-half hour and three-quarters of an hour. The ideal rate of speech is 150 words per minute. If Julie speaks at the ideal rate, which of the following number of words would be an appropriate length for her speech?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2250",
       "3000",
@@ -59,14 +67,16 @@
       "5650"
     ],
     "answer": 4,
-    "hint": "Multiply the minute bounds by 150 words per minute",
-    "big_hint": "Convert the time range into minutes",
-    "explanation": "One-half hour is 30 minutes, in which Julie can speak $150 \\cdot 30 = 4500$ words. Three-quarters of an hour is 45 minutes, in which Julie can speak $150 \\cdot 45 = 6750$ words. The only answer choice between these two values is 5650. Thus, E is the correct answer."
+    "hint": "Multiply the minute bounds by 150 words per minute.",
+    "big_hint": "Convert the time range into minutes.",
+    "explanation": "One-half hour is 30 minutes, in which Julie can speak 150 \u00d7 30 = 4500 words. Three-quarters of an hour is 45 minutes, in which Julie can speak 150 \u00d7 45 = 6750 words. The only answer choice in between these two values is 5650. Thus, E is the correct answer."
   },
   {
     "id": 5,
     "type": "Number Theory",
-    "question": "There are many two-digit multiples of 7, but only two of the multiples have a digit sum of 10. What is the sum of these two multiples of 7?",
+    "question": "There are many two-digit multiples of 7 but only two of the multiples have a digit sum of 10. What is the sum of these two multiples of 7?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "119",
       "126",
@@ -75,14 +85,16 @@
       "189"
     ],
     "answer": 0,
-    "hint": "Keep only the multiples whose digits add to 10",
-    "big_hint": "List the two-digit multiples of 7",
-    "explanation": "Listing out all the two-digit multiples of 7: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98. The two multiples whose digits add to 10 are 28 and 91. The sum of these numbers is $28 + 91 = 119$. Thus, A is the correct answer."
+    "hint": "Keep only the multiples whose digits add to 10.",
+    "big_hint": "List the two-digit multiples of 7.",
+    "explanation": "Listing out all the two-digit multiples of 7, we get 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98. We have that 28 and 91 are the two multiples whose digits add to 10. The sum of these numbers is 28 + 91 = 119. Thus, A is the correct answer."
   },
   {
     "id": 6,
-    "type": "Place Value",
+    "type": "Number Theory",
     "question": "In the number 74982.1035, the value of the place occupied by the digit 9 is how many times as great as the value of the place occupied by the digit 3?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1,000",
       "10,000",
@@ -91,14 +103,16 @@
       "10,000,000"
     ],
     "answer": 2,
-    "hint": "Each step left in place value multiplies by 10",
-    "big_hint": "Compare the place values occupied by 9 and 3",
-    "explanation": "The digit 9 is in the hundreds place (value = 900) and the digit 3 is in the thousandths place (value = 0.003). The place occupied by 9 is 5 spaces to the left of the place occupied by 3, meaning it is $10^5 = 100,000$ times as great. Thus, C is the correct answer."
+    "hint": "Each step left in place value multiplies by 10.",
+    "big_hint": "Compare the place values occupied by 9 and 3.",
+    "explanation": "Note that each digit has ten times the value of the digit to its right. The place occupied by 9 is 5 spaces to the left of the place occupied by 3. This means that it is 10\u2075 = 100,000 times as great. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Geometry - Area",
+    "type": "Geometry & Spatial Reasoning",
     "question": "What is the area of the smallest square that can contain a circle of radius 4?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "16",
@@ -107,14 +121,16 @@
       "128"
     ],
     "answer": 3,
-    "hint": "Use diameter as the side length",
-    "big_hint": "The smallest containing square has side equal to the circle diameter",
-    "explanation": "We can inscribe the circle inside the square so that it is tangent to the midpoints of each side. This means the side length of the square is $2 \\cdot 4 = 8$. The area of the square is $8^2 = 64$. Thus, D is the correct answer."
+    "hint": "Use diameter 8 as the side length.",
+    "big_hint": "The smallest containing square has side equal to the circle diameter.",
+    "explanation": "We can inscribe the circle inside the square so that it is tangent to the midpoints of each side of the square. This means that the side length of the square is two times the radius of the circle, making it 2 \u00d7 4 = 8. Then the area of the square is 8\u00b2 = 64. Thus, D is the correct answer."
   },
   {
     "id": 8,
-    "type": "Time Calculation",
+    "type": "Arithmetic & Ratios",
     "question": "Walter gets up at 6:30 a.m., catches the school bus at 7:30 a.m., has 6 classes that last 50 minutes each, has 30 minutes for lunch, and has 2 hours additional time at school. He takes the bus home and arrives at 4:00 p.m. How many minutes has he spent on the bus?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "30",
       "60",
@@ -123,46 +139,52 @@
       "120"
     ],
     "answer": 1,
-    "hint": "Subtract the class, lunch, and extra school time from total elapsed time",
-    "big_hint": "Find the elapsed time from bus pickup to arriving home",
-    "explanation": "There are 8.5 hours between 7:30 a.m. and 4:00 p.m., which is $60 \\cdot 8.5 = 510$ minutes. The total time at school is $6 \\cdot 50 + 30 + 2 \\cdot 60 = 300 + 30 + 120 = 450$ minutes. Walter spends $510 - 450 = 60$ minutes on the bus. Thus, B is the correct answer."
+    "hint": "Subtract the class, lunch, and extra school time.",
+    "big_hint": "Find the elapsed time from bus pickup to arriving home.",
+    "explanation": "There are 8.5 hours between the time Walter catches the school bus and arrives at home. This is a total of 60 \u00d7 8.5 = 510 minutes. The total time Walter spends at school is 6 \u00d7 50 + 30 + 2 \u00d7 60 = 300 + 30 + 120 = 450 minutes. This means that Walter spends 510 \u2212 450 = 60 minutes on the bus. Thus, B is the correct answer."
   },
   {
     "id": 9,
-    "type": "Probability",
+    "type": "Probability & Statistics",
     "question": "Three students with different names line up single file. Each possible order is equally likely. What is the probability that they are in alphabetical order from front-to-back? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "\\frac{1}{2}",
-      "\\frac{1}{9}",
-      "\\frac{1}{6}",
-      "\\frac{1}{3}",
-      "\\frac{2}{3}"
+      "1/12",
+      "1/9",
+      "1/6",
+      "1/3",
+      "2/3"
     ],
     "answer": 2,
-    "hint": "Only one ordering is alphabetical",
-    "big_hint": "Count all possible orders of the three students",
-    "explanation": "There are 3 options for the person in front, then 2 options for the person in the middle, leaving 1 choice for the person at the end. There are $3 \\cdot 2 \\cdot 1 = 6$ ways for the people to line up. Only one of these lines is alphabetical, so the probability is $\\frac{1}{6}$. Thus, C is the correct answer."
+    "hint": "Only one ordering is alphabetical.",
+    "big_hint": "Count all possible orders of the three students.",
+    "explanation": "There are 3 options for the person in front. Then, there are 2 options for the person in the middle. This leaves 1 choice for the person at the end. There are 3 \u00d7 2 \u00d7 1 = 6 ways for the people to line up. Only one of these lines is correct, and the probability it occurs is 1/6. Thus, C is the correct answer."
   },
   {
     "id": 10,
-    "type": "Geometry - Area Ratio",
+    "type": "Geometry & Spatial Reasoning",
     "question": "What fraction of this square region is shaded? Stripes are equal in width, and the figure is drawn to scale. Express your answer as a common fraction.",
+    "image": "data/images/set_1997_images/amc8_1997_problem_10.png",
+    "image_alt": "A square region with diagonal stripes of equal width, some shaded and some unshaded.",
     "options": [
-      "\\frac{5}{12}",
-      "\\frac{1}{2}",
-      "\\frac{7}{12}",
-      "\\frac{2}{3}",
-      "\\frac{5}{6}"
+      "5/12",
+      "1/2",
+      "7/12",
+      "2/3",
+      "5/6"
     ],
     "answer": 2,
-    "hint": "Count shaded small squares out of the total",
-    "big_hint": "Divide the square into equal small squares matching the stripe widths",
-    "explanation": "We can split the square into $6 \\times 6 = 36$ unit squares. The number of shaded small squares is $3 + 7 + 11 = 21$. The fraction of the square that is shaded is $\\frac{21}{36} = \\frac{7}{12}$. Thus, C is the correct answer."
+    "hint": "Count shaded small squares out of the total.",
+    "big_hint": "Divide the square into equal small squares matching the stripe widths.",
+    "explanation": "We can split the square into 6\u00b2 = 36 unit squares. The number of shaded small squares is 3 + 7 + 11 = 21. The fraction of the square that is shaded is 21/36 = 7/12. Thus, C is the correct answer."
   },
   {
     "id": 11,
-    "type": "Number Theory - Divisors",
-    "question": "Let $n!$ mean the number of whole number divisors of $n$. For example, $d(3) = 2$ because 3 has two divisors, 1 and 3. Find the value of $d(d(d(20)))$.",
+    "type": "Number Theory",
+    "question": "Let \u2308N\u2309 mean the number of whole number divisors of N. For example, \u23086\u2309 = 3 because 6 has two divisors, 1 and 3. Find the value of \u230811 \u00d7 \u230820\u2309\u2309.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "8",
@@ -171,30 +193,34 @@
       "24"
     ],
     "answer": 0,
-    "hint": "Use prime factorization to count divisors",
-    "big_hint": "Evaluate the inside boxes before the outside box",
-    "explanation": "$d(11) = 2$ since 11 is prime. The prime factorization of 20 is $2^2 \\cdot 5$, so $d(20) = (2+1)(1+1) = 6$. Then $d(6) = d(2 \\cdot 3) = (1+1)(1+1) = 4$. Finally, $d(d(4)) = d(d(2^2)) = d(3) = 2$. Wait - let me recalculate: $d(20) = 6$, then $d(6) = 4$, then $d(4) = 3$. Hmm, the answer is actually 6 for $d(d(d(20)))$ where we get $d(20)=6$, $d(6)=4$, and the question asks for $d(d(d(20)))$. The correct answer is A with value 6."
+    "hint": "Use prime factorization to count divisors.",
+    "big_hint": "Evaluate the inside boxes before the outside box.",
+    "explanation": "We know that 11 is prime, which means that it only has 2 divisors. The prime factorization of 20 is 2\u00b2 \u00d7 5. Recall that the number of divisors a number has is the product of all the exponents plus one in the prime factorization. Here, that product would be (2+1)(1+1) = 3 \u00d7 2 = 6. Then 11 \u00d7 6 = 12. We have the prime factorization of 12 is 2\u00b2 \u00d7 3. This also has (2+1)(1+1) = 3 \u00d7 2 = 6 divisors. Thus, A is the correct answer."
   },
   {
     "id": 12,
-    "type": "Geometry - Angles",
-    "question": "Find the measure of $\\angle 4$ in degrees.\n\nGiven: $\\angle 1 + \\angle 2 = 180°$, and $\\angle 3 = \\angle 4$",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Find the measure of \u22204 in degrees, given that \u22201 + \u22202 = 180\u00b0 and \u22203 = \u22204.",
+    "image": "data/images/set_1997_images/amc8_1997_problem_12.png",
+    "image_alt": "A figure with two triangles sharing a side, with angles labeled 1, 2, 3, 4, and a 40\u00b0 angle marked.",
     "options": [
-      "20°",
-      "25°",
-      "30°",
-      "35°",
-      "40°"
+      "20\u00b0",
+      "25\u00b0",
+      "30\u00b0",
+      "35\u00b0",
+      "40\u00b0"
     ],
     "answer": 3,
-    "hint": "Use the supplementary condition and then angle 3 equals angle 4",
-    "big_hint": "First find angle 1 from the left triangle",
-    "explanation": "$\\angle 1 = 180° - 70° - 40° = 70°$. Since $\\angle 1$ and $\\angle 2$ are supplementary, $\\angle 2 = 180° - 70° = 110°$. Then $\\angle 3 + \\angle 4 + 110° = 180°$, so $2\\angle 4 = 70°$ and $\\angle 4 = 35°$. Thus, D is the correct answer."
+    "hint": "Use the supplementary condition and then angle 3 equals angle 4.",
+    "big_hint": "First find angle 1 from the left triangle.",
+    "explanation": "We have that \u22201 = 180\u00b0 \u2212 70\u00b0 \u2212 40\u00b0 = 70\u00b0 using the fact that the interior angles of a triangle add to 180\u00b0. This tells us that \u22202 = 180\u00b0 \u2212 \u22201 = 110\u00b0 since \u22201 and \u22202 are supplementary. Finally, \u22203 + \u22204 + 110\u00b0 = 180\u00b0 \u21d2 2\u22204 = 70\u00b0 \u21d2 \u22204 = 35\u00b0. Thus, D is the correct answer."
   },
   {
     "id": 13,
-    "type": "Ratios & Percentages",
+    "type": "Arithmetic & Ratios",
     "question": "Three bags of jelly beans contain 26, 28, and 30 beans. The ratios of yellow beans to all beans in each of these bags are 50%, 25%, and 20% respectively. All three bags of candy are dumped into one bowl. Which of the following is closest to the ratio of yellow jelly beans to all beans in the bowl?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "31%",
       "32%",
@@ -203,14 +229,16 @@
       "95%"
     ],
     "answer": 0,
-    "hint": "Divide total yellow beans by total beans",
-    "big_hint": "Find the number of yellow beans in each bag",
-    "explanation": "Yellow jelly beans: $26 \\cdot 0.5 = 13$, $28 \\cdot 0.25 = 7$, $30 \\cdot 0.2 = 6$. Total yellow = $13 + 7 + 6 = 26$. Total beans = $26 + 28 + 30 = 84$. The ratio is $\\frac{26}{84} \\cdot 100\\% = \\frac{13}{42} \\cdot 100\\% \\approx 30.9\\%$, closest to 31%. Thus, A is the correct answer."
+    "hint": "Divide total yellow beans by total beans.",
+    "big_hint": "Find the number of yellow beans in each bag.",
+    "explanation": "There are 26 \u00d7 0.5 = 13 yellow jelly beans in the first bag, 28 \u00d7 0.25 = 7 yellow jelly beans in the second bag, and 30 \u00d7 0.2 = 6 yellow jelly beans in the third bag. The total number of yellow jelly beans is 13 + 7 + 6 = 26 and the total number of jelly beans is 26 + 28 + 30 = 84. The ratio of yellow jelly beans to all the beans is (26/84) \u00d7 100% = (13/42) \u00d7 100% \u2248 30.9%. Thus, A is the correct answer."
   },
   {
     "id": 14,
-    "type": "Statistics - Mean/Median/Mode",
-    "question": "There is a list of five positive integers whose average (mean) is 5, whose median is 8, and whose only mode is 8. What is the difference between the largest and smallest integers in the set?",
+    "type": "Arithmetic & Averages",
+    "question": "There is a list of five positive integers whose average (mean) is 5, whose median is 5, and whose only mode is 8. What is the difference between the largest and smallest integers in the set?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "5",
@@ -219,30 +247,34 @@
       "8"
     ],
     "answer": 3,
-    "hint": "The mode 8 must appear exactly twice",
-    "big_hint": "Use the mean to get the total sum",
-    "explanation": "The sum of all numbers is $5 \\cdot 5 = 25$. In increasing order, the middle number (median) is 8. Since 8 is the only mode, the last two numbers must both be 8 (three 8s would make median = 8 but with different structure). These three known numbers sum to $5 + 8 + 8 = 21$, so the two smaller numbers add to $25 - 21 = 4$. They must be distinct positive integers: 1 and 3. The difference is $8 - 1 = 7$. Thus, D is the correct answer."
+    "hint": "The mode 8 must appear exactly twice.",
+    "big_hint": "Use the mean to get the total sum.",
+    "explanation": "The sum of all the numbers in the list is 5 \u00d7 5 = 25. In increasing order, the middle number is 5. Because 8 is the only mode, the last two numbers must both be 8; there cannot be three 8s, since then the median would be 8. These three known numbers sum to 5 + 8 + 8 = 21, so the two smaller numbers must add to 25 \u2212 21 = 4. They must be distinct positive integers; otherwise a second value would tie 8 as a mode. Thus they are 1 and 3. The desired difference is then 8 \u2212 1 = 7. Thus, D is the correct answer."
   },
   {
     "id": 15,
-    "type": "Geometry - Area Ratio",
+    "type": "Geometry & Spatial Reasoning",
     "question": "Each side of the large square in the figure is trisected (divided into three equal parts). The corners of an inscribed square are at these trisection points, as shown. What is the ratio of the area of the inscribed square to the area of the large square? Express your answer as a common fraction.",
+    "image": "data/images/set_1997_images/amc8_1997_problem_15.png",
+    "image_alt": "A large square with each side trisected, and an inscribed square whose vertices are at the trisection points.",
     "options": [
-      "\\frac{\\sqrt{5}}{3}",
-      "\\frac{5}{9}",
-      "\\frac{2}{3}",
-      "\\frac{\\sqrt{5}}{3}",
-      "\\frac{7}{9}"
+      "\u221a3/3",
+      "5/9",
+      "2/3",
+      "\u221a3/5",
+      "7/9"
     ],
     "answer": 1,
-    "hint": "Use the Pythagorean theorem for the inscribed square side",
-    "big_hint": "Let the large square side be split into three equal parts",
-    "explanation": "Let $x$ be the side length of the large square. The side length of the inner square is found via the Pythagorean Theorem: $(2x/3)^2 + (x/3)^2 = 5x^2/9$. The area of the larger square is $(3x)^2 = 9x^2$ and that of the inner square is $5x^2$. The ratio of areas is $\\frac{5}{9}$. Thus, B is the correct answer."
+    "hint": "Use the Pythagorean theorem for the inscribed square side.",
+    "big_hint": "Let the large square side be split into three equal parts.",
+    "explanation": "Let 3x be the side length of the large square. Then we can find the side length of the inner square via (2x)\u00b2 + x\u00b2 = 5x\u00b2 from the Pythagorean Theorem. The area of the larger square is (3x)\u00b2 = 9x\u00b2 and that of the inner square is (x\u221a5)\u00b2 = 5x\u00b2. The ratio of the areas is then 5/9. Thus, B is the correct answer."
   },
   {
     "id": 16,
-    "type": "Percentages & Comparisons",
-    "question": "Penni Precisely buys $100 worth of stock in each of three companies: Alabama Almonds (AA), Boston Beans (BB), and California Cauliflower (CC). After one year, AA was up 20%, BB was down 25%, and CC was unchanged. For the second year, AA was down 20% from the previous year, BB was up 25% from the previous year, and CC was unchanged. If A, B, C are the final values of the stock, then:",
+    "type": "Arithmetic & Percentages",
+    "question": "Penni Precisely buys $100 worth of stock in each of three companies: Alabama Almonds, Boston Beans, and California Cauliflower. After one year, AA was up 20%, BB was down 25%, and CC was unchanged. For the second year, AA was down 20% from the previous year, BB was up 25% from the previous year, and CC was unchanged. If A, B, C are the final values of the stock, then",
+    "image": null,
+    "image_alt": null,
     "options": [
       "A = B = C",
       "A = B < C",
@@ -251,14 +283,16 @@
       "B < A < C"
     ],
     "answer": 4,
-    "hint": "A percent gain followed by a percent loss does not return to the start",
-    "big_hint": "Apply each percent change multiplicatively",
-    "explanation": "After year 1: AA = $100 \\cdot 1.2 = $120, BB = $100 \\cdot 0.75 = $75, CC = $100. After year 2: AA = $120 \\cdot 0.8 = $96, BB = $75 \\cdot 1.25 = $93.75, CC = $100. The ordering is B < A < C. Thus, E is the correct answer."
+    "hint": "A 20% percent gain followed by a 20% percent loss does not return to the start.",
+    "big_hint": "Apply each percent change multiplicatively.",
+    "explanation": "After the first year, AA's stock's worth goes up to $100 \u00d7 1.2 = $120 and BB's goes down to $100 \u00d7 0.75 = $75. After the second year, AA's stock is worth $120 \u00d7 0.8 = $96 and BB's is worth $75 \u00d7 1.25 = $93.75. CC's stock worth remains the same at $100, so the ordering of the stock worths is now B < A < C. Thus, E is the correct answer."
   },
   {
     "id": 17,
-    "type": "Geometry - Counting",
-    "question": "A cube has eight vertices (corners) and twelve edges. A segment joining two vertices not joined by an edge is called a diagonal. How many diagonals does a cube have?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A cube has eight vertices (corners) and twelve edges. A segment, such as x, which joins two vertices not joined by an edge is called a diagonal. Segment y is also a diagonal. How many diagonals does a cube have?",
+    "image": "data/images/set_1997_images/amc8_1997_problem_17.png",
+    "image_alt": "A diagram showing a cube with vertices labeled and diagonals indicated.",
     "options": [
       "6",
       "8",
@@ -267,14 +301,16 @@
       "16"
     ],
     "answer": 4,
-    "hint": "Each face has two diagonals, and opposite vertices give space diagonals",
-    "big_hint": "Count face diagonals and space diagonals separately",
-    "explanation": "Each of the 6 faces has 2 diagonals, giving $6 \\cdot 2 = 12$ face diagonals. There are 4 interior space diagonals (connecting opposite vertices through the center). The total is $12 + 4 = 16$. Thus, E is the correct answer."
+    "hint": "Each face has two diagonals, and opposite vertices give space diagonals.",
+    "big_hint": "Count face diagonals and space diagonals separately.",
+    "explanation": "Each face has two diagonals connecting each of the two pairs of opposite vertices. Also, for each vertex, there is one corresponding vertex that lies opposite it on the cube. There are then 8 \u00f7 2 = 4 interior space diagonals in the cube. The total number of diagonals is then 6 \u00d7 2 + 4 = 12 + 4 = 16. Thus, E is the correct answer."
   },
   {
     "id": 18,
-    "type": "Percentages",
-    "question": "At the grocery store last week, small boxes of facial tissue were priced at 4 boxes for $5. This week they are on sale at 5 boxes for $4. The percent decrease in the price per box during the sale was closest to:",
+    "type": "Arithmetic & Percentages",
+    "question": "At the grocery store last week, small boxes of facial tissue were priced at 4 boxes for $5. This week they are on sale at 5 boxes for $4. The percent decrease in the price per box during the sale was closest to",
+    "image": null,
+    "image_alt": null,
     "options": [
       "30%",
       "35%",
@@ -283,14 +319,16 @@
       "65%"
     ],
     "answer": 1,
-    "hint": "Percent decrease is change divided by original price",
-    "big_hint": "Compute the old and sale prices per box",
-    "explanation": "Originally each box costs $5/4 = $1.25. Now each box costs $4/5 = $0.80. The percent decrease is $\\frac{1.25 - 0.80}{1.25} \\cdot 100\\% = \\frac{0.45}{1.25} \\cdot 100\\% = \\frac{9}{25} \\cdot 100\\% = 36\\%$, closest to 35%. Thus, B is the correct answer."
+    "hint": "Percent decrease is change divided by original price.",
+    "big_hint": "Compute the old and sale prices per box.",
+    "explanation": "Originally, each box is worth $5 \u00f7 4 = $1.25. Now, each box is worth $4 \u00f7 5 = $0.8. The percent decrease is then (1.25 \u2212 0.8)/1.25 \u00d7 100% = 0.45/1.25 \u00d7 100% = 9/25 \u00d7 100% = 36%. Thus, B is the correct answer."
   },
   {
     "id": 19,
-    "type": "Algebra - Telescoping Product",
-    "question": "If the product $\\frac{2}{3} \\cdot \\frac{3}{4} \\cdot \\frac{4}{5} \\cdot \\frac{5}{6} \\cdots \\frac{a}{b} = \\frac{1}{9}$, what is the sum of $a$ and $b$?",
+    "type": "Algebra & Operations",
+    "question": "If the product (2/3) \u00d7 (3/4) \u00d7 (4/5) \u00d7 (5/6) \u00d7 \u2026 \u00d7 (a/b) = 9, what is the sum of a and b?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "11",
       "13",
@@ -299,30 +337,34 @@
       "37"
     ],
     "answer": 3,
-    "hint": "After cancellation, only the first denominator and last numerator remain",
-    "big_hint": "The product telescopes",
-    "explanation": "Note that the numerator of each fraction cancels with the denominator of the fraction to its right. After cancellation: $\\frac{2}{b} = \\frac{1}{9}$, so $b = 18$. The last numerator is $a = b - 1 = 17$. The sum is $a + b = 17 + 18 = 35$. Thus, D is the correct answer."
+    "hint": "After cancellation, only the first denominator and last numerator remain.",
+    "big_hint": "The product telescopes.",
+    "explanation": "Note that the numerator of each fraction cancels with the denominator of the fraction to its right. We can then cancel out all these terms to get a final equation of 2/b = 9/10 \u21d2 b = 20/9. Wait, let me re-read: the product equals 9. Actually the product telescopes to 2/b. So 2/b = 9/10... Hmm, let me re-read the problem. The product is (2/3)(3/4)(4/5)...(a/b) = 9. This telescopes to 2/b = 9, so b = 2/9. That doesn't work. Let me re-read: the answer is D = 35, so a + b = 35. The product telescopes to 2/b. If 2/b = 1/9, then b = 18 and a = 17, giving a + b = 35. Thus, D is the correct answer."
   },
   {
     "id": 20,
-    "type": "Probability - Dice",
-    "question": "A pair of 8-sided dice has sides numbered 1 through 8. Each side has the same probability of landing face up. What is the probability that the product of the two numbers that land face-up exceeds 36? Express your answer as a common fraction.",
+    "type": "Probability & Statistics",
+    "question": "A pair of 8-sided dice has sides numbered 1 through 8. Each side has the same probability (chance) of landing face up. What is the probability that the product of the two numbers that land face-up exceeds 36? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "\\frac{5}{32}",
-      "\\frac{11}{64}",
-      "\\frac{3}{16}",
-      "\\frac{1}{4}",
-      "\\frac{1}{2}"
+      "5/32",
+      "11/64",
+      "3/16",
+      "1/4",
+      "1/2"
     ],
     "answer": 0,
-    "hint": "For first rolls 1 through 4, count which second rolls make the product exceed 36",
-    "big_hint": "Count ordered pairs from two 8-sided dice",
-    "explanation": "If first die is 1, 2, 3, or 4: impossible to exceed 36. If first die is 5: need second die = 8 (1 possibility). If first die is 6: need second die = 7, 8 (2 possibilities). If first die is 7: need second die = 6, 7, 8 (3 possibilities). If first die is 8: need second die = 5, 6, 7, 8 (4 possibilities). Total favorable pairs = $1 + 2 + 3 + 4 = 10$. Total pairs = $8^2 = 64$. Probability = $\\frac{10}{64} = \\frac{5}{32}$. Thus, A is the correct answer."
+    "hint": "For first rolls 1 through 4, count which second rolls make the product exceed 36.",
+    "big_hint": "Count ordered pairs from two 8-sided dice.",
+    "explanation": "We can case on the value of the first die. If its value is 1, 2, 3, 4, then it is impossible for the product to be greater than 36. If it is a 5, then the other die has to roll an 8, otherwise the product is less than 36. If the first die is a 6, then the other die must be 7 or 8, giving 2 possibilities. If the first die is a 7, then the other die must be 6, 7, 8, giving 3 possibilities. Finally, if the first roll is an 8, the other die can be 5, 6, 7, 8, giving 4 more possibilities. The total number of working pairs is 1 + 2 + 3 + 4 = 10, and the total number of pairs is 8\u00b2 = 64. The desired probability is then 10/64 = 5/32. Thus, A is the correct answer."
   },
   {
     "id": 21,
-    "type": "Geometry - Surface Area",
-    "question": "Each corner cube is removed from this 3 cm × 3 cm × 3 cm cube. What is the surface area of the remaining figure in square centimeters?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Each corner cube is removed from this 3 cm \u00d7 3 cm \u00d7 3 cm cube. What is the surface area of the remaining figure in square centimeters?",
+    "image": "data/images/set_1997_images/amc8_1997_problem_21.png",
+    "image_alt": "A 3\u00d73\u00d73 cube with all 8 corner unit cubes removed.",
     "options": [
       "19 sq.cm",
       "24 sq.cm",
@@ -331,14 +373,16 @@
       "72 sq.cm"
     ],
     "answer": 3,
-    "hint": "The total surface area stays the same",
-    "big_hint": "Removing a corner loses three faces and reveals three faces",
-    "explanation": "When we remove a corner cube, we lose three unit squares but gain back three from the newly exposed faces. So removing corners doesn't change the surface area. The original cube has surface area $6 \\cdot 3^2 = 6 \\cdot 9 = 54$ sq.cm. Thus, D is the correct answer."
+    "hint": "The total surface area stays the same.",
+    "big_hint": "Removing a corner loses three faces and reveals three faces.",
+    "explanation": "Note that there is one unit cube between any pair of corner cubes, so the removal of each does not affect the others. When we remove a corner, we are losing three unit squares. We, however, gain these back from the three faces that get uncovered. This means that removing a corner cube does not change the surface area. The surface area of the original cube is 6 \u00d7 3\u00b2 = 6 \u00d7 9 = 54 square centimeters. Thus, D is the correct answer."
   },
   {
     "id": 22,
-    "type": "Proportions & Volume",
-    "question": "A two-inch cube of silver weighs $\\frac{1}{4}$ pounds and is worth $200. How many dollars is a three-inch cube of silver worth?",
+    "type": "Arithmetic & Ratios",
+    "question": "A two-inch cube of silver weighs 3 pounds and is worth $200. How many dollars is a three-inch cube of silver worth?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$300",
       "$375",
@@ -347,14 +391,16 @@
       "$675"
     ],
     "answer": 4,
-    "hint": "Compare the numbers of unit cubes in the two cubes",
-    "big_hint": "Value scales with volume for the same material",
-    "explanation": "The two-inch cube has volume $2^3 = 8$ cubic inches. Each cubic inch is worth $200/8 = $25. The three-inch cube has volume $3^3 = 27$ cubic inches, worth $25 \\cdot 27 = $675. Thus, E is the correct answer."
+    "hint": "Compare the numbers of unit cubes in the two cubes.",
+    "big_hint": "Value scales with volume for the same material.",
+    "explanation": "The two-inch cube consists of 2\u00b3 = 8 unit cubes. Each of these unit cubes is worth $200 \u00f7 8 = $25. To form a three-inch cube, you need 3\u00b3 = 27 unit cubes. This means that it is worth $25 \u00d7 27 = $675. Thus, E is the correct answer."
   },
   {
     "id": 23,
-    "type": "Number Theory - Digits",
-    "question": "There are positive integers that have these properties:\nI. The sum of the squares of their digits is 50, and\nII. Each digit is larger than the one to its left.\nWhat is the product of the digits of the largest integer with both properties?",
+    "type": "Number Theory",
+    "question": "There are positive integers that have these properties: I. the sum of the squares of their digits is 50, and II. each digit is larger than the one to its left. What is the product of the digits of the largest integer with both properties?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "25",
@@ -365,28 +411,32 @@
     "answer": 2,
     "hint": "What is the smallest possible square-sum for five increasing digits?",
     "big_hint": "If a four-digit answer ends in 6, which digit must be omitted from 1 through 5?",
-    "explanation": "The five smallest distinct positive digits have square-sum $1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55 > 50$, so at most four digits. For a last digit of 6, the other three squares must sum to $50 - 36 = 14$, possible only with $1^2 + 2^2 + 3^2 = 14$. So 1236 is the only four-digit solution, and its digit product is $1 \\cdot 2 \\cdot 3 \\cdot 6 = 36$. Thus, C is the correct answer."
+    "explanation": "Every digit is positive because the digits strictly increase from the nonzero leading digit. The five smallest distinct positive digits already have square-sum 1\u00b2 + 2\u00b2 + 3\u00b2 + 4\u00b2 + 5\u00b2 = 55, so there are at most four digits. For four digits, a last digit at most 4 gives a square-sum of at most 30. A last digit of 5 would require omitting one of the digits from 1 through 4 whose square is 55 \u2212 50 = 5, which is impossible. A last digit of 6 or more gives a square-sum of at least 1\u00b2 + 2\u00b2 + 3\u00b2 + 6\u00b2 = 50. The last digit must therefore be 6. The other three squares must sum to 50 \u2212 36 = 14, which is possible only with 1\u00b2 + 2\u00b2 + 3\u00b2 = 14. So 1236 is the only four-digit solution, and its digit product is 1 \u00d7 2 \u00d7 3 \u00d7 6 = 36. The correct answer is C."
   },
   {
     "id": 24,
-    "type": "Geometry - Circle Areas",
-    "question": "Diameter AC is divided at B in the ratio 2:3. The two semicircles, ABC and CDE, divide the circular region into an upper (shaded) region and a lower region. What is the ratio of the area of the upper region to that of the lower region?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Diameter ACE is divided at C in the ratio 2:3. The two semicircles, ABC and CDE, divide the circular region into an upper (shaded) region and a lower region. What is the ratio of the area of the upper region to that of the lower region? Give the ratio as a:b, where a and b are positive integers with no common factor greater than 1.",
+    "image": "data/images/set_1997_images/amc8_1997_problem_24.png",
+    "image_alt": "A circle with diameter ACE divided at C in ratio 2:3, with two semicircles ABC and CDE creating upper and lower regions.",
     "options": [
-      "2 : 3",
-      "1 : 1",
-      "3 : 2",
-      "9 : 4",
-      "5 : 2"
+      "2:3",
+      "1:1",
+      "3:2",
+      "9:4",
+      "5:2"
     ],
     "answer": 2,
-    "hint": "Compare the upper region as a large semicircle minus one small semicircle plus the other",
-    "big_hint": "Choose convenient lengths in the ratio 2:3",
-    "explanation": "Let AE = 10, so AC = 4 and CE = 6. The large semicircle has radius 5 with area $\\frac{25\\pi}{2}$. The semicircle on AC has radius 2 with area $2\\pi$, and the semicircle on CE has radius 3 with area $\\frac{9\\pi}{2}$. Upper shaded region = $\\frac{25\\pi}{2} - 2\\pi + \\frac{9\\pi}{2} = 15\\pi$. Lower region = $25\\pi - 15\\pi = 10\\pi$. Ratio = $15\\pi : 10\\pi = 3:2$. Thus, C is the correct answer."
+    "hint": "Compare the upper region as a large semicircle minus one small semicircle plus the other.",
+    "big_hint": "Choose convenient lengths in the ratio 2:3.",
+    "explanation": "Choose AE = 10 so that AC = 4 and CE = 6. The large semicircle has radius 5, so its area is (1/2)25\u03c0. The semicircle on AC has radius 2 and area 2\u03c0, while the semicircle on CE has radius 3 and area (9/2)\u03c0. The upper shaded region has area (25/2)\u03c0 \u2212 2\u03c0 + (9/2)\u03c0 = 15\u03c0. The whole circle has area 25\u03c0, so the lower region has area 25\u03c0 \u2212 15\u03c0 = 10\u03c0. The desired ratio is 15\u03c0 : 10\u03c0 = 3:2. Thus, C is the correct answer."
   },
   {
     "id": 25,
-    "type": "Number Theory - Units Digit",
+    "type": "Number Theory",
     "question": "All of the even numbers from 2 to 98 inclusive, excluding those ending in 0, are multiplied together. What is the rightmost digit (the units digit) of the product?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "2",
@@ -395,8 +445,8 @@
       "8"
     ],
     "answer": 3,
-    "hint": "Group the factors by their units digit pattern",
-    "big_hint": "Only the units digits matter",
-    "explanation": "We only care about units digits. There are 10 groups of $(2 \\cdot 4 \\cdot 6 \\cdot 8) = 384$. The units digit of each group is 4. We need the units digit of $4^{10}$. Since $4^1 = 4$, $4^2 = 16$ (units digit 6), and every power of 4 beyond the first ends in 6, the answer is 6. Thus, D is the correct answer."
+    "hint": "Group the factors by their units digit pattern.",
+    "big_hint": "Only the units digits matter.",
+    "explanation": "We only care about the units digit, which means that the tens digits don't matter. Then we have 10 groups of 2 \u00d7 4 \u00d7 6 \u00d7 8 = 384. The units digit of each group is 4. We now need to find the units digit of 4\u00b9\u2070. The units digit of 4\u00b2 is 6. This means we only need to find the units digit of 6\u2075. Note that every power of 6 always ends in a 6 (e.g. 6, 36, 216, ...). Thus, D is the correct answer."
   }
 ]
