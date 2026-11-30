@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Rate & Unit Conversion",
-    "question": "Margie bought 3 apples at a cost of 50 cents per apple. She paid with a $5-dollar bill. How much change did Margie receive? Give your answer in dollars with exactly two digits after the decimal point.",
+    "type": "Arithmetic & Money",
+    "question": "Margie bought 3 apples at a cost of 50 cents per apple. She paid with a 5-dollar bill. How much change did Margie receive? Give your answer in dollars with exactly two digits after the decimal point.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$1.50",
       "$2.00",
@@ -13,12 +15,14 @@
     "answer": 4,
     "hint": "Subtract the apple cost from five dollars.",
     "big_hint": "Find the total cost of the apples first.",
-    "explanation": "The apples cost a total of 3 ⋅ 50 = 150 cents, which equals $1.50. This means that Margie received $5.00 − $1.50 = $3.50 in change. Thus, E is the correct answer."
+    "explanation": "The apples cost a total of 3 · 50 = 150 cents, which equals $1.50. This means that Margie received $5.00 − $1.50 = $3.50 in change. Thus, E is the correct answer."
   },
   {
     "id": 2,
-    "type": "Area Comparison",
+    "type": "Geometry & Area",
     "question": "Karl's rectangular vegetable garden is 20 feet by 45 feet, and Makenna's is 25 feet by 40 feet. Whose garden is larger in area?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "Karl's garden is larger by 100 square feet.",
       "Karl's garden is larger by 25 square feet.",
@@ -27,14 +31,16 @@
       "Makenna's garden is larger by 100 square feet."
     ],
     "answer": 4,
-    "hint": "Compare 20 ⋅ 45 with 25 ⋅ 40.",
+    "hint": "Compare 20 × 45 with 25 × 40.",
     "big_hint": "Compute each rectangular area separately.",
-    "explanation": "The area of Karl's garden is 20ft ⋅ 45ft = 900ft². The area of Makenna's garden is 25ft ⋅ 40ft = 1000ft². The difference of these areas is 1000ft² − 900ft² = 100ft². Therefore, Makenna's garden is 100ft² larger than Karl's. Thus, E is the correct answer."
+    "explanation": "The area of Karl's garden is 20 ft · 45 ft = 900 ft². The area of Makenna's garden is 25 ft · 40 ft = 1000 ft². The difference of these areas is 1000 ft² − 900 ft² = 100 ft². Therefore, Makenna's garden is 100 ft² larger than Karl's. Thus, E is the correct answer."
   },
   {
     "id": 3,
-    "type": "Pattern & Ratio",
-    "question": "Extend the square pattern of 8 shaded and 17 unshaded square tiles by attaching a border of shaded tiles around the square. What is the ratio of shaded tiles to unshaded tiles in the extended pattern? Give the ratio in simplest form.",
+    "type": "Patterns & Ratios",
+    "question": "Extend the square pattern of 8 shaded and 17 unshaded square tiles by attaching a border of shaded tiles around the square. What is the ratio of shaded tiles to unshaded tiles in the extended pattern? Give the ratio in simplest a:b form.",
+    "image": "data/images/set_2011_images/amc8_2011_problem_3.png",
+    "image_alt": "A 5×5 square grid of tiles with 8 shaded (dark) tiles and 17 unshaded (light) tiles arranged in a pattern.",
     "options": [
       "8 : 17",
       "25 : 49",
@@ -45,44 +51,50 @@
     "answer": 3,
     "hint": "A border around a 5 by 5 square adds the outside ring of tiles.",
     "big_hint": "The original unshaded tiles stay the same.",
-    "explanation": "The original pattern is a 5 × 5 square. Extending it by one tile on every side makes a 7 × 7 square, so the new shaded border contains 7² − 5² = 24 tiles. Together with the original 8 shaded tiles, there are 24 + 8 = 32 shaded tiles. The original 17 unshaded tiles do not change, so the ratio of shaded tiles to unshaded tiles is 32 : 17. Thus, D is the correct answer."
+    "explanation": "The original pattern is a 5 × 5 square. Extending it by one tile on every side makes a 7 × 7 square, so the new shaded border contains 7² − 5² = 24 tiles. Together with the original 8 shaded tiles, there are 8 + 24 = 32 shaded tiles. The original 17 unshaded tiles do not change, so the ratio of shaded tiles to unshaded tiles is 32 : 17. Thus, D is the correct answer."
   },
   {
     "id": 4,
-    "type": "Statistics (Mean, Median, Mode)",
-    "question": "Here is a list of the numbers of fish that Tyler caught in nine outings last summer: [2, 0, 1, 3, 0, 3, 3, 1, 2]. Which statement about the mean, mode, and median of these numbers is true?",
+    "type": "Statistics & Data Analysis",
+    "question": "Here is a list of the numbers of fish that Tyler caught in nine outings last summer: 2, 0, 1, 3, 0, 3, 3, 1, 2. Which statement about the mean, mode, and median of these numbers is true?",
+    "image": null,
+    "image_alt": null,
     "options": [
+      "median < mean < mode",
       "mean < mode < median",
       "mean < median < mode",
-      "median < mean < mode",
       "median < mode < mean",
       "mode < median < mean"
     ],
     "answer": 2,
     "hint": "The mean is the total number of fish divided by 9.",
     "big_hint": "Order the nine numbers before finding the median and mode.",
-    "explanation": "To find these values more easily, we can get the following ordered list: 0, 0, 1, 1, 2, 2, 3, 3, 3. From this, we see that the mode is 3, the median is 2, and the mean is 15/9 ≈ 1.67. Since 1.67 < 2 < 3, we get that: mean < median < mode. Thus, C is the correct answer."
+    "explanation": "To find these values more easily, we can get the following ordered list: 0, 0, 1, 1, 2, 2, 3, 3, 3. From this, we see that the mode is 3, the median is 2, and the mean is 15/9 = 5/3. Since 5/3 < 2 < 3, we get that mean < median < mode. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Time Calculation",
+    "type": "Time & Modular Arithmetic",
     "question": "What time was it 2011 minutes after the beginning of January 1, 2011?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "January 1 at 9:31 PM",
       "January 1 at 11:51 PM",
       "January 2 at 3:11 AM",
-      "January 2 at 9:31 PM",
-      "January 2 at 6:01 AM"
+      "January 2 at 9:31 AM",
+      "January 2 at 6:01 PM"
     ],
     "answer": 3,
     "hint": "After the first 24 hours, the remaining time is on January 2.",
     "big_hint": "Divide 2011 minutes by 60.",
-    "explanation": "The remainder when 2011 is divided by 60 is 31. This means that 2011 = 60 ⋅ 33 + 31, which means that 2011 minutes is the same as 33 hours and 31 minutes. 24 hours takes us to January 2, so we are 9 hours and 31 minutes into January 2. Thus, D is the correct answer."
+    "explanation": "The remainder when 2011 is divided by 60 is 31. This means that 2011 = 60 · 33 + 31, which means that 2011 minutes is the same as 33 hours and 31 minutes. 33 hours takes us to January 2, so we get that we are 9 hours and 31 minutes into January 2. Thus, D is the correct answer."
   },
   {
     "id": 6,
-    "type": "Set Theory",
-    "question": "In a town of 351 adults, every adult owns a car, a motorcycle, or both. If 45 adults own motorcycles and 331 adults own cars, how many of the car owners do not own a motorcycle?",
+    "type": "Logic & Sets",
+    "question": "In a town of 351 adults, every adult owns a car, a motorcycle, or both. If 331 adults own cars and 45 adults own motorcycles, how many of the car owners do not own a motorcycle?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "25",
@@ -93,28 +105,32 @@
     "answer": 3,
     "hint": "Subtract the motorcycle owners from the total adults.",
     "big_hint": "The adults without motorcycles are exactly the car owners who do not own a motorcycle.",
-    "explanation": "We know that 45 people own motorcycles, so 351 − 45 = 306 people do not own motorcycles. Since every adult owns a car or a motorcycle (or both), these 306 people must be car owners who don't own a motorcycle. Thus, D is the correct answer."
+    "explanation": "We know that 45 people own motorcycles, so 351 − 45 = 306 people do not own motorcycles. Since every adult owns a car, a motorcycle, or both, the adults without motorcycles must own cars. Thus, D is the correct answer."
   },
   {
     "id": 7,
-    "type": "Geometry & Percentages",
+    "type": "Geometry & Area",
     "question": "Each of the following four large congruent squares is subdivided into combinations of congruent triangles or rectangles and is partially shaded. What percent of the combined area of the four squares is shaded? Give your answer without the percent sign.",
+    "image": "data/images/set_2011_images/amc8_2011_problem_7.png",
+    "image_alt": "Four congruent squares, each subdivided into triangles and rectangles with different shaded regions: top-left has a quarter shaded, top-right has one-eighth shaded, bottom-left has three-eighths shaded, bottom-right has a quarter shaded.",
     "options": [
-      "12.5",
+      "12 1/2",
       "20",
       "25",
-      "33.3",
-      "37.5"
+      "33 1/3",
+      "37 1/2"
     ],
     "answer": 2,
     "hint": "The four shaded pieces combine to exactly one large square.",
     "big_hint": "Express each shaded part as a fraction of one large square.",
-    "explanation": "The top left and the bottom right shaded regions are both a quarter of each square. The top right is one-eighth, and the bottom left is three-eighths. Their combined area is 1/4 + 1/8 + 3/8 + 1/4 = 1. Therefore, the shaded regions combined equal the area of one square, so they are 25% of the total area. Thus, C is the correct answer."
+    "explanation": "The top left and the bottom right shaded regions are both a quarter of each square. The top right is one-eighth, and the bottom left is three-eighths. Their combined area is 1/4 + 1/4 + 1/8 + 3/8 = 1. Therefore, the shaded regions combined equal the area of one square, so they are 25% of the total area. Thus, C is the correct answer."
   },
   {
     "id": 8,
-    "type": "Combinatorics",
-    "question": "Bag A contains three chips labeled 1, 3, and 5. Bag B contains three chips labeled 2, 4, and 6. If one chip is drawn from each bag, how many different values are possible for the sum of the two numbers on the chips?",
+    "type": "Combinatorics & Counting",
+    "question": "Bag A contains three chips labeled 1, 3, 5. Bag B contains three chips labeled 2, 4, 6. If one chip is drawn from each bag, how many different values are possible for the sum of the two numbers on the chips?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
@@ -125,12 +141,14 @@
     "answer": 1,
     "hint": "All sums are odd and range from 3 through 11.",
     "big_hint": "List the possible sums from the two bags.",
-    "explanation": "The distinct sums are 3, 5, 7, 9, and 11, so there are 5 possible values. Thus, B is the correct answer."
+    "explanation": "The table shows all nine outcomes. The distinct sums are 3, 5, 7, 9, 11, so there are 5 possible values. Thus, B is the correct answer."
   },
   {
     "id": 9,
-    "type": "Graph Interpretation & Rate",
+    "type": "Graphs & Rates",
     "question": "Carmen takes a long bike ride on a hilly highway. The graph indicates the miles traveled during the time of her ride. What is Carmen's average speed for her entire ride in miles per hour?",
+    "image": "data/images/set_2011_images/amc8_2011_problem_9.png",
+    "image_alt": "A line graph showing miles traveled (y-axis, 0 to 35) versus time in hours (x-axis, 0 to 7), ending at the point (7, 35).",
     "options": [
       "2",
       "2.5",
@@ -145,8 +163,10 @@
   },
   {
     "id": 10,
-    "type": "Rate & Unit Conversion",
-    "question": "The taxi fare in Gotham City is $2.40 for the first 1/2 mile and additional mileage charged at the rate $0.20 for each additional 1/10 mile. You plan to give the driver a $2 tip. How many miles can you ride for $10? Give your answer as a decimal.",
+    "type": "Arithmetic & Money",
+    "question": "The taxi fare in Gotham City is $2.40 for the first 1/2 mile and additional mileage charged at the rate $0.20 for each additional 0.1 mile. You plan to give the driver a $2 tip. How many miles can you ride for $10? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3.0",
       "3.25",
@@ -155,14 +175,16 @@
       "3.75"
     ],
     "answer": 2,
-    "hint": "The remaining fare buys extra distance at $0.20 per tenth of a mile.",
+    "hint": "The remaining fare buys extra distance at $2 per mile.",
     "big_hint": "Set aside the tip and the first half-mile fare first.",
-    "explanation": "There is a guaranteed $2 tip, so we can subtract that from the total, leaving $8. This is greater than $2.40, so we can subtract that and add 1/2 mile to the total distance. We now have $5.60 to use for additional miles. $0.20 per 1/10 mile is the same as $2.00 per mile. That means one can ride for 5.60/2.00 = 2.8 more miles with this much money. This leaves a total of 2.8 + 0.5 = 3.3 miles. Thus, C is the correct answer."
+    "explanation": "There is a guaranteed $2 tip, so we can subtract that from the total, leaving $8. This is greater than $2.40, so we can subtract that and add 1/2 miles to the total distance. We now have $5.60 to use for additional miles. $0.20 per 0.1 mile is the same as $2 per mile. That means one can ride for 2.8 more miles with this much money. This leaves a total of 2.8 + 1/2 = 3.3 miles. Thus, C is the correct answer."
   },
   {
     "id": 11,
-    "type": "Graph Interpretation & Average",
+    "type": "Graphs & Statistics",
     "question": "The graph shows the number of minutes studied by both Asha (left bar) and Sasha (right bar) in one week. On the average, how many more minutes per day did Sasha study than Asha?",
+    "image": "data/images/set_2011_images/amc8_2011_problem_11.png",
+    "image_alt": "A bar graph with 5 days (Mon–Fri) on the x-axis and minutes studied on the y-axis. Each day has two bars: Asha (left) and Sasha (right). Daily differences (Sasha − Asha): +10, −10, +20, +30, −20.",
     "options": [
       "6",
       "8",
@@ -179,6 +201,8 @@
     "id": 12,
     "type": "Probability",
     "question": "Angie, Bridget, Carlos, and Diego are seated at random around a square table, one person to a side. What is the probability that Angie and Carlos are seated opposite each other? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/4",
       "1/3",
@@ -193,8 +217,10 @@
   },
   {
     "id": 13,
-    "type": "Geometry & Percentages",
-    "question": "Two congruent squares ABCD and PQRS have side length 15. They overlap to form the 15 by 25 rectangle AQRD shown. What percent of the area of rectangle AQRD is shaded? Give your answer without the percent sign.",
+    "type": "Geometry & Area",
+    "question": "Two congruent squares, ABCD and PQRS, have side length 15. They overlap to form the 15 by 25 rectangle AQRD shown. What percent of the area of rectangle AQRD is shaded? Give your answer without the percent sign.",
+    "image": "data/images/set_2011_images/amc8_2011_problem_13.png",
+    "image_alt": "Two overlapping congruent squares (side 15) forming a 15×25 rectangle AQRD. The shaded region is the non-overlapping part of one square (rectangle PBSC).",
     "options": [
       "15",
       "18",
@@ -205,12 +231,14 @@
     "answer": 2,
     "hint": "Compare the shaded rectangle area with the area of the 15 by 25 rectangle.",
     "big_hint": "The overlap is a rectangle whose width is the sum of two side lengths minus 25.",
-    "explanation": "We get that SC = DC + SR − DR = 15 + 15 − 25 = 5. The area of PBSC is 5 ⋅ 15 = 75. The area of AQRD is 25 ⋅ 15 = 375, which is 75/375 = 1/5 = 20%. Thus, C is the correct answer."
+    "explanation": "We get that SC = DC + SR − DR = 15 + 15 − 25 = 5. This means that the area of PBSC is 5 · 15 = 75. The area of AQRD is 25 · 15 = 375, which is 75/375 = 1/5 = 20%. Thus, C is the correct answer."
   },
   {
     "id": 14,
-    "type": "Ratios & Fractions",
+    "type": "Ratios & Proportions",
     "question": "There are 270 students at Colfax Middle School, where the ratio of boys to girls is 5:4. There are 180 students at Winthrop Middle School, where the ratio of boys to girls is 4:5. The two schools hold a dance and all students from both schools attend. What fraction of the students at the dance are girls? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7/18",
       "7/15",
@@ -221,12 +249,14 @@
     "answer": 2,
     "hint": "Then divide the total number of girls by 450.",
     "big_hint": "Find the number of girls at each school from its ratio.",
-    "explanation": "The total number of girls is 270 ⋅ (4/9) + 180 ⋅ (5/9) = 120 + 100 = 220. There are 270 + 180 = 450 students total, so the fraction of girls is 220/450 = 22/45. Thus, C is the correct answer."
+    "explanation": "The total number of girls is 270 · 4/9 + 180 · 5/9 = 120 + 100 = 220. There are 270 + 180 = 450 students total, so the fraction of girls is 220/450 = 22/45. Thus, C is the correct answer."
   },
   {
     "id": 15,
-    "type": "Number Theory",
-    "question": "How many digits are in the product 4^5 ⋅ 5^10?",
+    "type": "Number Theory & Exponents",
+    "question": "How many digits are in the product 4^5 · 5^10?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",
@@ -235,30 +265,34 @@
       "15"
     ],
     "answer": 3,
-    "hint": "Pair 4 with 5 to make 20.",
-    "big_hint": "Rewrite 4 as a power of 2.",
-    "explanation": "To find the number of digits, we can try to express this number in terms of powers of 10. We get that 4^5 ⋅ 5^10 = (2^2)^5 ⋅ 5^10 = 2^10 ⋅ 5^10 = (2 ⋅ 5)^10 = 10^10. This shows that the desired number is 1 followed by 10 zeros, for a total of 11 digits. Thus, D is the correct answer."
+    "hint": "Pair 4^5 with 5^5 to make 10^5.",
+    "big_hint": "Rewrite 4^5 as a power of 2.",
+    "explanation": "To find the number of digits, we can try to express this number in terms of powers of 10. We get that 4^5 · 5^10 = 2^10 · 5^10 = 10^10. This shows that the desired number is 1 followed by 10 zeros, for a total of 11 digits. Thus, D is the correct answer."
   },
   {
     "id": 16,
     "type": "Geometry & Area",
-    "question": "Let A be the area of the triangle with sides of length 25, 25, and 30. Let B be the area of the triangle with sides of length 25, 25, and 40. What is the relationship between A and B?",
+    "question": "Let A be the area of the triangle with sides of length 25, 25, 30. Let B be the area of the triangle with sides of length 25, 25, 40. What is the relationship between A and B?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "A = 16/9 B",
-      "A = 4/3 B",
+      "A = B · 16/9",
+      "A = B · 3/4",
       "A = B",
-      "A = 3/4 B",
-      "A = 9/16 B"
+      "A = B · 4/3",
+      "A = B · 9/16"
     ],
     "answer": 2,
     "hint": "The two right triangles use legs 15 and 20 in opposite roles.",
     "big_hint": "Drop an altitude in each isosceles triangle.",
-    "explanation": "Since these triangles are isosceles, the altitude from the apex bisects its base and creates two congruent right triangles. Using the Pythagorean theorem, the altitude of the triangle with area A equals √(25² − 15²) = 20. Similarly, the altitude of the triangle with area B equals √(25² − 20²) = 15. With these altitudes: A = (1/2) ⋅ 20 ⋅ 30 = 300 and B = (1/2) ⋅ 15 ⋅ 40 = 300. Therefore, A = B. Thus, C is the correct answer."
+    "explanation": "Since these triangles are isosceles, the altitude from the apex of each triangle bisects its base and creates two congruent right triangles. Using the Pythagorean theorem, we get that the altitude of the triangle with area A equals √(25² − 15²) = 20. Similarly, we get that the altitude of the triangle with area B equals √(25² − 20²) = 15. With these altitudes, we can calculate the areas: A = 1/2 · 20 · 30 = 300. Similarly, B = 1/2 · 15 · 40 = 300. Therefore, A = B. Thus, C is the correct answer."
   },
   {
     "id": 17,
     "type": "Number Theory & Prime Factorization",
-    "question": "Let w, x, y, and z be whole numbers. If 2^w ⋅ 3^x ⋅ 5^y ⋅ 7^z = 588, then what does 2w + 3x + 5y + 7z equal?",
+    "question": "Let w, x, y, z be whole numbers. If 2^w · 3^x · 5^y · 7^z = 588, then what does 2w + 3x + 5y + 7z equal?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "21",
       "25",
@@ -269,12 +303,14 @@
     "answer": 0,
     "hint": "Match the exponents of 2, 3, 5, and 7.",
     "big_hint": "Prime-factorize 588.",
-    "explanation": "To find the desired exponents, note that all the bases are prime numbers. We get that 588 = 2² ⋅ 3¹ ⋅ 7² (with y = 0 since there is no factor of 5). From this, it is clear that w = 2, x = 1, y = 0, z = 2. Therefore, 2w + 3x + 5y + 7z = 2⋅2 + 3⋅1 + 5⋅0 + 7⋅2 = 4 + 3 + 0 + 14 = 21. Thus, A is the correct answer."
+    "explanation": "To find the desired exponents, note that all the bases are prime numbers. This means that finding the prime factorization will be helpful. We get that 588 = 2² · 3¹ · 7². From this, it is clear that w = 2, x = 1, y = 0, z = 2 (y = 0 since that makes the 5^y term equal 1). Therefore, 2w + 3x + 5y + 7z = 2·2 + 3·1 + 5·0 + 7·2 = 21. Thus, A is the correct answer."
   },
   {
     "id": 18,
     "type": "Probability",
     "question": "A fair six-sided die is rolled twice. What is the probability that the first number that comes up is greater than or equal to the second number? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/6",
       "5/12",
@@ -285,12 +321,14 @@
     "answer": 3,
     "hint": "By symmetry, half of the unequal rolls have the first roll larger.",
     "big_hint": "Separate the equal rolls from the unequal rolls.",
-    "explanation": "There are 36 possible outcomes when rolling a die twice: the first number is greater than the second, both numbers are equal, or the first number is less than the second. The first and third outcomes have the same probability since they are symmetric. The second outcome has a 1/6 chance of happening (the second number must equal the first). The other two outcomes have a combined probability of 5/6. This means that each outcome has a 5/12 chance of happening. The desired probability is the first outcome plus the second outcome, for a total probability of 5/12 + 1/6 = 7/12. Thus, D is the correct answer."
+    "explanation": "There are 36 possible outcomes when rolling a die twice: the first number is greater than the second, both numbers are equal, or the first number is less than the second number. The first and third outcomes have the same probability since they are symmetric. The second outcome has a 1/6 chance of happening, since the first number can be anything, and the second number must equal the first number. The other two outcomes have a combined probability of 1 − 1/6 = 5/6. This means that each outcome has a 5/12 chance of happening. The desired probability is the first outcome plus the second outcome, for a total probability of 5/12 + 1/6 = 7/12. Thus, D is the correct answer."
   },
   {
     "id": 19,
-    "type": "Geometry & Counting",
+    "type": "Combinatorics & Counting",
     "question": "How many rectangles are in this figure?",
+    "image": "data/images/set_2011_images/amc8_2011_problem_19.png",
+    "image_alt": "A geometric figure composed of multiple regions (labeled a through f) forming various rectangles of different sizes.",
     "options": [
       "8",
       "9",
@@ -301,12 +339,14 @@
     "answer": 3,
     "hint": "Count all single-region and multi-region rectangles systematically.",
     "big_hint": "Break the figure into labeled small regions.",
-    "explanation": "We can split the figure into regions to make it easier to count. The rectangles in this figure are b, c, d, ab, bc, cd, cf, de, abcd, cdef, and bcfg. These form 11 rectangles. Thus, D is the correct answer."
+    "explanation": "We can split the figure into these regions to make it easier to count the rectangles. The rectangles in this figure are b, c, d, ab, bc, cd, cf, de, abcd, cdef, bcfg. These form 11 rectangles. Thus, D is the correct answer."
   },
   {
     "id": 20,
     "type": "Geometry & Area",
-    "question": "Quadrilateral ABCD is a trapezoid with AD = 15, AB = 50, BC = 20, and the altitude is 12. What is the area of the trapezoid?",
+    "question": "Quadrilateral ABCD is a trapezoid, AD = 15, AB = 50, BC = 20, and the altitude is 12. What is the area of the trapezoid?",
+    "image": "data/images/set_2011_images/amc8_2011_problem_20.png",
+    "image_alt": "A trapezoid ABCD with parallel sides AB (top, length 50) and DC (bottom), non-parallel sides AD = 15 (left) and BC = 20 (right), altitude 12.",
     "options": [
       "600",
       "650",
@@ -317,12 +357,14 @@
     "answer": 3,
     "hint": "Use 9-12-15 and 12-16-20 right triangles.",
     "big_hint": "Drop perpendiculars from the top vertices to the base.",
-    "explanation": "We can drop altitudes to more easily find the area. Using the Pythagorean Theorem: DE = √(15² − 12²) = 9 and FC = √(20² − 12²) = 16. We also know that EF = AB = 50, so DC = DE + EF + FC = 75. Then the area of ABCD is (1/2)(DC + AB) ⋅ 12 = (1/2)(75 + 50) ⋅ 12 = 6 ⋅ 125 = 750. Thus, D is the correct answer."
+    "explanation": "We can drop the following altitudes to more easily find the area. We can use the Pythagorean Theorem to get that DE = √(15² − 12²) = 9 and FC = √(20² − 12²) = 16. We also know that EF = AB = 50, so DC = DE + EF + FC = 75. Then the area of ABCD is 1/2 · (DC + 50) · 12 = 6 · 125 = 750. Thus, D is the correct answer."
   },
   {
     "id": 21,
-    "type": "Logic & Number Properties",
-    "question": "Students guess that Norb's age is 24, 28, 30, 32, 36, 38, 41, 44, 47, 49. Norb says, 'At least half of you guessed too low, two of you are off by one, and my age is a prime number.' How old is Norb?",
+    "type": "Logic & Number Theory",
+    "question": "Students guess that Norb's age is 24, 28, 30, 32, 36, 38, 41, 44, 47, 49. Norb says, \"At least half of you guessed too low, two of you are off by one, and my age is a prime number.\" How old is Norb?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "29",
       "31",
@@ -333,12 +375,14 @@
     "answer": 2,
     "hint": "The two guesses off by one force Norb near either 36 or 48.",
     "big_hint": "At least half too low puts Norb above the fifth listed guess.",
-    "explanation": "The first part means that Norb's age is greater than 36. The second part means that Norb's age is either between 36 and 38 or between 47 and 49. Since 37 is prime and 48 is not, Norb's age is 37. Thus, C is the correct answer."
+    "explanation": "The first part of the statement means that Norb's age is greater than 36. The second part means that Norb's age is either between 36 and 38 or between 47 and 49. Since 37 is prime and 48 is not, Norb's age is 37. Thus, C is the correct answer."
   },
   {
     "id": 22,
-    "type": "Number Theory & Modular Arithmetic",
+    "type": "Number Theory & Patterns",
     "question": "What is the tens digit of 7^2011?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -349,12 +393,14 @@
     "answer": 3,
     "hint": "The last two digits of powers of 7 repeat every 4 powers.",
     "big_hint": "Work modulo 100, since the tens digit depends on the last two digits.",
-    "explanation": "To find the tens digit, it is enough to track powers of 7 modulo 100. Since 7^100 ≡ 1 (mod 100), the last two digits repeat every four powers. Because 2011 = 4 ⋅ 502 + 3, we have 7^2011 ≡ 7^3 = 343 ≡ 43 (mod 100). Thus the tens digit is 4. Thus, D is the correct answer."
+    "explanation": "To find the tens digit, it is enough to track powers of 7 modulo 100. Since 7^4 = 2401 ≡ 1 (mod 100), the last two digits repeat every four powers. Because 2011 = 4 · 502 + 3, we have 7^2011 ≡ 7^3 = 343 ≡ 43 (mod 100). Thus the tens digit is 4. Thus, D is the correct answer."
   },
   {
     "id": 23,
-    "type": "Combinatorics & Number Theory",
+    "type": "Combinatorics & Counting",
     "question": "How many 4-digit positive integers have four different digits, where the leading digit is not zero, the integer is a multiple of 5, and 5 is the largest digit?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "24",
       "48",
@@ -365,12 +411,14 @@
     "answer": 3,
     "hint": "Handle the two possible units digits as separate cases.",
     "big_hint": "A multiple of 5 must end in 0 or 5.",
-    "explanation": "For a number to be divisible by 5, the units digit must be either 0 or 5. If the units digit is 0, one of the other three digits must be 5. The remaining two digits must be chosen from {1, 2, 3, 4}. There are 6 ways to choose the pair, and there are 6 ways to arrange the three digits for a total of 36 numbers. If the units digit is 5, there are 4 ways to choose the thousands digit. There are 4 ⋅ 3 = 12 ways to choose the other 2 digits. This leaves a total of 48 numbers for this case. Combining both cases: 36 + 48 = 84. Thus, D is the correct answer."
+    "explanation": "For a number to be divisible by 5, the units digit must be either 0 or 5. If the units digit is 0, one of the other three digits must be 5. The remaining two digits must be chosen from {1, 2, 3, 4}. There are 6 ways to choose the pair, and there are 6 ways to arrange the three digits for a total of 36 numbers. If the units digit is 5, there are 4 ways to choose the thousands digit. There are 4 · 3 = 12 ways to choose the other 2 digits. This leaves a total of 2 · 4 · 12 = 48 numbers for this case. Combining both cases, we get the total number of such integers is 36 + 48 = 84. Thus, D is the correct answer."
   },
   {
     "id": 24,
-    "type": "Number Theory & Prime Numbers",
+    "type": "Number Theory & Primes",
     "question": "In how many ways can 10001 be written as the sum of two primes?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -379,24 +427,26 @@
       "4"
     ],
     "answer": 0,
-    "hint": "Check whether 10001 is prime.",
+    "hint": "Check whether 9999 is prime.",
     "big_hint": "An odd sum of two primes must include the only even prime.",
-    "explanation": "For two numbers to add to an odd number, one of them must be odd and the other even. Thus the only even prime is 2, so the other number is forced to be 10001 − 2 = 9999. 9999 is not prime (it's divisible by 3), however, so 10001 cannot be written as the sum of two primes. Thus, A is the correct answer."
+    "explanation": "For two numbers to add to an odd number, one of them must be odd and the other even. Thus the only even prime is 2, so the other number is forced to be 10001 − 2 = 9999. 9999 is not prime, however, so 10001 cannot be written as the sum of two primes. Thus, A is the correct answer."
   },
   {
     "id": 25,
-    "type": "Geometry & Area Ratios",
+    "type": "Geometry & Area",
     "question": "A circle with radius 1 is inscribed in a square and circumscribed about another square as shown. Which fraction is closest to the ratio of the circle's shaded area to the shaded area between the two squares?",
+    "image": "data/images/set_2011_images/amc8_2011_problem_25.png",
+    "image_alt": "A circle of radius 1 inscribed in an outer square (side 2) and circumscribed about an inner square (side √2). The shaded regions are: the circle minus the inner square, and the outer square minus the circle.",
     "options": [
-      "≈ 1/2",
+      "1/2",
       "1",
-      "≈ 3/2",
+      "3/2",
       "2",
-      "≈ 5/2"
+      "5/2"
     ],
     "answer": 0,
     "hint": "The desired ratio is (π − 2)/2, then compare to the choices.",
     "big_hint": "Find the circle area and both square areas.",
-    "explanation": "The circle's shaded area is equal to the area of the circle minus the area of the smaller square. The side length of the inner square can be calculated using the Pythagorean Theorem to get √(1² + 1²) = √2. Therefore, the area of the inner square is (√2)² = 2. The circle's shaded area is then π − 2. The area of the outside square is 4, so the shaded area between the two squares is 4 − 2 = 2. The desired fraction is (π − 2)/2 ≈ (3.14 − 2)/2 ≈ 0.57 ≈ 1/2. Thus, A is the correct answer."
+    "explanation": "The circle's shaded area is equal to the area of the circle minus the area of the smaller square. The side length of the inner square can be calculated using the Pythagorean Theorem to get √(1² + 1²) = √2. Therefore, the area of the inner square is 2. The circle's shaded area is then π − 2. The area of the outside square is 2² = 4, so the shaded area between the two squares is 4 − 2 = 2. The desired fraction is (π − 2)/2 ≈ (3.14 − 2)/2 ≈ 0.57 ≈ 1/2. Thus, A is the correct answer."
   }
 ]

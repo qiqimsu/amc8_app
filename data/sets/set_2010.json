@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Addition",
-    "question": "At Euclid Middle School the mathematics teachers are Miss Germain, Mr. Newton, and Mrs. Young. There are 11 students in Miss Germain's class, 9 students in Mr. Newton's class, and 8 students in Mrs. Young's class taking the AMC 8 Contest this year. How many mathematics students at Euclid Middle School are taking the contest?",
+    "type": "Arithmetic & Addition",
+    "question": "At Euclid Middle School the mathematics teachers are Miss Germain, Mr. Newton, and Mrs. Young. There are 11 students in Miss Germain's class, 8 students in Mr. Newton's class, and 9 students in Mrs. Young's class taking the AMC 8 Contest this year. How many mathematics students at Euclid Middle School are taking the contest?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "26",
       "27",
@@ -17,24 +19,28 @@
   },
   {
     "id": 2,
-    "type": "Algebraic Operations",
-    "question": "If a * b = (a + b) / (a \u00d7 b) for positive integers a and b, then what is 5 * 10? Express your answer as a common fraction.",
+    "type": "Arithmetic & Operations",
+    "question": "If a*b = (a+b)/(a×b) for positive integers a, b, then what is 5*10? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10/3",
       "1",
       "2",
       "3/10",
-      "50"
+      "50/15"
     ],
     "answer": 3,
     "hint": "Reduce 15/50 after adding the denominator.",
-    "big_hint": "Substitute the two given numbers into the definition of a * b.",
-    "explanation": "Given our definition of a * b, we have 5 * 10 = (5 + 10) / (5 \u00d7 10) = 15/50 = 3/10. Thus, the answer is D."
+    "big_hint": "Substitute the two given numbers into the definition of *.",
+    "explanation": "Given our definition of a*b, we have 5*10 = (5+10)/(5×10) = 15/50 = 3/10. Thus, the answer is D."
   },
   {
     "id": 3,
-    "type": "Percentages",
+    "type": "Graphs & Percentages",
     "question": "The graph shows the price of five gallons of gasoline during the first ten months of the year. By what percent is the highest price more than the lowest price? Give your answer without the percent sign.",
+    "image": "data/images/set_2010_images/amc8_2010_problem_3.png",
+    "image_alt": "A bar graph showing the price of five gallons of gasoline for each of the first ten months. The highest bar is $17 and the lowest bar is $10.",
     "options": [
       "50",
       "62",
@@ -45,12 +51,14 @@
     "answer": 2,
     "hint": "Percent more means the increase divided by the lowest price.",
     "big_hint": "Read the highest and lowest bar heights from the graph.",
-    "explanation": "The highest price is 17 and the lowest price is 10. This means the percent is ((17 - 10) / 10) \u00d7 100 = 70. Thus, the answer is C."
+    "explanation": "The highest price is $17 and the lowest price is $10. This means the percent is (17−10)/10 · 100 = 70. Thus, the answer is C."
   },
   {
     "id": 4,
-    "type": "Statistics",
+    "type": "Statistics & Data Analysis",
     "question": "What is the sum of the mean, median, and mode of the numbers 2, 3, 0, 3, 1, 4, 0, 3? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6.5",
       "7",
@@ -61,12 +69,14 @@
     "answer": 2,
     "hint": "The mean uses all eight numbers, while the median uses the two middle numbers.",
     "big_hint": "Put the list in increasing order before finding the median and mode.",
-    "explanation": "The list reordered is 0, 0, 1, 2, 3, 3, 3, 4. The median is the mean of the middle two numbers, which would be (2 + 3) / 2 = 2.5. The mode is 3 since 3 appears the most. The mean is (0 + 0 + 1 + 2 + 3 + 3 + 3 + 4) / 8 = 16/8 = 2. Their sum is 2.5 + 3 + 2 = 7.5. Thus, the answer is C."
+    "explanation": "The list reordered is 0, 0, 1, 2, 3, 3, 3, 4. The median is the mean of the middle two numbers, which would be (2+3)/2 = 2.5. The mode is 3 since 3 appears the most. The mean is (0+0+1+2+3+3+3+4)/8 = 16/8 = 2. Their sum is 2.5 + 3 + 2 = 7.5. Thus, the answer is C."
   },
   {
     "id": 5,
-    "type": "Rate & Unit Conversion",
+    "type": "Measurement & Units",
     "question": "Alice needs to replace a light bulb located 10 centimeters below the ceiling in her kitchen. The ceiling is 2.4 meters above the floor. Alice is 1.5 meters tall and can reach 46 centimeters above the top of her head. Standing on a stool, she can just reach the light bulb. What is the height of the stool, in centimeters?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "32",
       "34",
@@ -77,12 +87,14 @@
     "answer": 1,
     "hint": "The stool covers the remaining gap after Alice's height, reach, and the bulb offset.",
     "big_hint": "Convert the ceiling and Alice's height to centimeters first.",
-    "explanation": "We know the height of the ceiling is 2.4 \u00d7 100 = 240 cm. Subtracting out all the given values, we get 240 - 150 - 46 - 10 = 34. Therefore, the height of the stool is 34 cm. Thus, B is the correct answer."
+    "explanation": "We know the height of the ceiling is 2.4 · 100 = 240 cm. Subtracting out all the given values, we get 240 − 150 − 46 − 10 = 34. Therefore, the height of the stool is 34 cm. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "Geometry",
-    "question": "Which of the following figures has the greatest number of lines of symmetry? (A) equilateral triangle (B) non-square rhombus (C) non-square rectangle (D) isosceles trapezoid (E) square",
+    "type": "Geometry & Symmetry",
+    "question": "Which of the following figures has the greatest number of lines of symmetry?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "equilateral triangle",
       "non-square rhombus",
@@ -93,12 +105,14 @@
     "answer": 4,
     "hint": "A square has both diagonal and midpoint-to-midpoint symmetry lines.",
     "big_hint": "Count reflection lines for each named shape.",
-    "explanation": "An equilateral triangle has 3 symmetry lines. A non-square rhombus only has 2 symmetry lines. A non-square rectangle only has 2 symmetry lines. An isosceles trapezoid only has 1 symmetry line. A square has 4 symmetry lines, which go through opposite corners and opposite midpoints. A square therefore has the most symmetry lines. Thus, the answer is E."
+    "explanation": "An equilateral triangle has 3 symmetry lines. A non-square rhombus has 2 symmetry lines. A non-square rectangle has 2 symmetry lines. An isosceles trapezoid has 1 symmetry line. A square has 4 symmetry lines, which go through opposite corners and opposite midpoints. A square therefore has the most symmetry lines. Thus, the answer is E."
   },
   {
     "id": 7,
-    "type": "Combinatorics",
+    "type": "Logic & Optimization",
     "question": "Using only pennies, nickels, dimes, and quarters, what is the smallest number of coins Freddie would need so he could pay any whole number of cents less than a dollar without receiving change?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "10",
@@ -108,13 +122,15 @@
     ],
     "answer": 1,
     "hint": "After making every amount through 24 cents, quarters can extend the range to 99 cents.",
-    "big_hint": "First force the coins needed to make small amounts like 4, 9, and 19 cents.",
-    "explanation": "At least four pennies are necessary to pay 4 cents. After those four pennies, the next coin must be worth at most 5 cents so that 9 cents can be paid; a nickel is the best choice. Those five coins total only 9 cents. The next coin must be worth at most 10 cents, and even a dime brings the total to only 19 cents. One more coin worth at most 20 cents is therefore necessary, so at least seven coins are needed before quarters can be used without leaving a gap. With only nine coins total, at most two coins could remain after those required seven. The first seven can total at most 39 cents, and two more quarters would bring the total to only 99 cents, so nine coins cannot pay every amount through 99 cents. Ten coins do work: four pennies, one nickel, two dimes, and three quarters can make every amount from 1 through 99 cents. Therefore the minimum is 10. Therefore, the answer is B."
+    "big_hint": "First force the coins needed to make small amounts like 4, 9, and 24 cents.",
+    "explanation": "At least four pennies are necessary to pay 4 cents. After those four pennies, the next coin must be worth at most 5 cents so that 9 cents can be paid; a nickel is the best choice. Those five coins total only 5 cents. The next coin must be worth at most 10 cents, and even a dime brings the total to only 19 cents. One more coin worth at most 20 cents is therefore necessary, so at least seven coins are needed before quarters can be used without leaving a gap. With only nine coins total, at most two coins could remain after those required seven. The first seven can total at most 79 cents, and two more quarters would bring the total to only 99 cents, so nine coins cannot pay every amount through 99 cents. Ten coins do work: four pennies, one nickel, two dimes, and three quarters can make every amount from 1 through 99 cents. Therefore the minimum is 10. Therefore, the answer is B."
   },
   {
     "id": 8,
-    "type": "Rate & Unit Conversion",
+    "type": "Rates & Relative Speed",
     "question": "As Emily is riding her bicycle on a long straight road, she spots Emerson skating in the same direction 1/2 mile in front of her. After she passes him, she can see him in her rear view mirror until he is 1/2 mile behind her. Emily rides at a constant rate of 12 miles per hour, and Emerson skates at a constant rate of 8 miles per hour. For how many minutes can Emily see Emerson?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "8",
@@ -125,12 +141,14 @@
     "answer": 3,
     "hint": "During the visible interval Emily gains a total of 1 mile on Emerson.",
     "big_hint": "Use Emily's speed relative to Emerson's speed.",
-    "explanation": "Let d be how far Emily is ahead of Emerson. Emily sees Emerson if -1/2 \u2264 d \u2264 1/2. Suppose at t = 0, where d = -1/2 and d is in hours, that d = (12 - 8)t - 1/2. Then d = 4t - 1/2. Since we must find where d = 1/2, we find the time where 4t - 1/2 = 1/2 \u27f9 t = 0.25. Since 0.25 hours passed, we know that 60 \u00d7 0.25 = 15 minutes passed. Therefore, the answer is D."
+    "explanation": "Let d be how far Emily is ahead of Emerson. Emily sees Emerson if d − (−1/2) ≤ 1/2, i.e., d ≤ 1. Suppose at t = 0, d = −1/2. Then d = (12 − 8)t − 1/2. Since we must find where d = 1/2, we find the time where 1/2 = 4t − 1/2 ⟹ 1 = 4t ⟹ t = 0.25. Since 0.25 hours passed, we know that 60 · 0.25 = 15 minutes passed. Therefore, the answer is D."
   },
   {
     "id": 9,
-    "type": "Percentages",
+    "type": "Percentages & Averages",
     "question": "Ryan got 80% of the problems correct on a 25-problem test, 90% on a 40-problem test, and 70% on a 10-problem test. What percent of all the problems did Ryan answer correctly? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "63",
       "75",
@@ -141,15 +159,17 @@
     "answer": 3,
     "hint": "Divide the total correct answers by the total number of problems.",
     "big_hint": "Convert each test percentage into a number of correct answers.",
-    "explanation": "There were a total of 25 + 40 + 10 = 75 problems. On the first test, he solved 0.8 \u00d7 25 = 20 problems. On the second test, he solved 0.9 \u00d7 40 = 36 problems. On the third test, he solved 0.7 \u00d7 10 = 7 problems. Therefore, he solved a total of 20 + 36 + 7 = 63. This means the fraction he solved is 63/75 = 84%. Therefore, the answer is D."
+    "explanation": "There were a total of 25 + 40 + 10 = 75 problems. On the first test, he solved 0.8 · 25 = 20 problems. On the second test, he solved 0.9 · 40 = 36 problems. On the third test, he solved 0.7 · 10 = 7 problems. Therefore, he solved a total of 20 + 36 + 7 = 63. This means the fraction he solved is 63/75 = 84%. Therefore, the answer is D."
   },
   {
     "id": 10,
-    "type": "Geometry",
+    "type": "Geometry & Area",
     "question": "Six pepperoni circles will exactly fit across the diameter of a 12-inch pizza when placed as shown. If a total of 24 circles of pepperoni are placed on this pizza without overlap, what fraction of the pizza is covered by pepperoni? Express your answer as a common fraction.",
+    "image": "data/images/set_2010_images/amc8_2010_problem_10.png",
+    "image_alt": "A 12-inch circular pizza with 6 small pepperoni circles arranged in a row across the diameter, showing that 6 small diameters equal the pizza diameter.",
     "options": [
       "1/2",
-      "1/3",
+      "2/3",
       "3/4",
       "5/6",
       "7/8"
@@ -157,12 +177,14 @@
     "answer": 1,
     "hint": "Area scales with the square of the diameter, then multiply by 24 pepperoni circles.",
     "big_hint": "Six small diameters equal the pizza diameter.",
-    "explanation": "Each circle has 1/6 the diameter of the large circle, so it has (1/6)\u00b2 = 1/36 of the total area. Since there are 24 pepperoni, they take up 24 \u00d7 (1/36) = 2/3 of the area. Therefore, the answer is B."
+    "explanation": "Each circle has 1/6 the diameter of the large circle, so it has (1/6)² = 1/36 of the total area. Since there are 24 pepperoni, they take up 24 · 1/36 = 2/3 of the area. Therefore, the answer is B."
   },
   {
     "id": 11,
     "type": "Ratios & Proportions",
-    "question": "The top of one tree is 16 feet higher than the top of another tree. The heights of the two trees are in the ratio 3 : 4. In feet, how tall is the taller tree?",
+    "question": "The top of one tree is 16 feet higher than the top of another tree. The heights of the two trees are in the ratio 3:4. In feet, how tall is the taller tree?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "48",
       "64",
@@ -172,13 +194,15 @@
     ],
     "answer": 1,
     "hint": "The taller tree has four of those equal parts.",
-    "big_hint": "The ratio 3 : 4 means the height difference is one ratio part.",
-    "explanation": "Let b and s be the heights of bigger and smaller trees respectively. Then b = s + 16 and s = 0.75b. If we substitute, we get b = 0.75b + 16 \u27f9 0.25b = 16 \u27f9 b = 64. Thus, the answer is B."
+    "big_hint": "The ratio 3:4 means the height difference is one ratio part.",
+    "explanation": "Let b, s be the heights of bigger and smaller trees respectively. Then, b = s + 16 and s = 0.75b. If we substitute, we get b = 0.75b + 16 ⟹ 0.25b = 16 ⟹ b = 64. Thus, the answer is B."
   },
   {
     "id": 12,
-    "type": "Percentages",
+    "type": "Percentages & Proportions",
     "question": "Of the 500 balls in a large bag, 80% are red and the rest are blue. How many of the red balls must be removed so that 75% of the remaining balls are red?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "25",
       "50",
@@ -187,14 +211,16 @@
       "150"
     ],
     "answer": 3,
-    "hint": "If red balls are r, then blue balls are b of the remaining bag.",
+    "hint": "If red balls are 75%, then blue balls are 25% of the remaining bag.",
     "big_hint": "The number of blue balls stays fixed.",
-    "explanation": "If r is the number of red balls, then r = 0.8 \u00d7 500 = 400. If b is the number of blue balls, then b = 500 - 400 = 100. If there are 75% red balls after removing balls, then there are 25% blue balls. This means the total number of balls is 100 / 0.25 = 400. This means the total number of balls decreased by 500 - 400 = 100. Thus, the answer is D."
+    "explanation": "If r is the number of red balls, then r = 0.8 · 500 = 400. If b is the number of blue balls, then b = 500 − 400 = 100. If there are 75% red balls after removing balls, then there are 25% blue balls. This means the total number of balls is 100/0.25 = 400. This means the total number of balls decreased by 500 − 400 = 100. Thus, the answer is D."
   },
   {
     "id": 13,
-    "type": "Geometry",
+    "type": "Algebra & Geometry",
     "question": "The lengths of the sides of a triangle in inches are three consecutive integers. The length of the shortest side is 30% of the perimeter. What is the length of the longest side?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "8",
@@ -205,12 +231,14 @@
     "answer": 4,
     "hint": "Use the condition that the shortest side is 30% of the perimeter.",
     "big_hint": "Let the side lengths be three consecutive integers starting with the shortest.",
-    "explanation": "Let s be the smallest length. Then all the side lengths are s, s + 1, s + 2. This would make the perimeter equal to 3s + 3. Since s = 0.3(3s + 3), then s = 0.9s + 0.9. 0.1s = 0.9, s = 9, so s + 2 = 11. Thus, the answer is E."
+    "explanation": "Let s be the smallest length. Then, all the side lengths are s, s+1, s+2. This would make the perimeter equal to 3s + 3. Since s = 0.3(3s + 3), s = 0.9s + 0.9. This makes 0.1s = 0.9, so s = 9, which makes the longest side length s + 2 = 11. Thus, the answer is E."
   },
   {
     "id": 14,
-    "type": "Number Theory",
+    "type": "Number Theory & Prime Factorization",
     "question": "What is the sum of the prime factors of 2010?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "67",
       "75",
@@ -221,12 +249,14 @@
     "answer": 2,
     "hint": "After removing 2, 5, and 3, the remaining factor is prime.",
     "big_hint": "Factor 2010 using divisibility by 10 and by 3.",
-    "explanation": "First, the primes 2 and 5 are factors of 2010 since it is a multiple of 10. Dividing 2010 by 10 is 201. Then, 3 is a factor of 201 since the digit sum of 201 is a multiple of 3. Dividing this by 3 yields the prime number 67. This means the prime factors are 2, 3, 5, 67, which makes their sum 77. Thus, the correct answer is C."
+    "explanation": "First, the primes 2, 5 are factors of 2010 since it is a multiple of 10. Dividing 2010 by 10 is 201. Then, 3 is a factor of 201 since the digit sum of 201 is a multiple of 3. Dividing this by 3 yields the prime number 67. This means the prime factors are 2, 3, 5, 67, which makes their sum 77. Thus, the correct answer is C."
   },
   {
     "id": 15,
-    "type": "Percentages",
-    "question": "A jar contains gum drops of 5 different colors. 30% are blue, 20% are brown, 15% are red, 10% are yellow, and the other 30 gum drops are green. If half of the blue gum drops are replaced by brown gum drops, how many gum drops will be brown?",
+    "type": "Percentages & Proportions",
+    "question": "A jar contains 5 different colors of gum drops. 30% are blue, 20% are brown, 15% are red, 10% are yellow, and the other 30 gum drops are green. If half of the blue gum drops are replaced by brown gum drops, how many gum drops will be brown?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "35",
       "36",
@@ -237,76 +267,86 @@
     "answer": 2,
     "hint": "Use the green count to find the total, then move half the blue count to brown.",
     "big_hint": "Find what percent of the jar is green.",
-    "explanation": "Since we have percentages for every color except green, the percent of green is 100% minus the sum of the other colors. This would make the percent of green equal to 100% - 30% - 20% - 15% - 10% = 25%. Since we know 30 gum drops is 25%, we know that the total number of gum drops is 30 / 0.25 = 120. This means there are 0.2 \u00d7 120 = 24 brown gum drops to start and 0.3 \u00d7 120 = 36 blue gum drops. If half of the blue gum drops are turned to brown, then 18 more brown gum drops are added. Therefore, we have 24 + 18 = 42 brown gum drops. Thus, the answer is C."
+    "explanation": "Since we have percentages for every color except green, the percent of green is 100% − 30% − 20% − 15% − 10% = 25%. Since we know 30 gum drops is 25%, we know that the total number of gum drops is 30/0.25 = 120. This means there are 0.2 · 120 = 24 brown gum drops to start and 0.3 · 120 = 36 blue gum drops. If half of the blue gum drops are turned to brown, then 18 more brown gum drops are added. Therefore, we have 24 + 18 = 42 brown gum drops. Thus, the answer is C."
   },
   {
     "id": 16,
-    "type": "Geometry",
+    "type": "Geometry & Algebra",
     "question": "A square and a circle have the same area. What is the ratio of the side length of the square to the radius of the circle?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "2/\u03c0",
-      "\u221a\u03c0",
-      "\u03c0",
-      "2\u03c0",
-      "\u03c0\u00b2"
+      "√(2/π)",
+      "√π",
+      "π",
+      "2π",
+      "√(π/2)"
     ],
     "answer": 1,
-    "hint": "Set s\u00b2 = \u03c0r\u00b2 and solve for s/r.",
+    "hint": "Set s² = πr² and solve for s/r.",
     "big_hint": "Write the square area and circle area in terms of side length and radius.",
-    "explanation": "Let s be the side length of the square and let r be the radius of the circle. Then, since they have the same areas, s\u00b2 = \u03c0r\u00b2. This means s/r = \u221a\u03c0, so s/r = \u221a\u03c0. Thus, the answer is B."
+    "explanation": "Let s be the side length of the square and let r be the radius of the circle. Then, since they have the same areas, s² = πr². This means s = r√π, so s/r = √π. Thus, the answer is B."
   },
   {
     "id": 17,
-    "type": "Geometry",
-    "question": "The diagram shows an octagon consisting of 10 unit squares. The portion below PQ is a unit square and a triangle with base 5. If PQ bisects the area of the octagon, what is the ratio QY/XQ? Express your answer as a common fraction.",
+    "type": "Geometry & Area",
+    "question": "The diagram shows an octagon consisting of 10 unit squares. The portion below PQ is a unit square and a triangle with base 5. If PQ bisects the area of the octagon, what is the ratio XQ/QY? Express your answer as a common fraction.",
+    "image": "data/images/set_2010_images/amc8_2010_problem_17.png",
+    "image_alt": "An octagon made of 10 unit squares with a line PQ cutting through it. Points X, Q, Y are marked on the bottom edge, with Q between X and Y.",
     "options": [
-      "5/2",
-      "2/1",
-      "5/3",
-      "3/2",
-      "4/3"
+      "2/5",
+      "1/2",
+      "3/5",
+      "2/3",
+      "3/4"
     ],
     "answer": 3,
     "hint": "Below PQ, subtract the unit square to get a triangle area equation.",
-    "big_hint": "The line PQ cuts the octagon into two equal areas.",
-    "explanation": "Since PQ bisects the area, the area under the line is 5. Removing the square on the right makes the bottom a triangle of base 5 with area 4. Let the base of this triangle be ZQ. The area being 4 means (1/2)(PZ)(ZQ) = 4 \u27f9 ZQ = 1.6. QY = QZ - 1 = 0.6, XQ = 2 - QZ = 0.4. This would make QY/XQ = 0.6/0.4 = 3/2. Thus, the answer is D."
+    "big_hint": "The line PQ cuts the octagon into two equal areas of 5 each.",
+    "explanation": "Since PQ bisects the area, the area under the line is 5. Removing the square on the right makes the bottom a triangle of base 5 with area 4. Let the base of this triangle be PZ. The area being 4 means 1/2 · (PZ)(ZQ) = 1/2 · 5 · (ZQ) = 4 ⟹ ZQ = 1.6. Therefore, QY = QZ − 1 = 0.6 and XQ = 2 − QZ = 0.4. This would make XQ/QY = 0.4/0.6 = 2/3. Thus, the answer is D."
   },
   {
     "id": 18,
-    "type": "Geometry",
-    "question": "A decorative window is made up of a rectangle with semicircles on either end. The ratio of AD to AB is 3 : 2, and AB = 30 inches. What is the ratio of the area of the rectangle to the combined areas of the semicircles?",
+    "type": "Geometry & Area",
+    "question": "A decorative window is made up of a rectangle with semicircles on either end. The ratio of AD to AB is 3:2, and AB = 30 inches. What is the ratio of the area of the rectangle to the combined areas of the semicircles?",
+    "image": "data/images/set_2010_images/amc8_2010_problem_18.png",
+    "image_alt": null,
     "options": [
       "2 : 3",
       "3 : 2",
-      "6 : \u03c0",
-      "9 : \u03c0",
-      "30 : \u03c0"
+      "6 : π",
+      "9 : π",
+      "30 : π"
     ],
     "answer": 2,
-    "hint": "Use the ratio AD : AB = 3 : 2 to express the rectangle height in terms of AB.",
+    "hint": "Use the ratio AD:AB = 3:2 to express the rectangle height in terms of AB.",
     "big_hint": "The two semicircles combine to one full circle.",
-    "explanation": "Combining the semicircles would make a circle of diameter d = 30. This would make the radius equal to d/2 = 15. Therefore, the combined area of the semicircles is \u03c0(d/2)\u00b2 = (\u03c0/4)d\u00b2. Side AD = (d/2)(3/2) = 3d/4. The area of the rectangle is therefore (3d/4) \u00d7 d = 3d\u00b2/4. The ratio of the area of the rectangle to the area of the semicircles is (3d\u00b2/4) / ((\u03c0/4)d\u00b2) = 6/\u03c0. Thus, the answer is C."
+    "explanation": "Combining the semicircles would make a circle of diameter d = 30. This would make the radius equal to d/2. Therefore, the combined area of the semicircles is π(d/2)² = πd²/4. Side AD because AD:AB = 3:2 and AB = d. AD = 3d/2. The area of the rectangle is (3d/2) · d = 3d²/2. The ratio of the area of the rectangle to the area of the semicircles is (3d²/2)/(πd²/4) = 6/π. Thus, the answer is C."
   },
   {
     "id": 19,
-    "type": "Geometry",
+    "type": "Geometry & Area",
     "question": "The two circles pictured have the same center C. Chord AD is tangent to the inner circle at B, AC is 10, and chord AD has length 16. What is the area between the two circles?",
+    "image": "data/images/set_2010_images/amc8_2010_problem_19.png",
+    "image_alt": "Two concentric circles with center C. A chord AD of the outer circle (length 16) is tangent to the inner circle at point B. AC = 10 (radius of outer circle).",
     "options": [
-      "36\u03c0",
-      "49\u03c0",
-      "64\u03c0",
-      "81\u03c0",
-      "100\u03c0"
+      "36π",
+      "49π",
+      "64π",
+      "81π",
+      "100π"
     ],
     "answer": 2,
     "hint": "Half the chord, the inner radius, and the outer radius form a right triangle.",
     "big_hint": "The radius to a tangent point is perpendicular to the chord.",
-    "explanation": "The area between the two circles is the area of the larger circle minus the area of the smaller circle. This would be \u03c0(AC)\u00b2 - \u03c0(CB)\u00b2 = \u03c0(AC\u00b2 - CB\u00b2). By the Pythagorean Theorem, we can get AC\u00b2 - CB\u00b2 = AB\u00b2. Therefore, we need to find AB\u00b2\u03c0. Since AB is half of AD, we get AB = 8. This makes AB\u00b2\u03c0 = 64\u03c0. Thus, the answer is C."
+    "explanation": "The area between the two circles is the area of the larger circle minus the area of the smaller circle. This would be π(AC)² − π(CB)² = π(AC² − CB²). By the Pythagorean Theorem, we can get AC² − CB² = AB². Therefore, we need to find AB². Since AB is half of AD, we get AB = 8. This makes AB² = 64. Thus, the area is 64π. Thus, the answer is C."
   },
   {
     "id": 20,
-    "type": "Set Theory",
-    "question": "In a room, 3/5 of the people are wearing gloves, and 3/4 of the people are wearing hats. What is the minimum number of people in the room wearing both a hat and gloves?",
+    "type": "Logic & Inclusion-Exclusion",
+    "question": "In a room, 2/5 of the people are wearing gloves, and 3/4 of the people are wearing hats. What is the minimum number of people in the room wearing both a hat and gloves?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "5",
@@ -317,12 +357,14 @@
     "answer": 0,
     "hint": "Minimize overlap by making everyone counted by at least one of the two groups if possible.",
     "big_hint": "The total number of people must make both fractions whole numbers.",
-    "explanation": "Since our room has 3/5 of the people wearing gloves, the number of people must be a multiple of 5. Since our room has 3/4 of the people wearing hats, the number of people must be a multiple of 4. Therefore, the people in the room must be a multiple of 20. Now, we can also use the following formula by the principle of inclusion exclusion: Fraction of people wearing both = Fraction of people wearing gloves + Fraction of people wearing hats - Fraction of people wearing either. This makes our desired fraction equal to 3/5 + 3/4 - Fraction of people who wear either. If we wish to minimize the number who wear both, we maximize the fraction of people who wear either, up to 1. Therefore, the fraction of people that wear both is 3/5 + 3/4 - 1 = 3/20. Since our number is a (positive) multiple of 20, we have the number of people wearing both as 3 if we choose to have just 20 people. Therefore, A is the correct answer."
+    "explanation": "Since our room has 2/5 of the people wearing gloves, the number of people must be a multiple of 5. Since our room has 3/4 of the people wearing hats, the number of people must be a multiple of 4. Therefore, the people in the room must be a multiple of 20. Now, we can also use the following formula by the principle of inclusion exclusion: Fraction of people wearing both = Fraction wearing gloves + Fraction wearing hats − Fraction wearing either. This makes our desired fraction equal to 2/5 + 3/4 − 1 = 3/20. Since our number is a (positive) multiple of 20, we have the number of people wearing both as 3 if we choose to have just 20 people. Therefore, A is the correct answer."
   },
   {
     "id": 21,
-    "type": "Algebra",
+    "type": "Algebra & Working Backward",
     "question": "Hui is an avid reader. She bought a copy of the bestseller Math is Beautiful. On the first day, Hui read 1/5 of the pages plus 12 more, and on the second day she read 1/4 of the remaining pages plus 15 pages. On the third day she read 1/3 of the remaining pages plus 18 pages. She then realized that there were only 62 pages left to read, which she read the next day. How many pages are in this book?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "120",
       "180",
@@ -333,12 +375,14 @@
     "answer": 2,
     "hint": "Undo the extra pages first, then undo the fraction read each day.",
     "big_hint": "Work backward from the 62 pages left after the third day.",
-    "explanation": "The pages left after the third day is 62. Before reading the last 18 pages, she had 62 + 18 = 80 pages left. This is 2/3 of the pages remaining, so she had 80 \u00d7 (3/2) = 120 pages left before the third day. Before reading the 15 pages, she had 120 + 15 = 135 pages left. This is 3/4 of the pages remaining, so she had 135 \u00d7 (4/3) = 180 pages left before the second day. Before reading the 12 pages, she had 180 + 12 = 192 pages left. This is 4/5 of the pages remaining, so she had 192 \u00d7 (5/4) = 240 pages left before the first day, making the book 240 pages. Thus, the answer is C."
+    "explanation": "The pages left after the third day is 62. Before reading the last 18 pages, she had 62 + 18 = 80 pages left. This is 2/3 of the pages remaining, so she had 80/(2/3) = 120 pages left before the third day. Before reading the 15 pages, she had 120 + 15 = 135 pages left. This is 3/4 of the pages remaining, so she had 135/(3/4) = 180 pages left before the second day. Before reading the 12 pages, she had 180 + 12 = 192 pages left. This is 4/5 of the pages remaining, so she had 192/(4/5) = 240 pages left before the first day, making the book 240 pages. Thus, the answer is C."
   },
   {
     "id": 22,
-    "type": "Number Theory",
+    "type": "Number Theory & Algebra",
     "question": "The hundreds digit of a three-digit number is 2 more than the units digit. The digits of the three-digit number are reversed, and the result is subtracted from the original three-digit number. What is the units digit of the result?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "2",
@@ -349,44 +393,50 @@
     "answer": 4,
     "hint": "The tens digit cancels when the reversed number is subtracted.",
     "big_hint": "Represent the original number with hundreds digit two more than the units digit.",
-    "explanation": "Let the units digit be u and let the tens digit be t. This makes the hundreds digit be u + 2. This makes the number equal to 100(u + 2) + 10t + u = 101u + 200 + 10t, and the reversed number is 100u + 10t + (u + 2) = 101u + 2 + 10t. This makes the difference equal to (101u + 10t + 200) - (101u + 10t + 2) = 198. This makes the units digit 8. Therefore, the answer is E."
+    "explanation": "Let the units digit be u, and let the tens digit be t. This makes the hundreds digit be u + 2. This makes the number equal to 100(u+2) + 10t + u = 101u + 200 + 10t, and the reversed number is 100u + 10t + (u+2) = 101u + 2 + 10t. This makes the difference equal to (101u + 10t + 200) − (101u + 10t + 2) = 198. This makes the units digit 8. Therefore, the answer is E."
   },
   {
     "id": 23,
-    "type": "Geometry",
+    "type": "Geometry & Area",
     "question": "Semicircles POQ and ROS pass through the center of circle O. What is the ratio of the combined areas of the two semicircles to the area of circle O? Express your answer as a common fraction.",
+    "image": "data/images/set_2010_images/amc8_2011_problem_23.png",
+    "image_alt": "A circle O with two semicircles POQ and ROS that pass through the center O. The semicircles have radius 1 and are positioned perpendicular to each other.",
     "options": [
-      "4/\u03c0",
-      "2/1",
-      "\u03c0/2",
-      "3/2",
-      "\u221a2/2"
+      "2/4",
+      "1/2",
+      "2/π",
+      "2/3",
+      "1/(2√2)"
     ],
     "answer": 1,
-    "hint": "The two semicircles together have the area of one circle of radius r.",
+    "hint": "The two semicircles together have the area of one circle of radius 1.",
     "big_hint": "Find the radius of circle O from the coordinates.",
-    "explanation": "The area of each of the semicircles is (\u03c0/2)r\u00b2. Each of them has a radius of 1, so their combined area is \u03c0(1)\u00b2 + (\u03c0/2)(1)\u00b2 = (3\u03c0/2). Next, the radius of the larger circle is equal to the length of OQ, which is equal to \u221a(1\u00b2 + 1\u00b2) = \u221a2. Its area is \u03c0r\u00b2 = 2\u03c0. This means the ratio is (3\u03c0/2) / 2\u03c0 = 3/4... Wait, let me recalculate: The combined area of the two semicircles is \u03c0(1)\u00b2/2 + \u03c0(1)\u00b2/2 = \u03c0. The radius of the larger circle is equal to the length of OQ which is \u221a(1+1) = \u221a2. Its area is \u03c0(\u221a2)\u00b2 = 2\u03c0. This means the ratio is \u03c0 / 2\u03c0 = 1/2. Thus, the answer is B."
+    "explanation": "The area of each of the semicircles is π/2 · r². Each of them has a radius of 1, so their combined area is π/2 + π/2 = π. Next, the radius of the larger circle is equal to the length of OQ, which is equal to √(1² + 1²) = √2. Its area is π(√2)² = 2π. This means the ratio is π/2π = 1/2. Thus, the answer is B."
   },
   {
     "id": 24,
-    "type": "Exponents & Order",
-    "question": "What is the correct ordering of the three numbers, 10^8, 5^12, and 2^24?",
+    "type": "Number Theory & Comparisons",
+    "question": "What is the correct ordering of the three numbers 2^24, 10^8, and 5^12?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2^24 < 10^8 < 5^12",
       "2^24 < 5^12 < 10^8",
-      "5^12 < 10^8 < 2^24",
+      "5^12 < 2^24 < 10^8",
       "10^8 < 5^12 < 2^24",
       "10^8 < 2^24 < 5^12"
     ],
     "answer": 0,
-    "hint": "Compare 2^24, 10^8, and 5^12.",
+    "hint": "Compare 8^8, 10^8, and 5^12.",
     "big_hint": "Rewrite the powers so they have comparable eighth-power factors.",
-    "explanation": "First, we get 2^24 = (2^3)^8 = 8^8. Next, we get 10^8 = (2 \u00d7 5)^8 = 2^8 \u00d7 5^8 and 5^12 = (5^(3/2))^8... Let me recalculate: 2^24 = (2^3)^8 = 8^8. 10^8 = (2 \u00d7 5)^8 = 2^8 \u00d7 5^8. Since 2^8 < 5^8, we have 10^8 < 5^12... Actually: 2^24 = 8^8, 10^8 = (2\u00d75)^8 = 2^8 \u00d7 5^8, and 5^12 = (5^(3/2))^8. Comparing: 8^8 < (2\u00d75)^8 since 8 < 10, so 2^24 < 10^8. And 10^8 = 2^8 \u00d7 5^8 < 5^8 \u00d7 5^8 = 5^16... Let me redo: 2^24 = (2^3)^8 = 8^8, 10^8 = (2\u00d75)^8 = 2^8 \u00d7 5^8, and 5^12 = (5^(3/2))^8. Since 8 < 10, we have 2^24 < 10^8. And since 2^8 \u00d7 5^8 < 5^8 \u00d7 5^8 = 5^16... Actually: 10^8 = (2\u00d75)^8 and 5^12 = (5^(3/2))^8. Since 2\u00d75 = 10 > 5^(3/2) \u2248 11.19, we need to compare differently. Let me use eighth roots: (2^24)^(1/8) = 2^3 = 8, (10^8)^(1/8) = 10, (5^12)^(1/8) = 5^(3/2) = \u221a125 \u2248 11.18. So 8 < 10 < 11.18, meaning 2^24 < 10^8 < 5^12. Thus, the answer is A."
+    "explanation": "First, we get 2^24 = (2^3)^8 = 8^8 = (2·4)^8 < (2·5)^8 = 10^8. Next, we get 10^8 = (2·5)^8 = 2^8 · 5^8 < 5^4 · 5^8 = 5^12 since 2^8 = 256 < 625 = 5^4. This means 2^24 < 10^8 < 5^12. Thus, the answer is A."
   },
   {
     "id": 25,
-    "type": "Combinatorics",
-    "question": "Every day at school, Jo climbs a flight of 6 stairs. Jo can take the stairs 1 or 2 or 3 at a time. For example, Jo could climb 3, then 1, then 2. In how many ways can Jo climb the stairs?",
+    "type": "Combinatorics & Recurrence",
+    "question": "Every day at school, Jo climbs a flight of 6 stairs. Jo can take the stairs 1, 2, or 3 at a time. For example, Jo could climb 3, then 1, then 2. In how many ways can Jo climb the stairs?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "13",
       "18",
@@ -397,6 +447,6 @@
     "answer": 4,
     "hint": "The first step can be 1, 2, or 3 stairs, giving a recurrence.",
     "big_hint": "Let w(n) be the number of ways to climb n stairs.",
-    "explanation": "Let w(n) be the number of ways to climb n stairs. For n \u2265 4, the first step can be 1, 2, or 3 stairs, so w(n) = w(n-1) + w(n-2) + w(n-3). We have w(1) = 1, w(2) = 2, and w(3) = 4. Therefore w(4) = 4 + 2 + 1 = 7, w(5) = 7 + 4 + 2 = 13, and w(6) = 13 + 7 + 4 = 24. Thus, the answer is E."
+    "explanation": "Let w(n) be the number of ways to climb n stairs. For n ≥ 4, the first step can be 1, 2, or 3 stairs, so w(n) = w(n−1) + w(n−2) + w(n−3). We have w(1) = 1, w(2) = 2, and w(3) = 4. Therefore, w(4) = 4 + 2 + 1 = 7, w(5) = 7 + 4 + 2 = 13, and w(6) = 13 + 7 + 4 = 24. Thus, the answer is E."
   }
 ]
