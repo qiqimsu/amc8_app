@@ -458,15 +458,15 @@ document.getElementById("start-test").addEventListener("click", async () => {
           !Number.isInteger(problem.answer) ||
           problem.answer < 0 ||
           problem.answer >= problem.options.length ||
-          (problem.image !== undefined && typeof problem.image !== "string") ||
-          (problem.image_alt !== undefined && typeof problem.image_alt !== "string")
+          (problem.image !== undefined && problem.image !== null && typeof problem.image !== "string") ||
+          (problem.image_alt !== undefined && problem.image_alt !== null && typeof problem.image_alt !== "string")
         )
         .map(({ id }) => id);
 
       if (invalidIds.length > 0) {
         throw new Error(
           `${set.displayName} has invalid problem data for IDs ${invalidIds.join(", ")}. ` +
-          "Each problem needs options and a valid answer index; image and image_alt must be strings when provided."
+          "Each problem needs options and a valid answer index; image and image_alt must be strings or null."
         );
       }
       return problems;
