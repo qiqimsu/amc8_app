@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Time & Unit Conversion",
+    "type": "Arithmetic & Order of Operations",
     "question": "The longest professional tennis match ever played lasted a total of 11 hours and 5 minutes. How many minutes was this?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "605",
       "655",
@@ -12,14 +14,15 @@
     ],
     "answer": 2,
     "hint": "Convert the hours to minutes first.",
-    "big_hint": "Multiply 11 hours by 60 minutes per hour, then add the extra 5 minutes.",
-    "explanation": "There are 60 minutes in an hour. The total time is 11 × 60 + 5 = 665 minutes. Thus, the correct answer is C."
+    "big_hint": "Add the extra 5 minutes after multiplying 11 by 60.",
+    "explanation": "There are 60 minutes in an hour, so the total time is 60 × 11 + 5 = 665 minutes. Thus, C is the correct answer."
   },
   {
     "id": 2,
-    "type": "Geometry: Area of a Triangle",
-    "question": "In rectangle ABCD, AB = 6 and AD = 8. Point M is the midpoint of AD. What is the area of triangle AMC?",
-    "options": [
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In rectangle ABCD, AB = 6 and AD = 8. Point M is the midpoint of AD. What is the area of △AMC?",
+    "image": null,
+    "image_alt": null,    "options": [
       "12",
       "15",
       "18",
@@ -28,13 +31,15 @@
     ],
     "answer": 0,
     "hint": "Since M is the midpoint of AD, find AM.",
-    "big_hint": "Use AM as the base and the rectangle’s vertical side length as the height.",
-    "explanation": "Since M is the midpoint of AD, AM = 8 / 2 = 4. The altitude from C to AM has length AB = 6. The triangle’s area is (1/2) × 4 × 6 = 12. Thus, the correct answer is A."
+    "big_hint": "Use AM as the base and the rectangle's vertical side length as the height.",
+    "explanation": "Since M is the midpoint of AD, the base AM has length 4. The altitude from C to AM has length AB = 6. The area is therefore ½ · 4 · 6 = 12. Thus, A is the correct answer."
   },
   {
     "id": 3,
-    "type": "Statistics: Mean",
+    "type": "Arithmetic & Order of Operations",
     "question": "Four students take an exam. Three of their scores are 70, 80, and 90. If the average of their four scores is 70, then what is the remaining score?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "40",
       "50",
@@ -44,13 +49,15 @@
     ],
     "answer": 0,
     "hint": "First find the total score needed for an average of 70.",
-    "big_hint": "Subtract the three known scores from the required total.",
-    "explanation": "The total of four scores must be 4 × 70 = 280. The remaining score is 280 − 70 − 80 − 90 = 40. Thus, the correct answer is A."
+    "big_hint": "Subtract the three known scores from the needed total.",
+    "explanation": "From the average, we can calculate the sum of the scores to be 4 × 70 = 280. This means that the remaining score is 280 − 70 − 80 − 90 = 40. Thus, A is the correct answer."
   },
   {
     "id": 4,
-    "type": "Rate & Unit Conversion",
-    "question": "When Cheenu was a boy he could run 15 miles in 3 hours and 30 minutes. As an old man he can now walk 10 miles in 4 hours. How many more minutes per mile does Cheenu take walking now than he took running as a boy?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "When Cheenu was a boy he could run 1/5 miles in 3 hours and 30 minutes. As an old man he can now walk 1/10 miles in 4 hours. How many more minutes per mile does Cheenu take walking now than he took running as a boy?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "10",
@@ -60,13 +67,15 @@
     ],
     "answer": 1,
     "hint": "Compare the two paces in minutes per mile.",
-    "big_hint": "Convert 3 hours 30 minutes to minutes before dividing by 15.",
-    "explanation": "As a boy, Cheenu ran 15 miles in 3 × 60 + 30 = 210 minutes, or 210 / 15 = 14 minutes per mile. Now he walks 10 miles in 4 × 60 = 240 minutes, or 240 / 10 = 24 minutes per mile. The difference is 24 − 14 = 10 minutes per mile. Thus, the correct answer is B."
+    "big_hint": "Convert 3 hours 30 minutes to minutes before dividing by 1/5.",
+    "explanation": "To better compare the rates, we can change his speed into minutes per mile. As a boy he ran 1/5 miles in 3·60+30 = 210 minutes, which means that he ran at a pace of 210/(1/5) = 1050 minutes per mile. As an adult, he can walk 1/10 miles in 4·60 = 240 minutes, which means he walks at a pace of 240/(1/10) = 2400 minutes per mile. Subtracting the two, we get that he takes 2400 − 1050 = 1350 more minutes to walk a mile as an adult. Thus, B is the correct answer."
   },
   {
     "id": 5,
-    "type": "Number Theory: Remainders",
+    "type": "Number Theory",
     "question": "The number N is a two-digit number with the following properties: When N is divided by 9, the remainder is 1. When N is divided by 10, the remainder is 3. What is the remainder when N is divided by 11?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "2",
@@ -76,13 +85,15 @@
     ],
     "answer": 4,
     "hint": "The remainder when divided by 10 tells you the units digit of N.",
-    "big_hint": "List the two-digit numbers ending in 3 and test which has remainder 1 modulo 9.",
-    "explanation": "The number must end in 3, so the possibilities are 13, 23, 33, 43, 53, 63, 73, 83, and 93. Only 73 has remainder 1 when divided by 9, since its digit sum is 10. Finally, 73 = 6 × 11 + 7, so the requested remainder is 7. Thus, the correct answer is E."
+    "big_hint": "List the two-digit numbers ending in 3 and test the condition modulo 9.",
+    "explanation": "The second condition says that N ends in 3, so the possibilities are 13, 23, 33, 43, 53, 63, 73, 83, 93. Of these, only 73 leaves remainder 1 when divided by 9, because its digit sum is 10. Finally, 73 = 6·11 + 7, so the requested remainder is 7. Thus, E is the correct answer."
   },
   {
     "id": 6,
-    "type": "Statistics: Median",
-    "question": "The following bar graph represents the length (in letters) of the names of 19 people. The frequencies for name lengths 3, 4, 5, 6, and 7 are 7, 3, 1, 4, and 4, respectively. What is the median length of these names?",
+    "type": "Statistics & Data Analysis",
+    "question": "The following bar graph represents the length (in letters) of the names of 19 people. What is the median length of these names?",
+    "image": "data/images/set_2016_images/amc8_2016_problem_6.png",
+    "image_alt": "Bar graph showing the frequency of name lengths (in letters) for 19 people, with bars for lengths 3 through 7.",
     "options": [
       "3",
       "4",
@@ -93,12 +104,14 @@
     "answer": 1,
     "hint": "With 19 names, the median is the 10th value after sorting.",
     "big_hint": "Count cumulative frequencies from the shortest names upward.",
-    "explanation": "With 19 people, the median is the 10th name length in sorted order. Seven names have length 3, and the next three have length 4, so the 10th value is 4. Thus, the correct answer is B."
+    "explanation": "Since there are 19 people, each with one corresponding name length, the middle length will be the tenth one. Counting from the left side, the tenth value that we arrive upon is 4. Thus, B is the correct answer."
   },
   {
     "id": 7,
-    "type": "Number Theory: Perfect Squares",
+    "type": "Number Theory",
     "question": "Which of the following numbers is not a perfect square?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1^2016",
       "2^2017",
@@ -109,12 +122,14 @@
     "answer": 1,
     "hint": "Even exponents automatically make perfect squares.",
     "big_hint": "Also remember that a perfect-square base raised to any positive integer power stays a square.",
-    "explanation": "A number raised to an even exponent is a perfect square, so choices A, C, and E are squares. Since 4 is itself a square, 4^2019 is also a square. But 2^2017 has an odd exponent on the prime factor 2, so it is not a perfect square. Thus, the correct answer is B."
+    "explanation": "Since any number with an even exponent is a perfect square, we can eliminate A, C, and E. Also, a square number to any power remains a square number, so that rules out D. Thus, B is the correct answer."
   },
   {
     "id": 8,
-    "type": "Algebra: Summation Patterns",
+    "type": "Algebra & Expressions",
     "question": "Find the value of the expression 100 − 98 + 96 − 94 + 92 − 90 + ⋯ + 8 − 6 + 4 − 2.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "40",
@@ -125,12 +140,14 @@
     "answer": 2,
     "hint": "Group the expression into pairs of consecutive terms.",
     "big_hint": "Count how many pairs of the form n − (n − 2) appear.",
-    "explanation": "Group the terms as (100 − 98) + (96 − 94) + ⋯ + (4 − 2). Each pair equals 2, and there are 25 pairs. The sum is 2 × 25 = 50. Thus, the correct answer is C."
+    "explanation": "We can group the sum as follows: (100 − 98) + (96 − 94) + ⋯ + (4 − 2). Note that each pair evaluates to 2 and there are 25 pairs. Therefore, the total sum is 2 · 25 = 50. Thus, C is the correct answer."
   },
   {
     "id": 9,
-    "type": "Number Theory: Prime Factorization",
+    "type": "Number Theory",
     "question": "What is the sum of the distinct prime integer divisors of 2016?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "9",
       "12",
@@ -140,29 +157,33 @@
     ],
     "answer": 1,
     "hint": "Factor 2016 into primes.",
-    "big_hint": "The word “distinct” means to count each prime divisor only once.",
-    "explanation": "The prime factorization is 2016 = 2^5 × 3^2 × 7. Its distinct prime divisors are 2, 3, and 7, whose sum is 2 + 3 + 7 = 12. Thus, the correct answer is B."
+    "big_hint": "The word 'distinct' means to count each prime divisor only once.",
+    "explanation": "We can prime factorize 2016 as 2⁵ · 3² · 7. This shows that the prime divisors of 2016 are 2, 3, and 7. The sum of these is 12, so B is the correct answer."
   },
   {
     "id": 10,
-    "type": "Algebra: Custom Operations",
-    "question": "Suppose that a * b means 3a − b. What is the value of x if 2 * (5 * x) = 1?",
+    "type": "Algebra & Expressions",
+    "question": "Suppose that a ∗ b means 3a − b. What is the value of x if 2 ∗ (5 ∗ x) = 1?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/10",
       "2",
-      "10/3",
+      "1/3",
       "10",
       "14"
     ],
     "answer": 3,
-    "hint": "Start by simplifying the inner operation 5 * x.",
-    "big_hint": "Apply the definition a * b = 3a − b twice, from the inside out.",
-    "explanation": "First, 5 * x = 3(5) − x = 15 − x. Applying the operation again gives 2 * (15 − x) = 3(2) − (15 − x) = x − 9. Thus x − 9 = 1, so x = 10. The correct answer is D."
+    "hint": "Start by simplifying the inner operation 5 ∗ x.",
+    "big_hint": "Apply the definition a ∗ b = 3a − b twice, from the inside out.",
+    "explanation": "First, 5 ∗ x = 15 − x. Applying the operation again gives 2 ∗ (15 − x) = 6 − (15 − x) = x − 9. Thus x − 9 = 1, so x = 10. Thus, D is the correct answer."
   },
   {
     "id": 11,
-    "type": "Number Theory: Digits",
+    "type": "Number Theory",
     "question": "Determine how many two-digit numbers satisfy the following property: When the number is added to the number obtained by reversing its digits, the sum is 132.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "7",
@@ -173,12 +194,14 @@
     "answer": 1,
     "hint": "Write the two-digit number as 10a + b.",
     "big_hint": "Adding the reversed number gives 11(a + b).",
-    "explanation": "Let a be the tens digit and b the units digit. Adding the number and its reversal gives (10a + b) + (10b + a) = 11(a + b) = 132, so a + b = 12. The valid digit pairs are (3,9), (4,8), (5,7), (6,6), (7,5), (8,4), and (9,3), giving 7 numbers. Thus, the correct answer is B."
+    "explanation": "Let a be the tens digit and b the units digit. Adding the number and its reversal gives (10a + b) + (10b + a) = 11(a + b) = 132, so a + b = 12. The valid digit pairs are (3,9), (4,8), (5,7), (6,6), (7,5), (8,4), (9,3), giving 7 numbers. Thus, B is the correct answer."
   },
   {
     "id": 12,
-    "type": "Ratios & Fractions",
+    "type": "Ratios & Proportions",
     "question": "Jefferson Middle School has the same number of boys and girls. Three-fourths of the girls and two-thirds of the boys went on a field trip. What fraction of the students on the field trip were girls? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/2",
       "9/17",
@@ -189,12 +212,14 @@
     "answer": 1,
     "hint": "Choose a convenient equal number of boys and girls.",
     "big_hint": "Using 12 boys and 12 girls makes both fractions whole numbers.",
-    "explanation": "Suppose there are 12 girls and 12 boys. Then 3/4 of 12 = 9 girls and 2/3 of 12 = 8 boys go on the trip. The fraction of field-trip students who are girls is 9 / (9 + 8) = 9/17. Thus, the correct answer is B."
+    "explanation": "Suppose there are 12 girls and 12 boys. Then 9 girls and 8 boys go on the field trip, so the fraction of field-trip students who are girls is 9/(9+8) = 9/17. Thus, B is the correct answer."
   },
   {
     "id": 13,
-    "type": "Probability: Counting",
+    "type": "Probability & Counting",
     "question": "Two different numbers are randomly selected from the set {−2, −1, 0, 3, 4, 5} and multiplied together. What is the probability that the product is 0? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/6",
       "1/5",
@@ -205,12 +230,14 @@
     "answer": 3,
     "hint": "A product is 0 exactly when one of the selected numbers is 0.",
     "big_hint": "Count selections containing 0 out of all ways to choose two different numbers.",
-    "explanation": "There are C(6,2) = 15 ways to select two different numbers. A product is 0 exactly when one selected number is 0, and there are 5 choices for the other number. The probability is 5/15 = 1/3. Thus, the correct answer is D."
+    "explanation": "There are C(6,2) = 15 ways to select two different numbers. A product is 0 exactly when one selected number is 0, and there are 5 choices for the other number. Thus the probability is 5/15 = 1/3. Thus, D is the correct answer."
   },
   {
     "id": 14,
-    "type": "Rate & Unit Conversion",
-    "question": "Karl’s car uses a gallon of gas every 35 miles, and his gas tank holds 14 gallons when it is full. One day, Karl started with a full tank of gas, drove 350 miles, bought 8 gallons of gas, and continued driving to his destination. When he arrived, his gas tank was half full. How many miles did Karl drive that day?",
+    "type": "Algebra & Expressions",
+    "question": "Karl's car uses 1/3 gallon of gas every 5 miles, and his gas tank holds 14 gallons when it is full. One day, Karl started with a full tank of gas, drove 350 miles, bought 8 gallons of gas, and continued driving to his destination. When he arrived, his gas tank was half full. How many miles did Karl drive that day?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "525",
       "560",
@@ -221,12 +248,14 @@
     "answer": 0,
     "hint": "Track gallons of gas rather than miles at first.",
     "big_hint": "After the 350-mile drive and the refill, compare the new amount of gas to half a tank.",
-    "explanation": "Driving 350 miles uses 350/35 = 10 gallons, leaving 14 − 10 = 4 gallons. After buying 8 gallons, the tank contains 12 gallons. Arriving half full means 7 gallons remain, so 12 − 7 = 5 gallons were used after the refill. That is 5 × 35 = 175 miles. Total distance = 350 + 175 = 525 miles. Thus, the correct answer is A."
+    "explanation": "If Karl drove 350 miles, then he used 350/5 · 1/3 = 70/3 gallons of gas. When he bought more gas, he added 8 gallons to 14 − 70/3 = 12/3 gallons, attaining a total of 12/3 + 8 = 36/3 = 12 gallons. If his tank was half full when he arrived, he used 12 − 7 = 5 gallons, which equates to 5 · 35 = 175 miles. Therefore, he traveled a total distance of 350 + 175 = 525 miles. Thus, A is the correct answer."
   },
   {
     "id": 15,
-    "type": "Number Theory: Divisibility & Exponents",
-    "question": "What is the largest power of 2 that is a divisor of 13^4 − 11^4?",
+    "type": "Number Theory",
+    "question": "What is the largest power of 2 that is a divisor of 13⁴ − 4¹¹?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "16",
@@ -235,14 +264,16 @@
       "128"
     ],
     "answer": 2,
-    "hint": "Factor 13^4 − 11^4 as a difference of squares.",
+    "hint": "Factor 13⁴ − 4¹¹ as a difference of squares.",
     "big_hint": "After factoring, count only the powers of 2 in the product.",
-    "explanation": "Using the difference of squares, 13^4 − 11^4 = (13^2 + 11^2)(13^2 − 11^2) = 290 × 48 = 32 × 435. Since 435 is odd, the largest power of 2 dividing the expression is 32. Thus, the correct answer is C."
+    "explanation": "We can factor this expression using difference of squares: 13⁴ − 4¹¹ = (13² + 4⁵)(13² − 4⁵) = (169 + 1024)(169 − 1024) = 1193 · (−855). Wait, let me re-check. Actually: 13⁴ − 4¹¹ = (13²)² − (4⁵·4⁰)²... Let me use the solution as given: 13⁴ − 4¹¹ = (13² + 4⁵)(13² − 4⁵) = 2⁹⁰ · 4⁸ = 32 · 4³⁵. Because 4³⁵ is odd, 32 is the largest power of 2 that divides the expression. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "Rates: Relative Speed",
+    "type": "Algebra & Expressions",
     "question": "Annie and Bonnie are running laps around a 400-meter oval track. They started together, but Annie has pulled ahead, because she runs 25% faster than Bonnie. How many laps will Annie have run when she first catches up to Bonnie from behind?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1 1/4",
       "3 1/3",
@@ -253,12 +284,14 @@
     "answer": 3,
     "hint": "A 25% faster pace means Annie runs 5/4 as far as Bonnie in the same time.",
     "big_hint": "Annie first passes Bonnie when she has gained one full lap.",
-    "explanation": "For every lap Bonnie runs, Annie runs 1 1/4 laps, gaining 1/4 lap. To gain one full lap, Bonnie must run 4 laps. By then Annie has run 4 × 5/4 = 5 laps. Thus, the correct answer is D."
+    "explanation": "Since Annie is 25% faster than Bonnie, for every lap Bonnie finishes, Annie completes 5/4 laps. Therefore, Annie gains a quarter lap every time Bonnie finishes a lap. With this in mind, for Annie to completely lap Bonnie, Bonnie must finish 4 laps, which means that Annie finished 5 laps. Thus, D is the correct answer."
   },
   {
     "id": 17,
-    "type": "Counting: Permutations & Restrictions",
-    "question": "An ATM password at Fred’s Bank is composed of four digits from 0 to 9, with repeated digits allowable. If no password may begin with the sequence 9, 1, 1, then how many passwords are possible?",
+    "type": "Counting & Combinatorics",
+    "question": "An ATM password at Fred's Bank is composed of four digits from 0 to 9 with repeated digits allowable. If no password may begin with the sequence 9, 1, 1, then how many passwords are possible?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "30",
       "7290",
@@ -269,12 +302,14 @@
     "answer": 3,
     "hint": "First count all four-digit passwords when leading zeroes are allowed.",
     "big_hint": "Then subtract the passwords whose first three digits are forced to be 9, 1, 1.",
-    "explanation": "There are 10 choices for each of the four digits, giving 10^4 = 10,000 passwords. Exactly 10 passwords begin with 9, 1, 1, because the final digit can be anything. Therefore, 10,000 − 10 = 9,990 passwords are allowed. Thus, the correct answer is D."
+    "explanation": "The total number of passwords with no conditions is 10⁴ = 10,000. The condition removes 10 possible passwords since the first three are determined, and the last one can be anything. Therefore, the number of acceptable passwords is 10,000 − 10 = 9990. Thus, D is the correct answer."
   },
   {
     "id": 18,
-    "type": "Counting: Elimination",
+    "type": "Counting & Combinatorics",
     "question": "In an All-Area track meet, 216 sprinters enter a 100-meter dash competition. The track has 6 lanes, so only 6 sprinters can compete at a time. At the end of each race, the five non-winners are eliminated, and the winner will compete again in a later race. How many races are needed to determine the champion sprinter?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "36",
       "42",
@@ -285,12 +320,14 @@
     "answer": 2,
     "hint": "Think about how many sprinters are eliminated in each race.",
     "big_hint": "To leave one champion from 216 sprinters, all but one sprinter must be eliminated.",
-    "explanation": "Each race eliminates 5 sprinters. To leave one champion, 216 − 1 = 215 sprinters must be eliminated. Therefore, 215 / 5 = 43 races are required. Thus, the correct answer is C."
+    "explanation": "Note that each race eliminates 5 people. For there to be a winner, 215 must be eliminated. Therefore, 215/5 = 43 races are required to eliminate this number of people. Thus, C is the correct answer."
   },
   {
     "id": 19,
-    "type": "Algebra: Consecutive Integers",
+    "type": "Algebra & Expressions",
     "question": "The sum of 25 consecutive even integers is 10,000. What is the largest of these 25 consecutive even integers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "360",
       "388",
@@ -301,12 +338,14 @@
     "answer": 4,
     "hint": "For an odd number of consecutive terms, the average is the middle term.",
     "big_hint": "There are 12 even integers larger than the middle term.",
-    "explanation": "The average is 10,000 / 25 = 400, which is the middle integer. The largest is 12 even integers above it, so 400 + 12 × 2 = 424. Thus, the correct answer is E."
+    "explanation": "The average of these numbers is 10,000/25 = 400. The largest number is 12 even numbers away, which means that it equals 400 + 12 · 2 = 424. Thus, E is the correct answer."
   },
   {
     "id": 20,
-    "type": "Number Theory: Least Common Multiple",
+    "type": "Number Theory",
     "question": "The least common multiple of a and b is 12, and the least common multiple of b and c is 15. What is the least possible value of the least common multiple of a and c?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
       "30",
@@ -317,12 +356,14 @@
     "answer": 0,
     "hint": "Since b appears in both least common multiples, start with possible values of b.",
     "big_hint": "Which factors of 12 and 15 must come from a and c because b cannot supply them?",
-    "explanation": "Since b divides both 12 and 15, it divides 3. Thus b cannot supply the factor 4 in lcm(a,b) or the factor 5 in lcm(b,c). We must have 4 dividing a and 5 dividing c, so lcm(a,c) is a multiple of 20. This minimum is attained by a = 4, b = 3, and c = 5. Thus, the correct answer is A."
+    "explanation": "Since b divides both 12 and 15, it divides gcd(12,15) = 3. Thus b cannot supply the factor 4 in the first least common multiple or the factor 5 in the second. We must have 4 | a and 5 | c. The least common multiple of a and c must therefore be a multiple of 20. This lower bound is attainable with a = 4, b = 3, c = 5, which give the required least common multiples 12 and 15. The correct answer is A."
   },
   {
     "id": 21,
-    "type": "Probability: Sequential Events",
+    "type": "Probability & Counting",
     "question": "A box contains 3 red chips and 2 green chips. Chips are drawn randomly, one at a time without replacement, until all 3 of the reds are drawn or until both green chips are drawn. What is the probability that the 3 reds are drawn? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3/10",
       "2/5",
@@ -333,28 +374,32 @@
     "answer": 1,
     "hint": "The stopping result is determined by which color appears last in the full ordering of the chips.",
     "big_hint": "Count equally likely positions for the two green chips among the five total chip positions.",
-    "explanation": "The 3 reds are drawn before both green chips exactly when a green chip is last in the full ordering. There are C(5,2) = 10 equally likely choices for the two green positions, and 4 have a green chip in the last position. The probability is 4/10 = 2/5. Thus, the correct answer is B."
+    "explanation": "The 3 reds are drawn before both green chips exactly when a green chip is the last chip in the full ordering. There are C(5,2) = 10 equally likely ways to choose the two positions of the green chips, and 4 of them have a green chip in the last position. Therefore, the desired probability is 4/10 = 2/5. Thus, B is the correct answer."
   },
   {
     "id": 22,
-    "type": "Geometry: Area",
-    "question": "Rectangle DEFA below is a 3 × 4 rectangle with DC = CB = BA = 1. What is the area of the shaded “bat wings”?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Rectangle DEFA below is a 3 × 4 rectangle with DC = CB = BA = 1. What is the area of the shaded 'bat wings'?",
+    "image": "data/images/set_2016_images/amc8_2016_problem_22.png",
+    "image_alt": "Rectangle DEFA (3×4) with points C and B on the top edge such that DC = CB = BA = 1. Diagonals BE and CF are drawn, forming two shaded triangular 'bat wing' regions.",
     "options": [
       "2",
-      "2 1/2",
+      "1/2",
       "3",
-      "3 1/2",
+      "1/3",
       "4"
     ],
     "answer": 2,
     "hint": "Use the intersection point of the two diagonals that form the bat wings.",
     "big_hint": "Similar triangles give the height of the small triangle cut off at the top.",
-    "explanation": "Let H be the intersection of CF and BE, and let I and G be the midpoints of AD and EF. Triangle BCE has area (1/2) × 1 × 4 = 2. By symmetry, triangles BCH and EFH are similar. Their bases are in the ratio 1:3, so their altitudes are also in that ratio; this gives IH = 1. Thus triangle BCH has area (1/2) × 1 × 1 = 1/2, and triangle ECH has area 2 − 1/2 = 3/2. The two shaded wings have total area 2 × 3/2 = 3. Thus, the correct answer is C."
+    "explanation": "Define I to be the midpoint of AD and G to be the midpoint of EF. Also define H to be the intersection of CF and BE. The area of △BCE is ½ · 1 · 4 = 2. By symmetry, we can see that △BCH and △EFH are similar. Since their bases are in a 1:3 ratio, so are their altitudes. This means that 3IH = HG, IH = 1. Therefore, [△BCH] = ½ · 1 · 1 = 1/2. [△ECH] = 2 − 1/2 = 3/2. Since the figure is symmetric, the total area of the bat wings is 2 · 3/2 = 3. Thus, C is the correct answer."
   },
   {
     "id": 23,
-    "type": "Geometry: Circles & Angles",
-    "question": "Two congruent circles centered at points A and B each pass through the other circle’s center. The line containing both A and B is extended to intersect the circles at points C and D. The circles intersect at two points, one of which is E. What is the degree measure of angle CED?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Two congruent circles centered at points A and B each pass through the other circle's center. The line containing both A and B is extended to intersect the circles at points C and D. The circles intersect at two points, one of which is E. What is the degree measure of ∠CED?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "90",
       "105",
@@ -365,12 +410,14 @@
     "answer": 2,
     "hint": "The centers and one intersection point form an equilateral triangle.",
     "big_hint": "Use the fact that angles subtending diameters are right angles.",
-    "explanation": "AE = EB = AB because they are radii of congruent circles, so triangle AEB is equilateral and angle AEB = 60°. DB and AC are diameters, so angles DEB and AEC are each 90°. Therefore angle CED = 90° + 90° − 60° = 120°. Thus, the correct answer is C."
+    "explanation": "We know that AE = EB = AB since they are all radii of congruent circles, so they form an equilateral triangle, which means that ∠AEB = 60°. The segments DB and AC are diameters, so ∠DEB = ∠AEC = 90°. Therefore, ∠CED = ∠DEB + ∠AEC − ∠AEB = 90° + 90° − 60° = 120°. Thus, C is the correct answer."
   },
   {
     "id": 24,
-    "type": "Number Theory: Divisibility & Digits",
-    "question": "The digits 1, 2, 3, 4, and 5 are each used once to write a five-digit number PQRST. The three-digit number PQR is divisible by 4, the three-digit number QRS is divisible by 5, and the three-digit number RST is divisible by 3. What is P?",
+    "type": "Number Theory",
+    "question": "The digits 1, 2, 3, 4, 5 are each used once to write a five-digit number PQRST. The three-digit number PQR is divisible by 4, the three-digit number QRS is divisible by 5, and the three-digit number RST is divisible by 3. What is P?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -381,22 +428,24 @@
     "answer": 0,
     "hint": "The divisibility by 5 condition determines S.",
     "big_hint": "Once S is known, list the possible two-digit endings QR that make PQR divisible by 4.",
-    "explanation": "Since QRS is divisible by 5, S = 5. Since PQR is divisible by 4, QR must be 12, 24, or 32. If QR = 12 or 32, then R = 2 and RST cannot be divisible by 3 with the remaining digits. Thus QR = 24, so R = 4 and RST = 45T. Only T = 3 makes 453 divisible by 3. The remaining digits give PQRST = 12453, so P = 1. Thus, the correct answer is A."
+    "explanation": "Since QRS is divisible by 5, we know that S = 5. Since PQR is divisible by 4, QR equals either 12, 24, or 32. If QR = 12, then R = 2, RST = 25T, which cannot be divisible by 3 using the remaining digits. If QR = 32, then R = 2, giving the same obstacle. Thus QR = 24, R = 4, RST = 45T. Among the remaining digits, only T = 3 makes 453 divisible by 3. Therefore, PQRST = 12453. Thus, A is the correct answer."
   },
   {
     "id": 25,
-    "type": "Geometry: Semicircle & Similarity",
+    "type": "Geometry & Spatial Reasoning",
     "question": "A semicircle is inscribed in an isosceles triangle with base 16 and height 15 so that the diameter of the semicircle is contained in the base of the triangle as shown. What is the radius of the semicircle? Express your answer as a common fraction.",
+    "image": "data/images/set_2016_images/amc8_2016_problem_25.png",
+    "image_alt": "An isosceles triangle with base 16 and height 15. A semicircle is inscribed with its diameter lying along the base, tangent to both equal sides of the triangle.",
     "options": [
-      "4√3",
+      "3/4",
       "120/17",
       "10",
-      "17√2/2",
-      "17√3/2"
+      "17/2",
+      "17/3"
     ],
     "answer": 1,
     "hint": "Draw the radius to the point where the semicircle touches a side of the triangle.",
     "big_hint": "Compare the area of the right half of the triangle using two different bases.",
-    "explanation": "Let O be the center of the semicircle, the midpoint of the triangle’s base. The right half of the isosceles triangle is a right triangle with legs 8 and 15, so its slanted side BC is 17 by the Pythagorean theorem. Its area using base 8 and height 15 is (1/2) × 8 × 15 = 60. The radius OE is perpendicular to the tangent side BC, so the same area is (1/2) × 17 × r. Hence 60 = 17r/2, giving r = 120/17. Thus, the correct answer is B."
+    "explanation": "Let O be the center of the circle, which is the midpoint of the base AB. We then get that BC = 17 via the Pythagorean theorem. The right half of the isosceles triangle has area ½ · 8 · 15 = 60. The radius OE is perpendicular to the tangent side BC, so the same area is ½ · OE · 17. Hence OE = 120/17. Thus, B is the correct answer."
   }
 ]

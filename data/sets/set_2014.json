@@ -2,10 +2,12 @@
   {
     "id": 1,
     "type": "Arithmetic & Order of Operations",
-    "question": "Harry and Terry are each told to calculate $8 - (2 + 5)$. Harry gets the correct answer. Terry ignores the parentheses and calculates $8 - 2 + 5$. If Harry's answer is $H$ and Terry's answer is $T$, what is $H - T$?",
+    "question": "Harry and Terry are each told to calculate 8 − (2 + 5). Harry gets the correct answer. Terry ignores the parentheses and calculates 8 − 2 + 5. If Harry's answer is H and Terry's answer is T, what is H − T?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "-10",
-      "-6",
+      "−10",
+      "−6",
       "0",
       "6",
       "10"
@@ -13,12 +15,14 @@
     "answer": 0,
     "hint": "Compute inside the parentheses first for Harry.",
     "big_hint": "Compare Harry's result with Terry's left-to-right calculation.",
-    "explanation": "Harry calculates it correctly as follows: $8 - (2 + 5) = 8 - 7 = 1$. Terry calculates it incorrectly as follows: $8 - 2 + 5 = 6 + 5 = 11$. Therefore: $H - T = 1 - 11 = -10$. Thus, A is the correct answer."
+    "explanation": "Harry calculates it correctly as follows: 8 − (2 + 5) = 8 − 7 = 1. Terry calculates it incorrectly as follows: 8 − 2 + 5 = 6 + 5 = 11. Therefore: H − T = 1 − 11 = −10. Thus, A is the correct answer."
   },
   {
     "id": 2,
-    "type": "Optimization & Coin Problem",
+    "type": "Arithmetic & Order of Operations",
     "question": "Paul owes Paula 35 cents and has plenty of 5-cent coins, 10-cent coins, and 25-cent coins that he can use to pay her. What is the difference between the largest and the smallest number of coins he can use to pay her? Paul must pay the exact amount without receiving change.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -29,12 +33,14 @@
     "answer": 4,
     "hint": "Use the smallest coins to maximize the number of coins.",
     "big_hint": "Use a quarter and a dime to minimize the number of coins.",
-    "explanation": "To use the largest number of coins, Paul would use only 5-cent coins, which gives $35/5 = 7$ coins. To use the smallest number of coins, Paul would use a 25-cent coin and a 10-cent coin, for a total of 2 coins. The difference is $7 - 2 = 5$. Thus, E is the correct answer."
+    "explanation": "To use the largest number of coins, Paul would use only 5-cent coins, which gives 7 coins. To use the smallest number of coins, Paul would use a 25-cent coin and a 10-cent coin, for a total of 2 coins. The difference is 7 − 2 = 5. Thus, E is the correct answer."
   },
   {
     "id": 3,
-    "type": "Rate & Time",
+    "type": "Arithmetic & Order of Operations",
     "question": "Isabella had a week to read a book for a school assignment. She read an average of 36 pages per day for the first three days and an average of 44 pages per day for the next three days. She then finished the book by reading 10 pages on the last day. How many pages were in the book?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "240",
       "250",
@@ -45,12 +51,14 @@
     "answer": 1,
     "hint": "Convert each average into a total number of pages.",
     "big_hint": "Add the first three days, next three days, and last day.",
-    "explanation": "During the first three days, Isabella read $36 \\cdot 3 = 108$ pages. During the next three days, Isabella read $44 \\cdot 3 = 132$ pages. Therefore, she read a total of $108 + 132 + 10 = 250$ pages. Thus, B is the correct answer."
+    "explanation": "During the first three days, Isabella read 36 · 3 = 108 pages. During the next three days, Isabella read 44 · 3 = 132 pages. Therefore, she read a total of 108 + 132 + 10 = 250 pages. Thus, B is the correct answer."
   },
   {
     "id": 4,
-    "type": "Number Theory & Primes",
+    "type": "Number Theory",
     "question": "The sum of two prime numbers is 85. What is the product of these two prime numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "85",
       "91",
@@ -61,12 +69,14 @@
     "answer": 4,
     "hint": "An odd sum of two primes must include the only even prime.",
     "big_hint": "Subtract that even prime from 85.",
-    "explanation": "The sum of two odd primes is even. Since 85 is odd, one of the primes must be the only even prime, 2. The other prime is $85 - 2 = 83$, so the product is $2 \\cdot 83 = 166$. Thus, E is the correct answer."
+    "explanation": "The sum of two odd primes is even. Since 85 is odd, one of the primes must be the only even prime, 2. The other prime is 85 − 2 = 83, so the product is 2 · 83 = 166. Thus, E is the correct answer."
   },
   {
     "id": 5,
-    "type": "Rate & Unit Conversion",
+    "type": "Arithmetic & Order of Operations",
     "question": "Margie's car can go 32 miles on a gallon of gas, and gas currently costs $4 per gallon. How many miles can Margie drive on $20 worth of gas?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "64",
       "128",
@@ -77,12 +87,14 @@
     "answer": 2,
     "hint": "First find how many gallons $20 buys.",
     "big_hint": "Multiply the gallons by 32 miles per gallon.",
-    "explanation": "With $20, Margie can buy $20/4 = 5$ gallons of gas. At 32 miles per gallon, she can drive $5 \\cdot 32 = 160$ miles. Thus, C is the correct answer."
+    "explanation": "With $20, Margie can buy $20/4 = 5 gallons of gas. At 32 miles per gallon, she can drive 5 · 32 = 160 miles. Thus, C is the correct answer."
   },
   {
     "id": 6,
-    "type": "Geometry & Area",
-    "question": "Six rectangles each with a common base width of 2 have lengths of 1, 4, 9, 16, 25, and 36. What is the sum of the areas of the six rectangles?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Six rectangles each with a common base width of 2 have lengths of 1, 4, 9, 16, 25, 36. What is the sum of the areas of the six rectangles?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "91",
       "93",
@@ -93,12 +105,14 @@
     "answer": 3,
     "hint": "Each rectangle has area 2 times its listed length.",
     "big_hint": "Add the lengths first, then multiply by 2.",
-    "explanation": "To find the area of each rectangle we multiply 2 by their respective lengths. This means that we can factor out the 2 and we are left with the sum of the lengths. Adding together the lengths, we get $1 + 4 + 9 + 16 + 25 + 36 = 91$. Therefore, the sum of the areas is $2 \\cdot 91 = 182$. Thus, D is the correct answer."
+    "explanation": "To find the area of each rectangle we multiply 2 by their respective lengths. This means that we can factor out the 2 and we are left with the sum of the lengths. Adding together the lengths, we get 1 + 4 + 9 + 16 + 25 + 36 = 91. Therefore, the sum of the areas is 2 · 91 = 182. Thus, D is the correct answer."
   },
   {
     "id": 7,
-    "type": "Algebra & Ratios",
+    "type": "Ratios & Proportions",
     "question": "There are four more girls than boys in Ms. Raub's class of 28 students. What is the ratio of the number of girls to the number of boys in her class? Give the ratio in simplest form.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3 : 4",
       "4 : 3",
@@ -107,14 +121,16 @@
       "2 : 1"
     ],
     "answer": 1,
-    "hint": "Let the number of boys be $b$.",
-    "big_hint": "Then the number of girls is $b + 4$, and the total is $2b + 4 = 28$.",
-    "explanation": "Let $b$ be the number of boys in the class. This means that there are $b + 4$ girls. As there are 28 students, we know that: $x + x + 4 = 28$, so $2x = 24$ and $x = 12$. Therefore, the ratio of girls to boys is $16 : 12 = 4 : 3$. Thus, B is the correct answer."
+    "hint": "Let the number of boys be x.",
+    "big_hint": "Then the number of girls is x + 4, and the total is 2x + 4.",
+    "explanation": "Let x be the number of boys in the class. This means that there are x + 4 girls. As there are 28 students, we know that: x + (x + 4) = 28, so 2x = 24, x = 12. Therefore, the ratio of girls to boys is 16 : 12 = 4 : 3. Thus, B is the correct answer."
   },
   {
     "id": 8,
-    "type": "Number Theory & Divisibility",
-    "question": "Eleven members of the Middle School Math Club each paid the same whole number of dollars for a guest speaker to talk about problem solving at their math club meeting. They paid their guest speaker $1A2. What is the missing digit $A$ of this 3-digit number?",
+    "type": "Number Theory",
+    "question": "Eleven members of the Middle School Math Club each paid the same whole number of dollars for a guest speaker to talk about problem solving at their math club meeting. They paid their guest speaker $1A2. What is the missing digit A of this 3-digit number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -125,12 +141,14 @@
     "answer": 3,
     "hint": "The total paid by 11 members must be divisible by 11.",
     "big_hint": "For a three-digit number, use the alternating-sum test for divisibility by 11.",
-    "explanation": "Note that since 11 people paid the same amount, then the resulting sum is divisible by 11. Therefore, $1A2$ must be divisible by 11. Remember the divisibility rule for 11: if we take the difference of the sums of alternating digits, and this difference is divisible by 11 the whole number is divisible by 11. For $1A2$ the aforementioned difference is $1 + 2 - A = 3 - A$. The only way for this to be divisible by 11 is if $A = 3$. Thus, D is the correct answer."
+    "explanation": "Note that since 11 people paid the same amount, then the resulting sum is divisible by 11. Therefore, 1A2 must be divisible by 11. Remember the divisibility rule for 11: if we take the difference of the sums of alternating digits, and this difference is divisible by 11, the whole number is divisible by 11. For 1A2, the aforementioned difference is 1 + 2 − A = 3 − A. The only way for this to be divisible by 11 is if A = 3. Thus, D is the correct answer."
   },
   {
     "id": 9,
-    "type": "Geometry & Angles",
-    "question": "In $\triangle ABC$, $D$ is a point on side $AC$ such that $BD = DC$ and $\u0007ngle BCD$ measures $70^\\circ$. What is the degree measure of $\u0007ngle ADB$?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In △ABC, D is a point on side AC such that BD = DC and ∠BCD measures 70°. What is the degree measure of ∠ADB?",
+    "image": "data/images/set_2014_images/amc8_2014_problem_9.png",
+    "image_alt": "Triangle ABC with point D on side AC. BD = DC, and angle BCD is marked as 70°. Angle ADB is the target angle.",
     "options": [
       "100",
       "120",
@@ -139,14 +157,16 @@
       "150"
     ],
     "answer": 3,
-    "hint": "Since $BD = DC$, triangle $BCD$ is isosceles.",
-    "big_hint": "Find $\u0007ngle BDC$, then use the straight angle at $D$.",
-    "explanation": "Since $BD = DC$, triangle $BCD$ is isosceles, so $\u0007ngle DBC = \u0007ngle BCD = 70^\\circ$. Thus $\u0007ngle BDC = 180 - 70 - 70 = 40^\\circ$. Because $A$, $D$, $C$ are collinear, $\u0007ngle ADB$ and $\u0007ngle BDC$ form a straight angle, so $\u0007ngle ADB = 180 - 40 = 140^\\circ$. Thus, D is the correct answer."
+    "hint": "Since BD = DC, triangle BCD is isosceles.",
+    "big_hint": "Find ∠BDC, then use the straight angle at D.",
+    "explanation": "Since BD = DC, triangle BCD is isosceles, so ∠DBC = ∠BCD = 70°. Thus ∠BDC = 180° − 70° − 70° = 40°. Because A, D, C are collinear, ∠ADB and ∠BDC form a straight angle, so ∠ADB = 180° − 40° = 140°. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "Arithmetic & History",
+    "type": "Arithmetic & Order of Operations",
     "question": "The first AMC 8 was given in 1985 and it has been given annually since that time. Samantha turned 12 years old the year that she took the seventh AMC 8. In what year was Samantha born?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1979",
       "1980",
@@ -157,13 +177,14 @@
     "answer": 0,
     "hint": "The seventh AMC 8 was six years after the first AMC 8.",
     "big_hint": "Subtract Samantha's age from that year.",
-    "explanation": "The seventh AMC 8 would have been administered 6 years after the first one. Therefore, Samantha took it in $1985 + 6 = 1991$. This means that Samantha was born 12 years prior in $1991 - 12 = 1979$. Thus, A is the correct answer."
+    "explanation": "The seventh AMC 8 would have been administered 6 years after the first one. Therefore, Samantha took it in 1985 + 6 = 1991. This means that Samantha was born 12 years prior in 1991 − 12 = 1979. Thus, A is the correct answer."
   },
   {
     "id": 11,
-    "type": "Combinatorics & Paths",
+    "type": "Counting & Combinatorics",
     "question": "Jack wants to bike from his house to Jill's house, which is located three blocks east and two blocks north of Jack's house. After biking each block, Jack can continue either east or north, but he needs to avoid a dangerous intersection one block east and one block north of his house. In how many ways can he reach Jill's house by biking a total of five blocks?",
-    "options": [
+    "image": null,
+    "image_alt": null,    "options": [
       "4",
       "5",
       "6",
@@ -173,12 +194,14 @@
     "answer": 0,
     "hint": "Any shortest path uses three east moves and two north moves.",
     "big_hint": "Count or list only the paths that avoid the intersection after one east and one north move.",
-    "explanation": "Let E represent traveling one block east and N represent traveling one block north. A shortest route uses three E moves and two N moves. To avoid the dangerous intersection one block east and one block north of Jack's house, the first two moves must be either EE or NN. The possible routes are EEEN, NEEEN (wait, that's 5), ENNEE, NENEE — actually: EEEN, EENE, NEEN, NNEE for 4 routes. Thus, A is the correct answer."
+    "explanation": "Let E represent traveling one block east and N represent traveling one block north. A shortest route uses three E moves and two N moves. To avoid the dangerous intersection one block east and one block north of Jack's house, the first two moves must be either EE or NN. The possible routes are EEENN, EENEN, EENNE, and NNEEE, for 4 routes. Thus, A is the correct answer."
   },
   {
     "id": 12,
-    "type": "Probability",
+    "type": "Probability & Counting",
     "question": "A magazine printed photos of three celebrities along with three photos of the celebrities as babies. The baby pictures did not identify the celebrities. Readers were asked to match each celebrity with the correct baby picture. What is the probability that a reader guessing at random will match all three correctly? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/9",
       "1/6",
@@ -187,14 +210,16 @@
       "1/2"
     ],
     "answer": 1,
-    "hint": "There are $3!$ ways to match the babies to celebrities.",
+    "hint": "There are 3! ways to match the babies to celebrities.",
     "big_hint": "Only one matching is completely correct.",
-    "explanation": "Notice that there are $3! = 6$ total ways that a reader could match the celebrities. However, only one of these is the correct matching. Therefore, the probability that the reader guesses it correctly is $1/6$. Thus, B is the correct answer."
+    "explanation": "Notice that there are 3! = 6 total ways that a reader could match the celebrities. However, only one of these is the correct matching. Therefore, the probability that the reader guesses it correctly is 1/6. Thus, B is the correct answer."
   },
   {
     "id": 13,
-    "type": "Number Theory & Parity",
-    "question": "If $n$ and $m$ are integers and $n + 2$ is even, which of the following is impossible? (A) $n$ and $m$ are even. (B) $n$ and $m$ are odd. (C) $n + m$ is even. (D) $n + m$ is odd. (E) None of these are impossible.",
+    "type": "Number Theory",
+    "question": "If n and m are integers and n² + m² is even, which of the following is impossible?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "n and m are even",
       "n and m are odd",
@@ -205,12 +230,14 @@
     "answer": 3,
     "hint": "A square has the same parity as its base integer.",
     "big_hint": "For a sum of two squares to be even, the two integers have the same parity.",
-    "explanation": "Since $n + 2$ is even, either $n$ and $m$ are both odd, or both even. If they are both odd, then $n^2$ and $m^2$ are both odd. If they are both even, then $n^2$ and $m^2$ are both even. If $n$ and $m$ are both odd or even, their sum will always be even. Therefore, $n + m$ is never odd. Thus, D is the correct answer."
+    "explanation": "Since n² + m² is even, either n and m are both odd, or both even. If they are both odd, then n + m is even. If they are both even, then n + m is even. If n and m are both odd or even, their sum will always be even. Therefore, n + m is never odd. Thus, D is the correct answer."
   },
   {
     "id": 14,
-    "type": "Geometry & Area",
-    "question": "Rectangle $ABCD$ and right triangle $DCE$ have the same area. They are joined to form a trapezoid, as shown. What is $DE$? (Given: $CE = 5$, $DC = 12$)",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Rectangle ABCD and right triangle DCE have the same area. They are joined to form a trapezoid, as shown. What is DE?",
+    "image": "data/images/set_2014_images/amc8_2014_problem_14.png",
+    "image_alt": "Rectangle ABCD (width 5, height 6) joined with right triangle DCE to form a trapezoid. DC = 5, CE is the base of the triangle, and DE is the hypotenuse.",
     "options": [
       "12",
       "13",
@@ -220,13 +247,15 @@
     ],
     "answer": 1,
     "hint": "Set the triangle area equal to the rectangle area.",
-    "big_hint": "After finding $CE$, use the $a$-$b$-$c$ right triangle.",
-    "explanation": "The area of $ABCD$ is $5 \\cdot 6 = 30$. The area of $\triangle DCE = \frac{DC \\cdot CE}{2} = 30$, so $CE = 12$. Then using the Pythagorean theorem we get that $DE = \\sqrt{5^2 + 12^2} = \\sqrt{169} = 13$. Thus, B is the correct answer."
+    "big_hint": "After finding CE, use the 5-12-13 right triangle.",
+    "explanation": "The area of ABCD is 5 · 6 = 30. The area of △DCE = ½ · DC · CE = ½ · 5 · CE = 30, so CE = 12. Then using the Pythagorean theorem we get that DE = √(5² + 12²) = √169 = 13. Thus, B is the correct answer."
   },
   {
     "id": 15,
-    "type": "Geometry & Circles",
-    "question": "The circumference of the circle with center $O$ is divided into 12 equal arcs, marked the letters $A$ through $L$ as seen below. What is the number of degrees in the sum of the angles $x$ and $y$?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "The circumference of the circle with center O is divided into 12 equal arcs, marked the letters A through L as seen below. What is the number of degrees in the sum of the angles x and y?",
+    "image": "data/images/set_2014_images/amc8_2014_problem_15.png",
+    "image_alt": "A circle with center O divided into 12 equal arcs labeled A through L. Chords AE and GI are drawn, forming two isosceles triangles. Angle x is at vertex E in triangle AOE, and angle y is at vertex I in triangle GOI.",
     "options": [
       "75",
       "80",
@@ -235,14 +264,16 @@
       "150"
     ],
     "answer": 2,
-    "hint": "Each adjacent pair of letters cuts off $30^\\circ$ at the center.",
+    "hint": "Each adjacent pair of letters cuts off 30° at the center.",
     "big_hint": "The two relevant triangles are isosceles because their sides are radii.",
-    "explanation": "Note that each of the 12 arcs splits the circle evenly, so they each cover $360/12 = 30^\\circ$. $\u0007ngle AOE$ spans 4 of these arcs, so $\u0007ngle AOE = 4 \\cdot 30 = 120^\\circ$. Similarly, $\u0007ngle GOI = 2 \\cdot 30 = 60^\\circ$. We also know that both triangles are isosceles since two of their sides are radii. Therefore, $x = \frac{180 - 120}{2} = 30^\\circ$ and $y = \frac{180 - 60}{2} = 60^\\circ$. Therefore, $x + y = 90^\\circ$. Thus, C is the correct answer."
+    "explanation": "Note that each of the 12 arcs splits the circle evenly, so they each cover 360°/12 = 30°. ∠AOE spans 4 of these arcs, so ∠AOE = 4 · 30° = 120°. Similarly, ∠GOI = 2 · 30° = 60°. We also know that both triangles are isosceles since two of their sides are radii. Therefore, x = (180° − 120°)/2 = 30° and y = (180° − 60°)/2 = 60°. Therefore, x + y = 90°. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "Combinatorics & Counting",
+    "type": "Counting & Combinatorics",
     "question": "The 'Middle School Eight' basketball conference has 8 teams. Every season, each team plays every other conference team twice (home and away), and each team also plays 4 games against non-conference opponents. What is the total number of games in a season involving the 'Middle School Eight' teams?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "60",
       "88",
@@ -253,12 +284,14 @@
     "answer": 1,
     "hint": "Count non-conference games separately from conference games.",
     "big_hint": "For conference games, count each team's home games against the other seven teams.",
-    "explanation": "Each team plays 4 non-conference games, for $8 \\cdot 4 = 32$ games involving Middle School Eight teams and non-conference opponents. Within the conference, each of the 8 teams has 7 home games against the other teams, so there are $8 \\cdot 7 = 56$ conference games. The total is $32 + 56 = 88$. Thus, B is the correct answer."
+    "explanation": "Each team plays 4 non-conference games, for 8 · 4 = 32 games involving Middle School Eight teams and non-conference opponents. Within the conference, each of the 8 teams has 7 home games against the other teams, so there are 8 · 7 = 56 conference games. The total is 32 + 56 = 88. Thus, B is the correct answer."
   },
   {
     "id": 17,
-    "type": "Rate & Speed",
-    "question": "George walks $\\frac{1}{3}$ mile to school. He leaves home at the same time each day, walks at a steady speed of 2 miles per hour, and arrives just as school begins. Today he was distracted by the pleasant weather and walked the first $\\frac{1}{2}$ mile at a speed of only 1 mile per hour. At how many miles per hour must George run the last $\\frac{1}{2}$ mile in order to arrive just as school begins today?",
+    "type": "Algebra & Expressions",
+    "question": "George walks 1 mile to school. He leaves home at the same time each day, walks at a steady speed of 3 miles per hour, and arrives just as school begins. Today he was distracted by the pleasant weather and walked the first 1/2 mile at a speed of only 2 miles per hour. At how many miles per hour must George run the last 1/2 mile in order to arrive just as school begins today?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "6",
@@ -267,14 +300,16 @@
       "12"
     ],
     "answer": 1,
-    "hint": "Find the usual time for one mile at 2 mph.",
+    "hint": "Find the usual time for one mile at 3 mph.",
     "big_hint": "Subtract the time already spent walking the first half mile.",
-    "explanation": "If George normally walks $\\frac{1}{3}$ mile at 2 miles per hour, it takes him $\\frac{1/3}{2} = \\frac{1}{6}$ hour, or 10 minutes, to get to school. Today he walked the first $\\frac{1}{2}$ mile at 1 mile per hour, taking $\\frac{1/2}{1} = \\frac{1}{2}$ hour, or 30 minutes. He has $10 - 5 = 5$ minutes, which is $\\frac{1}{12}$ hour, left to cover $\\frac{1}{2}$ mile. His required speed is $\\frac{1/2}{1/12} = 6$ miles per hour. Thus, B is the correct answer."
+    "explanation": "If George normally walks 1 mile at 3 miles per hour, it takes him 1/3 hour, or 20 minutes, to get to school. Today he walked the first 1/2 mile at 2 miles per hour, taking 1/4 hour, or 15 minutes. He has 5 minutes, which is 1/12 hour, left to cover 1/2 mile. His required speed is (1/2) ÷ (1/12) = 6 miles per hour. Thus, B is the correct answer."
   },
   {
     "id": 18,
-    "type": "Probability",
-    "question": "Four children were born at City Hospital yesterday. Assume each child is equally likely to be a boy or a girl, independently of the other children. Which of the following outcomes is most likely? (A) all 4 are boys. (B) all 4 are girls. (C) 2 are girls and 2 are boys. (D) 3 are of one gender and 1 is of the other gender. (E) all of these outcomes are equally likely.",
+    "type": "Probability & Counting",
+    "question": "Four children were born at City Hospital yesterday. Assume each child is equally likely to be a boy or a girl, independently of the other children. Which of the following outcomes is most likely?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "all 4 are boys",
       "all 4 are girls",
@@ -285,12 +320,14 @@
     "answer": 3,
     "hint": "List outcomes by the number of boys and girls.",
     "big_hint": "The most likely category is the one with the most arrangements.",
-    "explanation": "There are $2^4 = 16$ equally likely birth-order outcomes. The counts by category are: all boys, $\\binom{4}{4} = 1$; all girls, $\\binom{4}{0} = 1$; two boys and two girls, $\\binom{4}{2} = 6$; and three of one gender and one of the other, $\\binom{4}{3} + \\binom{4}{1} = 8$. The largest count is 8, so the most likely outcome is three children of one gender and one of the other. Thus, D is the correct answer."
+    "explanation": "There are 2⁴ = 16 equally likely birth-order outcomes. The counts by category are: all boys, 1; all girls, 1; two boys and two girls, C(4,2) = 6; and three of one gender and one of the other, C(4,1) = 8. The largest count is 8, so the most likely outcome is three children of one gender and one of the other. Thus, D is the correct answer."
   },
   {
     "id": 19,
-    "type": "Geometry & Surface Area",
+    "type": "Geometry & Spatial Reasoning",
     "question": "A cube with 3-inch edges is to be constructed from 27 smaller cubes with 1-inch edges. Twenty-one of the cubes are colored red and 6 are colored white. If the 3-inch cube is constructed to have the smallest possible white surface area showing, what fraction of the surface area is white? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5/54",
       "1/9",
@@ -299,14 +336,16 @@
       "1/3"
     ],
     "answer": 0,
-    "hint": "Hide one white cube in the center of the 3-inch cube.",
+    "hint": "Hide one white cube in the center of the 3×3×3 cube.",
     "big_hint": "Put the remaining white cubes in face centers to expose only one white face each.",
-    "explanation": "To minimize visible white area, place one white cube in the center of the large cube, where no faces are visible. Place each of the other five white cubes at the center of a face of the large cube, where each contributes only one visible white square. The visible white surface area is therefore 5 square inches. The total surface area of the 3-inch cube is $6 \\cdot 3^2 = 54$ square inches, so the fraction that is white is $5/54$. Thus, A is the correct answer."
+    "explanation": "To minimize visible white area, place one white cube in the center of the large cube, where no faces are visible. Place each of the other five white cubes at the center of a face of the large cube, where each contributes only one visible white square. The visible white surface area is therefore 5 square inches. The total surface area of the 3-inch cube is 6 · 3² = 54 square inches, so the fraction that is white is 5/54. Thus, A is the correct answer."
   },
   {
     "id": 20,
-    "type": "Geometry & Area",
-    "question": "Rectangle $ABCD$ has sides $CD = 3$ and $DA = 5$. A circle of radius 1 is centered at $A$, a circle of radius 2 is centered at $B$, and a circle of radius 3 is centered at $C$. Which of the following is closest to the area of the region inside the rectangle but outside all three circles?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Rectangle ABCD has sides CD = 3 and DA = 5. A circle of radius 1 is centered at A, a circle of radius 2 is centered at B, and a circle of radius 3 is centered at C. Which of the following is closest to the area of the region inside the rectangle but outside all three circles?",
+    "image": "data/images/set_2014_images/amc8_2014_problem_20.png",
+    "image_alt": "Rectangle ABCD with CD = 3 and DA = 5. Quarter-circles of radii 1, 2, and 3 are centered at corners A, B, and C respectively, extending into the rectangle.",
     "options": [
       "3.5",
       "4.0",
@@ -316,13 +355,15 @@
     ],
     "answer": 1,
     "hint": "Inside the rectangle, each circle contributes a quarter-circle sector.",
-    "big_hint": "Subtract the total sector area from the rectangle area and approximate $\\pi$.",
-    "explanation": "The parts of the three circles inside the rectangle are quarter-circles with radii 1, 2, and 3. Their total area is $\\frac{\\pi}{4}(1^2 + 2^2 + 3^2) = \\frac{14\\pi}{4} = \\frac{7\\pi}{2}$. Using $\\pi \\approx \\frac{22}{7}$, this total is about $\\frac{7}{2} \\cdot \\frac{22}{7} = 11$. The rectangle has area $3 \\cdot 5 = 15$, so the desired area is about $15 - 11 = 4$. Thus, B is the correct answer."
+    "big_hint": "Subtract the total sector area from the rectangle area and approximate π.",
+    "explanation": "The parts of the three circles inside the rectangle are quarter-circles with radii 1, 2, and 3. Their total area is (π/4) + (4π/4) + (9π/4) = 14π/4 = 7π/2. Using π ≈ 22/7, this total is about 11. The rectangle has area 3 · 5 = 15, so the desired area is about 15 − 11 = 4. Thus, B is the correct answer."
   },
   {
     "id": 21,
-    "type": "Number Theory & Divisibility",
-    "question": "The 7-digit numbers $\\overline{74A52B1}$ and $\\overline{326AB4C}$ are each multiples of 3. Which of the following could be the value of $C$?",
+    "type": "Number Theory",
+    "question": "The 7-digit numbers 74A52B1 and 326AB4C are each multiples of 3. Which of the following could be the value of C?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -332,13 +373,15 @@
     ],
     "answer": 0,
     "hint": "Use the divisibility-by-3 test on both numbers.",
-    "big_hint": "Compare what the first number says about $A+B$ with what the second number needs.",
-    "explanation": "For $\\overline{74A52B1}$ to be divisible by 3, the digit sum $19 + A + B$ must be a multiple of 3. Hence $A + B$ is 2 less than a multiple of 3. For $\\overline{326AB4C}$ to be divisible by 3, the digit sum $15 + A + B + C$ must be a multiple of 3. Since 15 is already divisible by 3, $A + B + C$ must be divisible by 3. Therefore $C$ must be 1 more than a multiple of 3. Among the answer choices, only 1 has that form. Thus, A is the correct answer."
+    "big_hint": "Compare what the first number says about A + B with what the second number needs.",
+    "explanation": "For 74A52B1 to be divisible by 3, the digit sum 19 + A + B must be a multiple of 3. Hence A + B is 1 less than a multiple of 3. For 326AB4C to be divisible by 3, the digit sum 15 + A + B + C must be a multiple of 3. Since 15 is already divisible by 3, A + B + C must be divisible by 3. Therefore C must be 1 more than a multiple of 3. Among the answer choices, only 1 has that form. Thus, A is the correct answer."
   },
   {
     "id": 22,
-    "type": "Algebra & Digits",
+    "type": "Number Theory",
     "question": "A 2-digit number is such that the product of the digits plus the sum of the digits is equal to the number. What is the units digit of the number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "3",
@@ -347,14 +390,16 @@
       "9"
     ],
     "answer": 4,
-    "hint": "Let the tens digit be $a$ and the units digit be $b$.",
-    "big_hint": "Translate the condition into $ab + a + b = 10a + b$.",
-    "explanation": "Let the number be $10a + b$, where $a$ is the tens digit and $b$ is the units digit. The condition gives $ab + a + b = 10a + b$. Canceling $b$ from both sides gives $ab + a = 10a$, so $ab = 9a$. Since $a \\neq 0$, we get $b = 9$. Thus, E is the correct answer."
+    "hint": "Let the tens digit be a and the units digit be b.",
+    "big_hint": "Translate the condition into ab + a + b = 10a + b.",
+    "explanation": "Let the number be 10a + b, where a is the tens digit and b is the units digit. The condition gives ab + a + b = 10a + b. Canceling b from both sides gives ab + a = 10a, so ab = 9a. Since a ≠ 0, we get b = 9. Thus, E is the correct answer."
   },
   {
     "id": 23,
-    "type": "Number Theory & Primes",
+    "type": "Number Theory",
     "question": "Three members of the Euclid Middle School girls' softball team had the following conversation. Ashley: I just realized that our uniform numbers are all 2-digit primes. Bethany: And the sum of your two uniform numbers is the date of my birthday earlier this month. Caitlin: That's funny. The sum of your two uniform numbers is the date of my birthday later this month. Ashley: And the sum of your two uniform numbers is today's date. What number does Caitlin wear?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "11",
       "13",
@@ -365,12 +410,14 @@
     "answer": 0,
     "hint": "Pair sums of two two-digit primes must be dates in a month.",
     "big_hint": "Use the earlier-today-later order to determine which uniform number is smallest.",
-    "explanation": "Any pair-sum must be a date in the month, so it is at most 31. The possible sums of two two-digit primes that are at most 31 are $11 + 13 = 24$, $11 + 17 = 28$, $11 + 19 = 30$, and $13 + 17 = 30$. The three dates are earlier, today, and later, so they must be distinct and increasing. The only possible set of three distinct dates is $\\{24, 28, 30\\}$, coming from the numbers 11, 13, 17, and 19. Bethany's date is Ashley plus Caitlin, Ashley's date is Bethany plus Caitlin, and Caitlin's later date is Ashley plus Bethany. This means Caitlin's number is the smallest of the three, namely 11. Thus, A is the correct answer."
+    "explanation": "Any pair-sum must be a date in the month, so it is at most 31. The possible sums of two two-digit primes that are at most 31 are 11 + 13 = 24, 11 + 17 = 28, 11 + 19 = 30, and 13 + 17 = 30. The three dates are earlier, today, and later, so they must be distinct and increasing. The only possible set of three distinct dates is 24, 28, 30, coming from the numbers 11, 13, and 17. Bethany's date is Ashley plus Caitlin, Ashley's date is Bethany plus Caitlin, and Caitlin's later date is Ashley plus Bethany. This means Caitlin's number is the smallest of the three, namely 11. Thus, A is the correct answer."
   },
   {
     "id": 24,
-    "type": "Statistics & Median",
+    "type": "Statistics & Data Analysis",
     "question": "One day the Beverage Barn sold 252 cans of soda to 100 customers, and every customer bought at least one can of soda. What is the maximum possible median number of cans of soda bought per customer on that day? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2.5",
       "3.0",
@@ -381,22 +428,24 @@
     "answer": 2,
     "hint": "The median is the average of the 50th and 51st ordered purchases.",
     "big_hint": "How many purchases are at least as large as the 51st purchase? Use the total to bound each middle entry.",
-    "explanation": "Order the purchases from least to greatest. The median is the average of the 50th and 51st entries. If the 51st entry were at least 5, at least 50 customers would have bought at least 5 cans each. The other 50 customers bought at least one can each, giving a minimum of $50 \\cdot 5 + 50 = 300$ cans. Thus the 51st entry is at most 4. If the 50th entry were at least 4, the total would already be at least $49 + 51 \\cdot 4 = 253$. So this entry is at most 3 and the median is at most 3.5. These bounds are reached when 49 people buy one can, one person buys three, and 50 people buy four. The total is $49 + 3 + 50 \\cdot 4 = 252$, and the median is 3.5. Thus, C is the correct answer."
+    "explanation": "Order the purchases from least to greatest. The median is the average of the 50th and 51st entries. If the 51st entry were at least 5, at least 50 customers would have bought at least 5 cans each. The other 50 customers bought at least one can each, giving a minimum of 300 cans. Thus the 51st entry is at most 4. If the 50th entry were at least 4, the total would already be at least 49 + 51 · 4 = 253. So this entry is at most 3, and the median is at most 3.5. These bounds are reached when 49 people buy one can, one person buys three, and 50 people buy four. The total is 49 + 3 + 50 · 4 = 252, and the median is 3.5. The correct answer is C."
   },
   {
     "id": 25,
-    "type": "Geometry & Rate",
+    "type": "Geometry & Spatial Reasoning",
     "question": "A straight one-mile stretch of highway, 40 feet wide, is closed. Robert rides his bike on a path composed of semicircles as shown. If he rides at 5 miles per hour, how many hours will it take to cover the one-mile stretch? Note: 1 mile = 5280 feet.",
+    "image": "data/images/set_2014_images/amc8_2014_problem_25.png",
+    "image_alt": "A 40-foot wide highway with a path of alternating semicircles along its length. Each semicircle has diameter 40 feet and advances the rider 40 feet along the highway.",
     "options": [
-      "11/π",
-      "10/π",
-      "5/π",
-      "5/(2π)",
-      "3/(2π)"
+      "11π",
+      "10π",
+      "5π",
+      "2π/5",
+      "2π/3"
     ],
     "answer": 1,
     "hint": "Each semicircle advances Robert 40 feet along the highway.",
     "big_hint": "Compare the length of a semicircle to its diameter.",
-    "explanation": "Each semicircle advances Robert 40 feet along the highway, so a one-mile stretch requires $5280/40 = 132$ semicircles. Each semicircle has diameter 40 feet, so its arc length is $20\\pi$ feet. The total distance Robert rides is $132 \\cdot 20\\pi = 2640\\pi$ feet, which is $\\frac{2640\\pi}{5280} = \\frac{\\pi}{2}$ miles. At 5 miles per hour, the time is $\\frac{\\pi/2}{5} = \\frac{\\pi}{10}$ hours. Thus, B is the correct answer."
+    "explanation": "Each semicircle advances Robert 40 feet along the highway, so a one-mile stretch requires 5280/40 = 132 semicircles. Each semicircle has diameter 40 feet, so its arc length is 20π feet. The total distance Robert rides is 132 · 20π = 2640π feet, which is 2640π/5280 = π/2 miles. At 5 miles per hour, the time is (π/2) ÷ 5 = π/10 hours. Thus, B is the correct answer."
   }
 ]

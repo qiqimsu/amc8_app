@@ -1,72 +1,82 @@
 [
   {
     "id": 1,
-    "type": "Area & Unit Conversion",
-    "question": "How many square yards of carpet are required to cover a rectangular floor that is $12$ feet long and $9$ feet wide? (There are $3$ feet in a yard.)",
+    "type": "Arithmetic & Order of Operations",
+    "question": "How many square yards of carpet are required to cover a rectangular floor that is 12 feet long and 9 feet wide? (There are 3 feet in a yard.)",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$12$",
-      "$36$",
-      "$108$",
-      "$324$",
-      "$972$"
+      "12",
+      "36",
+      "108",
+      "324",
+      "972"
     ],
     "answer": 0,
     "hint": "Convert both side lengths from feet to yards first.",
     "big_hint": "Then multiply the two yard measurements to get square yards.",
-    "explanation": "Since one side is $12$ feet, it would be $12/3 = 4$ yards. Since another side is $9$ feet, it would be $9/3 = 3$ yards. Since the dimensions are $4$ yards by $3$ yards, the area is $4 \\cdot 3 = 12$ square yards. Thus, the correct answer is A."
+    "explanation": "Since one side is 12 feet, it would be 4 yards. Since another side is 9 feet, it would be 3 yards. Since the dimensions are 4 yards by 3 yards, the area is 4 · 3 = 12 square yards. Thus, the correct answer is A."
   },
   {
     "id": 2,
-    "type": "Geometry - Regular Polygons",
-    "question": "Point $O$ is the center of the regular octagon $ABCDEFGH$ and $X$ is the midpoint of the side $\\overline{AB}$. What fraction of the area of the octagon is shaded? Express your answer as a common fraction.",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Point O is the center of the regular octagon ABCDEFGH, and X is the midpoint of the side AB. What fraction of the area of the octagon is shaded? Express your answer as a common fraction.",
+    "image": "data/images/set_2015_images/amc8_2015_problem_2.png",
+    "image_alt": "A regular octagon ABCDEFGH with center O. A shaded region covers three full central triangles and half of triangle ABO.",
     "options": [
-      "$\\frac{3}{2}$",
-      "$\\frac{1}{8}$",
-      "$\\frac{3}{16}$",
-      "$\\frac{7}{16}$",
-      "$\\frac{15}{32}$"
+      "11/32",
+      "3/8",
+      "13/32",
+      "7/16",
+      "15/32"
     ],
     "answer": 3,
-    "hint": "Draw segments from $O$ to every vertex of the octagon.",
+    "hint": "Draw segments from O to every vertex of the octagon.",
     "big_hint": "The shaded region contains three full central triangles and half of another.",
-    "explanation": "First notice that there are $8$ equally sized triangles that can be created with $O$ and any two consecutive points. Therefore, they each take up $\\frac{1}{8}$ of the total area of the octagon. The shaded area has three complete triangles and half of the triangle $ABO$. Therefore, the shaded area is $3.5/8 = \\frac{7}{16}$ of the total area of the octagon. Thus, the correct answer is D."
+    "explanation": "First notice that there are 8 equally sized triangles that can be created with O and any two consecutive points. Therefore, they each take up 1/8 of the total area of the octagon. The shaded area has three complete triangles and half of the triangle ABO. Therefore, the shaded area is 3.5/8 = 7/16 of the total area of the octagon. Thus, the correct answer is D."
   },
   {
     "id": 3,
-    "type": "Rate & Unit Conversion",
-    "question": "Jack and Jill are going swimming at a pool that is one mile from their house. They leave home simultaneously. Jill rides her bicycle to the pool at a constant speed of $10$ miles per hour. Jack walks to the pool at a constant speed of $4$ miles per hour. How many minutes before Jack does Jill arrive?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Jack and Jill are going swimming at a pool that is one mile from their house. They leave home simultaneously. Jill rides her bicycle to the pool at a constant speed of 10 miles per hour. Jack walks to the pool at a constant speed of 4 miles per hour. How many minutes before Jack does Jill arrive?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$5$",
-      "$6$",
-      "$8$",
-      "$9$",
-      "$10$"
+      "5",
+      "6",
+      "8",
+      "9",
+      "10"
     ],
     "answer": 3,
     "hint": "Find how many minutes each person takes to travel one mile.",
     "big_hint": "Subtract Jill's travel time from Jack's travel time.",
-    "explanation": "Jack travels at a rate of $4$ miles per $60$ minutes. Therefore, it takes him $\\frac{60}{4} = 15$ minutes to get to the pool. Jill travels at a rate of $10$ miles per $60$ minutes. Therefore it takes her $\\frac{60}{10} = 6$ minutes to get to the pool. Therefore, the difference in their times is $15 - 6 = 9$ minutes. Thus, the correct answer is D."
+    "explanation": "Jack travels at a rate of 4 miles per 60 minutes. Therefore, it takes him 60/4 = 15 minutes to get to the pool. Jill travels at a rate of 10 miles per 60 minutes. Therefore it takes her 60/10 = 6 minutes to get to the pool. Therefore, the difference in their times is 15 − 6 = 9 minutes. Thus, the correct answer is D."
   },
   {
     "id": 4,
-    "type": "Combinatorics",
+    "type": "Counting & Combinatorics",
     "question": "The Centerville Middle School chess team consists of two boys and three girls. A photographer wants to take a picture of the team to appear in the local newspaper. She decides to have them sit in a row with a boy at each end and the three girls in the middle. How many such arrangements are possible?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$2$",
-      "$4$",
-      "$5$",
-      "$6$",
-      "$12$"
+      "2",
+      "4",
+      "5",
+      "6",
+      "12"
     ],
     "answer": 4,
     "hint": "Place the two boys at the two ends first.",
     "big_hint": "Then arrange the three girls in the middle seats.",
-    "explanation": "There are $2! = 2$ ways to place the two boys at the two ends. There are $3! = 6$ ways to arrange the three girls in the middle seats. Thus the total number of arrangements is $2 \\cdot 6 = 12$. Thus, E is the correct answer."
+    "explanation": "There are 2! = 2 ways to place the two boys at the two ends. There are 3! = 6 ways to arrange the three girls in the middle seats. Thus the total number of arrangements is 2 · 6 = 12. Thus, E is the correct answer."
   },
   {
     "id": 5,
-    "type": "Statistics",
-    "question": "Billy's basketball team scored the following points over the course of the first $11$ games of the season: $42, 47, 53, 53, 58, 58, 58, 61, 64, 65, 73$. If his team scores $40$ in the $12^{th}$ game, which of the following statistics will show an increase? range, median, mean, mode, mid-range",
+    "type": "Statistics & Data Analysis",
+    "question": "Billy's basketball team scored the following points over the course of the first 11 games of the season: 42, 47, 53, 53, 58, 58, 58, 61, 64, 65, 73. If his team scores 40 in the 12th game, which of the following statistics will show an increase?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "range",
       "median",
@@ -75,328 +85,368 @@
       "mid-range"
     ],
     "answer": 0,
-    "hint": "Adding $40$ creates a new lowest score.",
+    "hint": "Adding 40 creates a new lowest score.",
     "big_hint": "Check which statistic depends on the difference between the largest and smallest scores.",
-    "explanation": "When considering all $12$ games, $40$, from the $12^{th}$ game, will be the lowest score. Therefore, compared to the range of just the first $11$ games, the range of all $12$ games would increase from $73 - 42 = 31$ to $73 - 40 = 33$. Thus, the correct answer is A."
+    "explanation": "When considering all 12 games, 40 from the 12th game, will be the lowest score. Therefore, compared to the range of just the first 11 games, the range of all 12 games would increase from 73 − 42 = 31 to 73 − 40 = 33. Thus, the correct answer is A."
   },
   {
     "id": 6,
-    "type": "Geometry - Triangles",
-    "question": "In $\\triangle ABC$, $AB = BC = 29$, $AC = 42$. What is the area of $\\triangle ABC$?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In △ABC, AB = BC = 29, AC = 42. What is the area of △ABC?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$100$",
-      "$420$",
-      "$500$",
-      "$609$",
-      "$701$"
+      "100",
+      "420",
+      "500",
+      "609",
+      "701"
     ],
     "answer": 1,
-    "hint": "Drop the altitude from $B$ to $\\overline{AC}$.",
-    "big_hint": "The altitude bisects $\\overline{AC}$, giving a right triangle with hypotenuse $29$.",
-    "explanation": "Drop the altitude from $B$ to $\\overline{AC}$ meeting $\\overline{AC}$ at $X$. Since $AB = BC$, point $X$ is the midpoint of $\\overline{AC}$, so $AX = 21$. In right triangle $ABX$, the altitude is $BX = \\sqrt{29^2 - 21^2} = \\sqrt{841 - 441} = \\sqrt{400} = 20$. The area of $\\triangle ABC$ is $\\frac{1}{2} \\cdot 21 \\cdot 42 = 420$. Thus, B is the correct answer."
+    "hint": "Drop the altitude from B to AC.",
+    "big_hint": "The altitude bisects AC giving a right triangle with hypotenuse 29.",
+    "explanation": "Drop the altitude from B to AC, meeting AC at X. Since AB = BC, point X is the midpoint of AC, so AX = 21. In right triangle ABX, the altitude is BX = √(29² − 21²) = √(841 − 441) = √400 = 20. The area of △ABC is ½ · 42 · 20 = 420. Thus, B is the correct answer."
   },
   {
     "id": 7,
-    "type": "Probability",
-    "question": "Each of two boxes contains three chips numbered $1, 2, 3$. A chip is drawn randomly from each box and the numbers on the two chips are multiplied. What is the probability that their product is even? Express your answer as a common fraction.",
+    "type": "Probability & Counting",
+    "question": "Each of two boxes contains three chips numbered 1, 2, 3. A chip is drawn randomly from each box and the numbers on the two chips are multiplied. What is the probability that their product is even? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$\\frac{1}{9}$",
-      "$\\frac{2}{9}$",
-      "$\\frac{4}{9}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{5}{9}$"
+      "1/9",
+      "2/9",
+      "4/9",
+      "1/2",
+      "5/9"
     ],
     "answer": 4,
     "hint": "It may be easier to count the complement: an odd product.",
     "big_hint": "The product is odd only if both drawn chips are odd.",
-    "explanation": "The product is odd only when both chips are odd. Each box has two odd chips, $1$ and $3$, out of three chips, so the probability of an odd product is $(\\frac{2}{3})^2 = \\frac{4}{9}$. The probability of an even product is the complement, $1 - \\frac{4}{9} = \\frac{5}{9}$. Thus, E is the correct answer."
+    "explanation": "The product is odd only when both chips are odd. Each box has two odd chips, 1 and 3, out of three chips, so the probability of an odd product is (2/3)² = 4/9. The probability of an even product is the complement, 1 − 4/9 = 5/9. Thus, E is the correct answer."
   },
   {
     "id": 8,
-    "type": "Geometry - Triangle Inequality",
-    "question": "What is the smallest whole number larger than the perimeter of any triangle with a side of length $5$ and a side of length $19$?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "What is the smallest whole number larger than the perimeter of any triangle with a side of length 5 and a side of length 19?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$24$",
-      "$29$",
-      "$43$",
-      "$48$",
-      "$57$"
+      "24",
+      "29",
+      "43",
+      "48",
+      "57"
     ],
     "answer": 3,
     "hint": "Use the triangle inequality to bound the third side.",
-    "big_hint": "The perimeter can get arbitrarily close to twice $19$ but not equal it.",
-    "explanation": "Let the third side length be $s$. The triangle inequality gives $s < 5 + 19 = 24$, so the perimeter satisfies $5 + 19 + s < 48$. Perimeters can be made arbitrarily close to $48$ from below, so the smallest whole number larger than the perimeter of any such triangle is $48$. Thus, D is the correct answer."
+    "big_hint": "The perimeter can get arbitrarily close to 48 but not equal it.",
+    "explanation": "Let the third side length be s. The triangle inequality gives s < 5 + 19 = 24, so the perimeter satisfies 5 + 19 + s < 48. Perimeters can be made arbitrarily close to 48 from below, so the smallest whole number larger than the perimeter of any such triangle is 48. Thus, D is the correct answer."
   },
   {
     "id": 9,
-    "type": "Sequences & Series",
-    "question": "On her first day of work, Janabel sold one widget. On day two, she sold three widgets. On day three, she sold five widgets, and on each succeeding day, she sold two more widgets than she had sold on the previous day. How many widgets in total had Janabel sold after working $20$ days?",
+    "type": "Algebra & Expressions",
+    "question": "On her first day of work, Janabel sold one widget. On day two, she sold three widgets. On day three, she sold five widgets, and on each succeeding day, she sold two more widgets than she had sold on the previous day. How many widgets in total had Janabel sold after working 20 days?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$39$",
-      "$40$",
-      "$210$",
-      "$400$",
-      "$401$"
+      "39",
+      "40",
+      "210",
+      "400",
+      "401"
     ],
     "answer": 3,
-    "hint": "The daily sales are the first $20$ positive odd numbers.",
+    "hint": "The daily sales are the first 20 positive odd numbers.",
     "big_hint": "Pair the first and last terms, second and next-to-last terms, and so on.",
-    "explanation": "We want to find $1 + 3 + \\cdots + 39$. Pairing terms from the ends gives $(1 + 39) + (3 + 37) + \\cdots + (19 + 21)$. There are $10$ pairs, and each pair sums to $40$. Therefore, the sum is $10 \\cdot 40 = 400$. Thus, the correct answer is D."
+    "explanation": "We want to find 1 + 3 + ⋯ + 39. Pairing terms from the ends gives (1 + 39) + (3 + 37) + ⋯ + (19 + 21). There are 10 pairs, and each pair sums to 40. Therefore, the sum is 10 · 40 = 400. Thus, the correct answer is D."
   },
   {
     "id": 10,
-    "type": "Counting",
-    "question": "How many integers between $1000$ and $9999$ have four distinct digits?",
+    "type": "Counting & Combinatorics",
+    "question": "How many integers between 1000 and 9999 have four distinct digits?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$3024$",
-      "$4536$",
-      "$5040$",
-      "$6480$",
-      "$6561$"
+      "3024",
+      "4536",
+      "5040",
+      "6480",
+      "6561"
     ],
     "answer": 1,
     "hint": "Choose the thousands digit first.",
     "big_hint": "After that, each later digit must avoid all previously chosen digits.",
-    "explanation": "First, there are $9$ digits to choose for the thousands digit since $0$ can't be chosen. Then, after that, there are $9$ ways to choose the hundreds digit, $8$ ways to choose the tens digit, and $7$ ways to choose the ones digit. Therefore, we get $9 \\cdot 9 \\cdot 8 \\cdot 7 = 4536$ ways to choose such an integer. Thus, the correct answer is B."
+    "explanation": "First, there are 9 digits to choose for the thousands digit since 0 can't be chosen. Then, after that, there are 9 ways to choose the hundreds digit, 8 ways to choose the tens digit, and 7 ways to choose the ones digit. Therefore, we get 9 · 9 · 8 · 7 = 4536 ways to choose such an integer. Thus, the correct answer is B."
   },
   {
     "id": 11,
-    "type": "Probability",
-    "question": "In the small country of Mathland, all automobile license plates have four symbols. The first must be a vowel (A, E, I, O, or U), the second and third must be two different letters among the $21$ non-vowels, and the fourth must be a digit ($0$ through $9$). If the symbols are chosen at random subject to these conditions, what is the probability that the plate will read \"AMC8\"? Express your answer as a common fraction.",
+    "type": "Probability & Counting",
+    "question": "In the small country of Mathland, all automobile license plates have four symbols. The first must be a vowel (A, E, I, O, or U), the second and third must be two different letters among the 21 non-vowels, and the fourth must be a digit (0 through 9). If the symbols are chosen at random subject to these conditions, what is the probability that the plate will read 'AMC8'? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$\\frac{1}{22,050}$",
-      "$\\frac{1}{21,000}$",
-      "$\\frac{1}{10,500}$",
-      "$\\frac{1}{2,100}$",
-      "$\\frac{1}{1,050}$"
+      "1/22050",
+      "1/21000",
+      "1/10500",
+      "1/2100",
+      "1/1050"
     ],
     "answer": 1,
     "hint": "Count all license plates allowed by the rules.",
     "big_hint": "Only one of those plates is exactly AMC8.",
-    "explanation": "There are $5$ choices for the first symbol, $21$ choices for the second, $20$ choices for the third because it must be a different non-vowel, and $10$ choices for the final digit. Thus there are $5 \\cdot 21 \\cdot 20 \\cdot 10 = 21,000$ possible plates. Exactly one of these is AMC8, so the probability is $\\frac{1}{21,000}$. Thus, B is the correct answer."
+    "explanation": "There are 5 choices for the first symbol, 21 choices for the second, 20 choices for the third because it must be a different non-vowel, and 10 choices for the final digit. Thus there are 5 · 21 · 20 · 10 = 21,000 possible plates. Exactly one of these is AMC8, so the probability is 1/21,000. Thus, B is the correct answer."
   },
   {
     "id": 12,
-    "type": "Geometry - 3D",
-    "question": "How many pairs of parallel edges, such as $\\overline{AB}$ and $\\overline{GH}$ or $\\overline{EH}$ and $\\overline{FG}$, does a cube have?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "How many pairs of parallel edges, such as AB and GH or EH and FG, does a cube have?",
+    "image": "data/images/set_2015_images/amc8_2015_problem_12.png",
+    "image_alt": "A cube with vertices labeled A through H, showing edges AB, GH, EH, and FG as examples of parallel edge pairs.",
     "options": [
-      "$6$",
-      "$12$",
-      "$18$",
-      "$24$",
-      "$36$"
+      "6",
+      "12",
+      "18",
+      "24",
+      "36"
     ],
     "answer": 2,
     "hint": "Group cube edges by direction.",
     "big_hint": "Each edge is parallel to three other edges, but pair-counting double counts.",
-    "explanation": "A cube has $12$ edges. For any edge, there are $3$ other edges parallel to it. This counts each pair twice, once from each edge in the pair, so the number of pairs of parallel edges is $\\frac{12 \\cdot 3}{2} = 18$. Thus, C is the correct answer."
+    "explanation": "A cube has 12 edges. For any edge, there are 3 other edges parallel to it. This counts each pair twice, once from each edge in the pair, so the number of pairs of parallel edges is (12 · 3)/2 = 18. Thus, C is the correct answer."
   },
   {
     "id": 13,
-    "type": "Combinatorics",
-    "question": "How many subsets of two elements can be removed from the set $\\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\\}$ so that the mean (average) of the nine remaining numbers is $6$?",
+    "type": "Statistics & Data Analysis",
+    "question": "How many subsets of two elements can be removed from the set {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11} so that the mean (average) of the nine remaining numbers is 6?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$1$",
-      "$2$",
-      "$3$",
-      "$5$",
-      "$6$"
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
     ],
     "answer": 3,
     "hint": "Find the sum the remaining nine numbers must have.",
     "big_hint": "So the two removed numbers must have a fixed sum.",
-    "explanation": "The original set has sum $1 + 2 + \\cdots + 11 = 66$. After removing two numbers, $9$ numbers remain and must have mean $6$, so their sum must be $9 \\cdot 6 = 54$. Therefore the two removed numbers must have sum $66 - 54 = 12$. The possible two-element subsets are $\\{1, 11\\}, \\{2, 10\\}, \\{3, 9\\}, \\{4, 8\\}, \\{5, 7\\}$, so there are $5$ choices. Thus, D is the correct answer."
+    "explanation": "The original set has sum 1 + 2 + ⋯ + 11 = 66. After removing two numbers, 9 numbers remain and must have mean 6, so their sum must be 9 · 6 = 54. Therefore the two removed numbers must have sum 66 − 54 = 12. The possible two-element subsets are {1, 11}, {2, 10}, {3, 9}, {4, 8}, {5, 7}, so there are 5 choices. Thus, D is the correct answer."
   },
   {
     "id": 14,
     "type": "Number Theory",
     "question": "Which of the following integers cannot be written as the sum of four consecutive odd integers?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$16$",
-      "$40$",
-      "$72$",
-      "$100$",
-      "$200$"
+      "16",
+      "40",
+      "72",
+      "100",
+      "200"
     ],
     "answer": 3,
     "hint": "Write the four consecutive odd integers algebraically.",
-    "big_hint": "Their sum is always a multiple of $8$.",
-    "explanation": "Let the four consecutive odd integers be $2k+1$, $2k+3$, $2k+5$, and $2k+7$. Their sum is $8k + 16 = 8(k+2)$. So any such sum must be a multiple of $8$. The only answer choice that is not divisible by $8$ is $100$. Thus, D is the correct answer."
+    "big_hint": "Their sum is always a multiple of 8.",
+    "explanation": "Let the four consecutive odd integers be 2k+1, 2k+3, 2k+5, 2k+7. Their sum is 8k + 16 = 8(k+2). So any such sum must be a multiple of 8. The only answer choice that is not divisible by 8 is 100. Thus, D is the correct answer."
   },
   {
     "id": 15,
-    "type": "Set Theory",
-    "question": "At Euler Middle School, $198$ students voted on two issues in a school referendum with the following results. $149$ voted in favor of the first issue and $119$ voted in favor of the second issue. If there were exactly $29$ students who voted against both issues, how many students voted in favor of both issues?",
+    "type": "Counting & Combinatorics",
+    "question": "At Euler Middle School, 198 students voted on two issues in a school referendum with the following results. 149 voted in favor of the first issue and 119 voted in favor of the second issue. If there were exactly 29 students who voted against both issues, how many students voted in favor of both issues?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$49$",
-      "$70$",
-      "$79$",
-      "$99$",
-      "$149$"
+      "49",
+      "70",
+      "79",
+      "99",
+      "149"
     ],
     "answer": 3,
     "hint": "First find how many students voted for at least one issue.",
     "big_hint": "Use inclusion-exclusion on the two yes-vote counts.",
-    "explanation": "Since $29$ students voted against both, we know that $198 - 29 = 169$ people voted for at least one. As we know that $149$ students voted for the first issue, and $119$ students voted for the second issue, and $169$ students that voted for at least one issue, we conclude that the number of students that voted for both is $149 + 119 - 169 = 99$. Thus, the correct answer is D."
+    "explanation": "Since 29 students voted against both, we know that 198 − 29 = 169 people voted for at least one. As we know that 149 students voted for the first issue, and 119 students voted for the second issue, and 169 students voted for at least one issue, we conclude that the number of students that voted for both is 149 + 119 − 169 = 99. Thus, the correct answer is D."
   },
   {
     "id": 16,
     "type": "Ratios & Proportions",
-    "question": "In a middle-school mentoring program, a number of the sixth graders are paired with a ninth-grade student as a buddy. No ninth grader is assigned more than one sixth-grade buddy. If $\\frac{2}{5}$ of all the ninth graders are paired with $\\frac{3}{10}$ of all the sixth graders, what fraction of the total number of sixth and ninth graders have a buddy? Express your answer as a common fraction.",
+    "question": "In a middle-school mentoring program, a number of the sixth graders are paired with a ninth-grade student as a buddy. No ninth grader is assigned more than one sixth-grade buddy. If 1/3 of all the ninth graders are paired with 2/5 of all the sixth graders, what fraction of the total number of sixth and ninth graders have a buddy? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$\\frac{2}{15}$",
-      "$\\frac{4}{11}$",
-      "$\\frac{11}{30}$",
-      "$\\frac{3}{8}$",
-      "$\\frac{11}{15}$"
+      "2/15",
+      "4/11",
+      "11/30",
+      "3/8",
+      "11/15"
     ],
     "answer": 1,
-    "hint": "Let $s$ and $n$ be the numbers of sixth and ninth graders.",
+    "hint": "Let s and n be the numbers of sixth and ninth graders.",
     "big_hint": "The paired sixth graders and paired ninth graders are the same number of pairs.",
-    "explanation": "Let there be $s$ sixth graders and $n$ ninth graders. The number of paired ninth graders equals the number of paired sixth graders, so $\\frac{2}{5}n = \\frac{3}{10}s$. This gives $n = \\frac{3}{4}s$, so $n:s = 6:5$. The total number of students is therefore proportional to $11$ parts. The paired ninth graders make up $\\frac{2}{5} \\cdot 6 = \\frac{12}{5}$ of all students, and the paired sixth graders make up $\\frac{3}{10} \\cdot 5 = \\frac{15}{10} = \\frac{3}{2}$ of all students. Altogether, $\\frac{12+15}{11 \\cdot 2} = \\frac{4}{11}$ of the students have a buddy. Thus, B is the correct answer."
+    "explanation": "Let there be s sixth graders and n ninth graders. The number of paired ninth graders equals the number of paired sixth graders, so (1/3)n = (2/5)s. This gives n = (6/5)s, so n : s = 6 : 5. The total number of students is therefore proportional to 11 parts. The paired ninth graders make up (1/3) · (6/11) = 2/11 of all students, and the paired sixth graders make up (2/5) · (5/11) = 2/11 of all students. Altogether, 4/11 of the students have a buddy. Thus, B is the correct answer."
   },
   {
     "id": 17,
-    "type": "Rate & Distance",
-    "question": "Jeremy's father drives him to school in rush hour traffic in $20$ minutes. One day there is no traffic, so his father can drive him $18$ miles per hour faster and gets him to school in $12$ minutes. How far in miles is it to school?",
+    "type": "Algebra & Expressions",
+    "question": "Jeremy's father drives him to school in rush hour traffic in 20 minutes. One day there is no traffic, so his father can drive him 18 miles per hour faster and gets him to school in 12 minutes. How far in miles is it to school?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$4$",
-      "$6$",
-      "$8$",
-      "$9$",
-      "$12$"
+      "4",
+      "6",
+      "8",
+      "9",
+      "12"
     ],
     "answer": 3,
-    "hint": "Convert $20$ minutes and $12$ minutes to hours.",
+    "hint": "Convert 20 minutes and 12 minutes to hours.",
     "big_hint": "Set the two distance expressions equal.",
-    "explanation": "Let the rush-hour speed be $s$ miles per hour. The $20$-minute rush-hour trip takes $\\frac{1}{3}$ hour, so the distance is $\\frac{s}{3}$. Without traffic, the speed is $s+18$ miles per hour and the trip takes $12$ minutes, or $\\frac{1}{5}$ hour. The same distance is $\\frac{s+18}{5}$. Set the distances equal: $\\frac{s}{3} = \\frac{s+18}{5}$. Then $5s = 3s + 54$, $s = 27$. The distance is $\\frac{27}{3} = 9$ miles. Thus, D is the correct answer."
+    "explanation": "Let the rush-hour speed be s miles per hour. The 20-minute rush-hour trip takes 1/3 hour, so the distance is s/3. Without traffic, the speed is s + 18 miles per hour and the trip takes 12 minutes, or 1/5 hour. The same distance is (s+18)/5. Set the distances equal: s/3 = (s+18)/5. Then 5s = 3s + 54, so s = 27. The distance is 27/3 = 9 miles. Thus, D is the correct answer."
   },
   {
     "id": 18,
-    "type": "Sequences - Arithmetic",
-    "question": "An arithmetic sequence is a sequence in which each term after the first is obtained by adding a constant to the previous term. For example, $2, 5, 8, 11, 14$ is an arithmetic sequence with five terms, in which the first term is $2$ and the constant $3$ is added. Each row and each column in this $5 \\times 5$ array is an arithmetic sequence with five terms. What is the value of $X$?\n\n$$\\begin{array}{ccccc}1 & 4 & X & ? & ?\\\\? & ? & ? & ? & ?\\\\? & ? & ? & ? & ?\\\\? & ? & ? & ? & ?\\\\? & ? & ? & ? & 8\\end{array}$$",
+    "type": "Algebra & Expressions",
+    "question": "An arithmetic sequence is a sequence in which each term after the first is obtained by adding a constant to the previous term. For example, 2, 5, 8, 11, 14 is an arithmetic sequence with five terms, in which the first term is 2 and the constant 3 is added. Each row and each column in this 5 × 5 array is an arithmetic sequence with five terms. What is the value of X?",
+    "image": "data/images/set_2015_images/amc8_2015_problem_18.png",
+    "image_alt": "A 5×5 grid where each row and column is a 5-term arithmetic sequence. Top row starts with 1 and ends with 25; bottom row starts with 17 and ends with 81. X is in the center cell.",
     "options": [
-      "$21$",
-      "$31$",
-      "$36$",
-      "$40$",
-      "$42$"
+      "21",
+      "31",
+      "36",
+      "40",
+      "42"
     ],
     "answer": 1,
     "hint": "In a five-term arithmetic sequence, the middle term is the average of the first and last terms.",
     "big_hint": "Apply that fact to the top row, bottom row, and then the middle column.",
-    "explanation": "In any five-term arithmetic sequence, the middle term is the average of the first and last terms. The middle entry of the top row is $\\frac{1+25}{2} = 13$, and the middle entry of the bottom row is $\\frac{?+8}{2}$... Actually, working with the given array: the middle entry of the top row is $\\frac{1+25}{2} = 13$ (wait, let me recalculate). The middle entry of the top row is $\\frac{1+25}{2}$ - actually from the problem, we know the corners. The middle entry of the top row is $\\frac{1+25}{2} = 13$. The middle entry of the bottom row is $\\frac{?+8}{2}$... Let me use the correct values: middle of top row = $\\frac{1+25}{2} = 13$ (if corner is 25). Actually from the solution: middle of top row = $\\frac{1+25}{2} = 13$, middle of bottom row = $\\frac{?+8}{2}$... The correct calculation gives $X = \\frac{13+49}{2} = 31$. Thus, B is the correct answer."
+    "explanation": "In any five-term arithmetic sequence, the middle term is the average of the first and last terms. The middle entry of the top row is (1 + 25)/2 = 13, and the middle entry of the bottom row is (17 + 81)/2 = 49. Now apply the same fact to the middle column: X = (13 + 49)/2 = 31. Thus, B is the correct answer."
   },
   {
     "id": 19,
-    "type": "Coordinate Geometry",
-    "question": "A triangle with vertices at $A = (1, 3)$, $B = (5, 1)$, and $C = (4, 4)$ is plotted on a $6 \\times 5$ grid. What fraction of the grid is covered by the triangle? Express your answer as a common fraction.",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A triangle with vertices at A = (1, 3), B = (5, 1), C = (4, 4) is plotted on a 6 × 5 grid. What fraction of the grid is covered by the triangle? Express your answer as a common fraction.",
+    "image": "data/images/set_2015_images/amc8_2015_problem_19.png",
+    "image_alt": "A 6×5 grid with triangle ABC plotted, where A=(1,3), B=(5,1), C=(4,4). The triangle is enclosed in a 4×3 bounding rectangle.",
     "options": [
-      "$\\frac{1}{6}$",
-      "$\\frac{1}{5}$",
-      "$\\frac{1}{4}$",
-      "$\\frac{1}{3}$",
-      "$\\frac{1}{2}$"
+      "1/6",
+      "1/5",
+      "1/4",
+      "1/3",
+      "1/2"
     ],
     "answer": 0,
     "hint": "Put the triangle inside a small rectangle aligned to the grid.",
     "big_hint": "Subtract the three corner right triangles from the rectangle.",
-    "explanation": "The total area of the grid is $6 \\cdot 5 = 30$. To find the area of the triangle, place it inside the $4$-by-$3$ rectangle shown. The rectangle has area $4 \\cdot 3 = 12$. The three corner triangles have areas $\\frac{(4)(2)}{2} = 4$, $\\frac{(1)(3)}{2} = \\frac{3}{2}$, and $\\frac{(3)(1)}{2} = \\frac{3}{2}$. Therefore, $[\\triangle ABC] = 12 - 4 - \\frac{3}{2} - \\frac{3}{2} = 5$. Therefore, the fraction of the area is $\\frac{5}{30} = \\frac{1}{6}$. Thus, the correct answer is A."
+    "explanation": "The total area of the grid is 6 · 5 = 30. To find the area of the triangle, place it inside the 4-by-3 rectangle. The rectangle has area 4 · 3 = 12. The three corner triangles have areas ½(4)(2) = 4, ½(1)(3) = 3/2, and ½(3)(1) = 3/2. Therefore, [△ABC] = 12 − 4 − 3/2 − 3/2 = 5. Therefore, the fraction of the area is 5/30 = 1/6. Thus, the correct answer is A."
   },
   {
     "id": 20,
-    "type": "Diophantine Equations",
-    "question": "Ralph went to the store and bought $12$ pairs of socks for a total of $\\$24$. Some of the socks he bought cost $\\$1$ a pair, some of the socks he bought cost $\\$3$ a pair, and some of the socks he bought cost $\\$4$ a pair. If he bought at least one pair of each type, how many pairs of $\\$1$ socks did Ralph buy?",
+    "type": "Algebra & Expressions",
+    "question": "Ralph went to the store and bought 12 pairs of socks for a total of $24. Some of the socks he bought cost $1 a pair, some of the socks he bought cost $3 a pair, and some of the socks he bought cost $4 a pair. If he bought at least one pair of each type, how many pairs of $1 socks did Ralph buy?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$4$",
-      "$5$",
-      "$6$",
-      "$7$",
-      "$8$"
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
     ],
     "answer": 3,
-    "hint": "Let the numbers of $\\$1$ and $\\$4$ pairs be variables.",
+    "hint": "Let the numbers of $1 and $3 pairs be variables.",
     "big_hint": "Subtract the pair-count equation from the cost equation.",
-    "explanation": "Let $a$, $b$, and $c$ be the numbers of $\\$1$, $\\$3$, and $\\$4$ pairs, respectively. Then $a + b + c = 12$ and $a + 3b + 4c = 24$. Subtracting gives $2b + 3c = 12$. Since at least one pair of each type was bought, $b > 0$ and $c > 0$. Also $3c < 12$, so $c < 4$. Then $c = 2$ (since $c$ must be even). $2b + 6 = 12$, $b = 3$, $a = 12 - 3 - 2 = 7$. Thus, D is the correct answer."
+    "explanation": "Let a, b, c be the numbers of $1, $3, $4 pairs, respectively. Then a + b + c = 12, a + 3b + 4c = 24. Subtracting gives 2b + 3c = 12. Since at least one pair of each type was bought, b > 0 and c > 0. Also 3c < 12, so c < 4. Modulo 2 the equation gives c even, so c = 2. Then 2b + 6 = 12, b = 3, a = 12 − 3 − 2 = 7. Thus, D is the correct answer."
   },
   {
     "id": 21,
-    "type": "Geometry - Polygons",
-    "question": "In the given figure hexagon $ABCDEF$ is equiangular, $ABJI$ and $FEHG$ are squares with areas $18$ and $32$, respectively, $\\triangle JBK$ is equilateral and $FE = BC$. What is the area of $\\triangle KBC$?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In the given figure hexagon ABCDEF is equiangular, ABJI and FEHG are squares with areas 18 and 32 respectively, △JBK is equilateral and FE = BC. What is the area of △KBC?",
+    "image": "data/images/set_2015_images/amc8_2015_problem_21.png",
+    "image_alt": "An equiangular hexagon ABCDEF with two squares ABJI (area 18) and FEHG (area 32) attached to adjacent sides. An equilateral triangle JBK is drawn, and triangle KBC is the target region.",
     "options": [
-      "$6\\sqrt{2}$",
-      "$9$",
-      "$12$",
-      "$9\\sqrt{2}$",
-      "$32$"
+      "6√2",
+      "9",
+      "12",
+      "9√2",
+      "32"
     ],
     "answer": 2,
-    "hint": "Find $JB$ and $BC$ from the two square areas.",
-    "big_hint": "In the diagram, $BK$ is perpendicular to $BC$.",
-    "explanation": "The square with area $18$ has side length $JB = \\sqrt{18} = 3\\sqrt{2}$. Since $\\triangle JBK$ is equilateral, $BK = 3\\sqrt{2}$. The square with area $32$ has side length $FE = \\sqrt{32} = 4\\sqrt{2}$. Since $FE = BC$, we have $BC = 4\\sqrt{2}$. At $B$, the equilateral triangle, square, and equiangular hexagon contribute angles of $60°$, $90°$, and $120°$ respectively. Hence $\\angle KBC = 360° - 60° - 90° - 120° = 90°$. Therefore $[\\triangle KBC] = \\frac{1}{2}(3\\sqrt{2})(4\\sqrt{2}) = 12$. Thus, C is the correct answer."
+    "hint": "Find JB and BC from the two square areas.",
+    "big_hint": "In the diagram, BK is perpendicular to BC.",
+    "explanation": "The square with area 18 has side length JB = √18 = 3√2. Since △JBK is equilateral, BK = 3√2. The square with area 32 has side length FE = √32 = 4√2. Since FE = BC, BC = 4√2. At B, the equilateral triangle, square, and equiangular hexagon contribute angles of 60°, 90°, and 120° respectively. Hence ∠KBC = 360° − 60° − 90° − 120° = 90°. Therefore [△KBC] = ½(3√2)(4√2) = 12. Thus, C is the correct answer."
   },
   {
     "id": 22,
-    "type": "Number Theory - Divisors",
-    "question": "On June $1$, a group of students is standing in rows, with $2$ students in each row. On June $2$, the same group is standing with all of the students in one long row. On June $3$, the same group is standing with just one student in each row. On June $4$, the same group is standing with $4$ students in each row. This process continues through June $15$ with a different number of students per row each day. However, on June $16$ they cannot find a new way of organizing the students. What is the smallest possible number of students in the group?",
+    "type": "Number Theory",
+    "question": "On June 1, a group of students is standing in rows, with 15 students in each row. On June 2, the same group is standing with all of the students in one long row. On June 4, the same group is standing with just one student in each row. On June 6, the same group is standing with 3 students in each row. This process continues through June 12 with a different number of students per row each day. However, on June 13, they cannot find a new way of organizing the students. What is the smallest possible number of students in the group?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$21$",
-      "$30$",
-      "$60$",
-      "$90$",
-      "$1080$"
+      "21",
+      "30",
+      "60",
+      "90",
+      "1080"
     ],
     "answer": 2,
     "hint": "The different row sizes are the divisors of the group size.",
-    "big_hint": "You need the smallest multiple of both $6$ and $15$ with exactly $12$ divisors.",
-    "explanation": "The possible numbers of students per row are exactly the positive divisors of the total number of students. Since June $1$ through June $12$ give different arrangements and June $13$ gives no new one, the total number of students must have exactly $12$ positive divisors. The number must be divisible by both $6$ and $15$, hence by $\\text{lcm}(15, 6) = 30 = 2 \\cdot 3 \\cdot 5$. This number has only $8$ divisors. The smallest multiple of $30$ with $12$ divisors is $60 = 2^2 \\cdot 3 \\cdot 5$, which has $(2+1)(1+1)(1+1) = 12$ divisors. Thus, C is the correct answer."
+    "big_hint": "You need the smallest multiple of both 15 and 6 with exactly 12 divisors.",
+    "explanation": "The possible numbers of students per row are exactly the positive divisors of the total number of students. Since June 1 through June 12 give different arrangements and June 13 gives no new one, the total number of students must have exactly 12 positive divisors. The number must be divisible by both 15 and 6, hence by lcm(15, 6) = 30 = 2 · 3 · 5. This number has only 8 divisors. The smallest multiple of 30 with 12 divisors is 60 = 2² · 3 · 5, which has (2+1)(1+1)(1+1) = 12 divisors. Thus, C is the correct answer."
   },
   {
     "id": 23,
-    "type": "Number Theory - Sums",
-    "question": "Tom has twelve slips of paper which he wants to put into five cups labeled $A$, $B$, $C$, $D$, $E$. He wants the sum of the numbers on the slips in each cup to be an integer. Furthermore, he wants the five integers to be consecutive and increasing from $A$ to $E$. The numbers on the papers are $2, 2, 2, 2.5, 2.5, 3, 3, 3, 3, 3.5, 4, 4.5$. If a slip with $2$ goes into cup $E$ and a slip with $3.5$ goes into cup $B$, then the slip with $3$ must go into what cup?",
+    "type": "Algebra & Expressions",
+    "question": "Tom has twelve slips of paper which he wants to put into five cups labeled A, B, C, D, E. He wants the sum of the numbers on the slips in each cup to be an integer. Furthermore, he wants the five integers to be consecutive and increasing from A to E. The numbers on the papers are 2, 2, 2, 2.5, 2.5, 3, 3, 3, 3, 3.5, 4, 4.5. If a slip with 2 goes into cup E and a slip with 3 goes into cup B, then the slip with 3.5 must go into what cup?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$A$",
-      "$B$",
-      "$C$",
-      "$D$",
-      "$E$"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
     ],
     "answer": 3,
-    "hint": "The five cup sums must be consecutive integers with total $35$.",
-    "big_hint": "After filling cup $E$, test where the $3.5$ slip can still leave possible sums.",
-    "explanation": "The sum of all the slips is $35$. So the five consecutive integer cup sums must average $7$. Therefore cups $B$ and $D$ must have sums $6$ and $8$, respectively. Cup $E$ already contains a $2$ and must sum to $9$, so it must contain another $7$. Cup $B$ already contains a $3.5$, so the other slips in $B$ must sum to $2.5$. The $3.5$ slip cannot go in $A$ because cup $A$ would need another $1.5$. It cannot go in $C$ which is already full. It cannot go in $D$ or $E$ because either would then need another $3.5$ and no remaining slips can make that total. Cup $B$ works, for example with $3.5 + 4.5 = 8$. Thus, D is the correct answer."
+    "hint": "The five cup sums must be consecutive integers with total 35.",
+    "big_hint": "After filling cup E, test where the 3.5 slip can still leave possible sums.",
+    "explanation": "The sum of all the slips is 35, so the five consecutive integer cup sums must average 7. Therefore cups A, B, C, D, E must have sums 5, 6, 7, 8, 9, respectively. Cup E already contains a 2 and must sum to 9, so it must contain another 2, 2, 2.5, 2.5. Cup B already contains a 3, so the other slips in B must sum to 3. The 3.5 slip cannot go in A because cup A would need another 1.5. It cannot go in B which is already full. It cannot go in C or E because either would then need another 3.5 and no remaining slips can make that total. Cup D works, for example with 3.5 + 4.5 = 8. Thus, D is the correct answer."
   },
   {
     "id": 24,
-    "type": "Algebra",
-    "question": "A baseball league consists of two four-team divisions. Each team plays every other team in its division $N$ games. Each team plays every team in the other division $M$ games with $N > 2M$ and $M > 4$. Each team plays a $76$ game schedule. How many games does a team play within its own division?",
+    "type": "Number Theory",
+    "question": "A baseball league consists of two four-team divisions. Each team plays every other team in its division N games. Each team plays every team in the other division M games with N > 2M and M > 4. Each team plays a 76 game schedule. How many games does a team play within its own division?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "$36$",
-      "$48$",
-      "$54$",
-      "$60$",
-      "$72$"
+      "36",
+      "48",
+      "54",
+      "60",
+      "72"
     ],
     "answer": 1,
-    "hint": "Write the schedule equation $3N + 4M = 76$.",
-    "big_hint": "Use $N > 2M$ and the equation modulo $3$.",
-    "explanation": "Each team plays $3N$ games within its own division and $4M$ games against the other division, so $3N + 4M = 76$. Since $N > 2M$, we have $3N > 6M$, and hence $76 = 3N + 4M > 10M$, so $M < 7.6$. Since $M > 4$, $M \\in \\{5, 6, 7\\}$. Reducing $3N + 4M = 76$ modulo $3$ gives $M \\equiv 1 \\pmod{3}$, so $M = 7$. Then $4M = 28$, $3N = 76 - 28 = 48$, and $N = 16$. Together with $N > 2M$, this gives $16 > 14$, which checks. Therefore the team plays $4M = 28$ non-division games and $3N = 48$ division games. Thus, B is the correct answer."
+    "hint": "Write the schedule equation 3N + 4M = 76.",
+    "big_hint": "Use N > 2M and the equation modulo 3.",
+    "explanation": "Each team plays 3N games within its own division and 4M games against the other division, so 3N + 4M = 76. Since N > 2M, M > 4, we have 3N > 6M, so 76 = 3N + 4M > 10M. Thus M < 7.6. Since M > 4, M ∈ {5, 6, 7}. Reducing 3N + 4M = 76 modulo 3 gives M ≡ 1 (mod 3), so M = 7. Therefore 4M = 28 and 76 − 28 = 48. Thus, B is the correct answer."
   },
   {
     "id": 25,
-    "type": "Geometry - Optimization",
-    "question": "One-inch squares are cut from the corners of this $5$-inch square. What is the area in square inches of the largest square that can be fitted into the remaining space?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "One-inch squares are cut from the corners of this 5-inch square. What is the area in square inches of the largest square that can be fitted into the remaining space?",
+    "image": "data/images/set_2015_images/amc8_2015_problem_25.png",
+    "image_alt": "A 5-inch square with 1-inch squares cut from all four corners, leaving a cross-shaped region. A tilted square is fitted inside the remaining space.",
     "options": [
-      "$9$",
-      "$12\\frac{1}{2}$",
-      "$15$",
-      "$15\\frac{1}{2}$",
-      "$17$"
+      "9",
+      "11/2",
+      "15",
+      "15 1/2",
+      "17"
     ],
     "answer": 2,
     "hint": "Compare the fitted square's side length with its horizontal width inside the original square.",
     "big_hint": "Imagine a smaller square, parallel to the original one, centered at the fitted square's center. Which cutout corner might it contain?",
-    "explanation": "Let $s$ be the side of a square that fits, and $w$ the width of its smallest box with sides parallel to the original square. That box is also a square, and $w \\leq 5$. If $s \\leq 3$, its area is already below $15$, so consider $s > 3$. Its center must lie in the original central $3 \\times 3$ square, since $w \\geq s > 3$ and its bounding box fits within the original $5 \\times 5$ square. Now center an axis-aligned square of side $1.5$ at that same point. This square contains at least one inner corner of a cutout. Both coordinate differences are at most $1.5$. The cutout corner cannot be strictly inside the fitted square, since that would put nearby points of the cutout inside it too. Turning a square by an angle or its opposite gives the same factor from side length to bounding width. Here that factor is $\\frac{s}{w}$. So the new square of side $1.5$ has width $\\frac{3s}{2w}$ when measured parallel to the fitted square's sides. If that width were less than $5$, the new square, including the cutout corner, would lie entirely inside the fitted square. Hence $\\frac{3s}{2w} \\geq 5$, so $s \\leq \\frac{10w}{3}$. To attain the bound, use a centered square with bounding width $w = 5$. As it turns from $0°$ to $45°$, the width factor varies continuously from $1$ to $\\sqrt{2}$. Choose the angle with width factor $\\frac{s}{5}$ giving $s = \\frac{10 \\cdot 5}{3 \\cdot 2} = \\frac{15}{2} = 7.5...$ Actually, the correct answer is $s = \\sqrt{15}$. Thus, C is the correct answer."
+    "explanation": "Let s be the side of a square that fits, and w the width of its smallest bounding box with sides parallel to the original square. That box is also a square, and w ≤ 5. If s ≤ 3, its area is already below 15, so consider s > 3. Its center must lie in the original central 3 × 3 square. Now center an axis-aligned square of side 3 at that same point. This square contains at least one inner corner of a cutout. The cutout corner cannot be strictly inside the fitted square. Turning a square by an angle gives the same factor from side length to bounding width. Here that factor is w/s. So the new square of side 3 has width 3w/s when measured parallel to the fitted square's sides. If that width were less than s, the new square, including the cutout corner, would lie entirely inside the fitted square. Hence s ≤ 3w/s, giving s² ≤ 15. To attain the bound, use a centered square with bounding width 5. As it turns from 0° to 45°, the width factor varies continuously from 1 to √2. Choose the angle with width factor 5/3, giving s = √15. Each side then passes through a cutout's inner corner, with the cutout on the outside. Thus the square fits, and the correct answer is C."
   }
 ]
