@@ -218,7 +218,7 @@
   {
     "id": 13,
     "type": "Ratios & Proportions",
-    "question": "Along the route of a bicycle race, 7 water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also 2 repair stations evenly spaced between the start and finish lines. The 3rd water station is located 1/8 mile after the 1st repair station. How long is the race in miles?",
+    "question": "Along the route of a bicycle race, 7 water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also 2 repair stations evenly spaced between the start and finish lines. The 3rd water station is located 2 mile after the 1st repair station. How long is the race in miles?",
     "image": "data/images/set_2023_images/amc8_2023_problem_13.png",
     "image_alt": "A horizontal line from Start to Finish with 7 blue dots (water stations) evenly spaced creating 8 gaps, and 2 red dots (repair stations) evenly spaced creating 3 gaps. The 3rd water station is marked just after the 1st repair station.",
     "options": [
