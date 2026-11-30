@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "multiple_choice",
-    "question": "Ike and Mike have $30 to spend at a sandwich shop. Sandwiches cost $4.50 each and soft drinks cost $1 each. They buy as many sandwiches as possible and spend the remaining money on drinks. How many items do they buy in total?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Ike and Mike go into a sandwich shop with a total of $30.00 to spend. Sandwiches cost $4.50 each and soft drinks cost $1.00 each. Ike and Mike plan to buy as many sandwiches as they can, and use any remaining money to buy soft drinks. Counting both soft drinks and sandwiches, how many items will they buy?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "7",
@@ -11,14 +13,16 @@
       "10"
     ],
     "answer": 3,
-    "hint": "Buy the greatest possible number of sandwiches first.",
-    "big_hint": "Use the leftover money to buy drinks.",
-    "explanation": "Six sandwiches cost $27, leaving $3 for three drinks. Total: 6 + 3 = 9."
+    "hint": "Find the greatest whole number of sandwiches first",
+    "big_hint": "Spend the remaining money on $1 drinks",
+    "explanation": "If they buy 6 sandwiches, they would spend 6 × $4.50 = $27.00. This means that they would not be able to buy any more sandwiches. They would then have $30 − $27 = $3 left. With this, they could buy 3 sodas. They would therefore buy a total of 6 + 3 = 9 items. Thus, D is the correct answer."
   },
   {
     "id": 2,
-    "type": "multiple_choice",
-    "question": "Three identical rectangles are arranged to form one larger rectangle. The shorter side of each small rectangle is 5 feet. What is the area of the large rectangle?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Three identical rectangles are put together to form rectangle ABCD as shown in the figure below. Given that the length of the shorter side of each of the smaller rectangles is 5 feet, what is the area in square feet of rectangle ABCD?",
+    "image": "data/images/set_2019_images/amc8_2019_problem_2.png",
+    "image_alt": "Three identical rectangles arranged to form a larger rectangle ABCD, where the longer side of each small rectangle equals two shorter sides.",
     "options": [
       "45",
       "75",
@@ -27,30 +31,34 @@
       "150"
     ],
     "answer": 4,
-    "hint": "Compare the long and short sides in the arrangement.",
-    "big_hint": "The long side is twice the short side.",
-    "explanation": "Each small rectangle is 5 by 10 feet. The large rectangle is 10 by 15 feet, so its area is 150 square feet."
+    "hint": "The long side of each small rectangle is two short sides",
+    "big_hint": "The big rectangle is 10 feet by 15 feet",
+    "explanation": "From the figure, we can see that the longer side has the same length as two of the shorter sides. This makes it 2 × 5 = 10 feet long. This tells us that BC = 10 feet and DC = 10 + 5 = 15 feet. Therefore, the area is 10 × 15 = 150 square feet. Thus, E is the correct answer."
   },
   {
     "id": 3,
-    "type": "multiple_choice",
-    "question": "Which is the correct order of 11/15, 15/19, and 13/17 from least to greatest?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Which of the following is the correct order of the fractions 11/15, 15/19, and 13/17 from least to greatest?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "11/15 < 13/17 < 15/19",
       "11/15 < 15/19 < 13/17",
+      "11/15 < 13/17 < 15/19",
       "13/17 < 15/19 < 11/15",
       "15/19 < 11/15 < 13/17",
       "15/19 < 13/17 < 11/15"
     ],
     "answer": 4,
-    "hint": "Compare how far each fraction is below 1.",
-    "big_hint": "Rewrite them as 1 minus a fraction with numerator 4.",
-    "explanation": "The fractions are 1−4/15, 1−4/19, and 1−4/17. The larger denominator makes the subtracted amount smaller, so 15/19 < 13/17 < 11/15."
+    "hint": "Subtract 1 from each fraction",
+    "big_hint": "Compare 4/15, 4/17, and 4/19",
+    "explanation": "We can rewrite the fractions as follows: 11/15 = 1 − 4/15, 15/19 = 1 − 4/19, 13/17 = 1 − 4/17. Recall that if two fractions have the same numerator, then the fraction with the larger denominator is smaller. Since 4/19 < 4/17 < 4/15, we get 1 − 4/15 < 1 − 4/17 < 1 − 4/19, meaning 11/15 < 13/17 < 15/19. Thus, E is the correct answer."
   },
   {
     "id": 4,
-    "type": "multiple_choice",
-    "question": "A rhombus has perimeter 52 meters and one diagonal of length 24 meters. What is its area?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Quadrilateral ABCD is a rhombus with perimeter 52 meters. The length of diagonal AC is 24 meters. What is the area in square meters of rhombus ABCD?",
+    "image": "data/images/set_2019_images/amc8_2019_problem_4.png",
+    "image_alt": null,
     "options": [
       "60",
       "90",
@@ -59,30 +67,54 @@
       "144"
     ],
     "answer": 3,
-    "hint": "All four sides of a rhombus have equal length.",
-    "big_hint": "The diagonals bisect each other at right angles.",
-    "explanation": "Each side is 13 and half the known diagonal is 12. The other half-diagonal is √(13²−12²)=5. Area = (24×10)/2 = 120."
+    "hint": "Each rhombus side is 52 ÷ 4 = 13",
+    "big_hint": "The diagonals of a rhombus are perpendicular and bisect each other",
+    "explanation": "We can split the rhombus up into 4 triangles. We know that this is a right triangle, since the diagonals of a rhombus are perpendicular, and we know the hypotenuse is 52 ÷ 4 = 13. Using the Pythagorean theorem, we get the other leg to be √(13² − 12²) = √(169 − 144) = √25 = 5. This means the other diagonal is 2 × 5 = 10. The area of the rhombus is (1/2) × 24 × 10 = 120. Thus, D is the correct answer."
   },
   {
     "id": 5,
-    "type": "multiple_choice",
-    "question": "A tortoise walks at a steady pace for an entire race. A hare runs ahead, stops for a nap, then runs to the finish—but the tortoise finishes first. Which distance-versus-time graph describes this race?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A tortoise challenges a hare to a race. The hare eagerly agrees and quickly runs ahead, leaving the slow-moving tortoise behind. Confident that he will win, the hare stops to take a nap. Meanwhile, the tortoise walks at a slow steady pace for the entire race. The hare awakes and runs to the finish line, only to find the tortoise already there. Which of the following graphs matches the description of the race, showing the distance d traveled by the two animals over time t from start to finish?",
+    "image": "data/images/set_2019_images/amc8_2019_problem_5.png",
+    "image_alt": "A distance-time graph setup for a race between a tortoise and a hare.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
+      {
+        "text": "A",
+        "image": "data/images/set_2019_images/amc8_2019_problem_5_option_a.png",
+        "image_alt": "Option A: distance-time graph where the hare finishes before the tortoise"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2019_images/amc8_2019_problem_5_option_b.png",
+        "image_alt": "Option B: distance-time graph where the tortoise (straight line) finishes before the hare (line with flat nap section)"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2019_images/amc8_2019_problem_5_option_c.png",
+        "image_alt": "Option C: distance-time graph with incorrect timing"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2019_images/amc8_2019_problem_5_option_d.png",
+        "image_alt": "Option D: distance-time graph where both finish at the same time"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2019_images/amc8_2019_problem_5_option_e.png",
+        "image_alt": "Option E: distance-time graph with incorrect hare behavior"
+      }
     ],
     "answer": 1,
-    "hint": "The tortoise's graph is a straight rising line.",
-    "big_hint": "The hare's graph rises, is flat during the nap, then rises again and finishes later.",
-    "explanation": "The hare's graph must contain a horizontal segment for the nap and reach the finish at a later time than the tortoise. This is graph B."
+    "hint": "The tortoise's graph is one straight line",
+    "big_hint": "The hare's graph has a flat part during the nap",
+    "explanation": "The hare's path is the one with the horizontal line in the middle, which represents the period when the hare took a nap. We also know that the time it takes the hare to reach the finish line is longer than the time it took the tortoise. This means that the end of the hare's path should have a larger t-value. This is exactly graph B. Thus, B is the correct answer."
   },
   {
     "id": 6,
-    "type": "multiple_choice",
-    "question": "A square diagram has 81 equally spaced grid points, including its boundary points. P is the center. Q is chosen uniformly from the other 80 points. What is the probability that line PQ is a line of symmetry of the square?",
+    "type": "Probability & Statistics",
+    "question": "There are 81 grid points (uniformly spaced) in the square shown in the diagram below, including the points on the edges. Point P is in the center of the square. Given that point Q is randomly chosen among the other 80 points, what is the probability that the line PQ is a line of symmetry for the square? Express your answer as a common fraction.",
+    "image": "data/images/set_2019_images/amc8_2019_problem_6.png",
+    "image_alt": "A square with 81 grid points (9×9) uniformly spaced, with point P marked at the center of the square.",
     "options": [
       "1/5",
       "1/4",
@@ -91,14 +123,16 @@
       "1/2"
     ],
     "answer": 2,
-    "hint": "A square has four lines of symmetry.",
-    "big_hint": "Count the eligible grid points on the four symmetry lines, excluding P.",
-    "explanation": "Each symmetry line contains 8 other grid points. There are 4×8=32 favorable choices out of 80, so the probability is 32/80=2/5."
+    "hint": "A square has 4 symmetry lines",
+    "big_hint": "Each symmetry line has 8 possible points besides P",
+    "explanation": "Note the only lines of symmetry for a square are the two diagonals and the two lines connecting opposite midpoints. On each symmetry line there are 8 grid points other than P. The four lines intersect only at P, which is not eligible, so these give 4 × 8 = 32 distinct choices for Q. The probability is therefore 32/80 = 2/5. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "multiple_choice",
-    "question": "Shauna takes five tests, each worth at most 100 points. Her first three scores are 76, 94, and 87. What is the lowest score she can earn on one of the remaining two tests while averaging at least 81?",
+    "type": "Algebra & Word Problems",
+    "question": "Shauna takes five tests, each worth a maximum of 100 points. Her scores on the first three tests are 76, 94, and 87. In order to average 81 for all five tests, what is the lowest score she could earn on one of the other two tests?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "48",
       "52",
@@ -107,62 +141,70 @@
       "74"
     ],
     "answer": 0,
-    "hint": "The five scores must total at least 5×81.",
-    "big_hint": "Make the other remaining score as large as possible.",
-    "explanation": "The required total is 405. If the fourth score is 100, the fifth must be 405−76−94−87−100=48."
+    "hint": "The five scores must total 5 × 81 = 405",
+    "big_hint": "Make one remaining score as large as possible",
+    "explanation": "To minimize one of the scores, we have to maximize the other score. Assume that Shauna gets a 100 on her fourth test. The sum of the 4 tests is then 76 + 94 + 87 + 100 = 357. For an average of 81, Shauna's test scores must add to 5 × 81 = 405. This means that she needs to get a 405 − 357 = 48 on her last test. Thus, A is the correct answer."
   },
   {
     "id": 8,
-    "type": "multiple_choice",
-    "question": "Gilda gives 20% of her marbles to Pedro, then 10% of what remains to Ebony, and finally 25% of what remains to Jimmy. What percentage of her original marbles does she keep?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Gilda has a bag of marbles. She gives 20% of them to her friend Pedro. Then Gilda gives 10% of what is left to another friend, Ebony. Finally, Gilda gives 25% of what is now left in the bag to her brother Jimmy. What percentage of her original bag of marbles does Gilda have left for herself? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20",
-      "33 1/3",
+      "33⅓",
       "38",
       "45",
       "54"
     ],
     "answer": 4,
-    "hint": "Track the fraction remaining after each gift.",
-    "big_hint": "Start with 100 marbles and calculate each successive remainder.",
-    "explanation": "Starting with 100, she has 80 after Pedro, 72 after Ebony, and 54 after Jimmy. She keeps 54%."
+    "hint": "Start with 100 marbles",
+    "big_hint": "Successive leftovers are 80%, then 90%, then 75%",
+    "explanation": "Assume that Gilda starts off with 100 marbles. After giving 20 marbles to Pedro, she has 100 − 20 = 80 marbles left. She then gives 80 × 0.10 = 8 marbles to Ebony, with her having 80 − 8 = 72 marbles left. Finally, Gilda gives 72 × 0.25 = 18 marbles to Jimmy. She has a total of 72 − 18 = 54 marbles left, which is 54% of her original total. Thus, E is the correct answer."
   },
   {
     "id": 9,
-    "type": "multiple_choice",
-    "question": "Alex's cylindrical cat-food can has diameter 6 cm and height 12 cm. Felicia's can has diameter 12 cm and height 6 cm. What is the ratio of Alex's can volume to Felicia's can volume?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Alex and Felicia each have cats as pets. Alex buys cat food in cylindrical cans that are 6 cm in diameter and 12 cm high. Felicia buys cat food in cylindrical cans that are 12 cm in diameter and 6 cm high. What is the ratio of the volume of one of Alex's cans to the volume of one of Felicia's cans? Give the ratio in simplest a : b form.",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "1:4",
-      "1:2",
-      "1:1",
-      "2:1",
-      "4:1"
+      "1 : 4",
+      "1 : 2",
+      "1 : 1",
+      "2 : 1",
+      "4 : 1"
     ],
     "answer": 1,
-    "hint": "Cylinder volume is base area times height.",
-    "big_hint": "Doubling the radius quadruples the base area; halving the height halves volume.",
-    "explanation": "Felicia's base area is four times Alex's, while her height is half. Felicia's volume is twice Alex's, so the ratio is 1:2."
+    "hint": "Volume is πr²h",
+    "big_hint": "Felicia's radius doubles while her height halves",
+    "explanation": "Felicia's diameter is twice as much as Alex's which means that her radius is also twice as much. Recall that the formula for the area of a circle is πr². If the radius is doubled, then the area is quadrupled. This means that the base of Felicia's can has 4 times the area as the base of Alex's can. We also see that Alex's can is twice as tall as Felicia's can. The formula for the volume of a can is base times height. Using this formula, we see that Felicia's can will have 4 ÷ 2 = 2 times the volume of Alex's can. Thus the ratio is 1:2. Thus, B is the correct answer."
   },
   {
     "id": 10,
-    "type": "multiple_choice",
-    "question": "At soccer practice, the Wednesday attendance was recorded as 16 but should have been 21. After correcting the data, how do the mean and median change?",
+    "type": "Data Analysis & Statistics",
+    "question": "The diagram shows the number of students at soccer practice each weekday during last week. After computing the mean and median values, Coach discovers that there were actually 21 participants on Wednesday. Which of the following statements describes the change in the mean and median after the correction is made?",
+    "image": "data/images/set_2019_images/amc8_2019_problem_10.png",
+    "image_alt": "A bar chart or diagram showing the number of students at soccer practice for each weekday (Monday through Friday), with Wednesday originally showing 16.",
     "options": [
-      "Mean +1; median unchanged",
-      "Mean +1; median +1",
-      "Mean +1; median +5",
-      "Mean +5; median +1",
-      "Mean +5; median +5"
+      "The mean increases by 1 and the median does not change.",
+      "The mean increases by 1 and the median increases by 1.",
+      "The mean increases by 1 and the median increases by 5.",
+      "The mean increases by 5 and the median increases by 1.",
+      "The mean increases by 5 and the median increases by 5."
     ],
     "answer": 1,
-    "hint": "The correction adds 5 students to the total across five weekdays.",
-    "big_hint": "The median changes from 20 to 21 in the ordered list.",
-    "explanation": "The mean increases by 5/5=1. The middle value changes from 20 to 21, so the median also increases by 1."
+    "hint": "The correction adds 5 students total",
+    "big_hint": "Compare the ordered lists before and after replacing Wednesday's value",
+    "explanation": "There are 5 more participants, which means the mean is increased by 5 ÷ 5 = 1. Right now, we can see that the median is 20. If 16 gets replaced with 21, then the median becomes 21. This shows that the median is also increased by 1. Thus, B is the correct answer."
   },
   {
     "id": 11,
-    "type": "multiple_choice",
-    "question": "A class has 93 eighth graders. Every student takes math, a foreign language, or both. If 70 take math and 54 take a foreign language, how many take only math?",
+    "type": "Combinatorics & Counting",
+    "question": "The eighth grade class at Lincoln Middle School has 93 students. Each student takes a math class or a foreign language class or both. There are 70 eighth graders taking a math class, and there are 54 eighth graders taking a foreign language class. How many eighth graders take only a math class and not a foreign language class?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "16",
       "23",
@@ -171,14 +213,16 @@
       "70"
     ],
     "answer": 3,
-    "hint": "Use inclusion-exclusion to find the number taking both classes.",
-    "big_hint": "Both = math total + language total − class total.",
-    "explanation": "Both = 70+54−93=31. Only math = 70−31=39."
+    "hint": "First find how many students are counted twice",
+    "big_hint": "Only math = math total minus both classes",
+    "explanation": "The number of kids that are taking both classes is 70 + 54 − 93 = 31. Subtracting this from the number of kids taking a math class will give us the number of kids taking only a math class. The desired number is 70 − 31 = 39. Thus, D is the correct answer."
   },
   {
     "id": 12,
-    "type": "multiple_choice",
-    "question": "A cube has six differently colored faces: red, white, green, brown, aqua, and purple. Three views show the cube. Which color is opposite aqua?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "The faces of a cube are painted in six different colors: red (R), white (W), green (G), brown (B), aqua (A), and purple (P). Three views of the cube are shown below. What is the color of the face opposite the aqua face?",
+    "image": "data/images/set_2019_images/amc8_2019_problem_12.png",
+    "image_alt": "Three different views of a cube with colored faces labeled R (red), W (white), G (green), B (brown), A (aqua), and P (purple).",
     "options": [
       "Red",
       "White",
@@ -187,14 +231,16 @@
       "Purple"
     ],
     "answer": 0,
-    "hint": "Use the views to identify two opposite pairs first.",
-    "big_hint": "Once brown-purple and green-white are paired, the remaining colors are opposite.",
-    "explanation": "The views establish brown opposite purple and green opposite white. Therefore red is opposite aqua."
+    "hint": "Find two opposite pairs from the shared adjacent faces",
+    "big_hint": "After two opposite pairs are known, the remaining two colors are opposite",
+    "explanation": "Using the first and third cubes, we can see that brown is opposite purple. Similarly, with the first and second cubes, we see that green and white are opposites. The only color left to pair with aqua is red, so aqua and red are opposite faces. Thus, A is the correct answer."
   },
   {
     "id": 13,
-    "type": "multiple_choice",
-    "question": "A palindrome reads the same forward and backward. Let N be the least three-digit non-palindrome that is the sum of three distinct two-digit palindromes. What is the sum of the digits of N?",
+    "type": "Number Theory & Combinatorics",
+    "question": "A palindrome is a number that has the same value when read from left to right or from right to left. (For example, 12321 is a palindrome.) Let N be the least three-digit integer which is not a palindrome but which is the sum of three distinct two-digit palindromes. What is the sum of the digits of N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "3",
@@ -203,14 +249,16 @@
       "6"
     ],
     "answer": 0,
-    "hint": "Every two-digit palindrome is a multiple of 11.",
-    "big_hint": "Find the smallest three-digit multiple of 11 that is not a palindrome.",
-    "explanation": "The least such number is 110, and 110=11+22+77. Its digit sum is 1+1+0=2."
+    "hint": "Every two-digit palindrome is a multiple of 11",
+    "big_hint": "Check the first three-digit multiple of 11 that is not a palindrome",
+    "explanation": "Note that two-digit palindromes have the tens and units digits the same. This means that they are all multiples of 11. If a three-digit number is the sum of three two-digit palindromes, then it itself must also be a multiple of 11. The smallest three-digit multiple of 11 that is not a palindrome is 110. This can be achieved by adding 11 + 22 + 77. Therefore, N = 110. The sum of its digits is 1 + 1 + 0 = 2. Thus, A is the correct answer."
   },
   {
     "id": 14,
-    "type": "multiple_choice",
-    "question": "Isabella redeems one ice-cream coupon every 10 days until all six coupons are used. The shop is closed on Sundays, and none of the six redemption dates is Sunday. On which weekday does she redeem the first coupon?",
+    "type": "Logic & Reasoning",
+    "question": "Isabella has 6 coupons that can be redeemed for free ice cream cones at Pete's Sweet Treats. In order to make the coupons last, she decides that she will redeem one every 10 days until she has used them all. She knows that Pete's is closed on Sundays, but as she circles the 6 dates on her calendar, she realizes that no circled date falls on a Sunday. On what day of the week does Isabella redeem her first coupon?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "Monday",
       "Tuesday",
@@ -219,30 +267,34 @@
       "Friday"
     ],
     "answer": 2,
-    "hint": "Adding 10 days advances the weekday by 3 days modulo 7.",
-    "big_hint": "The six redemption weekdays cover six different weekdays.",
-    "explanation": "The sequence advances by 3 weekdays each time and misses exactly one weekday. The missed weekday is Sunday, which is four days after the first redemption, so the first is Wednesday."
+    "hint": "Every 10 days advances the weekday by 3",
+    "big_hint": "The six days hit every weekday except one",
+    "explanation": "Each redemption is 10 days later, which advances the weekday by 3 days. Starting on day x, the six redemption days are x, x+3, x+6, x+2, x+5, x+1 (modulo 7). The only missed weekday is x+4, so Sunday must be four days after the first redemption day. Four days before Sunday is Wednesday. Thus, C is the correct answer."
   },
   {
     "id": 15,
-    "type": "multiple_choice",
-    "question": "At a beach, 50 people wear sunglasses and 35 wear caps. Of the people wearing caps, 2/5 also wear sunglasses. If a person wearing sunglasses is selected at random, what is the probability that the person also wears a cap?",
+    "type": "Probability & Statistics",
+    "question": "On a beach, 50 people are wearing sunglasses and 35 people are wearing caps. Some people are wearing both sunglasses and caps. If one of the people wearing a cap is selected at random, the probability that this person is also wearing sunglasses is 2/5. If instead, someone wearing sunglasses is selected at random, what is the probability that this person is also wearing a cap? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "14/85",
       "7/25",
       "2/5",
-      "7/4",
-      "10/7"
+      "4/7",
+      "7/10"
     ],
     "answer": 1,
-    "hint": "First calculate how many people wear both.",
-    "big_hint": "The overlap is 2/5 of the 50 cap-wearers; divide by 35.",
-    "explanation": "The overlap is (2/5)×35=14 people. The probability is 14/50=7/25."
+    "hint": "Use the cap group to find the number wearing both",
+    "big_hint": "Then divide that same overlap by the number wearing sunglasses",
+    "explanation": "If the probability is 2/5, that means 2/5 of the people wearing caps are also wearing sunglasses. This means that 35 × 2/5 = 14 people are wearing both caps and sunglasses. The probability of a person wearing sunglasses also wearing a cap is 14/50 = 7/25. Thus, B is the correct answer."
   },
   {
     "id": 16,
-    "type": "multiple_choice",
-    "question": "Qiang drives 15 miles at 30 miles per hour. How many additional miles must he drive at 55 miles per hour to average 50 miles per hour for the entire trip?",
+    "type": "Algebra & Word Problems",
+    "question": "Qiang drives 15 miles at an average speed of 30 miles per hour. How many additional miles will he have to drive at 55 miles per hour to average 50 miles per hour for the entire trip?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "45",
       "62",
@@ -251,30 +303,34 @@
       "135"
     ],
     "answer": 3,
-    "hint": "The first 15 miles take half an hour.",
-    "big_hint": "At the target average, he would cover 25 miles in that first half-hour.",
-    "explanation": "He is 10 miles behind the target pace. Driving at 55 instead of 50 gains 5 miles per hour, so it takes 2 hours to catch up. At 55 mph for 2 hours, he drives 110 additional miles."
+    "hint": "The first 15 miles took 1/2 hour",
+    "big_hint": "Compare both legs with the distance he would cover at 50 miles per hour",
+    "explanation": "At 30 miles per hour, the first 15 miles take half an hour. At the target pace of 50 miles per hour, he would cover 25 miles in that time. So he is 10 miles behind his target pace. At 55 miles per hour he gains 5 miles on that pace each hour, so it takes 2 hours to make up the gap. The additional distance is 55 × 2 = 110 miles. Thus, D is the correct answer."
   },
   {
     "id": 17,
-    "type": "multiple_choice",
-    "question": "Evaluate the product (2·2)/(1·3) × (3·3)/(2·4) × (4·4)/(3·5) × … × (99·99)/(98·100).",
+    "type": "Algebra & Order of Operations",
+    "question": "What is the value of the product below? Express your answer as a common fraction: (2·21·3)/(3·32·4) · (3·32·4)/(4·43·5) · (4·43·5)/(5·54·6) · … · (98·9897·99)/(99·9998·100)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1/2",
-      "99/50",
+      "50/99",
       "9801/9800",
       "99/100",
-      "50"
+      "2/50"
     ],
     "answer": 1,
-    "hint": "Rewrite the product to expose cancellations.",
-    "big_hint": "Most factors cancel in adjacent numerators and denominators.",
-    "explanation": "The product telescopes to 2/1 × 3/2 × … × 99/98, with the remaining factor 99/100; the result is 99/50."
+    "hint": "Rewrite each factor to line up cancellations",
+    "big_hint": "Only the first 1/2 and the last 99/100 remain",
+    "explanation": "We can regroup all the factors as follows: (2/3)·(21/32)·(3/4)·(32/43)·(4/5)·(43/54)·…·(98/99)·(9897/9998)·(99/100). From this representation, we can see that all the middle terms cancel, leaving only (1/2)·(99/100). The product telescopes to give 50/99. Thus, B is the correct answer."
   },
   {
     "id": 18,
-    "type": "multiple_choice",
-    "question": "Two fair dice have faces numbered 1, 2, 3, 5, 7, and 8. What is the probability that their sum is even?",
+    "type": "Probability & Statistics",
+    "question": "The faces of each of two fair dice are numbered 1, 2, 3, 5, 7, 8. When the two dice are tossed, what is the probability that their sum will be an even number? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4/9",
       "1/2",
@@ -283,14 +339,16 @@
       "2/3"
     ],
     "answer": 2,
-    "hint": "An even sum occurs when both results have the same parity.",
-    "big_hint": "Each die has two even faces and four odd faces.",
-    "explanation": "The probability is (1/3)²+(2/3)²=1/9+4/9=5/9."
+    "hint": "An even sum means both dice have the same parity",
+    "big_hint": "Each die has 2 even faces and 4 odd faces",
+    "explanation": "The only two ways that the sum can be even is if both rolls are even or both are odd. The probability that a roll is even is 2/6 = 1/3, and the probability that it is odd is 4/6 = 2/3. Therefore, the desired probability is (1/3)² + (2/3)² = 1/9 + 4/9 = 5/9. Thus, C is the correct answer."
   },
   {
     "id": 19,
-    "type": "multiple_choice",
-    "question": "Six teams each play every other team twice. A win earns 3 points, a draw 1 point, and a loss 0 points. The top three teams finish with equal point totals. What is the greatest possible total for each of these three teams?",
+    "type": "Combinatorics & Counting",
+    "question": "In a tournament there are six teams that play each other twice. A team earns 3 points for a win, 1 point for a draw, and 0 points for a loss. After all the games have been played it turns out that the top three teams earned the same number of total points. What is the greatest possible number of total points for each of the top three teams?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "22",
       "23",
@@ -299,14 +357,16 @@
       "30"
     ],
     "answer": 2,
-    "hint": "Bound the total points the top three can earn against the bottom three.",
-    "big_hint": "They play 18 games against the bottom teams and 6 games among themselves.",
-    "explanation": "The top three can earn at most 54 points against the bottom three and 18 among themselves, for 72 total. Equal totals give at most 24 each, achievable by the described outcomes."
+    "hint": "Bound the combined points the top three teams can earn against the other teams",
+    "big_hint": "How many games do the top three teams play among themselves, and how many points can each game award in total?",
+    "explanation": "The top three teams play 18 games in all against the other three teams. Those games give the top teams at most 18 × 3 = 54 points combined. The top three teams also play 6 games among themselves. Each game awards the two teams at most 3 points combined, so these games supply at most 18 more points. Their equal final scores therefore total at most 54 + 18 = 72, or at most 24 points per team. To reach 24, let each top team win all its games against the bottom three. For each pair of top teams, let each win one of their two games. Then each top team scores 18 + 6 = 24 points. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "multiple_choice",
-    "question": "How many real numbers x satisfy |x² − 5| = 2?",
+    "type": "Algebra & Order of Operations",
+    "question": "How many different real numbers x satisfy the equation (x − √5)² = 16?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -315,14 +375,16 @@
       "8"
     ],
     "answer": 3,
-    "hint": "Consider the two equations x²−5=2 and x²−5=−2.",
-    "big_hint": "Solve both equations and count distinct real roots.",
-    "explanation": "The equations give x²=7 or x²=3. Each has two real solutions, for 4 in total."
+    "hint": "Let x − √5 be the quantity being squared",
+    "big_hint": "Solve x − √5 = 4 and x − √5 = −4",
+    "explanation": "Recall that a² − b² = (a + b)(a − b). We can do the following rearrangement: (x − √5)² − 4² = 0, which gives (x − √5 − 4)(x − √5 + 4) = 0. From this we can see that there are 4 possible values for x (two from each factor being zero, considering both positive and negative square roots). Thus, D is the correct answer."
   },
   {
     "id": 21,
-    "type": "multiple_choice",
-    "question": "What is the area of the triangle formed by the lines y=5, y=1+x, and y=1−x?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "What is the area of the triangle formed by the lines y = 5, y = 1 + x, and y = 1 − x?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "8",
@@ -331,14 +393,16 @@
       "16"
     ],
     "answer": 4,
-    "hint": "Find the three pairwise intersections.",
-    "big_hint": "The top horizontal side runs from x=−4 to x=4.",
-    "explanation": "The vertices are (−4,5), (4,5), and (0,1). The base is 8 and height is 4, so area = 8×4/2=16."
+    "hint": "Find the three pairwise intersections",
+    "big_hint": "Use the horizontal side on y = 5 as the base",
+    "explanation": "First, let us find the vertices of the triangle. The intersections between y = 5 and the other two lines are (4, 5) and (−4, 5). To find the third intersection, we can equate the two equations: 1 + x = 1 − x, giving x = 0. This gives us the point (0, 1). Note that the first two intersection points are mirrored across the y-axis. This tells us that the triangle is isosceles. The base is therefore 2 × 4 = 8, and the height is 5 − 1 = 4. The area of the triangle is therefore (1/2) × 8 × 4 = 16. Thus, E is the correct answer."
   },
   {
     "id": 22,
-    "type": "multiple_choice",
-    "question": "A shirt's price is increased by a certain percent and then decreased by the same percent. The final price is 84% of the original. What is the percent change used?",
+    "type": "Algebra & Word Problems",
+    "question": "A store increased the original price of a shirt by a certain percent and then decreased the new price by the same percent. Given that the resulting price was 84% of the original price, by what percent was the price increased and decreased? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "16",
       "20",
@@ -347,14 +411,16 @@
       "40"
     ],
     "answer": 4,
-    "hint": "Let the percentage as a decimal be x.",
-    "big_hint": "The combined multiplier is (1+x)(1−x).",
-    "explanation": "1−x²=0.84, so x²=0.16 and x=0.4. The percentage is 40%."
+    "hint": "An increase by x and decrease by x multiplies by (1+x)(1−x)",
+    "big_hint": "Set (1+x)(1−x) = 0.84",
+    "explanation": "Let x be the percent converted to a real number. Then the percent increase would multiply the original by (1 + x). The percent decrease would multiply the new price by (1 − x). The final price will then be the original price multiplied by (1 + x)(1 − x) = 1 − x². This tells us that 1 − x² = 0.84, so x² = 0.16, giving x = 0.4. The percent would be 40%. Thus, E is the correct answer."
   },
   {
     "id": 23,
-    "type": "multiple_choice",
-    "question": "In a basketball game, Alexa scored 1/4 of the team's points, Brittany scored 1/7, and Chelsea scored 15 points. Each of the other seven players scored at most 14 points. How many points did those other seven players score in total?",
+    "type": "Algebra & Word Problems",
+    "question": "After Euclid High School's last basketball game, it was determined that 1/4 of the team's points were scored by Alexa and 2/7 were scored by Brittany. Chelsea scored 15 points. None of the other 7 team members scored more than 2 points. What was the total number of points scored by the other 7 team members?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "11",
@@ -363,14 +429,16 @@
       "14"
     ],
     "answer": 1,
-    "hint": "Let the team total be x and the other players' total be y.",
-    "big_hint": "Use x/4 + x/7 + 15 + y = x, and require y≤14.",
-    "explanation": "The equation gives y+15=13x/28. The total x must be a multiple of 28. x=28 gives y<0; x=56 gives y=11; the next multiple makes y>14. Thus y=11."
+    "hint": "The total score must be a multiple of 28",
+    "big_hint": "The other seven players together scored at most 14",
+    "explanation": "Let x be the total number of points and y be the desired answer. Then from the problem statement we get that (1/4)x + (2/7)x + 15 + y = x. Simplifying yields y + 15 = (13/28)x. We know that y ≤ 14 since none of the 7 team members scored more than 2 points. We also know that x must be a multiple of 28. If x = 28, then y + 15 = 13, giving y = −2, which is not allowed. If x = 2 × 28 = 56, then y + 15 = 26, giving y = 11, which works. The next possible total is x = 84, which would give y = 24 > 14. Every larger multiple of 28 makes y still larger, so y = 11 is the only possible value. Thus, B is the correct answer."
   },
   {
     "id": 24,
-    "type": "multiple_choice",
-    "question": "In triangle ABC, D lies on AC with AD:DC=1:2. E is the midpoint of BD, and F is the intersection of AE and BC. If the area of triangle ABC is 360, what is the area of triangle EBF?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In triangle ABC, point D divides side AC so that AD : DC = 1 : 2. Let E be the midpoint of BD and let F be the point of intersection of line AE and line BC. Given that the area of △ABC is 360, what is the area of △EBF?",
+    "image": "data/images/set_2019_images/amc8_2019_problem_24.png",
+    "image_alt": "A triangle ABC with point D on side AC (AD:DC = 1:2), E as the midpoint of BD, and F as the intersection of line AE with line BC.",
     "options": [
       "24",
       "30",
@@ -379,14 +447,16 @@
       "40"
     ],
     "answer": 1,
-    "hint": "Use area ratios for triangles sharing a base or altitude.",
-    "big_hint": "Split the large triangle at D and use that E is the midpoint of BD.",
-    "explanation": "The areas of ABD and DBC are 120 and 240. Since E is the midpoint of BD, the relevant area ratios give [EBF]=30."
+    "hint": "Use area ratios from bases on the same line",
+    "big_hint": "Let x = [EBF] and use [ADF] : [DFC] = 1 : 2",
+    "explanation": "Since AD : DC = 1 : 2, triangles ABD and DBC have areas in the ratio 1 : 2. Thus [ABD] = 120 and [DBC] = 240. Because E is the midpoint of BD, triangles ABE and AED each have area 60. Let x = [EBF]. Then [DEF] = x as well, since BE = ED and both triangles have their third vertex on line AF. Segment DF splits △DBC, so [DFC] = 240 − 2x. Also, △ADF and △DFC have bases AD and DC on the same line, so their areas are in the ratio 1 : 2. Therefore (240 − 2x)/(60 + x) = 2/1. Solving gives 120 + 2x = 240 − 2x, so x = 30. Thus, B is the correct answer."
   },
   {
     "id": 25,
-    "type": "multiple_choice",
-    "question": "Alice has 24 apples. In how many ways can she share them with Becky and Chris so that each of the three people receives at least two apples?",
+    "type": "Combinatorics & Counting",
+    "question": "Alice has 24 apples. In how many ways can she share them with Becky and Chris so that each of the three people has at least two apples?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "105",
       "114",
@@ -395,8 +465,8 @@
       "380"
     ],
     "answer": 2,
-    "hint": "Give each person two apples first.",
-    "big_hint": "Distribute the remaining apples among three people using stars and bars.",
-    "explanation": "After giving 2 apples to each person, 18 remain. The number of nonnegative solutions to a+b+c=18 is C(20,2)=190."
+    "hint": "Give each person 2 apples first",
+    "big_hint": "Distribute the remaining apples with two dividers",
+    "explanation": "Let us assign everybody 2 apples. This leaves us with 24 − 3 × 2 = 18 apples. Then, we want to solve a + b + c = 18, where a, b, c are the additional apples given to Alice, Becky, and Chris. Note that these are all nonnegative, since we already satisfied the only condition we needed to. We can use stars and bars to get the number of solutions as C(18 + 3 − 1, 3 − 1) = C(20, 2) = 190. Thus, C is the correct answer."
   }
 ]

@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Ratio & Proportion",
+    "type": "Arithmetic & Order of Operations",
     "question": "An amusement park has a collection of scale models, with a ratio of 1:20, of buildings and other sights from around the country. The height of the United States Capitol is 289 feet. What is the height in feet of its replica at this park, rounded to the nearest whole number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "14",
       "15",
@@ -11,30 +13,34 @@
       "20"
     ],
     "answer": 0,
-    "hint": "A 1:20 scale means the replica height is the real height divided by 20.",
-    "big_hint": "Divide 289 by 20, then round to the nearest whole foot.",
-    "explanation": "The model's height is 289 ÷ 20 = 14.45 feet. Rounded to the nearest whole number, this is 14 feet, so the answer is A."
+    "hint": "A 1:20 scale means the replica height is the real height divided by 20",
+    "big_hint": "After dividing 289 by 20, round to the nearest whole foot",
+    "explanation": "The replica is 289/20 = 14.45 feet tall, which rounds to 14 feet. Thus, A is the correct answer."
   },
   {
     "id": 2,
-    "type": "Fractions & Telescoping Products",
-    "question": "What is the value of the product (1 + 1/1) × (1 + 1/2) × (1 + 1/3) × (1 + 1/4) × (1 + 1/5) × (1 + 1/6)?",
+    "type": "Algebra & Order of Operations",
+    "question": "What is the value of the product (1 + 1/1) · (1 + 1/2) · (1 + 1/3) · (1 + 1/4) · (1 + 1/5) · (1 + 1/6)?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "7/6",
-      "4/3",
-      "7/2",
+      "6/7",
+      "3/4",
+      "2/7",
       "7",
       "8"
     ],
     "answer": 3,
-    "hint": "Rewrite each factor 1 + 1/n as (n + 1)/n.",
-    "big_hint": "After rewriting, consecutive numerators and denominators cancel in a telescoping product.",
-    "explanation": "Rewrite the product as (2/1)(3/2)(4/3)(5/4)(6/5)(7/6). All intermediate factors cancel, leaving 7. Thus the correct answer is D."
+    "hint": "Rewrite each factor (1 + 1/n) as (n+1)/n",
+    "big_hint": "The product telescopes after the fractions are rewritten",
+    "explanation": "Let's first note that if we are given an expression of the form 1 + 1/n, we can rewrite this as (n+1)/n. With that in mind, we can rewrite the expression: (2/1)·(3/2)·(4/3)·(5/4)·(6/5)·(7/6) = 7. Thus, D is the correct answer."
   },
   {
     "id": 3,
-    "type": "Divisibility & Simulation",
+    "type": "Logic & Reasoning",
     "question": "Students Arn, Bob, Cyd, Dan, Eve, and Fon are arranged in that order in a circle. They start counting: Arn first, then Bob, and so forth. When the number contains a 7 as a digit (such as 47) or is a multiple of 7, that person leaves the circle and the counting continues. Who is the last one present in the circle?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "Arn",
       "Bob",
@@ -43,14 +49,16 @@
       "Eve"
     ],
     "answer": 3,
-    "hint": "Simulate only the numbers that cause someone to leave.",
-    "big_hint": "Keep the counting order after each person leaves; the next number goes to the next person still in the circle.",
-    "explanation": "The first five removal numbers are 7, 14, 17, 21, and 27. Tracking those turns gives: Arn says 7, Cyd says 14, Fon says 17, Bob says 21, and Eve says 27. Dan is the only student remaining, so D is correct."
+    "hint": "Simulate only the numbers that cause someone to leave",
+    "big_hint": "Keep the counting order after each person leaves; the next number goes to the next person still in the circle",
+    "explanation": "The first five removal numbers are 7, 14, 17, 21, 27. Tracking only those turns gives: Arn says 7, Cyd says 14, Fon says 17, Bob says 21, and Eve says 27. Dan is the only student remaining, so D is the correct answer."
   },
   {
     "id": 4,
-    "type": "Geometry & Area",
-    "question": "The twelve-sided figure shown is drawn on 1 cm × 1 cm graph paper. What is the area of the figure in square centimeters?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "The twelve-sided figure shown has been drawn on 1 cm × 1 cm graph paper. What is the area of the figure in cm²?",
+    "image": "data/images/set_2018_images/amc8_2018_problem_4.png",
+    "image_alt": "A twelve-sided figure drawn on 1 cm × 1 cm graph paper, consisting of a central 3×3 square with four right triangles attached to its sides.",
     "options": [
       "12",
       "12.5",
@@ -59,30 +67,34 @@
       "14"
     ],
     "answer": 2,
-    "hint": "Enclose the figure in an easy rectangle or split it into a central square and small triangles.",
-    "big_hint": "The slanted parts form four congruent right triangles, each with area 1 square centimeter.",
-    "explanation": "Decompose the figure into a central 3 × 3 square and four surrounding right triangles. The square has area 9. Each triangle has base 2 and height 1, so its area is (2 × 1)/2 = 1. The four triangles contribute 4, giving total area 9 + 4 = 13 square centimeters. Answer C."
+    "hint": "Enclose the figure in an easy rectangle or split it into a central square and small triangles",
+    "big_hint": "The slanted parts form four congruent right triangles of area 1",
+    "explanation": "To solve for the area of the figure, we separate the compound shape into parts that are easier to work with. There is the center 3 × 3 square, with 4 smaller shaded triangles surrounding it. The area of the square is 3 × 3 = 9. The other triangles each have a base of 2 and a height of 1, so their area is equal to (1/2)(2)(1) = 1. There are 4 of these triangles, so their total area is 1 × 4 = 4. Therefore, the total area is 9 + 4 = 13. Thus, C is the correct answer."
   },
   {
     "id": 5,
-    "type": "Arithmetic Series & Pairing",
-    "question": "What is the value of 1 + 3 + 5 + ⋯ + 2017 + 2019 − 2 − 4 − 6 − ⋯ − 2016 − 2018?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "What is the value of (1 + 3 + 5 + ⋯ + 2017 + 2019) − (2 + 4 + 6 + ⋯ + 2016 + 2018)?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "-1010",
-      "-1009",
+      "−1010",
+      "−1009",
       "1008",
       "1009",
       "1010"
     ],
     "answer": 4,
-    "hint": "Pair each positive odd number after 1 with the even number just before it.",
-    "big_hint": "Count how many 1s remain after pairing.",
-    "explanation": "Regroup the expression as 1 + (3 − 2) + (5 − 4) + ⋯ + (2017 − 2016) + (2019 − 2018). Every parenthesized pair equals 1, and there are 1010 terms including the initial 1. The sum is 1010, so E is correct."
+    "hint": "Pair each positive odd number after 1 with the even number just before it",
+    "big_hint": "Count how many 1's remain after pairing",
+    "explanation": "Rearranging the terms, notice that the expression is equal to: 1 + (3 − 2) + (5 − 4) + ⋯ + (2017 − 2016) + (2019 − 2018). Each term is equal to 1, and there are (2019 − 1)/2 + 1 = 1010 terms, so the total sum is 1010 × 1 = 1010. Thus, E is the correct answer."
   },
   {
     "id": 6,
-    "type": "Rate, Distance & Time",
+    "type": "Algebra & Word Problems",
     "question": "On a trip to the beach, Anh traveled 50 miles on the highway and 10 miles on a coastal access road. He drove three times as fast on the highway as on the coastal road. If Anh spent 30 minutes driving on the coastal road, how many minutes did his entire trip take?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "50",
       "70",
@@ -91,14 +103,16 @@
       "100"
     ],
     "answer": 2,
-    "hint": "Use the coastal-road information to find Anh’s coastal-road speed.",
-    "big_hint": "The highway speed is three times the coastal-road speed, so use the 50 highway miles to find the highway travel time.",
-    "explanation": "Anh's coastal speed is 10/30 = 1/3 mile per minute. His highway speed is three times that, or 1 mile per minute, so driving 50 highway miles takes 50 minutes. Adding the 30 minutes on the coastal road gives 80 minutes. Answer C."
+    "hint": "Use the coastal-road information to find Anh's coastal-road speed",
+    "big_hint": "The highway speed is three times the coastal-road speed, so the highway time follows from the 50 highway miles",
+    "explanation": "Anh drove 10 miles on the coastal road in 30 minutes. Therefore, his speed on the coastal road is 10/30 = 1/3 mile per minute. Since he drives 3 times as fast on the highway, his highway speed is 3 × (1/3) = 1 mile per minute. Armed with these two facts, we know that Anh drove for 30 minutes on the coastal road, and he drove 50 miles at 1 mile per minute. This means it takes 50 minutes to drive the 50 miles on the highway. As such, the total travel time is 50 + 30 = 80 minutes. Thus, C is the correct answer."
   },
   {
     "id": 7,
-    "type": "Divisibility & Modular Arithmetic",
+    "type": "Number Theory & Combinatorics",
     "question": "The 5-digit number 2018U is divisible by 9. What is the remainder when this number is divided by 8?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "3",
@@ -107,14 +121,16 @@
       "7"
     ],
     "answer": 1,
-    "hint": "Use the divisibility-by-9 rule to determine U.",
-    "big_hint": "Because 1000 is divisible by 8, only the last three digits matter when dividing by 8.",
-    "explanation": "The digit sum is 2 + 0 + 1 + 8 + U = 11 + U. The only multiple of 9 from 11 through 20 is 18, so U = 7. Since 1000 is divisible by 8, the remainder is determined by 187. As 187 = 8 × 23 + 3, the remainder is 3. Answer B."
+    "hint": "Use the divisibility-by-9 rule to determine U",
+    "big_hint": "Why is it enough to divide just the last three digits by 8?",
+    "explanation": "The digit sum is 2 + 0 + 1 + 8 + U = 11 + U. The only multiple of 9 from 11 through 20 is 18, so U = 7. Since 1000 is divisible by 8, only the last three digits matter. The last three digits give 187, and 187 = 8 × 23 + 3. The correct answer is B."
   },
   {
     "id": 8,
-    "type": "Statistics & Weighted Mean",
-    "question": "Mr. Garcia asked the members of his health class how many days last week they exercised for at least 30 minutes. The bar graph gives the number of students for each number of days. The bar heights for 1 through 7 days are 1, 3, 2, 6, 8, 3, and 2 students, respectively. What was the mean number of days of exercise reported? Give your answer as a decimal rounded to the nearest hundredth.",
+    "type": "Data Analysis & Statistics",
+    "question": "Mr. Garcia asked the members of his health class how many days last week they exercised for at least 30 minutes. The results are summarized in the following bar graph, where the heights of the bars represent the number of students. What was the mean number of days of exercise last week reported by the students in Mr. Garcia's class? Give your answer as a decimal rounded to the nearest hundredth.",
+    "image": "data/images/set_2018_images/amc8_2018_problem_8.png",
+    "image_alt": "A bar graph showing the number of students who exercised 1, 2, 3, 4, 5, 6, or 7 days last week, with bar heights of 1, 3, 2, 6, 8, 3, and 2 respectively.",
     "options": [
       "3.50",
       "3.57",
@@ -123,14 +139,16 @@
       "5.00"
     ],
     "answer": 2,
-    "hint": "Compute the weighted average from the bar heights.",
-    "big_hint": "First find the total number of students, then find the total number of reported exercise days.",
-    "explanation": "There are 1 + 3 + 2 + 6 + 8 + 3 + 2 = 25 students. The total reported exercise days are 1×1 + 2×3 + 3×2 + 4×6 + 5×8 + 6×3 + 7×2 = 109. The mean is 109/25 = 4.36 days. Answer C."
+    "hint": "Compute the weighted average from the bar heights",
+    "big_hint": "First find the total number of students, then find the total number of reported exercise days",
+    "explanation": "The bar heights for 1, 2, 3, 4, 5, 6, 7 days are 1, 3, 2, 6, 8, 3, 2, for a total of 25 students. The total number of reported exercise days is 1×1 + 2×3 + 3×2 + 4×6 + 5×8 + 6×3 + 7×2 = 109. The mean is 109/25 = 4.36 days. Thus, C is the correct answer."
   },
   {
     "id": 9,
-    "type": "Geometry & Tiling",
-    "question": "Tyler is tiling the floor of his 12-foot by 16-foot living room. He plans to place one-foot by one-foot square tiles to form a border along the edges of the room and to fill in the rest of the floor with two-foot by two-foot square tiles. How many tiles will he use?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Tyler is tiling the floor of his 12 foot by 16 foot living room. He plans to place one-foot by one-foot square tiles to form a border along the edges of the room and to fill in the rest of the floor with two-foot by two-foot square tiles. How many tiles will he use?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "48",
       "87",
@@ -139,30 +157,34 @@
       "120"
     ],
     "answer": 1,
-    "hint": "Count the 1-foot border tiles first, being careful not to double-count the corners.",
-    "big_hint": "After removing a 1-foot border, the remaining rectangle is 10 feet by 14 feet.",
-    "explanation": "The border uses 16 + 12 + 16 + 12 − 4 = 52 one-foot tiles; subtract 4 because the corners were counted twice. The interior is 10 × 14 = 140 square feet, which takes 140/4 = 35 two-foot tiles. Total: 52 + 35 = 87 tiles. Answer B."
+    "hint": "Count the 1-foot border tiles first, being careful not to double-count the corners",
+    "big_hint": "After removing a 1-foot border, the remaining rectangle is 10 feet by 14 feet",
+    "explanation": "Note that each square foot of the border would require one tile, meaning that the border will take 16 + 12 + 16 + 12 = 56 tiles. However, notice that this will cause overlapping tiles in each of the four corners, so to fix this, we subtract 4. Therefore, the border will take 56 − 4 = 52 square tiles to completely tile. Since we have removed one foot from each side due to the border, the remaining rectangle is 10 feet by 14 feet. This must be tiled completely by 2 × 2 tiles, so it will take (10/2)·(14/2) = 35 tiles in total to tile this area. As it takes 52 square tiles to tile the border, and 35 square tiles to tile the remaining area, it will take 52 + 35 = 87 tiles in total to fill in Tyler's entire living room floor. Thus, B is the correct answer."
   },
   {
     "id": 10,
-    "type": "Means & Fractions",
+    "type": "Arithmetic & Order of Operations",
     "question": "The harmonic mean of a set of non-zero numbers is the reciprocal of the average of the reciprocals of the numbers. What is the harmonic mean of 1, 2, and 4? Express your answer as a common fraction.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3/7",
       "7/12",
       "12/7",
-      "7/4",
+      "4/7",
       "7/3"
     ],
-    "answer": 2,
-    "hint": "Average the reciprocals of 1, 2, and 4.",
-    "big_hint": "The harmonic mean is the reciprocal of that average.",
-    "explanation": "The reciprocals are 1, 1/2, and 1/4. Their average is (1 + 1/2 + 1/4)/3 = (7/4)/3 = 7/12. The harmonic mean is the reciprocal, 12/7. Answer C."
+    "answer": 1,
+    "hint": "Average the reciprocals of 1, 2, and 4",
+    "big_hint": "The harmonic mean is the reciprocal of that average",
+    "explanation": "The reciprocals of 1, 2, and 4 are 1, 1/2, and 1/4, respectively. The average of these reciprocals is (1 + 1/2 + 1/4)/3 = (7/4)/3 = 7/12. As the harmonic mean is the reciprocal of the average of the reciprocals of the numbers (which we just calculated to be 7/12), we conclude that the harmonic mean is 12/7. Thus, C is the correct answer."
   },
   {
     "id": 11,
-    "type": "Probability & Counting",
-    "question": "Abby, Bridget, and four of their classmates will be seated in two rows of three for a group picture. If the seating positions are assigned randomly, what is the probability that Abby and Bridget are adjacent to each other in the same row or the same column? Express your answer as a common fraction.",
+    "type": "Probability & Statistics",
+    "question": "Abby, Bridget, and four of their classmates will be seated in two rows of three for a group picture, as shown. If the seating positions are assigned randomly, what is the probability that Abby and Bridget are adjacent to each other in the same row or the same column? Express your answer as a common fraction.",
+    "image": "data/images/set_2018_images/amc8_2018_problem_11.png",
+    "image_alt": "A 2×3 grid of seats (two rows of three) for a group picture, with six X marks indicating the seating positions.",
     "options": [
       "1/3",
       "2/5",
@@ -171,14 +193,16 @@
       "2/3"
     ],
     "answer": 2,
-    "hint": "Consider only which pair of seats the two students occupy, regardless of which student sits where.",
-    "big_hint": "Count the adjacent pairs by row and by column.",
-    "explanation": "There are 4 horizontal adjacent pairs (two in each row) and 3 vertical adjacent pairs (one in each column), for 7 favorable pairs. The total number of unordered pairs of seats is 6×5/2 = 15. The probability is 7/15, so C is correct."
+    "hint": "Consider only which pair of seats the two students occupy, regardless of which student sits where",
+    "big_hint": "Count the adjacent pairs by row and by column",
+    "explanation": "Adjoining seats form 4 horizontal pairs (two in each row) and 3 vertical pairs (one in each column). The two students are equally likely to occupy any of C(6,2) = 15 unordered pairs of seats. Since 4 + 3 = 7 pairs are favorable, the probability is 7/15. The correct answer is C."
   },
   {
     "id": 12,
-    "type": "Rates & Clock Problems",
-    "question": "The clock in Sri’s car gains time at a constant rate. At the start of shopping, both his car clock and accurate watch say 12:00 noon. When he finishes, his watch says 12:30 and his car clock says 12:35. Later, his car clock says 7:00. What is the actual time? Give the hour and two-digit minute separated by a colon; omit a.m. or p.m.",
+    "type": "Algebra & Word Problems",
+    "question": "The clock in Sri's car, which is not accurate, gains time at a constant rate. One day as he begins shopping he notes that his car clock and his watch (which is accurate) both say 12:00 noon. When he is done shopping, his watch says 12:30 and his car clock says 12:35. Later that day, Sri loses his watch. He looks at his car clock and it says 7:00. What is the actual time? Give the hour and two-digit minute separated by a colon. Omit a.m. or p.m.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5:50",
       "6:00",
@@ -187,14 +211,16 @@
       "8:10"
     ],
     "answer": 1,
-    "hint": "Compare how much time the car clock gains to how much real time passes.",
-    "big_hint": "The car clock’s 35 minutes correspond to 30 actual minutes.",
-    "explanation": "During 30 real minutes, the car clock advances 35 minutes. Thus, each car-clock minute represents 30/35 = 6/7 of a real minute. From 12:00 to 7:00 the car clock advances 420 minutes, corresponding to 420×6/7 = 360 real minutes, or 6 hours. The actual time is 6:00. Answer B."
+    "hint": "Compare how much time the car clock gains to how much real time passes",
+    "big_hint": "The car clock's 35 minutes correspond to 30 actual minutes",
+    "explanation": "Starting from 12:00 noon, after 30 minutes of time elapsed, the car clock went 35 minutes ahead. Therefore, for every minute the car clock goes ahead, 30/35 = 6/7 minutes of actual time pass by. From the time 12:00 to 7:00, the car clock goes ahead 7 × 60 = 420 minutes, and therefore, 420 × (6/7) = 360 minutes, or 6 hours, of actual time have passed by. If we start at 12:00 and 6 hours pass by, the time is 6:00. Thus, B is the correct answer."
   },
   {
     "id": 13,
-    "type": "Algebra & Modular Arithmetic",
-    "question": "Laila took five math tests, each worth a maximum of 100 points. Her score on each test was an integer from 0 to 100 inclusive. She received the same score on the first four tests and a higher score on the last test. Her average score was 82. How many values are possible for her score on the last test?",
+    "type": "Algebra & Word Problems",
+    "question": "Laila took five math tests, each worth a maximum of 100 points. Laila's score on each test was an integer between 0 and 100 inclusive. Laila received the same score on the first four tests, and she received a higher score on the last test. Her average score on the five tests was 82. How many values are possible for Laila's score on the last test?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "5",
@@ -203,14 +229,16 @@
       "18"
     ],
     "answer": 0,
-    "hint": "Let f be the repeated score on the first four tests and l be the last test score.",
-    "big_hint": "Use 4f + l = 410 and the fact that l is larger than the average.",
-    "explanation": "The total score is 5×82 = 410, so 4f + l = 410. Since l > f, the average 82 is less than l; also l ≤ 100. Because 410 leaves remainder 2 when divided by 4, l must be congruent to 2 modulo 4. The possibilities between 82 and 100 are 86, 90, 94, and 98. There are 4 values, so A is correct."
+    "hint": "Let the repeated score be f and the last test score be l",
+    "big_hint": "Use 4f + l = 410 and the fact that l is larger than the average",
+    "explanation": "Since the average score on the five tests is 82, the total score of those five tests must be 5 × 82 = 410. Now, let f be the score on the first 4 tests and let l be the score for the last test. We know that f < l ≤ 100 and 4f + l = 410. And as 4f + l = 410, we know 410 = 4f + l < 5l, so l > 82. Also, since 4f + l = 410 and dividing 410 by 4 gives us a remainder of 2, we know that dividing l by 4 must leave a remainder of 2. Equivalently: l ≡ 2 (mod 4). Since 82 < l ≤ 100 and l ≡ 2 (mod 4), the only options for l are 86, 90, 94, 98. This yields four distinct solutions. Therefore, there are 4 solutions, and A is the correct answer."
   },
   {
     "id": 14,
-    "type": "Number Theory & Optimization",
+    "type": "Number Theory & Combinatorics",
     "question": "Let N be the greatest five-digit number whose digits have a product of 120. What is the sum of the digits of N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "15",
       "16",
@@ -219,14 +247,16 @@
       "20"
     ],
     "answer": 3,
-    "hint": "To maximize the five-digit number, maximize the digits from left to right.",
-    "big_hint": "Each chosen digit must divide the remaining required product.",
-    "explanation": "Maximize each digit from left to right while keeping the remaining product achievable. The largest first digit below 10 dividing 120 is 8, leaving 15. The largest next digit dividing 15 is 5, leaving 3. The next digit is 3, leaving 1 for the final two digits. Thus N = 85311 and its digit sum is 8 + 5 + 3 + 1 + 1 = 18. Answer D."
+    "hint": "To maximize the five-digit number, maximize the digits from left to right",
+    "big_hint": "Each chosen digit must divide the remaining required product",
+    "explanation": "To make the largest possible 5-digit number, we must maximize the first digit. The largest number that is strictly less than 10 and divides 120 is 8, so the first digit must be 8. Therefore, the product of the remaining number is 15. Similarly, we must now maximize the second digit. The largest number that is less than 10 and divides 15 is 5, so the second digit is 5. Therefore, the product of the remaining number is 3. We must then maximize the third digit. The largest number that is less than 10 and divides 3 is 3, so the third digit is 3. Therefore, the product of the remaining number is 1. This means the 4th and 5th digits are 1. This makes N = 85311, so the sum of the digits is 8 + 5 + 3 + 1 + 1 = 18. Thus, D is the correct answer."
   },
   {
     "id": 15,
-    "type": "Circle Geometry & Area Scaling",
-    "question": "In the diagram, a diameter of each of the two smaller circles is a radius of the larger circle. If the two smaller circles have a combined area of 1 square unit, what is the area of the shaded region, in square units?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In the diagram below, a diameter of each of the two smaller circles is a radius of the larger circle. If the two smaller circles have a combined area of 1 square unit, then what is the area of the shaded region, in square units?",
+    "image": "data/images/set_2018_images/amc8_2018_problem_15.png",
+    "image_alt": "A large circle containing two smaller circles, where the diameter of each smaller circle equals the radius of the larger circle. The shaded region is the area of the large circle minus the two smaller circles.",
     "options": [
       "1/4",
       "1/3",
@@ -235,30 +265,34 @@
       "π/2"
     ],
     "answer": 3,
-    "hint": "Compare the radius of a smaller circle to the radius of the larger circle.",
-    "big_hint": "Area scales by the square of the scale factor.",
-    "explanation": "Each smaller circle has radius half the larger circle's radius, so each smaller circle has one-fourth the large circle's area. Together, the two smaller circles have half the large circle's area. Since their combined area is 1, the large circle's area is 2. The shaded area is 2 − 1 = 1 square unit. Answer D."
+    "hint": "Compare the radius of a smaller circle to the radius of the larger circle",
+    "big_hint": "Area scales by the square of the scale factor",
+    "explanation": "Let A be the area of the large circle. Since the diameter of each of the two smaller circles is itself the radius of the larger circle, the radius of each smaller circle is half that of the larger circle. As the area of the larger circle is equal to A = πr², the area of the smaller circles are equal to π(r/2)² = A/4. As the area of two of these smaller circles combined is equal to 1 square unit, then it follows that 2 · (A/4) = 1, implying that A = 2 square units. As the area of the shaded region is equal to the area of the larger circle (A) minus the combined area of the two smaller circles (1), the area of the shaded region is 2 − 1 = 1 square unit. Thus, D is the correct answer."
   },
   {
     "id": 16,
-    "type": "Combinatorics & Permutations",
-    "question": "Professor Chang has nine different language books lined up on a bookshelf: two Arabic, three German, and four Spanish. How many ways are there to arrange the nine books while keeping the Arabic books together and the Spanish books together?",
+    "type": "Combinatorics & Counting",
+    "question": "Professor Chang has nine different language books lined up on a bookshelf: two Arabic, three German, and four Spanish. How many ways are there to arrange the nine books on the shelf keeping the Arabic books together and keeping the Spanish books together?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1440",
       "2880",
       "5760",
-      "182440",
-      "362880"
+      "182,440",
+      "362,880"
     ],
     "answer": 2,
-    "hint": "Treat the two Arabic books as one block and the four Spanish books as one block.",
-    "big_hint": "Arrange the five objects, then arrange the books within the Arabic and Spanish blocks.",
-    "explanation": "Treat the Arabic books as one block and the Spanish books as one block. Together with the three distinct German books, there are five objects to arrange, giving 5! orders. The Arabic books can be arranged internally in 2! ways and the Spanish books in 4! ways. Total: 5!×2!×4! = 5760. Answer C."
+    "hint": "Treat the two Arabic books as one block and the four Spanish books as one block",
+    "big_hint": "Arrange the five objects, then arrange the books within the Arabic and Spanish blocks",
+    "explanation": "Since we are keeping the Arabic books together and the Spanish books together, we can look at each group as a single block. As such, there are 5 objects on the bookshelf: three German books, one collection of Arabic books, and one collection of Spanish books. There are 5! ways to order the 5 objects. As we already have the books together, there are 2! ways of ordering the Arabic books and 4! ways of ordering the Spanish books. Therefore, the total ways to order the books is 5! × 4! × 2! = 120 × 24 × 2 = 5760. Thus, C is the correct answer."
   },
   {
     "id": 17,
-    "type": "Rate, Ratio & Unit Conversion",
-    "question": "Bella begins to walk from her house toward her friend Ella’s house. At the same time, Ella rides her bicycle toward Bella’s house. Ella rides 5 times as fast as Bella walks. The distance between their houses is 2 miles, or 10,560 feet, and Bella covers 2 1/2 feet with each step. How many steps will Bella take by the time she meets Ella?",
+    "type": "Algebra & Word Problems",
+    "question": "Bella begins to walk from her house toward her friend Ella's house. At the same time, Ella begins to ride her bicycle toward Bella's house. They each maintain a constant speed, and Ella rides 5 times as fast as Bella walks. The distance between their houses is 2 miles, which is 10,560 feet, and Bella covers 2 feet with each step. How many steps will Bella take by the time she meets Ella?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "704",
       "845",
@@ -267,14 +301,16 @@
       "3520"
     ],
     "answer": 0,
-    "hint": "Since Ella is 5 times as fast as Bella, split the distance in the ratio 1:5.",
-    "big_hint": "After finding Bella’s walking distance in feet, divide by 2 1/2 feet per step.",
-    "explanation": "Their distances before meeting are in the ratio 1:5, so Bella walks 1/6 of 10,560 feet, which is 1,760 feet. At 2.5 feet per step, she takes 1,760/2.5 = 704 steps. Answer A."
+    "hint": "Since Ella is 5 times as fast as Bella, split the distance in the ratio 1:5",
+    "big_hint": "After finding Bella's walking distance in feet, divide by 2 feet per step",
+    "explanation": "Since for every foot Bella walks, Ella rides 5 feet, we know that Bella will walk 1/6 of the distance between the two houses, and so she walks (1/6) × 10560 = 1760 feet. Since she walks 2 feet per step, she takes 1760/2 = 704 steps by the time she meets Ella. Thus, A is the correct answer."
   },
   {
     "id": 18,
-    "type": "Prime Factorization & Factor Counting",
+    "type": "Number Theory & Combinatorics",
     "question": "How many positive factors does 23,232 have?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "9",
       "12",
@@ -283,14 +319,16 @@
       "42"
     ],
     "answer": 4,
-    "hint": "Prime-factorize 23,232.",
-    "big_hint": "If n = p^a q^b r^c, its number of positive factors is (a + 1)(b + 1)(c + 1).",
-    "explanation": "The prime factorization is 23,232 = 2^6 × 3 × 11^2. A factor can use exponents 0 through 6 for 2, 0 through 1 for 3, and 0 through 2 for 11. The number of positive factors is (6+1)(1+1)(2+1) = 42. Answer E."
+    "hint": "Prime-factorize 23,232",
+    "big_hint": "If n = p^a · q^b · r^c, then its number of positive factors is (a+1)(b+1)(c+1)",
+    "explanation": "The prime factorization is 23,232 = 2⁶ × 3¹ × 11². A divisor may use any exponent from 0 through 6 on 2, from 0 through 1 on 3, and from 0 through 2 on 11. Therefore, the number of positive divisors is (6+1)(1+1)(2+1) = 42. Thus, E is the correct answer."
   },
   {
     "id": 19,
-    "type": "Logic & Counting",
-    "question": "In a sign pyramid, a cell gets a + if the two cells below it have the same sign, and a − if the two cells below it have different signs. How many possible ways are there to fill the four cells in the bottom row to produce a + at the top of the pyramid?",
+    "type": "Logic & Reasoning",
+    "question": "In a sign pyramid a cell gets a \"+\" if the two cells below it have the same sign, and it gets a \"-\" if the two cells below it have different signs. The diagram below illustrates a sign pyramid with four levels. How many possible ways are there to fill the four cells in the bottom row to produce a \"+\" at the top of the pyramid?",
+    "image": "data/images/set_2018_images/amc8_2018_problem_19.png",
+    "image_alt": "A sign pyramid with four levels: one cell at the top, two in the second row, three in the third row, and four in the bottom row, with + and - signs.",
     "options": [
       "2",
       "4",
@@ -299,14 +337,16 @@
       "16"
     ],
     "answer": 2,
-    "hint": "If you know one lower cell and the cell above a pair, the other lower cell is forced.",
-    "big_hint": "Work downward from the top, counting how many choices appear at each new row.",
-    "explanation": "For any cell above a pair, choosing the left lower sign determines the right lower sign. Starting from the fixed + at the top, there are 2 choices for the row below, 2 choices for the third row, and 2 choices for the bottom row. Thus there are 2×2×2 = 8 possible bottom rows. Answer C."
+    "hint": "If you know one lower cell and the cell above a pair, the other lower cell is forced",
+    "big_hint": "Work downward from the top, counting how many choices appear at each new row",
+    "explanation": "Suppose we have two cells and the cell above them. If we are given the bottom left cell and the top cell, we can always find the bottom right cell: if the top cell is +, then the bottom right cell must be the same as the bottom left cell, and if the top cell is −, the bottom right cell must be the opposite of the bottom left cell. Now, suppose we are given a row. Then, suppose we choose a value for the cell below and to the left of the leftmost cell in our given row. We then can inductively determine the entire row below. Therefore, since we know that the top row has a cell labelled +, we have 2 choices for the row below, depending on our choice of the bottom-left cell. Similarly, we have 2 choices for the third row, and thus 2 choices for the fourth row. This makes 2 × 2 × 2 = 8 total choices for the bottom row of the sign pyramid. Thus, C is the correct answer."
   },
   {
     "id": 20,
-    "type": "Similar Triangles & Area Ratios",
-    "question": "In triangle ABC, point E is on AB with AE = 1 and EB = 2. Point D is on AC so that DE is parallel to BC, and point F is on BC so that EF is parallel to AC. What is the ratio of the area of quadrilateral CDEF to the area of triangle ABC? Express your answer as a common fraction.",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In △ABC, a point E is on AB with AE = 1 and EB = 2. Point D is on AC so that DE ∥ BC, and point F is on BC so that EF ∥ AC. What is the ratio of the area of CDEF to the area of △ABC? Express your answer as a common fraction.",
+    "image": "data/images/set_2018_images/amc8_2018_problem_20.png",
+    "image_alt": "A triangle ABC with point E on AB (AE=1, EB=2), point D on AC such that DE is parallel to BC, and point F on BC such that EF is parallel to AC, forming quadrilateral CDEF.",
     "options": [
       "4/9",
       "1/2",
@@ -315,14 +355,16 @@
       "2/3"
     ],
     "answer": 0,
-    "hint": "Use similarity from the two parallel-line conditions.",
-    "big_hint": "Compare the areas of the two small corner triangles to the area of triangle ABC.",
-    "explanation": "Let the area of triangle ABC be t. Since AE/AB = 1/3, triangle ADE is similar to ABC with area t/9. Since EB/AB = 2/3, triangle EFB is similar to ABC with area 4t/9. The quadrilateral CDEF is the remaining area: t − t/9 − 4t/9 = 4t/9. The required ratio is 4/9. Answer A."
+    "hint": "Use similarity from the two parallel-line conditions",
+    "big_hint": "Compare the areas of the two small corner triangles to the area of △ABC",
+    "explanation": "Let the area of △ABC be equal to t. Since DE ∥ BC, △ADE ∼ △ABC. Since EF ∥ CA, △EFB ∼ △ABC. Since AE/AB = 1/3, the area of △ADE is equal to (1/3)²t = t/9. Since EB/AB = 2/3, the area of △EFB is equal to (2/3)²t = 4t/9. Finally, to find the area of CDEF, we take the area of △ABC and subtract the areas of △ADE and △EFB. This is equivalent to the expression t − t/9 − 4t/9 = 4t/9. Therefore, the ratio of the area of CDEF and △ABC is (4t/9)/t = 4/9. Thus, A is the correct answer."
   },
   {
     "id": 21,
-    "type": "Number Theory & Least Common Multiple",
+    "type": "Number Theory & Combinatorics",
     "question": "How many positive three-digit integers have a remainder of 2 when divided by 6, a remainder of 5 when divided by 9, and a remainder of 7 when divided by 11?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "1",
       "2",
@@ -331,14 +373,16 @@
       "5"
     ],
     "answer": 4,
-    "hint": "Each remainder condition says the number is 4 less than a multiple of the divisor.",
-    "big_hint": "Count three-digit numbers of the form 198k − 4.",
-    "explanation": "Each remainder is 4 less than its divisor, so x + 4 is divisible by 6, 9, and 11. Their least common multiple is 198, so x + 4 is a multiple of 198. For a three-digit x, 104 ≤ x+4 ≤ 1003. The multiples are 198, 396, 594, 792, and 990, giving 5 values. Answer E."
+    "hint": "Each remainder condition says the number is 4 less than a multiple of the divisor",
+    "big_hint": "Count three-digit numbers of the form 198k − 4",
+    "explanation": "Each required remainder is 4 less than its divisor, so x + 4 must be divisible by 6, 9, and 11. Hence x + 4 is a multiple of lcm(6, 9, 11) = 198. For a three-digit x, we have 104 ≤ x + 4 ≤ 1003. The multiples of 198 in this interval are 198, 396, 594, 792, 990, giving 5 possible integers. Thus, E is the correct answer."
   },
   {
     "id": 22,
-    "type": "Geometry & Area",
-    "question": "Point E is the midpoint of side CD in square ABCD, and BE meets diagonal AC at F. The area of quadrilateral AFED is 45. What is the area of square ABCD?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Point E is the midpoint of side CD in square ABCD, and BE meets diagonal AC at F. The area of quadrilateral AFED is 45. What is the area of ABCD?",
+    "image": "data/images/set_2018_images/amc8_2018_problem_22.png",
+    "image_alt": "A square ABCD with point E as the midpoint of side CD, line BE meeting diagonal AC at point F, and quadrilateral AFED shaded.",
     "options": [
       "100",
       "108",
@@ -347,30 +391,34 @@
       "144"
     ],
     "answer": 1,
-    "hint": "Let the square have side length s.",
-    "big_hint": "Find the small triangle cut from triangle ACD, then subtract it from half the square.",
-    "explanation": "Let the side length be s. Similar triangles give FH = CH = s/3, where H is the perpendicular foot from F to BC. Triangle EFC has base EC = s/2 and height s/3, so its area is s²/12. Thus area(AFED) = area(ACD) − area(EFC) = s²/2 − s²/12 = 5s²/12. Setting this equal to 45 gives s² = 108, the area of the square. Answer B."
+    "hint": "Let the square have side length s",
+    "big_hint": "Find the small triangle cut from △ACD, then subtract it from half the square",
+    "explanation": "Let the square have side length s, and let H be the foot of the perpendicular from F to BC. The right triangles △CAB and △CFH are similar, so CH = FH. Also, triangles △BFH and △BEC are similar, giving EC/FH = BC/BH. Since EC = s/2, BC = s, and BH = s − CH = s − FH, this becomes (s/2)/FH = s/(s − FH), so s − FH = 2FH, giving FH = CH = s/3. Thus triangle EFC has base EC = s/2 and height CH = s/3, so its area is (1/2)(s/2)(s/3) = s²/12. Therefore [AFED] = [△ACD] − [△EFC] = s²/2 − s²/12 = 5s²/12. Since this area is 45, we get s² = 108, the area of the square. Thus, B is the correct answer."
   },
   {
     "id": 23,
-    "type": "Combinatorics & Complementary Probability",
-    "question": "From a regular octagon, a triangle is formed by connecting three randomly chosen vertices. What is the probability that at least one side of the triangle is also a side of the octagon? Express your answer as a common fraction.",
+    "type": "Probability & Statistics",
+    "question": "From a regular octagon, a triangle is formed by connecting three randomly chosen vertices of the octagon. What is the probability that at least one of the sides of the triangle is also a side of the octagon? Express your answer as a common fraction.",
+    "image": "data/images/set_2018_images/amc8_2018_problem_23.png",
+    "image_alt": null,
     "options": [
-      "2/7",
+      "7/2",
       "5/42",
       "11/14",
       "5/7",
       "6/7"
     ],
     "answer": 3,
-    "hint": "Use complementary counting: count triangles with no adjacent chosen vertices.",
-    "big_hint": "After fixing one vertex, count the positive gaps around the octagon between the chosen vertices.",
-    "explanation": "Count the complement: triangles with no two chosen vertices adjacent. Let x, y, z be the positive numbers of unchosen vertices in the three gaps. Then x+y+z=5, which has 6 positive integer solutions. There are 8 choices for a starting vertex, and each triangle is counted from each of its 3 vertices, so the complement has 8×6/3 = 16 triangles. There are C(8,3)=56 total triangles. The desired probability is 1−16/56 = 5/7. Answer D."
+    "hint": "Use complementary counting: count triangles with no adjacent chosen vertices",
+    "big_hint": "After fixing one vertex, count the positive gaps around the octagon between the chosen vertices",
+    "explanation": "Count the complement: triangles with no two chosen vertices adjacent. Starting at a chosen vertex, let x, y, z be the positive numbers of unchosen vertices in the three gaps. Then x + y + z = 5, which has C(4,2) = 6 positive solutions. There are 8 choices for the starting vertex, and each triangle is counted from each of its 3 vertices, so the complement contains 8 × 6/3 = 16 triangles. Out of C(8,3) = 56 total triangles, the desired probability is 1 − 16/56 = 5/7. Thus, D is the correct answer."
   },
   {
     "id": 24,
-    "type": "3D Geometry & Pythagorean Theorem",
-    "question": "In cube ABCDEFGH with opposite vertices C and E, J and I are the midpoints of edges FB and HD, respectively. Let R be the ratio of the area of cross-section EJCI to the area of one face of the cube. What is R²? Express your answer as a common fraction.",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "In the cube ABCDEFGH with opposite vertices C and E, J and I are the midpoints of edges FB and HD respectively. Let R be the ratio of the area of the cross-section EJCI to the area of one of the faces of the cube. What is R? Express your answer as a common fraction.",
+    "image": "data/images/set_2018_images/amc8_2018_problem_24.png",
+    "image_alt": "A cube ABCDEFGH with points J and I as midpoints of edges FB and HD respectively, showing the cross-section quadrilateral EJCI.",
     "options": [
       "5/4",
       "4/3",
@@ -379,14 +427,16 @@
       "9/4"
     ],
     "answer": 2,
-    "hint": "The quadrilateral EJCI is a rhombus, so use its diagonals.",
-    "big_hint": "Express the diagonals IJ and CE in terms of the cube side length.",
-    "explanation": "Let the cube edge length be s. EJCI is a rhombus, whose area is half the product of its diagonals. The diagonals are IJ = s√2 and CE = s√3. Thus its area is (1/2)(s√2)(s√3) = s²√6/2. Dividing by a face area s² gives R = √(3/2), so R² = 3/2. Answer C."
+    "hint": "The quadrilateral EJCI is a rhombus, so use its diagonals",
+    "big_hint": "Express the diagonals IJ and CE in terms of the cube side length",
+    "explanation": "Allow s to represent the length of an edge of the cube. Noting that each side of the cross section is equal in length, we conclude that EJCI is a rhombus. The area of this rhombus can be calculated as (1/2)·IJ·CE, as the area of a rhombus is equal to half the product of its diagonals. Using the Pythagorean Theorem: IJ = FH = s√2. Similarly, CE = √(AC² + AE²) = √((s√2)² + s²) = √(2s² + s²) = s√3. Therefore, R = s² / ((1/2)(s√2)(s√3)) = s² / (s²√6/2) = 2/√6 = √6/3. The ratio R = 3/2. Thus, C is the correct answer."
   },
   {
     "id": 25,
-    "type": "Perfect Powers & Counting",
-    "question": "How many perfect cubes lie between 2^8 + 1 and 2^18 + 1, inclusive?",
+    "type": "Number Theory & Combinatorics",
+    "question": "How many perfect cubes lie between 2⁸¹ + 1 and 2¹⁸¹ + 1, inclusive?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "4",
       "9",
@@ -395,8 +445,8 @@
       "58"
     ],
     "answer": 4,
-    "hint": "A perfect cube in the interval has the form n³.",
-    "big_hint": "Compare the bounds to 6³, 7³, 64³, and 65³.",
-    "explanation": "The lower bound is 2^8+1 = 257. Since 6³ = 216 < 257 < 343 = 7³, the smallest cube is 7³. The upper bound is 2^18+1; since 64³ = 2^18 and 65³ is larger, the largest cube not exceeding the bound is 64³. Thus n ranges from 7 through 64, giving 64−7+1 = 58 cubes. Answer E."
+    "hint": "A perfect cube in the interval has the form n³",
+    "big_hint": "Compare the bounds to 6³ and 7³",
+    "explanation": "Because 6³ = 216 < 2⁸¹ + 1 < 343 = 7³, the smallest cube in the interval is 7³. Also, 64³ = 2¹⁸ < 2¹⁸¹ + 1 < 65³, so the largest cube is 64³. The integer cube roots are therefore 7, 8, …, 64, a total of 64 − 7 + 1 = 58. Thus, E is the correct answer."
   }
 ]

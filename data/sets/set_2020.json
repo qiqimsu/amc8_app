@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "multiple_choice",
-    "question": "Luka's lemonade recipe uses three times as much water as sugar and twice as much sugar as lemon juice. If he uses 4 cups of lemon juice, how many cups of water does he need?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Luka is making lemonade to sell at a school fundraiser. His recipe requires 4 times as much water as sugar and twice as much sugar as lemon juice. He uses 3 cups of lemon juice. How many cups of water does he need?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "8",
@@ -11,14 +13,16 @@
       "24"
     ],
     "answer": 4,
-    "hint": "Find the amount of sugar first.",
-    "big_hint": "Water is three times the sugar amount.",
-    "explanation": "Sugar = 2×4=8 cups; water = 3×8=24 cups."
+    "hint": "Water is 8 times the lemon juice",
+    "big_hint": "First find the cups of sugar from the lemon juice",
+    "explanation": "Since Luka needs twice as much sugar as lemon, he needs 3 × 2 = 6 cups of sugar. Since Luka also needs 4 times as much water as sugar, he needs 4 × 6 = 24 cups of water. Thus, E is the correct answer."
   },
   {
     "id": 2,
-    "type": "multiple_choice",
-    "question": "Four friends earn $15, $20, $25, and $40 doing yardwork. They split their total earnings equally. How much does the friend who earned $40 give to the others?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Four friends do yardwork for their neighbors over the weekend, earning $15, $20, $25, and $40 respectively. They decide to split their earnings equally among themselves. How many dollars in total will the friend who earned $40 give to the others?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "$5",
       "$10",
@@ -27,14 +31,16 @@
       "$25"
     ],
     "answer": 2,
-    "hint": "Find the total and divide it equally among four friends.",
-    "big_hint": "The highest earner gives away the amount above the equal share.",
-    "explanation": "Total earnings are $100, so each gets $25. The $40 earner gives away $15."
+    "hint": "Find the equal share of the total earnings",
+    "big_hint": "The $40 earner gives away the amount above the equal share",
+    "explanation": "First, the total amount of money that they make is $15 + $20 + $25 + $40 = $100. Since they divide this equally, they each get $100/4 = $25. The friend who earned $40 therefore gives away $40 − $25 = $15. Thus, C is the correct answer."
   },
   {
     "id": 3,
-    "type": "multiple_choice",
-    "question": "A rectangular garden measures 6 feet by 8 feet. Carrie plants 4 strawberry plants per square foot and harvests an average of 10 strawberries per plant. How many strawberries can she expect?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Carrie has a rectangular garden that measures 6 feet by 8 feet. She plants the entire garden with strawberry plants. Carrie is able to plant 4 strawberry plants per square foot, and she harvests an average of 10 strawberries per plant. How many strawberries can she expect to harvest?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "560",
       "960",
@@ -43,14 +49,16 @@
       "3840"
     ],
     "answer": 3,
-    "hint": "Find the garden's area first.",
-    "big_hint": "Multiply area by plants per square foot and strawberries per plant.",
-    "explanation": "Area = 6×8=48 square feet; plants = 48×4=192; strawberries = 192×10=1920."
+    "hint": "First find the garden area",
+    "big_hint": "Multiply area by plants per square foot, then by strawberries per plant",
+    "explanation": "First, the size of the garden is 6 × 8 = 48 square feet. Next, since there are 4 plants per square foot, Carrie can plant 4 × 48 = 192 plants total. Finally, since there are 10 strawberries per plant, Carrie can harvest 10 × 192 = 1920 strawberries total. Thus, D is the correct answer."
   },
   {
     "id": 4,
-    "type": "multiple_choice",
-    "question": "Three hexagons of increasing size contain dot patterns. Each successive hexagon adds one more band of dots. If the first three contain 1, 7, and 19 dots, how many dots are in the fourth?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Three hexagons of increasing size are shown below. Suppose the dot pattern continues so that each successive hexagon contains one more band of dots. How many dots are in the next hexagon?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_4.png",
+    "image_alt": "Three hexagons of increasing size with dot patterns: the first has 1 dot, the second has 7 dots, and the third has 19 dots, each with concentric bands of dots.",
     "options": [
       "35",
       "37",
@@ -59,14 +67,16 @@
       "49"
     ],
     "answer": 1,
-    "hint": "Find how many dots are added by each new band.",
-    "big_hint": "The next band adds 18 dots to the third hexagon.",
-    "explanation": "The fourth hexagon contains 19+18=37 dots."
+    "hint": "The added bands have 6, 12, 18, … dots",
+    "big_hint": "The next hexagon is the third one plus the next band",
+    "explanation": "The first three hexagons contain 1, 7, and 19 dots. Each new band adds 6 more dots than the previous band. The fourth hexagon adds 18 dots around the third hexagon, so it contains 19 + 18 = 37 dots. Thus, B is the correct answer."
   },
   {
     "id": 5,
-    "type": "multiple_choice",
-    "question": "A pitcher is 3/4 full of juice. Its contents are poured equally into 5 cups. What percent of the pitcher's total capacity does each cup receive?",
+    "type": "Arithmetic & Order of Operations",
+    "question": "Three fourths of a pitcher is filled with pineapple juice. The pitcher is emptied by pouring an equal amount of juice into each of 5 cups. What percent of the total capacity of the pitcher did each cup receive? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "10",
@@ -75,14 +85,16 @@
       "25"
     ],
     "answer": 2,
-    "hint": "Each cup receives one-fifth of the juice in the pitcher.",
-    "big_hint": "Compute (3/4)÷5 and convert to a percent.",
-    "explanation": "Each cup gets 3/20 of the pitcher's capacity, which is 15%."
+    "hint": "Each cup gets one fifth of 3/4 of the pitcher",
+    "big_hint": "Convert 3/20 to a percent",
+    "explanation": "Each cup receives one fifth of the 3/4 of a pitcher, or (3/4) × (1/5) = 3/20 = 15%. Thus, C is the correct answer."
   },
   {
     "id": 6,
-    "type": "multiple_choice",
-    "question": "Five people—Aaron, Darren, Karen, Maren, and Sharon—sit one per car in a five-car train. Maren is in the last car. Aaron sits directly behind Sharon. Darren sits in front of Aaron, and at least one person sits between Karen and Darren. Who sits in the middle car?",
+    "type": "Logic & Reasoning",
+    "question": "Aaron, Darren, Karen, Maren, and Sharon rode on a small train that has five cars that seat one person each. Maren sat in the last car. Aaron sat directly behind Sharon. Darren sat in one of the cars in front of Aaron. At least one person sat between Karen and Darren. Who sat in the middle car?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "Aaron",
       "Darren",
@@ -91,14 +103,16 @@
       "Sharon"
     ],
     "answer": 0,
-    "hint": "Maren's position is fixed in the last car.",
-    "big_hint": "Test the possible adjacent positions for Sharon and Aaron.",
-    "explanation": "The conditions force Sharon and Aaron into the first two cars, Darren into the next car, and Karen into the fourth. Aaron is in the middle car."
+    "hint": "Maren is fixed in the last car",
+    "big_hint": "Test the possible adjacent positions for Sharon and Aaron",
+    "explanation": "Maren is in the last car (car 5). Since Aaron is directly behind Sharon and Darren is in front of Aaron, the possible placements are limited. If Sharon and Aaron were in cars 1 and 2, Darren could not be in front of Aaron. If they were in cars 3 and 4, then Darren and Karen would have to occupy cars 1 and 2, which are adjacent. Thus Sharon and Aaron must be in cars 2 and 3. Darren is then in car 1, Karen is in car 4, and Aaron is in the middle car (car 3). Thus, A is the correct answer."
   },
   {
     "id": 7,
-    "type": "multiple_choice",
-    "question": "How many integers between 2020 and 2400 have four distinct digits arranged in increasing order?",
+    "type": "Combinatorics & Counting",
+    "question": "How many integers between 2020 and 2400 have four distinct digits arranged in increasing order? (For example, 2357 is one such integer.)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "9",
       "10",
@@ -107,14 +121,16 @@
       "28"
     ],
     "answer": 2,
-    "hint": "The first two digits must be 2 and 3.",
-    "big_hint": "Choose the last two digits from 4, 5, 6, 7, 8, 9.",
-    "explanation": "Choose any two of the six digits 4 through 9; their increasing order is fixed. There are C(6,2)=15."
+    "hint": "The first two digits must be 2 and 3",
+    "big_hint": "Choose the last two digits from {4, 5, 6, 7, 8, 9}",
+    "explanation": "The thousands digit must be 2. Since the digits are distinct and increasing, the hundreds digit must be 3. The last two digits must be chosen from {4, 5, 6, 7, 8, 9}. Once the two digits are chosen, their order is forced. There are C(6,2) = 15 such integers. Thus, C is the correct answer."
   },
   {
     "id": 8,
-    "type": "multiple_choice",
-    "question": "Ricardo has 2020 coins, all pennies or nickels, with at least one of each. What is the difference in cents between the greatest and least possible total values?",
+    "type": "Number Theory & Combinatorics",
+    "question": "Ricardo has 2020 coins, some of which are pennies (1-cent coins) and the rest of which are nickels (5-cent coins). He has at least one penny and at least one nickel. What is the difference in cents between the greatest possible and least possible amounts of money that Ricardo can have?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8062",
       "8068",
@@ -123,14 +139,16 @@
       "8082"
     ],
     "answer": 2,
-    "hint": "Keep one coin of each type fixed when comparing the extremes.",
-    "big_hint": "Changing a penny to a nickel increases the value by 4 cents.",
-    "explanation": "The difference is 2018 replacements of pennies by nickels, each adding 4 cents: 2018×4=8072."
+    "hint": "Leave one coin of each type fixed",
+    "big_hint": "Changing one penny to one nickel changes the value by 4 cents",
+    "explanation": "The greatest value occurs with 2019 nickels and 1 penny, while the least occurs with 1 nickel and 2019 pennies. Between these two cases, 2018 pennies have been replaced by nickels. Each replacement adds 5 − 1 = 4 cents, so the difference is 2018 × 4 = 8072 cents. Thus, C is the correct answer."
   },
   {
     "id": 9,
-    "type": "multiple_choice",
-    "question": "A 4-inch cube cake has icing on its top and four side faces, but not its bottom. It is cut into 1-inch cubes. How many small cubes have icing on exactly two faces?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Akash's birthday cake is in the form of a 4 × 4 × 4 inch cube. The cake has icing on the top and the four side faces, and no icing on the bottom. Suppose the cake is cut into 64 smaller cubes, each measuring 1 × 1 × 1 inch, as shown below. How many small pieces will have icing on exactly two sides?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_9.png",
+    "image_alt": "A 4×4×4 cube cake cut into 64 unit cubes, with icing on the top and four side faces but not the bottom.",
     "options": [
       "12",
       "16",
@@ -139,14 +157,16 @@
       "24"
     ],
     "answer": 3,
-    "hint": "Separate the top layer from the lower layers.",
-    "big_hint": "Count non-corner top-edge cubes and lower-layer corner cubes.",
-    "explanation": "The top layer contributes 4×2=8 non-corner edge cubes. The three lower layers contribute 3×4=12 corner cubes. Total = 20."
+    "hint": "Separate the top layer from the other layers",
+    "big_hint": "Top edge pieces and lower corner pieces are the exactly-two-sided pieces",
+    "explanation": "In the top layer, the non-corner edge pieces have icing on exactly two sides. There are 4 edges with 2 such pieces each, for 8 pieces. In each of the other 3 layers, the only pieces with exactly two iced sides are the 4 corner pieces. This adds 3 × 4 = 12 pieces. The total is 8 + 12 = 20. Thus, D is the correct answer."
   },
   {
     "id": 10,
-    "type": "multiple_choice",
-    "question": "Zara arranges four distinct marbles in a row. She does not want the Steelie and Tiger next to each other. How many arrangements are possible?",
+    "type": "Combinatorics & Counting",
+    "question": "Zara has a collection of 4 marbles: an Aggie, a Bumblebee, a Steelie, and a Tiger. She wants to display them in a row on a shelf, but does not want to put the Steelie and the Tiger next to one another. In how many ways can she do this?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "8",
@@ -155,14 +175,16 @@
       "24"
     ],
     "answer": 2,
-    "hint": "Count all arrangements, then subtract the forbidden ones.",
-    "big_hint": "Treat Steelie and Tiger as one block when adjacent.",
-    "explanation": "There are 4!=24 arrangements total. Adjacent arrangements: 3!×2=12. Allowed arrangements: 24−12=12."
+    "hint": "Count all arrangements first",
+    "big_hint": "Subtract arrangements where Steelie and Tiger are treated as one block",
+    "explanation": "There are 4! = 24 total arrangements of the marbles. If the Steelie and Tiger are adjacent, treat them as one block. Then there are 3! ways to arrange the block with the other two marbles, and 2 orders inside the block, for 3! × 2 = 12 adjacent arrangements. Therefore, 24 − 12 = 12 arrangements keep the Steelie and Tiger separated. Thus, C is the correct answer."
   },
   {
     "id": 11,
-    "type": "multiple_choice",
-    "question": "Maya bikes 6 miles in 30 minutes, while Naomi rides a bus 6 miles in 10 minutes. What is the difference between their average speeds, in miles per hour?",
+    "type": "Data Analysis & Statistics",
+    "question": "After school, Maya and Naomi headed to the beach, 6 miles away. Maya decided to bike while Naomi took a bus. The graph below shows their journeys, indicating the time and distance traveled. What was the difference, in miles per hour, between Naomi's and Maya's average speeds?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_11.png",
+    "image_alt": "A distance-time graph showing two lines: Naomi's bus trip (steeper, reaching 6 miles in 10 minutes) and Maya's bike trip (less steep, reaching 6 miles in 30 minutes).",
     "options": [
       "6",
       "12",
@@ -171,14 +193,16 @@
       "24"
     ],
     "answer": 4,
-    "hint": "Convert each travel time to hours.",
-    "big_hint": "Speed equals distance divided by time.",
-    "explanation": "Naomi's speed is 6/(10/60)=36 mph; Maya's is 6/(30/60)=12 mph. Difference = 24 mph."
+    "hint": "Read each person's time to travel 6 miles",
+    "big_hint": "Convert 10 minutes and 30 minutes to hours",
+    "explanation": "Naomi traveled 6 miles in 10 minutes, so her average speed was 6/(10/60) = 36 miles per hour. Maya traveled 6 miles in 30 minutes, so her average speed was 6/(30/60) = 12 miles per hour. This difference is 36 − 12 = 24. Thus, E is the correct answer."
   },
   {
     "id": 12,
-    "type": "multiple_choice",
-    "question": "For a positive integer n, n! is the product of the integers from 1 through n. If 5!×9! = 12×N!, what is N?",
+    "type": "Algebra & Order of Operations",
+    "question": "For a positive integer n, the factorial notation n! represents the product of the integers from 1 to n. For example: 6! = 6 × 5 × 4 × 3 × 2 × 1. What value of N satisfies the following equation? 5! × 9! = 12 × N!",
+    "image": null,
+    "image_alt": null,
     "options": [
       "10",
       "11",
@@ -187,14 +211,16 @@
       "14"
     ],
     "answer": 0,
-    "hint": "Rewrite 5! as a convenient multiple of 12.",
-    "big_hint": "Cancel the common factorial factor.",
-    "explanation": "5!=120=12×10, so 5!×9!=12×10×9!=12×10!. Thus N!=10! and N=10."
+    "hint": "Cancel the factor 12 from 5!",
+    "big_hint": "Rewrite 5! so the factor 12 cancels cleanly",
+    "explanation": "Because 5! = 120 = 12 × 10, the equation becomes 12 × 10 × 9! = 12 × N!. Canceling 12 gives N! = 10 × 9! = 10!, so N = 10. Thus, A is the correct answer."
   },
   {
     "id": 13,
-    "type": "multiple_choice",
-    "question": "A drawer contains 6 green, 18 purple, and 12 orange socks. Jamal adds purple socks until 60% of all socks are purple. How many purple socks did he add?",
+    "type": "Algebra & Word Problems",
+    "question": "Jamal has a drawer containing 6 green socks, 18 purple socks, and 12 orange socks. After adding more purple socks, Jamal noticed that there is now a 60% chance that a sock randomly selected from the drawer is purple. How many purple socks did Jamal add?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "9",
@@ -203,14 +229,16 @@
       "24"
     ],
     "answer": 1,
-    "hint": "The number of non-purple socks does not change.",
-    "big_hint": "Non-purple socks will be 40% of the new total.",
-    "explanation": "There are 18 non-purple socks, which must be 40% of the new total. The new total is 45; purple socks total 27, so he added 27−18=9."
+    "hint": "The non-purple socks stay at 18",
+    "big_hint": "If purple socks are 60% of the new total, what fraction of that total does the unchanged count represent?",
+    "explanation": "There are 6 + 12 = 18 non-purple socks, and adding purple socks leaves that count unchanged. Since purple socks become 60% of the total, the 18 non-purple socks are the remaining 40%. Thus the new total is 18 ÷ 0.40 = 45. The old total was 36, so Jamal added 45 − 36 = 9 purple socks. Thus, B is the correct answer."
   },
   {
     "id": 14,
-    "type": "multiple_choice",
-    "question": "A county has 20 cities. A bar chart shows their populations, with a dashed line marking the average population at about 4,750. Which is closest to the total population of all the cities?",
+    "type": "Data Analysis & Statistics",
+    "question": "There are 20 cities in the County of Newton. Their populations are shown in the bar chart below. The average population of all the cities is indicated by the horizontal dashed line. Which of the following is closest to the total population of all 20 cities?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_14.png",
+    "image_alt": "A bar chart showing the populations of 20 cities in the County of Newton, with a horizontal dashed line indicating the average population just under 5000.",
     "options": [
       "65,000",
       "75,000",
@@ -219,30 +247,34 @@
       "105,000"
     ],
     "answer": 3,
-    "hint": "Total population equals average population times number of cities.",
-    "big_hint": "Estimate the average from the dashed line, then multiply by 20.",
-    "explanation": "The average is about 4,750 and there are 20 cities, so the total is about 20×4,750=95,000."
+    "hint": "The dashed line is just under 5000",
+    "big_hint": "Total population = average population times 20",
+    "explanation": "Looking at the horizontal dashed line, the average population is around 4750. Since there are 20 cities, the total population is approximately 20 × 4750 = 95,000. Therefore, the total population is approximately 95,000. Thus, D is the correct answer."
   },
   {
     "id": 15,
-    "type": "multiple_choice",
-    "question": "Suppose 15% of x equals 20% of y. What percentage of x is y?",
+    "type": "Algebra & Word Problems",
+    "question": "Suppose x ≠ 0 and 15% of x equals 20% of y. What percentage of x is y? Give your answer without the percent sign.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "35",
       "75",
-      "133 1/3",
+      "133⅓",
       "300"
     ],
     "answer": 2,
-    "hint": "Translate the statement into an equation.",
-    "big_hint": "Solve for y/x.",
-    "explanation": "0.15x=0.20y, so y/x=0.15/0.20=3/4. Therefore y is 75% of x."
+    "hint": "Translate the sentence as 0.15x = 0.20y",
+    "big_hint": "Solve for y in terms of x",
+    "explanation": "The statement gives 0.15x = 0.20y. Solving for y gives y = (0.15/0.20)x = (3/4)x. Therefore, y is 75% of x. Thus, C is the correct answer."
   },
   {
     "id": 16,
-    "type": "multiple_choice",
-    "question": "Six different points A, B, C, D, E, and F are labeled with the digits 1 through 6. Five lines pass through these points, and the digits on each line are added. The total of the five line sums is 47. What digit is at point B, which lies on three of the lines while every other point lies on two?",
+    "type": "Algebra & Order of Operations",
+    "question": "Each of the points A, B, C, D, E, and F in the figure below represents a different digit from 1 to 6. Each of the five lines shown passes through some of these points. The digits along each line are added to produce five sums, one for each line. The total of the five sums is 47. What is the digit represented by B?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_16.png",
+    "image_alt": "A figure with six points labeled A through F connected by five lines, where point B is at the intersection of three lines and the other points are each on two lines.",
     "options": [
       "1",
       "2",
@@ -251,14 +283,16 @@
       "5"
     ],
     "answer": 4,
-    "hint": "Most digits are counted twice in the total of the line sums.",
-    "big_hint": "Point B is counted one extra time.",
-    "explanation": "The digits sum to 1+2+3+4+5+6=21. Thus 47=2×21+B, so B=5."
+    "hint": "Most points are counted twice in the five line sums",
+    "big_hint": "Point B is counted one extra time",
+    "explanation": "Every point is counted in two of the line sums except B, which is counted in three. Thus the total of the five line sums is twice the sum of all six digits, plus one extra B. The digits are exactly 1, 2, 3, 4, 5, 6, whose sum is 21. Therefore 2 × 21 + B = 47, so B = 5. Thus, E is the correct answer."
   },
   {
     "id": 17,
-    "type": "multiple_choice",
-    "question": "How many positive factors of 2020 have more than three positive factors of their own?",
+    "type": "Number Theory & Combinatorics",
+    "question": "How many factors of 2020 have more than 3 factors? (As an example, 12 has 6 factors, namely 1, 2, 3, 4, 6, and 12.)",
+    "image": null,
+    "image_alt": null,
     "options": [
       "6",
       "7",
@@ -267,14 +301,16 @@
       "10"
     ],
     "answer": 1,
-    "hint": "Factor 2020 into primes and count its divisors.",
-    "big_hint": "Only 1, primes, and the square of a prime have at most three divisors.",
-    "explanation": "2020=2²×5×101 has (2+1)(1+1)(1+1)=12 divisors. Exactly five of these have at most three divisors (1, 2, 5, 101, and 4), leaving 7."
+    "hint": "List or factor the divisors of 2020",
+    "big_hint": "Only 1, primes, and 4 have at most 3 factors",
+    "explanation": "Since 2020 = 2² × 5 × 101, it has (2+1)(1+1)(1+1) = 12 positive factors. Among those factors, only 1 and the primes 2, 5, 101 have fewer than three factors, while 4 has exactly three. The other 12 − 5 = 7 factors therefore have more than three factors. Thus, B is the correct answer."
   },
   {
     "id": 18,
-    "type": "multiple_choice",
-    "question": "A rectangle is inscribed in a semicircle. Its width is 16, and the two uncovered portions of the diameter are each 9. What is the rectangle's area?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Rectangle ABCD is inscribed in a semicircle with diameter FE as shown in the figure. Let DA = 16, and let FD = AE = 9. What is the area of ABCD?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_18.png",
+    "image_alt": "A rectangle ABCD inscribed in a semicircle with diameter FE, where DA = 16 and FD = AE = 9.",
     "options": [
       "240",
       "248",
@@ -283,14 +319,16 @@
       "272"
     ],
     "answer": 0,
-    "hint": "Find the semicircle's diameter and radius.",
-    "big_hint": "Use a right triangle from the center to a top corner of the rectangle.",
-    "explanation": "The diameter is 9+16+9=34, so the radius is 17. The horizontal half-width is 8, so the rectangle height is √(17²−8²)=15. Area = 16×15=240."
+    "hint": "The diameter is 9 + 16 + 9 = 34",
+    "big_hint": "Use the radius and half the rectangle base in a right triangle",
+    "explanation": "Since FE is the diameter of the semicircle, we know the length of the diameter is 9 + 16 + 9 = 34, and so the radius is 17. Let O be the center of the diameter. The length from O to F is 17. Since D is on OF, OD + FD = OF, so OD + 9 = 17, giving OD = 8. Also, since we have a semicircle, OC = 17. Since ABCD is a rectangle, ∠ODC is a right angle. By the Pythagorean Theorem: OD² + DC² = OC², so 8² + DC² = 17², giving DC = 15. Thus, the area of the rectangle is DC × DA = 15 × 16 = 240. Thus, A is the correct answer."
   },
   {
     "id": 19,
-    "type": "multiple_choice",
-    "question": "A five-digit number is called flippy if its digits alternate between two distinct digits, so it has the form ABABA. The digits A and B are different, and A is nonzero. How many five-digit flippy numbers are divisible by 15?",
+    "type": "Number Theory & Combinatorics",
+    "question": "A number is called flippy if its digits alternate between two distinct digits. For example, 2020 and 37373 are flippy, but 3883 and 123123 are not. How many five-digit flippy numbers are divisible by 15?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "4",
@@ -299,14 +337,16 @@
       "8"
     ],
     "answer": 1,
-    "hint": "Divisibility by 5 forces the last digit A to be 0 or 5.",
-    "big_hint": "Since A is nonzero, A=5; divisibility by 3 constrains B.",
-    "explanation": "The number must end in 5, so A=5. Its digit sum is 15+2B, which must be divisible by 3. With B distinct from 5, B can be 0, 3, 6, or 9, giving 4 values."
+    "hint": "A five-digit flippy number has form ABABA",
+    "big_hint": "Divisibility by 5 forces A = 5",
+    "explanation": "A five-digit flippy number has the form ABABA, where A ≠ 0 and A ≠ B. Divisibility by 5 requires the last digit A to be 0 or 5. Since A ≠ 0, we must have A = 5. The number therefore has the form 5B5B5. Its digit sum is 15 + 2B, so divisibility by 3 requires 15 + 2B to be a multiple of 3, meaning B must be a multiple of 3. The possibilities are B = 0, B = 3, B = 6, B = 9, giving 4 numbers. Thus, B is the correct answer."
   },
   {
     "id": 20,
-    "type": "multiple_choice",
-    "question": "A scientist records five tree heights. Each adjacent pair differs by a factor of 2, and the heights are integers. The known entries include 11 m and 22 m, and the reconstructed sequence has average 24.2 m. What is the average height?",
+    "type": "Logic & Reasoning",
+    "question": "A scientist walking through a forest recorded as integers the heights of 5 trees standing in a row. She observed that each tree was either twice as tall or half as tall as the one to its right. Unfortunately some of her data was lost when rain fell on her notebook. Her notes are shown below, with blanks indicating the missing numbers. Based on her observations, the scientist was able to reconstruct the lost data. What was the average height of the trees, in meters? Give your answer as a decimal.",
+    "image": "data/images/set_2020_images/amc8_2020_problem_20.png",
+    "image_alt": "A table showing 5 trees in a row with some heights visible: Tree 1 shows 'm00', Tree 2 shows '11 m', Tree 3 shows 'm00', Tree 4 shows 'm00', Tree 5 shows '.2 m00', with the average ending in .2.",
     "options": [
       "22.2",
       "24.2",
@@ -315,14 +355,16 @@
       "37.2"
     ],
     "answer": 1,
-    "hint": "Use the factor-of-two rule to reconstruct missing neighboring heights.",
-    "big_hint": "The average is the total of five heights divided by five.",
-    "explanation": "The reconstructed total is 121 meters, so the average is 121/5=24.2 meters."
+    "hint": "Integer heights force the neighbors of 11 to be 22",
+    "big_hint": "The average ending in .2 means the total ends in 1 mod 5",
+    "explanation": "Tree 2 is 11 meters tall. Since all heights are integers and neighboring trees differ by a factor of 2, trees 1 and 3 must both be 22 meters tall. The first three trees total 22 + 11 + 22 = 55 meters. The possible integer pairs for trees 4 and 5 are (11, 22), (44, 22), and (44, 88). These give averages 17.6, 24.2, and 37.4 respectively. The notebook shows that the average ends in .2, so it must be 24.2. Thus, B is the correct answer."
   },
   {
     "id": 21,
-    "type": "multiple_choice",
-    "question": "On an alternating shaded/unshaded square board, a marker starts at P and moves upward one row at a time, diagonally left or right onto an adjoining unshaded square. How many seven-step paths lead from P to Q?",
+    "type": "Combinatorics & Counting",
+    "question": "A game board consists of 64 squares that alternate between shaded and unshaded. The figure below shows square P in the bottom row and square Q in the top row. A marker is placed at P. A step consists of moving the marker onto one of the adjoining unshaded squares in the row above. How many 7-step paths are there from P to Q? (The figure shows a sample path.)",
+    "image": "data/images/set_2020_images/amc8_2020_problem_21.png",
+    "image_alt": "A grid of 64 squares (8×8) alternating between shaded and unshaded, with square P marked in the bottom row and square Q in the top row, showing a sample path of 7 steps moving up and left/right.",
     "options": [
       "28",
       "30",
@@ -331,14 +373,16 @@
       "35"
     ],
     "answer": 0,
-    "hint": "Each move goes one row up and one column left or right.",
-    "big_hint": "Use a path-counting table, adding the counts from the two squares below.",
-    "explanation": "Applying the recurrence row by row gives 28 paths to Q."
+    "hint": "Each move goes one row up and one column left or right",
+    "big_hint": "Add path counts from the two adjoining squares below",
+    "explanation": "Each move must go up one row and either left or right. Counting row by row from P, each reachable square gets the sum of the counts from the two adjoining squares below it. The count at Q is 28, so there are 28 paths. Thus, A is the correct answer."
   },
   {
     "id": 22,
-    "type": "multiple_choice",
-    "question": "A machine sends an even positive integer n to n/2 and an odd positive integer n to 3n+1. After six applications, the output is 1. What is the sum of all possible starting positive integers?",
+    "type": "Logic & Reasoning",
+    "question": "When a positive integer N is fed into a machine, the output is a number calculated according to the rule shown below. For example, starting with an input of 7, the machine will output 3 × 7 + 1 = 22. Then if the output is repeatedly inserted into the machine five more times, the final output is 26. When the same 6-step process is applied to a different starting value of N, the final output is 1. What is the sum of all such integers N?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_22.png",
+    "image_alt": "A machine diagram showing the rule: if input is even, output is input/2; if input is odd, output is 3×input + 1.",
     "options": [
       "73",
       "74",
@@ -347,14 +391,16 @@
       "83"
     ],
     "answer": 4,
-    "hint": "Work backward from 1 instead of forward from an unknown start.",
-    "big_hint": "A previous value can be twice the current value, or (current−1)/3 when that is a positive odd integer.",
-    "explanation": "Working backward six steps gives possible starts 1, 8, 10, and 64. Their sum is 83."
+    "hint": "Work backward from the final output 1",
+    "big_hint": "A previous value can be 2m, and sometimes (m−1)/3",
+    "explanation": "Work backward from 1. A value m can always come from the even input 2m. It can also come from the odd input (m−1)/3 when that expression is a positive odd integer. Listing the possible values after each backward step gives: {1} ← {2} ← {4} ← {1, 8} ← {2, 16} ← {4, 5, 32} ← {1, 8, 10, 64}. Thus the possible starting values are 1, 8, 10, 64, whose sum is 83. Thus, E is the correct answer."
   },
   {
     "id": 23,
-    "type": "multiple_choice",
-    "question": "Five different awards are distributed among three students, with each student receiving at least one award. How many distributions are possible?",
+    "type": "Combinatorics & Counting",
+    "question": "Five different awards are to be given to three students. Each student will receive at least one award. In how many different ways can the awards be distributed?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "120",
       "150",
@@ -363,30 +409,34 @@
       "240"
     ],
     "answer": 1,
-    "hint": "Start with all unrestricted assignments of awards.",
-    "big_hint": "Use inclusion-exclusion to remove cases where a student gets no award.",
-    "explanation": "There are 3⁵ assignments. Subtract 3×2⁵ with one student excluded, then add back 3 cases where all awards go to one student: 243−96+3=150."
+    "hint": "Start with 3⁵ unrestricted distributions",
+    "big_hint": "Use inclusion-exclusion for students receiving no awards",
+    "explanation": "There are 3⁵ = 243 ways to give each of the 5 distinct awards to one of the 3 students. Subtract the distributions in which at least one student receives no award. If a particular student receives none, the awards go to the other two students in 2⁵ = 32 ways. This gives 3 × 32 = 96 counts, but the 3 cases in which one student receives all awards have each been subtracted twice. By inclusion-exclusion, the desired number is 3⁵ − 5 × 2⁵ + 3 = 243 − 96 + 3 = 150. Thus, B is the correct answer."
   },
   {
     "id": 24,
-    "type": "multiple_choice",
-    "question": "A large square is paved with shaded square tiles of side length s, each surrounded by a border of width d. In the given arrangement, the shaded tiles cover 64% of the large square. What is the ratio s/d?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "A large square region is paved with n² shaded square tiles, each measuring s inches on a side. A border d inches wide surrounds each tile. The figure below shows the case for n = 3. When n = 24, the 576 shaded tiles cover 64% of the area of the large square region. What is the ratio s/d for this larger value of n? Express your answer as a common fraction.",
+    "image": "data/images/set_2020_images/amc8_2020_problem_24.png",
+    "image_alt": "A large square paved with 9 (3×3) shaded square tiles, each surrounded by a border of width d, showing the case for n = 3.",
     "options": [
-      "25/6",
-      "4/1",
-      "25/9",
-      "16/7",
-      "16/9"
+      "6/25",
+      "1/4",
+      "9/25",
+      "7/16",
+      "9/16"
     ],
     "answer": 0,
-    "hint": "Compare the total shaded area with the area of the large square.",
-    "big_hint": "The square's side is 24s+25d in the illustrated arrangement.",
-    "explanation": "The area ratio gives 16/25=(24s/(24s+25d))². Taking square roots gives 4/5=24s/(24s+25d). Thus 120s=96s+100d, so 24s=100d and s/d=25/6."
+    "hint": "The large side length is 24s + 25d",
+    "big_hint": "Compare shaded area 24²s² with total area (24s + 25d)²",
+    "explanation": "For n = 24, the shaded tile area is 24²s². Each side of the large square consists of 24 tiles and 25 borders, so its side length is 24s + 25d. The shaded tiles cover 64% of the large square, so 64% = 24²s²/(24s + 25d)². Taking positive square roots gives 8/10 = 24s/(24s + 25d), so 4/5 = 24s/(24s + 25d). This gives 120s = 96s + 100d, so 24s = 100d, meaning s/d = 100/24 = 25/6. Wait, let me recheck: 4(24s + 25d) = 5(24s), so 96s + 100d = 120s, so 100d = 24s, so s/d = 100/24 = 25/6. Thus, A is the correct answer."
   },
   {
     "id": 25,
-    "type": "multiple_choice",
-    "question": "Three rectangles and three squares are arranged to form a 3322-unit-wide by 2020-unit-high rectangle. If the square side lengths are s1, s2, and s3, what is s2?",
+    "type": "Geometry & Spatial Reasoning",
+    "question": "Rectangles R₁ and R₂ and squares S₁, S₂, and S₃ shown below, combine to form a rectangle that is 3322 units wide and 2020 units high. What is the side length of S₂ in units?",
+    "image": "data/images/set_2020_images/amc8_2020_problem_25.png",
+    "image_alt": "A large rectangle composed of two rectangles (R₁, R₂) and three squares (S₁, S₂, S₃) arranged together, with the overall dimensions 3322 wide and 2020 high.",
     "options": [
       "651",
       "655",
@@ -395,8 +445,8 @@
       "666"
     ],
     "answer": 0,
-    "hint": "Write equations for the overall width and height.",
-    "big_hint": "Subtract the height equation from the width equation.",
-    "explanation": "The width equation is s1+s2+s3=3322 and the height equation is s1−s2+s3=2020. Subtracting gives 2s2=1302, so s2=651."
+    "hint": "Let the square side lengths be s₁, s₂, s₃",
+    "big_hint": "Subtract the height equation from the width equation",
+    "explanation": "Let s₁, s₂, s₃ be the side lengths of the three squares. Across the width of the large rectangle, s₁ + 2s₂ + s₃ = 3322. The total height is s₁ + s₃ = 2020. Subtracting the height equation from the width equation gives 2s₂ = 3322 − 2020 = 1302, so s₂ = 651. Thus, A is the correct answer."
   }
 ]
