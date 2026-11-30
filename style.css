@@ -181,13 +181,29 @@ button {
 }
 
 .set-option {
-  display: grid !important;
-  grid-template-columns: 20px 1fr;
-  align-items: start;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 12px;
+}
+
+.set-option-label {
+  display: grid !important;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px !important;
   cursor: pointer;
+}
+
+.set-option-label input {
+  margin: 3px 0 0;
+}
+
+.set-review-button {
+  padding: 8px 12px;
 }
 
 .set-option span {
@@ -203,7 +219,6 @@ button {
 
 .set-option.unavailable {
   background: #f8fafc;
-  cursor: not-allowed;
   opacity: 0.65;
 }
 

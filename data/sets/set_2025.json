@@ -1,8 +1,10 @@
 [
   {
     "id": 1,
-    "type": "Geometry & Symmetry",
-    "question": "The eight-pointed star, shown in the figure below, is a popular quilting pattern. What percent of the entire grid is covered by the star? Give your answer without the percent sign.",
+    "type": "Geometry & Area",
+    "question": "The eight-pointed star, shown in the figure below, is a popular quilting pattern. What percent of the entire 4-by-4 grid is covered by the star? Give your answer without the percent sign.",
+    "image": "data/images/set_2025_images/amc8_2025_problem_1.png",
+    "image_alt": "An eight-pointed star quilting pattern inscribed in a 4 by 4 grid, with the star region shaded.",
     "options": [
       "40",
       "50",
@@ -13,12 +15,14 @@
     "answer": 1,
     "hint": "Use symmetry to focus on one quarter of the grid",
     "big_hint": "Compare the shaded and unshaded areas inside that quarter",
-    "explanation": "There is symmetry, and so whatever fraction of the top-left quarter is shaded, is the same as the fraction of the entire square that is shaded. Focus on the top-left quarter. Consider moving a single triangle. The shaded area in the problem is exactly the same as the shaded area in this diagram (and the top-left quarter is outlined in bold). Then it is obvious that exactly half of the top-left quarter is shaded, and so the answer is 50%, which is choice B."
+    "explanation": "There is symmetry, and so whatever fraction of the top-left quarter is shaded, is the same as the fraction of the entire square that is shaded. Focus on the top-left quarter. Consider moving a single triangle. The shaded area in the problem is exactly the same as the shaded area in the rearranged diagram. But then it is obvious that exactly half of the top-left quarter is shaded, and so the answer is 50%, which is choice B."
   },
   {
     "id": 2,
-    "type": "Number Systems",
-    "question": "The table below shows the ancient Egyptian hieroglyphs that were used to represent different numbers. What number was represented by the following combination of hieroglyphs?",
+    "type": "Arithmetic & Number Representation",
+    "question": "The table below shows the ancient Egyptian hieroglyphs that were used to represent different numbers: 1, 10, 100, 1,000, 10,000, 100,000. For example, the number 32 was represented by a combination of glyphs. What number was represented by the following combination of hieroglyphs?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_2.png",
+    "image_alt": "A table of Egyptian hieroglyphs for values 1, 10, 100, 1000, 10000, 100000, followed by an example showing the number 32, and a combination of glyphs to identify.",
     "options": [
       "1,423",
       "10,423",
@@ -29,12 +33,14 @@
     "answer": 1,
     "hint": "Use place values separately",
     "big_hint": "Count each kind of glyph, then multiply by its value and add",
-    "explanation": "We just need to count how many of each type of glyph there are. There is 1 glyph worth 10,000. There are 4 glyphs worth 100 each. There are 2 glyphs worth 10 each. There are 3 glyphs worth 1 each. So, the answer is 10,000 + 400 + 20 + 3 = 10,423, which is choice B."
+    "explanation": "We just need to count how many of each type of glyph there are. There is 1 glyph worth 10,000. There are 4 glyphs worth 100 each. There are 2 glyphs worth 10 each. There are 3 glyphs worth 1 each. So, the answer is 10,423, which is choice B."
   },
   {
     "id": 3,
-    "type": "Rate & Unit Conversion",
+    "type": "Arithmetic & Ratios",
     "question": "Buffalo Shuffle-o is a card game in which all the cards are distributed evenly among all players at the start of the game. When Annika and 3 of her friends play Buffalo Shuffle-o, each player is dealt 15 cards. Suppose 2 more friends join the next game. How many cards will be dealt to each player?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "9",
@@ -44,13 +50,15 @@
     ],
     "answer": 2,
     "hint": "First find the total number of cards in the deck",
-    "big_hint": "The first game has 4 players and the second game has 6 players",
-    "explanation": "At the start, there are 4 total people (Annika plus 3 friends), each with 15 cards, so there are 4 \u00d7 15 = 60 cards in total. If 2 more friends join, there will be 6 people in total, and so each should get 60 \u00f7 6 = 10 cards, which is choice C."
+    "big_hint": "The first game has 4 players and the second game has 6",
+    "explanation": "At the start, there are 4 total people (Annika plus 3 friends), each with 15 cards, so there are 4 × 15 = 60 cards in total. If 2 more friends join, there will be 6 people in total, and so each should get 60 ÷ 6 = 10 cards, which is choice C."
   },
   {
     "id": 4,
-    "type": "Arithmetic Sequences",
-    "question": "Lucius is counting backward by 7s. His first three numbers are 100, 93, 86. What is his 10th number?",
+    "type": "Arithmetic & Sequences",
+    "question": "Lucius is counting backward by 7s. His first three numbers are 100, 93, and 86. What is his 10th number?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "30",
       "37",
@@ -61,12 +69,14 @@
     "answer": 1,
     "hint": "The 10th number is 9 steps after the 1st",
     "big_hint": "Subtract nine 7s from the first term",
-    "explanation": "There will be 9 gaps between his first number 100 and his 10th number. Each gap has size 7. So, he will subtract a total of 9 \u00d7 7 = 63 from 100 leaving an answer of 100 \u2212 63 = 37, which is choice B."
+    "explanation": "There will be 10 − 1 = 9 gaps between his first number 100 and his 10th number. Each gap has size 7. So, he will subtract a total of 9 × 7 = 63 from 100, leaving an answer of 100 − 63 = 37, which is choice B."
   },
   {
     "id": 5,
-    "type": "Geometry & Distance",
-    "question": "Betty drives a truck to deliver packages in a neighborhood whose street map is shown below. Betty starts at the factory (labeled F) and drives to location A then B then C before returning to F. What is the shortest distance, in blocks, she can drive to complete the route?",
+    "type": "Geometry & Coordinate Distance",
+    "question": "Betty drives a truck to deliver packages in a neighborhood whose street map is shown below. Betty starts at the factory (labeled F) and drives to location A, then B, then C, before returning to F. What is the shortest distance, in blocks, she can drive to complete the route?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_5.png",
+    "image_alt": "A street grid map showing a factory labeled F and four delivery locations labeled A, B, C, with streets forming a rectangular grid.",
     "options": [
       "20",
       "22",
@@ -77,12 +87,14 @@
     "answer": 2,
     "hint": "Break the route into four shortest grid trips",
     "big_hint": "On a street grid, count horizontal blocks plus vertical blocks",
-    "explanation": "The key idea is that if driving from coordinates (x\u2081, y\u2081) to (x\u2082, y\u2082), the shortest distance is |x\u2081 \u2212 x\u2082| + |y\u2081 \u2212 y\u2082|. This is often called the Manhattan distance. The shortest distance from F to A is 1 + 2 = 3. The shortest distance from A to B is 7 + 3 = 10. The shortest distance from B to C is 2 + 4 = 6. The shortest distance from C to F is 4 + 1 = 5. Adding up all of these numbers, we get 3 + 10 + 6 + 5 = 24, which is choice C."
+    "explanation": "The key idea is that if driving from coordinates (x₁, y₁) to (x₂, y₂), then the shortest distance is |x₂ − x₁| + |y₂ − y₁|. This is the Manhattan distance. The shortest distance from F to A is 1 + 2 = 3. The shortest distance from A to B is 7 + 3 = 10. The shortest distance from B to C is 2 + 4 = 6. The shortest distance from C to F is 4 + 1 = 5. Adding up all of these numbers, we get 3 + 10 + 6 + 5 = 24, which is choice C."
   },
   {
     "id": 6,
     "type": "Number Theory & Modular Arithmetic",
     "question": "Sekou writes the numbers 15, 16, 17, 18, 19. After he erases one of the numbers, the sum of the remaining four numbers is a multiple of 4. Which number did he erase?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "15",
       "16",
@@ -93,12 +105,14 @@
     "answer": 2,
     "hint": "Compare the total sum modulo 4 before and after erasing",
     "big_hint": "The erased number must have the same remainder as the original total",
-    "explanation": "The remainders of the five numbers after dividing by 4 are: 3, 0, 1, 2, 3. So, the sum of all five numbers modulo 4 is the same as 3 + 0 + 1 + 2 + 3 = 9 which has remainder 1 modulo 4. Therefore, in order to erase a single number and get a sum that is 0 modulo 4, we must erase the number which was 1 modulo 4, which was 17. Therefore, the answer is C."
+    "explanation": "The remainders of the five numbers after dividing by 4 are: 3, 0, 1, 2, 3. So, the sum of all five numbers modulo 4 is the same as 3 + 0 + 1 + 2 + 3 = 9, which has remainder 1 modulo 4. Therefore, in order to erase a single number and get a sum that is 0 modulo 4, we must erase the number which was 1 modulo 4, which was 17. Therefore, the answer is C."
   },
   {
     "id": 7,
-    "type": "Percentages & Data Interpretation",
-    "question": "On the most recent exam in Prof. Xochi's class: 5 students earned a score of at least 95%, 13 students earned a score of at least 90%, 27 students earned a score of at least 85%, and 50 students earned a score of at least 80%. How many students earned a score of at least 80% but less than 90%?",
+    "type": "Statistics & Data Interpretation",
+    "question": "On the most recent exam in Prof. Xochi's class: 5 students earned a score of at least 95%, 13 students earned a score of at least 90%, 27 students earned a score of at least 85%, and 50 students earned a score of at least 80%. How many students earned a score of at least 80% and less than 90%?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "8",
       "14",
@@ -109,28 +123,32 @@
     "answer": 3,
     "hint": "The score groups are nested",
     "big_hint": "Subtract the students with scores at least 90% from those at least 80%",
-    "explanation": "Notice that the numbers of students in each category keep increasing, which makes sense because the categories are getting broader. We want to include all 50 of the students who earned a score of at least 80% but exclude all 13 of the students who earned a score of at least 90%. So, the answer is 50 \u2212 13 = 37, which is choice D."
+    "explanation": "Notice that the numbers of students in each category keep increasing, which makes sense because the categories are getting broader. We want to include all 50 of the students who earned a score of at least 80% but exclude all 13 of the students who earned a score of at least 90%. So, the answer is 50 − 13 = 37, which is choice D."
   },
   {
     "id": 8,
-    "type": "Geometry & Volume",
+    "type": "Geometry & 3D Reasoning",
     "question": "Isaiah cuts open a cardboard cube along some of its edges to form the flat shape shown, which has an area of 18 square centimeters. What was the volume of the cube in cubic centimeters?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_8.png",
+    "image_alt": "A flat net of a cube consisting of 6 congruent squares arranged in a cross-like pattern.",
     "options": [
-      "3\u221a3",
+      "3√3",
       "6",
       "9",
-      "6\u221a3",
-      "9\u221a3"
+      "6√3",
+      "9√3"
     ],
     "answer": 0,
     "hint": "A cube net has 6 congruent square faces",
     "big_hint": "Divide the net area by 6 to get one face area",
-    "explanation": "There are 6 squares, so each has area 18 \u00f7 6 = 3. Then the side length of the cube is \u221a3. The volume is \u221a3 \u00d7 \u221a3 \u00d7 \u221a3 = 3\u221a3, which is choice A."
+    "explanation": "There are 6 squares, so each has area 18 ÷ 6 = 3. Then the side length of the cube is √3. The volume is √3 × √3 × √3 = 3√3, which is choice A."
   },
   {
     "id": 9,
-    "type": "Averages & Symmetry",
-    "question": "Ningli looks at the 12 pairs of numbers directly across from each other on a clock. She takes the average of each pair of numbers. What is the average of the resulting 12 numbers? Give your answer as a decimal.",
+    "type": "Arithmetic & Averages",
+    "question": "Ningli looks at the 6 pairs of numbers directly across from each other on a clock. She takes the average of each pair of numbers. What is the average of the resulting 6 numbers? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "5",
       "6.5",
@@ -141,12 +159,14 @@
     "answer": 1,
     "hint": "The average of pair-averages equals the average of all 12 numbers",
     "big_hint": "The average of 1 through 12 is halfway between the endpoints",
-    "explanation": "The answer is the same as the average of all 12 numbers. To understand why this is the case, it is actually generally true that if a whole bunch of numbers is split up into pairs, and each pair is averaged, and then all those pair-averages are averaged, the answer is the average of all the numbers. Since the 12 numbers are equally spaced (in an arithmetic progression), the answer is the same as the average of the first and last number, which is (1 + 12) / 2 = 6.5, or choice B."
+    "explanation": "The answer is the same as the average of all 12 numbers. To understand why this is the case, it is actually generally true that if a whole bunch of numbers is split up into pairs, and each pair is averaged, and then all those pair-averages are averaged, the answer is the average of all the numbers. Since the 12 numbers are equally spaced (in an arithmetic progression), the answer is the same as the average of the first and last number, which is (1 + 12)/2 = 13/2 = 6.5, or choice B."
   },
   {
     "id": 10,
     "type": "Geometry & Area",
-    "question": "In the figure below, ABCD is a rectangle with sides of length 5 inches and 3 inches. Rectangle ABCD is rotated 90\u00b0 clockwise around the midpoint of side DC to give a second rectangle. What is the total area, in square inches, covered by the two overlapping rectangles? Give your answer as a decimal.",
+    "question": "In the figure below, ABCD is a rectangle with sides of length AB = 5 inches and AD = 3 inches. Rectangle ABCD is rotated 90° clockwise around the midpoint of side DC to give a second rectangle. What is the total area, in square inches, covered by the two overlapping rectangles? Give your answer as a decimal.",
+    "image": "data/images/set_2025_images/amc8_2025_problem_10.png",
+    "image_alt": "Two overlapping rectangles: the original 5 by 3 rectangle ABCD and a second rectangle formed by rotating ABCD 90 degrees clockwise around the midpoint of side DC.",
     "options": [
       "21",
       "22.25",
@@ -156,13 +176,15 @@
     ],
     "answer": 3,
     "hint": "Add the two rectangle areas and subtract the overlap",
-    "big_hint": "The overlap is a square whose side is half of the 3-inch side",
-    "explanation": "The easiest way to solve this problem is using the Inclusion-Exclusion formula. That is: add the areas of the two rectangles, and then subtract the overlapping (square) area. Each rectangle has area 5 \u00d7 3 = 15. Their overlap is a square that has side length 2.5, and so its area is 2.5\u00b2 = 6.25. Therefore, the total area is 15 + 15 \u2212 6.25 = 23.75, which is choice D."
+    "big_hint": "The overlap is a square whose side is half of the 5-inch side",
+    "explanation": "The easiest way to solve this problem is using the Inclusion-Exclusion formula. That is: add the areas of the two rectangles, and then subtract the overlapping (square) area. Each rectangle has area 5 × 3 = 15. Their overlap is a square that has side length 2.5, and so its area is 2.5² = 6.25. Therefore, the total area is 15 + 15 − 6.25 = 23.75, which is choice D."
   },
   {
     "id": 11,
-    "type": "Tiling & Combinatorics",
-    "question": "A tetromino consists of four squares connected along their edges. There are five possible tetromino shapes, I, O, L, T, and S, shown below, which can be rotated or flipped over. Three tetrominoes are used to completely cover a 3 \u00d7 4 rectangle. At least one of the tiles is an S tile. What are the other two tiles?",
+    "type": "Geometry & Tiling",
+    "question": "A tetromino consists of four squares connected along their edges. There are five possible tetromino shapes, I, O, L, T, and S, shown below, which can be rotated or flipped over. Three tetrominoes are used to completely cover a 3 × 4 rectangle. At least one of the tiles is an S tile. What are the other two tiles?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_11.png",
+    "image_alt": "Five tetromino shapes (I, O, L, T, S) made of four connected squares each, shown alongside a 3 by 4 rectangle to be tiled.",
     "options": [
       "I and L",
       "I and T",
@@ -177,40 +199,66 @@
   },
   {
     "id": 12,
-    "type": "Geometry & Optimization",
+    "type": "Geometry & Area",
     "question": "The region shown below consists of 24 squares, each with side length 1 centimeter. What is the area, in square centimeters, of the largest circle that can fit inside the region, possibly touching the boundaries?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_12.png",
+    "image_alt": "A cross-shaped region made of 24 unit squares arranged symmetrically, with inward corners at the center.",
     "options": [
-      "3\u03c0",
-      "4\u03c0",
-      "5\u03c0",
-      "6\u03c0",
-      "8\u03c0"
+      "3π",
+      "4π",
+      "5π",
+      "6π",
+      "8π"
     ],
     "answer": 2,
-    "hint": "A circle of radius greater than \u221a2 cannot have its center more than 1 unit from either centerline of the region.",
-    "big_hint": "Compare a center in the upper right with one of the inward corners in the same quadrant.",
-    "explanation": "Put the origin at the region's center. The closest boundary points to the origin are the inward corners, such as (1, 2). The circle centered at the origin with radius \u221a(1\u00b2 + 2\u00b2) = \u221a5 fits, as shown. The whole region fits in a square extending 3 units from the origin in each direction. A circle larger than the one shown would have radius greater than \u221a5 so its center would have to be within 1 unit of both axes. From that center to the inward corner (1, 2), the horizontal distance is at most 1 and the vertical distance is at most 2. The corner is at most \u221a5 away. A radius greater than \u221a5 would put that boundary point in the interior, so it would extend outside the region. The largest area is therefore \u03c0(\u221a5)\u00b2 = 5\u03c0. The correct answer is C."
+    "hint": "A circle of radius greater than √5 cannot have its center more than 1 unit from either centerline of the region",
+    "big_hint": "Compare a center in the upper right with one of the inward corners in the same quadrant",
+    "explanation": "Put the origin at the region's center. The closest boundary points to the origin are the inward corners, such as (1, 2). The circle centered at the origin with radius √(1² + 2²) = √5 fits, as shown. The whole region fits in a square extending 3 units from the origin in each direction. A circle larger than the one shown would have radius greater than √5, so its center would have to be within 1 unit of both axes. By symmetry, take that center in the upper-right quadrant. From that center to the inward corner (1, 2), the horizontal distance is at most 2 and the vertical distance is at most 1. The corner is at most √5 away. A radius greater than √5 would put that boundary point in the interior, so it would extend outside the region. The largest area is therefore π(√5)² = 5π. The correct answer is C."
   },
   {
     "id": 13,
-    "type": "Modular Arithmetic & Patterns",
-    "question": "Each of the even numbers 2, 4, 6, ..., 50 is divided by 7. The remainders are recorded. Which histogram displays the number of times each remainder occurs?",
+    "type": "Number Theory & Modular Arithmetic",
+    "question": "Each of the even numbers 2, 4, 6, …, 50 is divided by 7. The remainders are recorded. Which histogram displays the number of times each remainder occurs?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_13.png",
+    "image_alt": "Five histogram options (A through E) showing bar charts of remainder frequencies for even numbers divided by 7.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
+      {
+        "text": "A",
+        "image": "data/images/set_2025_images/amc8_2025_problem_13_option_a.png",
+        "image_alt": "Option A: histogram with taller bars at remainders 2, 4, 6, 1 and shorter bars at remainders 3, 5, 0"
+      },
+      {
+        "text": "B",
+        "image": "data/images/set_2025_images/amc8_2025_problem_13_option_b.png",
+        "image_alt": "Option B: histogram with taller bars at remainders 3, 5, 0, 2 and shorter bars at remainders 4, 6, 1"
+      },
+      {
+        "text": "C",
+        "image": "data/images/set_2025_images/amc8_2025_problem_13_option_c.png",
+        "image_alt": "Option C: histogram with taller bars at remainders 0, 2, 4, 6 and shorter bars at remainders 1, 3, 5"
+      },
+      {
+        "text": "D",
+        "image": "data/images/set_2025_images/amc8_2025_problem_13_option_d.png",
+        "image_alt": "Option D: histogram with taller bars at remainders 1, 3, 5, 0 and shorter bars at remainders 2, 4, 6"
+      },
+      {
+        "text": "E",
+        "image": "data/images/set_2025_images/amc8_2025_problem_13_option_e.png",
+        "image_alt": "Option E: histogram with taller bars at remainders 4, 6, 1, 3 and shorter bars at remainders 5, 0, 2"
+      }
     ],
     "answer": 0,
     "hint": "The remainders of even numbers modulo 7 cycle by adding 2",
     "big_hint": "Track which four remainders appear one extra time",
-    "explanation": "The remainders go in order 2, 4, 6, 1, 3, 5, 0, and then repeat. All of the answer choices have 3 bars of height 4 and 4 bars of height 3. So, we should pick the answer choice where the taller bars are on the first remainders to appear in our order, which are 2, 4, 6, 1. That is option A."
+    "explanation": "The remainders go in order 2, 4, 6, 1, 3, 5, 0, and then repeat. All of the answer choices have 3 bars of height 3 and 4 bars of height 4. So, we should pick the answer choice where the taller bars are on the first remainders to appear in our order, which are 2, 4, 6, 1. That is option A."
   },
   {
     "id": 14,
-    "type": "Algebra & Statistics",
+    "type": "Statistics & Data Analysis",
     "question": "A number N is inserted into the list 2, 6, 7, 7, 28. The mean is now twice as great as the median. What is N?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7",
       "14",
@@ -221,12 +269,14 @@
     "answer": 4,
     "hint": "If N < 7, how small can the median be, and how large can the mean be?",
     "big_hint": "Make the total sum equal to 6 times twice the median",
-    "explanation": "The original numbers add to 50. With one number added, the third entry in order is at least 6 and the fourth is at least 7, so the median is at least 6.5. If N < 7, then the mean is less than (50 + 7) / 6 = 9.5, so it cannot be twice the median. Thus N \u2265 7 and the two middle entries are both 7. The mean must be 14, so the new sum is 6 \u00d7 14 = 84 and N = 84 \u2212 50 = 34. This value satisfies N \u2265 7. The correct answer is E."
+    "explanation": "The original numbers add to 50. With one number added, the third entry in order is at least 6 and the fourth is at least 7, so the median is at least 6.5. If N < 7, then the mean is less than (50+7)/6 = 9.5, so it cannot be twice the median. Thus N ≥ 7, and the two middle entries are both 7. The mean must be 14, so the new sum is 6 × 14 = 84 and N = 84 − 50 = 34. This value satisfies N ≥ 7. The correct answer is E."
   },
   {
     "id": 15,
     "type": "Combinatorics & Optimization",
     "question": "Kei draws a 6-by-6 grid. He colors 13 of the unit squares silver and the remaining squares gold. Kei then folds the grid in half vertically, forming pairs of overlapping unit squares. Let m and M equal the least and greatest possible number of gold-on-gold pairs, respectively. What is the value of m + M?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "12",
       "14",
@@ -237,12 +287,14 @@
     "answer": 2,
     "hint": "The fold makes 18 overlapping pairs",
     "big_hint": "To minimize double-gold pairs, spread gold squares among pairs first",
-    "explanation": "The number of gold squares is 6 \u00d7 6 \u2212 13 = 36 \u2212 13 = 23. The 36 total squares overlap as 18 pairs. To minimize the number of pairs with two gold squares, the gold squares should first be spread out across all pairs. That uses up 18 of them. The remaining 23 \u2212 18 = 5 gold squares double-up and create a total of m = 5 gold-on-gold pairs. To maximize the number of pairs with two gold squares, the 23 gold squares should first be paired up as much as possible. That can be done to create M = 11 pairs, with 1 gold square left over, because 23 \u00f7 2 = 11 with a remainder of 1. The answer is m + M = 5 + 11 = 16, which is choice C."
+    "explanation": "The number of gold squares is 6 × 6 − 13 = 36 − 13 = 23. The 36 total squares overlap as 18 pairs. To minimize the number of pairs with two gold squares, the gold squares should first be spread out across all pairs. That uses up 18 of them. The remaining 23 − 18 = 5 gold squares double-up and create a total of 5 gold-on-gold pairs. So m = 5. To maximize the number of pairs with two gold squares, the 23 gold squares should first be paired up as much as possible. That can be done to create 11 pairs, with 1 gold square left over, because 23 is 2 × 11 with a remainder of 1. So M = 11. The answer is m + M = 5 + 11 = 16, which is choice C."
   },
   {
     "id": 16,
-    "type": "Number Theory & Constraints",
+    "type": "Number Theory & Combinatorics",
     "question": "Five distinct integers from 1 to 10 are chosen, and five distinct integers from 11 to 20 are chosen. No two numbers differ by exactly 10. What is the sum of the ten chosen numbers?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "95",
       "100",
@@ -253,12 +305,14 @@
     "answer": 2,
     "hint": "Pair each number from 1 to 10 with the number 10 larger",
     "big_hint": "The chosen upper numbers correspond to the unchosen lower numbers",
-    "explanation": "Call the integers from 1 to 10 inclusive the lower range, and call the integers from 11 to 20 inclusive the higher range. Each of the 5 distinct numbers chosen from the lower range blocks out the number in the higher range that is exactly 10 more than itself. There are only 10 numbers in the higher range, so there are only 10 \u2212 5 = 5 numbers not yet blocked. We need to choose 5 distinct numbers from the higher range, so the numbers chosen from the higher range are precisely those which are not yet blocked. They are each exactly 10 more than a not-chosen number in the lower range. So, the sum of the 5 distinct numbers chosen from the higher range is exactly 5 \u00d7 10 = 50 more than the sum of the 5 not-chosen numbers in the lower range. The sum of all 10 chosen numbers is therefore equal to 50 plus the sum of all chosen and not-chosen numbers in the lower range (which is just 1 + 2 + ... + 10). The sum of the numbers from 1 to 10 is \u00bd \u00d7 10 \u00d7 (10 + 1) = 55, so the answer is 50 + 55 = 105, or choice C."
+    "explanation": "Call the integers from 1 to 10 inclusive the lower range, and call the integers from 11 to 20 inclusive the higher range. Each of the 5 distinct numbers chosen from the lower range blocks out the number in the higher range that is exactly 10 more than itself. There are only 10 numbers in the higher range, so there are only 10 − 5 = 5 numbers not yet blocked. We need to choose 5 distinct numbers from the higher range, so the numbers chosen from the higher range are precisely those which are not yet blocked. They are each exactly 10 more than a not-chosen number in the lower range. So, the sum of the 5 distinct numbers chosen from the higher range is exactly 5 × 10 = 50 more than the sum of the 5 not-chosen numbers in the lower range. The sum of all 10 chosen numbers is therefore equal to 50 plus the sum of all chosen and not-chosen numbers in the lower range, which is 1 + 2 + ⋯ + 10. The sum of the numbers from 1 to 10 is ½(10)(10+1) = 55, so the answer is 50 + 55 = 105, or choice C."
   },
   {
     "id": 17,
-    "type": "Percentages & Word Problems",
-    "question": "In the land of Markovia, there are three cities: A, B, and C. There are 100 people who live in A who live in B, and 160 who live in C. Everyone works in one of the three cities, and a person may work in the same city where they live. In the figure below, an arrow pointing from one city to another is labeled with the fraction of people living in the first city who work in the second city. How many people work in A?",
+    "type": "Algebra & Probability",
+    "question": "In the land of Markovia, there are three cities: A, B, and C. There are 100 people who live in A, 120 who live in B, and 160 who live in C. Everyone works in one of the three cities, and a person may work in the same city where they live. In the figure below, an arrow pointing from one city to another is labeled with the fraction of people living in the first city who work in the second city. (For example, 1/4 of the people who live in A work in B.) How many people work in A?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_17.png",
+    "image_alt": "A directed graph with three nodes (cities A, B, C) and arrows between them labeled with fractions representing the proportion of residents who work in each destination city.",
     "options": [
       "55",
       "60",
@@ -268,29 +322,33 @@
     ],
     "answer": 3,
     "hint": "Add the people working in A from each home city",
-    "big_hint": "For city A residents, subtract the fractions going to B and C",
-    "explanation": "The number of people who live in A and work in A is 100 \u2212 100 \u00d7 (4/10) = 100 \u00d7 (6/10) = 55. The number of people who live in B and work in A is 120 \u00d7 (1/3) = 40. The number of people who live in C and work in A is 160 \u00d7 (1/8) = 20. So, the answer is 55 + 40 + 20 = 115, which is choice D."
+    "big_hint": "For city A residents, subtract the fractions going to B and C from 1",
+    "explanation": "The number of people who live in A and work in A is 100 − 100 × 1/4 − 100 × 1/5 = 100 − 25 − 20 = 55. The number of people who live in B and work in A is 120 × 1/3 = 40. The number of people who live in C and work in A is 160 × 1/8 = 20. So, the answer is 55 + 40 + 20 = 115, which is choice D."
   },
   {
     "id": 18,
-    "type": "Geometry & Scaling",
+    "type": "Geometry & Area",
     "question": "The circle shown below on the left has a radius of 1 unit. The region between the circle and the inscribed square is shaded. In the circle shown on the right, one quarter of the region between the circle and the inscribed square is shaded. The shaded regions in the two circles have the same area. What is the radius R, in units, of the circle on the right?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_18.png",
+    "image_alt": "Two circles side by side: the left circle has radius 1 with the entire region between the circle and inscribed square shaded; the right circle has radius R with only one quarter of the region between the circle and inscribed square shaded.",
     "options": [
-      "\u221a2",
+      "√2",
       "2",
-      "2\u221a2",
+      "2√2",
       "4",
-      "4\u221a2"
+      "4√2"
     ],
     "answer": 1,
     "hint": "Match the shaded gap areas by thinking about scaling",
     "big_hint": "Areas scale as the square of the length scale factor",
-    "explanation": "Only one quarter of the gap between the circle and square is shaded on the right. For that shaded area to equal the whole gap on the left, the entire gap on the right must have 4 times the area of the gap on the left. The two circle-and-square figures are similar, and their areas scale as the square of their radii. Thus R\u00b2 = 4 \u00b7 1\u00b2, so R = 2, which is choice B."
+    "explanation": "Only one quarter of the gap between the circle and square is shaded on the right. For that shaded area to equal the whole gap on the left, the entire gap on the right must have 4 times the area of the gap on the left. The two circle-and-square figures are similar, and their areas scale as the square of their radii. Thus R² = 4 · 1², so R = 2, which is choice B."
   },
   {
     "id": 19,
-    "type": "Distance & Rate Problems",
+    "type": "Algebra & Rates",
     "question": "Two towns, A and B, are connected by a straight road, 15 miles long. Traveling from town A to town B, the speed limit changes every 5 miles: from 25 to 40 to 20 miles per hour (mph). Two cars, one at town A and one at town B, start moving toward each other at the same time. They drive at exactly the speed limit in each portion of the road. How far from town A, in miles, will the two cars meet? Give your answer as a decimal.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "7.75",
       "8",
@@ -301,28 +359,32 @@
     "answer": 3,
     "hint": "Find when each car reaches the middle 5-mile section",
     "big_hint": "Once both cars are in the middle section, their speeds are equal",
-    "explanation": "Think of the road as having three sections: left, middle, and right. Each section is 5 miles long. The car from A reaches the middle section in 5/25 = 1/5 hours. The car from B reaches the middle section in 5/20 = 1/4 hours. By that time, the car from A has already driven in the middle section for 1/4 \u2212 1/5 = 1/20 hours. During this time, that car from A has traveled 40 \u00d7 1/20 = 2 miles in the middle section. That leaves 5 \u2212 2 = 3 miles between the two cars in the middle section. At that moment, the car from A is 5 + 2 = 7 miles from A. Since the cars drive at the same speed of 40 mph in the middle section, they meet after each driving 1.5 more miles. This takes the car from A a total distance of 7 + 1.5 = 8.5 miles, which is choice D."
+    "explanation": "Think of the road as having three sections: left, middle, and right. Each section is 5 miles long. The car from A reaches the middle section in 5/25 = 1/5 hours. The car from B reaches the middle section in 5/20 = 1/4 hours. By that time, the car from A has already driven in the middle section for 1/4 − 1/5 = 1/20 hours. During this time, that car from A has traveled 40 × 1/20 = 2 miles in the middle section. That leaves 5 − 2 = 3 miles between the two cars in the middle section. At that moment, the car from A is 5 + 2 = 7 miles from A. Since the cars drive at the same speed of 40 mph in the middle section, they meet after each driving 1.5 more miles. This takes the car from A a total distance of 7 + 1.5 = 8.5 miles, which is choice D."
   },
   {
     "id": 20,
-    "type": "Infinite Series",
+    "type": "Algebra & Infinite Series",
     "question": "Sarika, Dev, and Rajiv are sharing a large block of cheese. They take turns cutting off half of what remains and eating it: first Sarika eats half of the cheese, then Dev eats half of the remaining half, then Rajiv eats half of what remains, then back to Sarika, and so on. They stop when the cheese is too small to see. About what fraction of the original block of cheese does Sarika eat in total?",
+    "image": null,
+    "image_alt": null,
     "options": [
-      "7/4",
-      "5/3",
-      "3/2",
-      "4/3",
-      "8/7"
+      "4/7",
+      "3/5",
+      "2/3",
+      "3/4",
+      "7/8"
     ],
     "answer": 0,
     "hint": "Sarika eats every third term of the halving sequence",
     "big_hint": "Her shares form a geometric series with ratio 1/8",
-    "explanation": "Sarika gets 1/2 of the cheese in the first step. Then Dev gets 1/4 of the cheese. Then Rajiv gets 1/8 of the cheese. Sarika then gets another 1/16 of the cheese. This pattern continues. Ultimately, Sarika gets 1/2 + 1/16 + 1/128 + ... which is the sum of an infinite geometric series with first term a = 1/2 and common ratio r = 1/8. That sum is a/(1 \u2212 r) = (1/2)/(1 \u2212 1/8) = (1/2)/(7/8) = 4/7. Wait, let me recalculate: the answer is 4/7... Actually checking again: a/(1-r) = (1/2)/(7/8) = 4/7. But the answer key says A which is 7/4. Let me re-examine... The sum is actually (1/2)/(1-1/8) = (1/2)/(7/8) = 4/7. Hmm, but the solution says 7/4. Looking at the original: a/(1-r) = (1/2)/(7/8) = 4/7... The answer key indicates A (7/4). There may be an error in my interpretation. Based on the official solution, the answer is 7/4, choice A."
+    "explanation": "Sarika gets 1/2 of the cheese in the first step. Then Dev gets 1/4 of the cheese. Then Rajiv gets 1/8 of the cheese. Sarika then gets another 1/16 of the cheese. This pattern continues. Ultimately, Sarika gets 1/2 + 1/16 + 1/128 + …, which is the sum of an infinite geometric series with first term a = 1/2 and common ratio r = 1/8. That sum is a/(1−r) = (1/2)/(1−1/8) = (1/2)/(7/8) = 4/7, which is choice A."
   },
   {
     "id": 21,
-    "type": "Logic & Graph Theory",
-    "question": "The Konigsberg School has assigned grades 1 through 7 to pods A through G, one grade per pod. Some of the pods are connected by walkways, as shown in the figure below. The school noticed that each pair of connected pods has been assigned grades differing by 2 or more grade levels. What is the sum of the grade levels assigned to pods C, E, and F?",
+    "type": "Combinatorics & Logic",
+    "question": "The Konigsberg School has assigned grades 1 through 7 to pods A through G, one grade per pod. Some of the pods are connected by walkways, as shown in the figure below. The school noticed that each pair of connected pods has been assigned grades differing by 2 or more grade levels. (For example, grades 1 and 2 will not be in pods directly connected by a walkway.) What is the sum of the grade levels assigned to pods C, E, and F?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_21.png",
+    "image_alt": "A graph with seven nodes labeled A through G representing pods, with edges (walkways) connecting certain pairs of pods.",
     "options": [
       "12",
       "13",
@@ -333,12 +395,14 @@
     "answer": 0,
     "hint": "The four mutually connected pods must get grades 1, 3, 5, and 7",
     "big_hint": "If G gets the middle even grade, which odd grades can be next to both A and F?",
-    "explanation": "Pods A, C, E, F are all pairwise connected. Four numbers from 1 through 7 that are all at least 2 apart must be {1, 3, 5, 7}. Thus D, E, G get the even grades {2, 4, 6}. Pod G is connected to A and F. If G = 4, then A and F would have to be 1 and 7, leaving B and C as 3 and 5. Meanwhile D and E would get 2 and 6. Pod C is connected to both D and E, so neither 3 nor 5 can go at C. Thus G cannot be 4. If G = 2, then A and F must be 5 and 7. If F = 5, then E cannot be 4 or 6, so E = 1. Also, C cannot be 1, since then F again cannot be 5 or 7. Therefore C = 7 and E = 4, giving C + E + F = 7 + 4 + 1 = 12. The case G = 6 is symmetric, giving C = 1, E = 4, F = 7. The same sum is 12. Thus, A is the correct answer."
+    "explanation": "Pods A, B, C, and F are all pairwise connected. Four numbers from 1 through 7 that are all at least 2 apart must be {1, 3, 5, 7}. Thus D, E, and G get the even grades {2, 4, 6}. Pod G is connected to A and F. If G = 4, then A and F would have to be 1 and 7, leaving B and C as 3 and 5. Meanwhile D and E would get 2 and 6. Pod C is connected to both D and E, so neither D nor E can go at C. Thus G cannot be 4. If G = 2, then A and F must be 5 and 7. If F = 5, then C cannot be 3 or 7, so C = 1. Also, E cannot be 3, since then D again cannot be 3 or 5. Therefore D = 6 and E = 4, giving C + E + F = 1 + 4 + 7 = 12. The case G = 6 is symmetric, giving C = 7, E = 4, F = 1. The same sum is 12. Thus, A is the correct answer."
   },
   {
     "id": 22,
-    "type": "Combinatorics & Factorization",
+    "type": "Number Theory & Factorization",
     "question": "A classroom has a row of 35 coat hooks. Paulina likes coats to be equally spaced, so that there is the same number of empty hooks before the first coat, after the last coat, and between every coat and the next one. Suppose there is at least 1 coat and at least 1 empty hook. How many different numbers of coats can satisfy Paulina's pattern?",
+    "image": null,
+    "image_alt": null,
     "options": [
       "2",
       "4",
@@ -349,12 +413,14 @@
     "answer": 3,
     "hint": "Add one imaginary final coat to make equal blocks",
     "big_hint": "The block size and number of blocks must multiply to 36",
-    "explanation": "Imagine adding an extra coat hook with a coat on it after the last coat. Now, there will be 36 coat hooks, and a repeating pattern, where each block of the pattern has a bunch of empty hooks followed by a coat. Let b be the number of items in each block. Let d be the number of blocks. Note that d is exactly one more than the number of coats, because we added an extra coat at the end. We then have bd = 36. The constraint on b is that b \u2265 2 because each block has at least one empty hook, and ends with a coat. The constraint on d is that d \u2265 2 because there was at least one coat before, and we added one extra coat at the end. So, we just need to find out how many ways there are to factorize 36 into the product of two integers that are at least 2. The number of ways to factorize 36 into the product of two positive integers is exactly equal to the number of factors of 36. There is a formula for that: since 36 = 2\u00b2 \u00d7 3\u00b2, the number of factors of 36 is (2 + 1)(2 + 1) = 9. Out of these factorizations, exactly two are disqualified: 1 \u00d7 36 and 36 \u00d7 1. So, the answer is 9 \u2212 2 = 7, which is choice D."
+    "explanation": "Imagine adding an extra coat hook with a coat on it after the last coat. Now, there will be 36 coat hooks, and a repeating pattern, where each block of the pattern has a bunch of empty hooks followed by a coat. Let b be the number of items in each block. Let d be the number of blocks. Note that d is exactly one more than the number of coats, because we added an extra coat at the end. We then have bd = 36. The constraint on b is that b ≥ 2 because each block has at least one empty hook and ends with a coat. The constraint on d is that d ≥ 2 because there was at least one coat before, and we added one extra coat at the end. So, we just need to find out how many ways there are to factorize 36 into the product of two integers that are at least 2. The number of ways to factorize 36 into the product of two positive integers is exactly equal to the number of factors of 36. There is a formula for that: since 36 = 2² × 3², the number of factors of 36 is (2+1)(2+1) = 9. Out of these factorizations, exactly two are disqualified: 1 × 36 and 36 × 1. So, the answer is 9 − 2 = 7, which is choice D."
   },
   {
     "id": 23,
-    "type": "Number Theory & Perfect Squares",
+    "type": "Number Theory & Primes",
     "question": "How many four-digit numbers have all three of the following properties? (I) The tens digit and ones digit are both 9. (II) The number is 1 less than a perfect square. (III) The number is the product of exactly two prime numbers.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "0",
       "1",
@@ -364,13 +430,15 @@
     ],
     "answer": 1,
     "hint": "The square one larger must end in 00",
-    "big_hint": "Check multiples of 10 whose two neighbors are prime",
-    "explanation": "The number has the form XX99 and so the perfect square that is 1 more ends in 00 and so it is the square of a number ending in 0. Suppose that square is a\u00b2. In order for a\u00b2 \u2212 1 to be a 4-digit number ending in 99, the only possibilities for a are {40, 50, 60, 70, 80, 90, 100}. Since a\u00b2 \u2212 1 = (a \u2212 1)(a + 1), we also need both a \u2212 1 and a + 1 to be prime. We are then looking for pairs of prime numbers that are right around {40, 50, ..., 100}. Going through all the possibilities, the only ones that work are 59 and 61, and so there is exactly 1 way to do this. The answer is B."
+    "big_hint": "Check multiples of 100 whose two neighbors are prime",
+    "explanation": "The number has the form XX99, and so the perfect square that is 1 more ends in 00, and so it is the square of a number ending in 0. Suppose that square is a². In order for a² − 1 to be a 4-digit number ending in 99, the only possibilities for a are {40, 50, 60, 70, 80, 90, 100}. Since a² − 1 = (a−1)(a+1), we also need both a−1 and a+1 to be prime. We are then looking for pairs of prime numbers that are right around a multiple of 10. Going through all the possibilities, the only ones that work are 59 and 61 (with a = 60), and so there is exactly 1 way to do this. The answer is B."
   },
   {
     "id": 24,
-    "type": "Geometry & Integer Solutions",
-    "question": "In trapezoid ABCD, angles B and C measure 60\u00b0. The side lengths are all positive integers and the perimeter of ABCD is 30 units. How many non-congruent trapezoids satisfy all of these conditions?",
+    "type": "Geometry & Integer Constraints",
+    "question": "In trapezoid ABCD, angles B and C measure 60° and AB = DC. The side lengths are all positive integers and the perimeter of ABCD is 30 units. How many non-congruent trapezoids satisfy all of these conditions?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_24.png",
+    "image_alt": "An isosceles trapezoid ABCD with angles B and C at 60 degrees, with a line drawn through A parallel to DC creating an equilateral triangle.",
     "options": [
       "0",
       "1",
@@ -379,14 +447,16 @@
       "4"
     ],
     "answer": 4,
-    "hint": "Draw a line through A parallel to CD",
+    "hint": "Draw a line through A parallel to DC",
     "big_hint": "The perimeter becomes 3x + 2y for positive integers x, y",
-    "explanation": "Draw a line through A parallel to line CD and observe that some lengths are automatically equal to each other: That is because \u2220AEB = \u2220DCB = 60\u00b0, so triangle ABE is equilateral. All lengths labeled x are always equal. Also, ADCE is a parallelogram (not necessarily a rhombus), so the remaining lengths labeled y are always equal to each other, but not necessarily equal to x. The perimeter is 3x + 2y, but it is also supposed to be 30. The problem then amounts to counting how many positive integer solutions there are to the equation 3x + 2y = 30. As we consider positive integers for x, observe that it is precisely the even integers which give an integer solution for y because 30 \u2212 3x = 2y. And, once we get to x = 10, the y that satisfies the equation is y = (30 \u2212 3\u00d710)/2 = 0, which is not a positive integer. So, the values that work for x are the positive even integers less than 10, or {2, 4, 6, 8}. There are 4 options, which gives the answer of E."
+    "explanation": "Draw a line through A parallel to line DC and observe that some lengths are automatically equal to each other. That is because ∠AEB = ∠DCB = 60°, so triangle ABE is equilateral. All lengths labeled x are always equal. Also, ADCE is a parallelogram (not necessarily a rhombus), so the remaining lengths labeled y are always equal to each other, but not necessarily equal to x. The perimeter is 3x + 2y, but it is also supposed to be 30. The problem then amounts to counting how many positive integer solutions there are to the equation 3x + 2y = 30. As we consider positive integers for x, observe that it is precisely the even integers which give an integer solution for y, because 30 − 3x must be the even number 2y. And, once we get to x = 10, the y that satisfies the equation is y = (30−3×10)/2 = 0, which is not a positive integer. So, the values that work for x are the positive even integers less than 10, or {2, 4, 6, 8}. There are 4 options, which gives the answer of E."
   },
   {
     "id": 25,
     "type": "Combinatorics & Symmetry",
-    "question": "Makayla finds all the possible ways to draw a path in a 5\u00d75 diamond-shaped grid. Each path starts at the bottom of the grid and ends at the top, always moving one unit northeast or northwest. She computes the area of the region between each path and the right side of the grid. Two examples are shown in the figures below. What is the sum of the areas determined by all possible paths?",
+    "question": "Makayla finds all the possible ways to draw a path in a 5 × 5 diamond-shaped grid. Each path starts at the bottom of the grid and ends at the top, always moving one unit northeast or northwest. She computes the area of the region between each path and the right side of the grid. Two examples are shown in the figures below. What is the sum of the areas determined by all possible paths?",
+    "image": "data/images/set_2025_images/amc8_2025_problem_25.png",
+    "image_alt": "A 5 by 5 diamond-shaped grid with two example paths drawn from bottom to top, moving northeast or northwest, with the region between each path and the right side shaded.",
     "options": [
       "2520",
       "3150",
@@ -397,6 +467,6 @@
     "answer": 1,
     "hint": "Pair every path with its mirror image",
     "big_hint": "For a path and its mirror, the two regions fill the whole diamond",
-    "explanation": "Let X be the answer. By symmetry, if the question asked for the sum of areas between each path and the left side of the grid, then the answer would be exactly the same. But if that answer is added to the original answer, that is exactly the same as the sum over all paths, of the sum of areas to the left and to the right. For each path, that sum of areas is exactly 25. The number of paths is equal to the number of ways to rearrange LLLLLRRRRR, where L stands for left and R stands for right, as the path walks up. The number of rearrangements is 10 choose 5, denoted C(10,5). So, 2X = 25 \u00d7 C(10,5). Dividing by 2, we get that X equals 25 \u00d7 C(10,5) / 2 = 25 \u00d7 (10 \u00d7 9 \u00d7 8 \u00d7 7 \u00d7 6) / (2 \u00d7 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1) = 25 \u00d7 252 / 2 = 3150, which is choice B."
+    "explanation": "Let X be the answer. By symmetry, if the question asked for the sum of areas between each path and the left side of the grid, then the answer would be exactly the same X. But if that answer is added to the original answer, that is exactly the same as the sum over all paths, of the sum of areas to the left and to the right. For each path, that sum of areas is exactly 25 (the area of the diamond). The number of paths is equal to the number of ways to rearrange LLLLLRRRRR, where L stands for left and R stands for right, as the path walks up. The number of rearrangements is 10 choose 5, denoted C(10,5). So, 2X = 25 × C(10,5). Dividing by 2, we get that X equals (25 × 10!/(5!×5!))/2 = 25 × 252/2 = 25 × 126 = 3150, which is choice B."
   }
 ]

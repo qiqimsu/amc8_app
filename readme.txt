@@ -44,6 +44,8 @@ and 2015-2026 sections, with practice sets in their own section. Select a
 group to include all available sets in it, or expand it to choose individual
 sets. Global Select all and Clear all actions are also available; unavailable
 sets remain disabled.
+Each available problem set has a Review button that opens all its problems with
+correct answers, explanations, and associated images.
 
 The app opens in a guest account by default. Guest progress and test history
 are saved in the current browser on this device. Existing local accounts can

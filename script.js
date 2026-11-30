@@ -237,13 +237,15 @@ async function loadSetManifest() {
     header.append(toggle, selectLabel);
 
     group.sets.forEach(set => {
+      const option = document.createElement("div");
+      option.className = "set-option";
       const label = document.createElement("label");
-      label.className = "set-option";
+      label.className = "set-option-label";
       const checkbox = document.createElement("input");
       checkbox.type = "checkbox";
       checkbox.value = set.setId;
       checkbox.disabled = set.available === false;
-      if (checkbox.disabled) label.classList.add("unavailable");
+      if (checkbox.disabled) option.classList.add("unavailable");
 
       const details = document.createElement("span");
       const name = document.createElement("strong");
@@ -254,7 +256,17 @@ async function loadSetManifest() {
         : set.description;
       details.append(name, description);
       label.append(checkbox, details);
-      items.appendChild(label);
+
+      const reviewButton = document.createElement("button");
+      reviewButton.type = "button";
+      reviewButton.className = "btn-secondary set-review-button";
+      reviewButton.textContent = "Review";
+      reviewButton.setAttribute("aria-label", `Review ${set.displayName}`);
+      reviewButton.disabled = set.available === false;
+      reviewButton.addEventListener("click", () => openProblemSetReview(set));
+
+      option.append(label, reviewButton);
+      items.appendChild(option);
     });
 
     groupElement.append(header, items);
@@ -445,31 +457,7 @@ document.getElementById("start-test").addEventListener("click", async () => {
     selectedSetEntries = availableSets.filter(set => checkedIds.includes(set.setId));
     const results = await Promise.all(selectedSetEntries.map(async set => {
       const problems = await loadSetProblems(set);
-      const invalidIds = problems
-        .map((problem, index) => ({
-          problem,
-          id: problem && typeof problem === "object" ? problem.id ?? index + 1 : index + 1,
-        }))
-        .filter(({ problem }) =>
-          !problem ||
-          typeof problem !== "object" ||
-          !Array.isArray(problem.options) ||
-          problem.options.length === 0 ||
-          problem.options.some(option => !isValidOption(option)) ||
-          !Number.isInteger(problem.answer) ||
-          problem.answer < 0 ||
-          problem.answer >= problem.options.length ||
-          (problem.image !== undefined && problem.image !== null && typeof problem.image !== "string") ||
-          (problem.image_alt !== undefined && problem.image_alt !== null && typeof problem.image_alt !== "string")
-        )
-        .map(({ id }) => id);
-
-      if (invalidIds.length > 0) {
-        throw new Error(
-          `${set.displayName} has invalid problem data for IDs ${invalidIds.join(", ")}. ` +
-          "Each problem needs valid options and an answer index; image fields must be strings or null."
-        );
-      }
+      validateProblemSet(set, problems);
       return problems;
     }));
 
@@ -614,6 +602,52 @@ function isValidOption(option) {
     validOptionalString(option.image) &&
     validOptionalString(option.image_alt) &&
     Boolean(hasText || hasImage);
+}
+
+function validateProblemSet(set, problems) {
+  const invalidIds = problems
+    .map((problem, index) => ({
+      problem,
+      id: problem && typeof problem === "object" ? problem.id ?? index + 1 : index + 1,
+    }))
+    .filter(({ problem }) =>
+      !problem ||
+      typeof problem !== "object" ||
+      !Array.isArray(problem.options) ||
+      problem.options.length === 0 ||
+      problem.options.some(option => !isValidOption(option)) ||
+      !Number.isInteger(problem.answer) ||
+      problem.answer < 0 ||
+      problem.answer >= problem.options.length ||
+      (problem.image !== undefined && problem.image !== null && typeof problem.image !== "string") ||
+      (problem.image_alt !== undefined && problem.image_alt !== null && typeof problem.image_alt !== "string")
+    )
+    .map(({ id }) => id);
+
+  if (invalidIds.length > 0) {
+    throw new Error(
+      `${set.displayName} has invalid problem data for IDs ${invalidIds.join(", ")}. ` +
+      "Each problem needs valid options and an answer index; image fields must be strings or null."
+    );
+  }
+}
+
+async function openProblemSetReview(set) {
+  const container = document.getElementById("problem-set-review-list");
+  document.getElementById("problem-set-review-heading").textContent = `${set.displayName} review`;
+  container.textContent = "Loading problems...";
+  showScreen("problem-set-review-screen");
+
+  try {
+    const problems = await loadSetProblems(set);
+    validateProblemSet(set, problems);
+    renderReview(container, problems.map(problem => ({
+      problem,
+      problemId: problem.problemId,
+    })), false);
+  } catch (error) {
+    container.textContent = `Unable to review ${set.displayName}: ${error.message}`;
+  }
 }
 
 SUPPORT_FIELDS.forEach(({ field, buttonId }) => {
@@ -1013,24 +1047,38 @@ document.getElementById("back-history-btn").addEventListener("click", () => {
 document.getElementById("back-error-summary-btn").addEventListener("click", () => {
   showScreen("setup-screen");
 });
+document.getElementById("back-problem-set-review-btn").addEventListener("click", () => {
+  showScreen("setup-screen");
+});
 
-function renderReview(container, answers) {
+function renderReview(container, answers, showUserAnswers = true) {
   container.innerHTML = "";
   answers.forEach((answer, index) => {
     const problem = answer.problem;
     const item = document.createElement("article");
-    item.className = `review-item ${answer.correct ? "correct" : "incorrect"}`;
+    const status = showUserAnswers ? (answer.correct ? "Correct" : "Incorrect") : "Problem";
+    item.className = `review-item ${showUserAnswers ? (answer.correct ? "correct" : "incorrect") : ""}`;
     item.innerHTML = `
-      <div class="status">${answer.correct ? "Correct" : "Incorrect"}</div>
+      <div class="status">${status}</div>
       <h3>${answer.problemId ?? index + 1}. ${problem.question || problem.text || ""}</h3>
       <div class="explanation"><strong>Explanation:</strong> ${problem.explanation || "No explanation provided."}</div>
     `;
     const problemImage = createProblemImage(problem);
     const heading = item.querySelector("h3");
-    const reviewAnswers = [
-      createReviewOption("Your answer:", problem.options?.[answer.selectedIndex], answer.selectedIndex, "No answer"),
-      createReviewOption("Correct answer:", problem.options?.[problem.answer], problem.answer, "Unavailable"),
-    ];
+    const reviewAnswers = [];
+    if (showUserAnswers) {
+      reviewAnswers.push(
+        createReviewOption("Your answer:", problem.options?.[answer.selectedIndex], answer.selectedIndex, "No answer")
+      );
+      reviewAnswers.push(
+        createReviewOption("Correct answer:", problem.options?.[problem.answer], problem.answer, "Unavailable")
+      );
+    } else {
+      problem.options?.forEach((option, optionIndex) => {
+        const label = `${String.fromCharCode(65 + optionIndex)}${optionIndex === problem.answer ? " (Correct)" : ""}:`;
+        reviewAnswers.push(createReviewOption(label, option, optionIndex, "Unavailable"));
+      });
+    }
     heading.after(...reviewAnswers);
     if (problemImage) heading.after(problemImage);
     container.appendChild(item);
