@@ -21,14 +21,14 @@
     "id": 2,
     "type": "Geometry & Spatial Reasoning",
     "question": "A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures?",
-    "image": "/data/images/amc8_2023_problem_2.png",
+    "image": "data/images/amc8_2023_problem_2.png",
     "image_alt": "A square with two fold lines (horizontal and vertical midlines) and a red dashed diagonal cut line in the bottom-right quarter.",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
+      {"text": "A", "image": "data/images/amc8_2023_problem_2_option_a.png", "image_alt": "Option A: unfolded pattern with cuts in all four corners"},
+      {"text": "B", "image": "data/images/amc8_2023_problem_2_option_b.png", "image_alt": "Option B: unfolded pattern with cuts along the edges"},
+      {"text": "C", "image": "data/images/amc8_2023_problem_2_option_c.png", "image_alt": "Option C: unfolded pattern with diagonal cuts in two opposite corners"},
+      {"text": "D", "image": "data/images/amc8_2023_problem_2_option_d.png", "image_alt": "Option D: unfolded pattern with cuts forming an X shape"},
+      {"text": "E", "image": "data/images/amc8_2023_problem_2_option_e.png", "image_alt": "Option E: unfolded pattern with four symmetric diagonal cuts"}
     ],
     "answer": 4,
     "hint": "Unfold the cut by reflecting it across each fold line",

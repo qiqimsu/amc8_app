@@ -455,6 +455,7 @@ document.getElementById("start-test").addEventListener("click", async () => {
           typeof problem !== "object" ||
           !Array.isArray(problem.options) ||
           problem.options.length === 0 ||
+          problem.options.some(option => !isValidOption(option)) ||
           !Number.isInteger(problem.answer) ||
           problem.answer < 0 ||
           problem.answer >= problem.options.length ||
@@ -466,7 +467,7 @@ document.getElementById("start-test").addEventListener("click", async () => {
       if (invalidIds.length > 0) {
         throw new Error(
           `${set.displayName} has invalid problem data for IDs ${invalidIds.join(", ")}. ` +
-          "Each problem needs options and a valid answer index; image and image_alt must be strings or null."
+          "Each problem needs valid options and an answer index; image fields must be strings or null."
         );
       }
       return problems;
@@ -589,10 +590,30 @@ function renderProblem() {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "option-btn";
-    button.textContent = option;
+    appendOptionContent(button, option, index);
+    if (typeof option !== "string") {
+      button.setAttribute(
+        "aria-label",
+        option.text || option.image_alt || `Option ${index + 1}`
+      );
+    }
     button.addEventListener("click", () => handleAnswer(index, button));
     optionsList.appendChild(button);
   });
+}
+
+function isValidOption(option) {
+  if (typeof option === "string") return true;
+  if (!option || typeof option !== "object" || Array.isArray(option)) return false;
+
+  const validOptionalString = value =>
+    value === undefined || value === null || typeof value === "string";
+  const hasText = typeof option.text === "string" && option.text.trim();
+  const hasImage = typeof option.image === "string" && option.image.trim();
+  return validOptionalString(option.text) &&
+    validOptionalString(option.image) &&
+    validOptionalString(option.image_alt) &&
+    Boolean(hasText || hasImage);
 }
 
 SUPPORT_FIELDS.forEach(({ field, buttonId }) => {
@@ -1002,17 +1023,51 @@ function renderReview(container, answers) {
     item.innerHTML = `
       <div class="status">${answer.correct ? "Correct" : "Incorrect"}</div>
       <h3>${answer.problemId ?? index + 1}. ${problem.question || problem.text || ""}</h3>
-      <p><strong>Your answer:</strong> ${problem.options?.[answer.selectedIndex] ?? "No answer"}</p>
-      <p><strong>Correct answer:</strong> ${problem.options?.[problem.answer] ?? "Unavailable"}</p>
       <div class="explanation"><strong>Explanation:</strong> ${problem.explanation || "No explanation provided."}</div>
     `;
     const problemImage = createProblemImage(problem);
-    if (problemImage) item.querySelector("h3").after(problemImage);
+    const heading = item.querySelector("h3");
+    const reviewAnswers = [
+      createReviewOption("Your answer:", problem.options?.[answer.selectedIndex], answer.selectedIndex, "No answer"),
+      createReviewOption("Correct answer:", problem.options?.[problem.answer], problem.answer, "Unavailable"),
+    ];
+    heading.after(...reviewAnswers);
+    if (problemImage) heading.after(problemImage);
     container.appendChild(item);
   });
 }
 
-function createProblemImage(problem) {
+function createReviewOption(labelText, option, index, fallbackText) {
+  const paragraph = document.createElement("p");
+  const label = document.createElement("strong");
+  label.textContent = labelText;
+  const content = document.createElement("span");
+  content.className = "review-option-content";
+  if (option === undefined || option === null) content.textContent = fallbackText;
+  else appendOptionContent(content, option, index);
+  paragraph.append(label, document.createTextNode(" "), content);
+  return paragraph;
+}
+
+function appendOptionContent(container, option, index) {
+  if (typeof option === "string") {
+    container.textContent = option;
+    return;
+  }
+
+  if (typeof option.text === "string" && option.text.trim()) {
+    const text = document.createElement("span");
+    text.textContent = option.text;
+    container.appendChild(text);
+  }
+  const optionImage = createProblemImage(option, `Option ${index + 1} image`);
+  if (optionImage) {
+    optionImage.classList.add("option-image");
+    container.appendChild(optionImage);
+  }
+}
+
+function createProblemImage(problem, fallbackAlt) {
   if (typeof problem.image !== "string" || !problem.image.trim()) return null;
 
   const image = document.createElement("img");
@@ -1023,7 +1078,7 @@ function createProblemImage(problem) {
   image.className = "problem-image";
   image.alt = typeof problem.image_alt === "string" && problem.image_alt.trim()
     ? problem.image_alt.trim()
-    : `Illustration for problem ${problem.problemId ?? problem.id ?? ""}`;
+    : fallbackAlt || `Illustration for problem ${problem.problemId ?? problem.id ?? ""}`;
   image.src = imageSource;
   image.addEventListener("error", () => {
     const message = document.createElement("p");

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v10';
+const CACHE_NAME = 'amc8-pro-v11';
 const ASSETS = [
   'index.html',
   'style.css',
@@ -26,7 +26,14 @@ async function cacheAppFiles() {
     return Array.isArray(data) ? data : data?.questions || [];
   }));
   const imagePaths = [...new Set(problemLists.flat()
-    .map(problem => problem && typeof problem.image === 'string' ? problem.image.trim() : '')
+    .flatMap(problem => {
+      if (!problem || typeof problem !== 'object') return [];
+      const optionImages = Array.isArray(problem.options)
+        ? problem.options.map(option => option && typeof option === 'object' ? option.image : null)
+        : [];
+      return [problem.image, ...optionImages];
+    })
+    .map(image => typeof image === 'string' ? image.trim() : '')
     .filter(Boolean)
     .map(imagePath => imagePath.startsWith('/') && !imagePath.startsWith('//')
       ? imagePath.slice(1)
