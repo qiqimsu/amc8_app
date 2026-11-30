@@ -565,7 +565,9 @@ function renderProblem() {
   SUPPORT_FIELDS.forEach(({ field, buttonId }) => {
     const button = document.getElementById(buttonId);
     const content = problem[field];
-    button.disabled = typeof content !== "string" || content.trim() === "";
+    button.disabled = typeof content !== "string" ||
+      content.trim() === "" ||
+      field === "explanation";
     button.classList.remove("active");
     button.setAttribute("aria-pressed", "false");
   });
@@ -919,6 +921,11 @@ function toggleSupport(field) {
   const content = problem?.[field];
   if (typeof content !== "string" || content.trim() === "") return;
 
+  const supportField = SUPPORT_FIELDS.find(item => item.field === field);
+  if (!supportField) return;
+  const supportButton = document.getElementById(supportField.buttonId);
+  if (supportButton.disabled) return;
+
   const panel = document.getElementById("support-content");
   const isOpen = panel.dataset.field === field && !panel.classList.contains("hidden");
   SUPPORT_FIELDS.forEach(({ buttonId }) => {
@@ -937,11 +944,8 @@ function toggleSupport(field) {
   panel.textContent = content.trim();
   panel.dataset.field = field;
   panel.classList.remove("hidden");
-  const activeButton = document.getElementById(
-    SUPPORT_FIELDS.find(item => item.field === field).buttonId
-  );
-  activeButton.classList.add("active");
-  activeButton.setAttribute("aria-pressed", "true");
+  supportButton.classList.add("active");
+  supportButton.setAttribute("aria-pressed", "true");
 }
 
 function handleAnswer(selectedIndex, selectedButton) {
@@ -968,6 +972,10 @@ function handleAnswer(selectedIndex, selectedButton) {
   document.getElementById("answer-feedback").textContent = correct
     ? ""
     : "Incorrect. The correct answer is shown.";
+
+  const explanationButton = document.getElementById("explanation-btn");
+  explanationButton.disabled =
+    typeof problem.explanation !== "string" || problem.explanation.trim() === "";
 
   roundAnswers.push({
     problem,
