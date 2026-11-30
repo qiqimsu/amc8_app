@@ -21,7 +21,7 @@
     "id": 2,
     "type": "Geometry & Spatial Reasoning",
     "question": "A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures?",
-    "image": "/data/images/amc8_2023_problem_2.svg",
+    "image": "/data/images/amc8_2023_problem_2.png",
     "image_alt": "A square with two fold lines (horizontal and vertical midlines) and a red dashed diagonal cut line in the bottom-right quarter.",
     "options": [
       "A",
@@ -57,7 +57,7 @@
     "id": 4,
     "type": "Number Theory & Patterns",
     "question": "The numbers from 1 to 49 are arranged in a spiral pattern on a square grid, beginning at the center. The first few numbers have been entered into the grid below. Consider the four numbers that will appear in the shaded squares, on the same diagonal as the number 7. How many of these four numbers are prime?",
-    "image": "/data/images/amc8_2023_problem_4.svg",
+    "image": "/data/images/amc8_2023_problem_4.png",
     "image_alt": "A 7×7 grid with numbers arranged in a spiral pattern from the center. Four cells on the diagonal containing 7 are shaded gray.",
     "options": [
       "0",
@@ -111,7 +111,7 @@
     "id": 7,
     "type": "Coordinate Geometry",
     "question": "A rectangle, with sides parallel to the x-axis and y-axis, has opposite vertices located at (15, 3) and (16, 5). A line is drawn through points A(0, 0) and B(3, 1). Another line is drawn through points C(0, 10) and D(2, 9). How many points on the rectangle lie on at least one of the two lines?",
-    "image": "/data/images/amc8_2023_problem_7.svg",
+    "image": "/data/images/amc8_2023_problem_7.png",
     "image_alt": "Coordinate plane with a blue rectangle from (15,3) to (16,5), a red line y=x/3, a green line y=10−x/2, and the intersection point (15,5) marked.",
     "options": [
       "0",
@@ -147,7 +147,7 @@
     "id": 9,
     "type": "Graphs & Data Interpretation",
     "question": "Malaika is skiing on a mountain. The graph below shows her elevation, in meters, above the base of the mountain as she skis along a trail. In total, how many seconds does she spend at an elevation between 4 and 7 meters?",
-    "image": "/data/images/amc8_2023_problem_9.svg",
+    "image": "/data/images/amc8_2023_problem_9.png",
     "image_alt": "A line graph showing elevation (y-axis, 0-10m) versus time in seconds (x-axis, 0-14s). Dashed reference lines at 4m and 7m. The curve oscillates between these levels in three separate intervals.",
     "options": [
       "6",
@@ -201,7 +201,7 @@
     "id": 12,
     "type": "Geometry & Area",
     "question": "The figure below shows a large unshaded circle with a number of smaller unshaded and shaded circles in its interior. What fraction of the interior of the large unshaded circle is shaded? Express your answer as a common fraction.",
-    "image": "/data/images/amc8_2023_problem_12.svg",
+    "image": "/data/images/amc8_2023_problem_12.png",
     "image_alt": "A large circle (radius 6) containing a medium shaded circle (radius 4) with two white circles (radius 2) inside it, and three small shaded circles (radius 1) at the bottom.",
     "options": [
       "1/4",
@@ -219,7 +219,7 @@
     "id": 13,
     "type": "Ratios & Proportions",
     "question": "Along the route of a bicycle race, 7 water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also 2 repair stations evenly spaced between the start and finish lines. The 3rd water station is located 1/8 mile after the 1st repair station. How long is the race in miles?",
-    "image": "/data/images/amc8_2023_problem_13.svg",
+    "image": "/data/images/amc8_2023_problem_13.png",
     "image_alt": "A horizontal line from Start to Finish with 7 blue dots (water stations) evenly spaced creating 8 gaps, and 2 red dots (repair stations) evenly spaced creating 3 gaps. The 3rd water station is marked just after the 1st repair station.",
     "options": [
       "8",
@@ -273,7 +273,7 @@
     "id": 16,
     "type": "Patterns & Sequences",
     "question": "The letters P, Q, and R are entered into a 20 × 20 table according to the pattern shown below. How many P's, Q's, and R's will appear in the completed table?",
-    "image": "/data/images/amc8_2023_problem_16.svg",
+    "image": "/data/images/amc8_2023_problem_16.png",
     "image_alt": "A 7×7 portion of a 20×20 table showing the repeating P, Q, R pattern where each row shifts by one letter. Green = P, pink = Q, blue = R.",
     "options": [
       "132P 134Q 134R",
@@ -291,7 +291,7 @@
     "id": 17,
     "type": "Geometry & Spatial Reasoning",
     "question": "A regular octahedron has eight equilateral triangle faces with four faces meeting at each vertex. Jun will make the regular octahedron shown in the figure by folding the piece of paper below. Which numbered face will end up to the right of the shaded region Q?",
-    "image": "/data/images/amc8_2023_problem_17.svg",
+    "image": "/data/images/amc8_2023_problem_17.png",
     "image_alt": "A net of a regular octahedron made of 8 equilateral triangles. The top triangle is shaded gray and labeled Q. Below it are triangles labeled 6, 7, 1 in a row, then 2, 3, 4, 5 in the bottom row.",
     "options": [
       "1",
@@ -327,7 +327,7 @@
     "id": 19,
     "type": "Geometry & Similarity",
     "question": "An equilateral triangle is placed inside a larger equilateral triangle so that the region between them can be divided into three congruent trapezoids, as shown below. The side length of the inner triangle is 2/3 the side length of the larger triangle. What is the ratio of the area of one trapezoid to the area of the inner triangle? Give the ratio in the form a : b, where a and b are relatively prime positive integers.",
-    "image": "/data/images/amc8_2023_problem_19.svg",
+    "image": "/data/images/amc8_2023_problem_19.png",
     "image_alt": "A large equilateral triangle containing a smaller inner equilateral triangle (2/3 the side length). The region between them is divided into three congruent gray trapezoids.",
     "options": [
       "1 : 3",
@@ -399,7 +399,7 @@
     "id": 23,
     "type": "Probability & Combinatorics",
     "question": "Each square in a 3 × 3 grid is randomly filled with one of the 4 shaded-and-unshaded tiles shown below. Choose a tile independently for each square, with all four tiles equally likely. What is the probability that the tiling will contain a large shaded diamond in one of the smaller 2 × 2 grids? Express your answer as a common fraction. Below is an example of such a tiling.",
-    "image": "/data/images/amc8_2023_problem_23.svg",
+    "image": "/data/images/amc8_2023_problem_23.png",
     "image_alt": "A 3×3 grid with four tile types (shaded and unshaded patterns) and an example tiling showing a large shaded diamond in a 2×2 subgrid highlighted with a red dashed border.",
     "options": [
       "1/1024",
@@ -417,7 +417,7 @@
     "id": 24,
     "type": "Geometry & Similarity",
     "question": "Isosceles triangle ABC has equal side lengths AB and BC. In the figures below, segments are drawn parallel to AC so that the shaded portions of △ABC have the same area. The heights of the two unshaded portions are 11 and 5 units, respectively. What is the height h of △ABC? Give your answer as a decimal.",
-    "image": "/data/images/amc8_2023_problem_24.svg",
+    "image": "/data/images/amc8_2023_problem_24.png",
     "image_alt": "Two diagrams of isosceles triangle ABC with segments parallel to AC. Left: unshaded top portion has height 11. Right: unshaded bottom portion has height 5. Shaded portions are equal in area.",
     "options": [
       "14.6",
