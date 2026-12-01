@@ -1,8 +1,9 @@
-const CACHE_NAME = 'amc8-pro-v13';
+const CACHE_NAME = 'amc8-pro-v14';
 const ASSETS = [
   'index.html',
   'style.css',
   'script.js',
+  'features/write_notes.html',
   'manifest.json',
   'data/index.json'
 ];

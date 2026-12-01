@@ -34,7 +34,10 @@
           <p id="account-name"></p>
           <p>Open the app online once to download all problem sets for offline use.</p>
         </div>
-        <button id="logout-btn" class="btn-secondary" type="button">Switch account</button>
+        <div class="topbar-actions">
+          <button id="edit-music-btn" class="btn-secondary" type="button">Write music</button>
+          <button id="logout-btn" class="btn-secondary" type="button">Switch account</button>
+        </div>
       </header>
 
       <div class="setup-grid">
@@ -129,6 +132,7 @@
         <button id="music-toggle" class="btn-secondary audio-toggle" type="button" aria-pressed="false">
           Music: Off
         </button>
+        <button id="quiz-edit-music-btn" class="btn-secondary audio-toggle" type="button">Write music</button>
         <button id="calculator-toggle" class="btn-secondary" type="button"
           aria-controls="calculator-panel" aria-expanded="false">Show calculator</button>
         <span id="audio-status" class="audio-status" aria-live="polite"></span>

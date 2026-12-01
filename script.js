@@ -37,9 +37,29 @@ let historyDetailReturnScreen = "setup-screen";
 let soundEffectsEnabled = true;
 let musicEnabled = false;
 let audioContext = null;
-let musicInterval = null;
+let musicTimeout = null;
 let musicNoteIndex = 0;
-const MUSIC_NOTES = [261.63, 329.63, 392, 329.63, 293.66, 349.23, 440, 349.23];
+let musicSession = 0;
+const CUSTOM_MUSIC_KEY = "noteWriterComposition";
+const DEFAULT_MUSIC_NOTES = [
+  { frequency: 261.63, beats: 1 },
+  { frequency: 329.63, beats: 1 },
+  { frequency: 392, beats: 1 },
+  { frequency: 329.63, beats: 1 },
+  { frequency: 293.66, beats: 1 },
+  { frequency: 349.23, beats: 1 },
+  { frequency: 440, beats: 1 },
+  { frequency: 349.23, beats: 1 },
+];
+const MUSIC_PITCH_FREQUENCIES = {
+  C4: 261.63, "C#4": 277.18, D4: 293.66, "D#4": 311.13,
+  E4: 329.63, F4: 349.23, "F#4": 369.99, G4: 392,
+  "G#4": 415.30, A4: 440, "A#4": 466.16, B4: 493.88, C5: 523.25,
+};
+const MUSIC_NOTE_VALUES = {
+  "1": 1, "&": 0.5, "16": 0.25, "3×16": 0.75,
+  "32": 0.125, "2": 2, "1&": 1.5,
+};
 
 async function sha256(value) {
   const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
@@ -153,6 +173,13 @@ document.getElementById("forgot-password").addEventListener("click", async () =>
   saveUsers(users);
   alert("Password updated.");
 });
+
+function openMusicEditor() {
+  window.open("features/write_notes.html", "_blank", "noopener,noreferrer");
+}
+
+document.getElementById("edit-music-btn").addEventListener("click", openMusicEditor);
+document.getElementById("quiz-edit-music-btn").addEventListener("click", openMusicEditor);
 
 document.getElementById("logout-btn").addEventListener("click", () => {
   localStorage.removeItem(SESSION_KEY);
@@ -697,9 +724,10 @@ document.getElementById("music-toggle").addEventListener("click", async () => {
   }
 
   try {
-    await startBackgroundMusic();
     setMusicEnabled(true);
+    await startBackgroundMusic();
   } catch (error) {
+    setMusicEnabled(false);
     reportAudioError(error);
   }
 });
@@ -748,24 +776,58 @@ async function startBackgroundMusic() {
   const context = getAudioContext();
   if (context.state !== "running") await context.resume();
   if (context.state !== "running") throw new Error("Audio playback could not be started.");
-  clearInterval(musicInterval);
+  clearTimeout(musicTimeout);
+  const session = ++musicSession;
   musicNoteIndex = 0;
 
+  const composition = getCustomMusicComposition();
   const playNextNote = async () => {
-    const frequency = MUSIC_NOTES[musicNoteIndex % MUSIC_NOTES.length];
+    if (session !== musicSession || !musicEnabled) return;
+    const note = composition.notes[musicNoteIndex % composition.notes.length];
     musicNoteIndex++;
-    await playTone(frequency, 0.48, "sine", 0.055);
+    await playTone(note.frequency, note.duration, "sine", 0.055);
+    if (session !== musicSession || !musicEnabled) return;
+    musicTimeout = setTimeout(() => {
+      void playNextNote().catch(reportAudioError);
+    }, Math.max(40, note.duration * 1000));
   };
   await playNextNote();
-  musicInterval = setInterval(() => {
-    void playNextNote().catch(reportAudioError);
-  }, 550);
 }
 
 function setMusicEnabled(enabled) {
   musicEnabled = enabled;
-  if (!enabled) clearInterval(musicInterval);
+  if (!enabled) {
+    musicSession++;
+    clearTimeout(musicTimeout);
+  }
   renderAudioControls();
+}
+
+function getCustomMusicComposition() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CUSTOM_MUSIC_KEY) || "null");
+    if (saved && Array.isArray(saved.notes) && saved.notes.length) {
+      const bpm = Number(saved.bpm);
+      const safeBpm = Number.isFinite(bpm) && bpm >= 40 && bpm <= 200 ? bpm : 100;
+      const notes = saved.notes.flatMap(note => {
+        const frequency = MUSIC_PITCH_FREQUENCIES[note.pitch];
+        const beats = MUSIC_NOTE_VALUES[note.value];
+        return Number.isFinite(frequency) && Number.isFinite(beats)
+          ? [{ frequency, duration: beats * 60 / safeBpm, beats }]
+          : [];
+      });
+      if (notes.length) return { notes, bpm: safeBpm };
+    }
+  } catch {
+    // Fall back to the built-in melody when saved music is invalid.
+  }
+  return {
+    notes: DEFAULT_MUSIC_NOTES.map(note => ({
+      ...note,
+      duration: note.beats * 60 / 100,
+    })),
+    bpm: 100,
+  };
 }
 
 function renderAudioControls() {
