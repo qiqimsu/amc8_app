@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amc8-pro-v15';
+const CACHE_NAME = 'amc8-pro-v16';
 const ASSETS = [
   'index.html',
   'style.css',
@@ -75,7 +75,8 @@ self.addEventListener('fetch', (event) => {
     requestUrl.pathname.endsWith('/') ||
     requestUrl.pathname.endsWith('/index.html') ||
     requestUrl.pathname.endsWith('/style.css') ||
-    requestUrl.pathname.endsWith('/script.js');
+    requestUrl.pathname.endsWith('/script.js') ||
+    requestUrl.pathname.endsWith('/features/write_notes.html');
 
   if (isAppData || isAppAsset) {
     event.respondWith(
