@@ -107,6 +107,10 @@
   const bpmInput = document.getElementById('bpm');
   const bpmVal = document.getElementById('bpmVal');
   document.getElementById('back-to-app').addEventListener('click', event => {
+    const isInstalledApp = window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+    if (isInstalledApp) return;
+
     const appUrl = event.currentTarget.href;
     event.preventDefault();
     window.close();
