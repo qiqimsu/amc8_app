@@ -345,8 +345,8 @@
     "id": 20,
     "type": "Arithmetic & Proportional Reasoning",
     "question": "The glass gauge on a cylindrical coffee maker shows there are 45 cups left when the coffee maker is 36% full. How many cups of coffee does it hold when it is full?",
-    "image": null,
-    "image_alt": null,
+    "image": "data/images/set_1988_images/amc8_1988_problem_20.png",
+    "image_alt": "A cylindrical coffee maker with a glass gauge showing 45 cups remaining when 36% full.",
     "options": [
       "80",
       "100",

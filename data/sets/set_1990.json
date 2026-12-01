@@ -147,8 +147,8 @@
     "id": 9,
     "type": "Statistics & Data Interpretation",
     "question": "The grading scale shown is used at Jones Junior High. The fifteen scores in Mr. Freeman's class were: 89, 72, 54, 97, 77, 92, 85, 74, 75, 63, 84, 78, 71, 80, 90. In Mr. Freeman's class, what percent of the students received a grade of C?",
-    "image": "data/images/set_1990_images/amc8_1990_problem_9.png",
-    "image_alt": "A grading scale table: A: 93-100, B: 85-92, C: 75-84, D: 70-74, F: 0-69",
+    "image": null,
+    "image_alt": null,
     "options": [
       "20%",
       "25%",
@@ -309,7 +309,7 @@
     "id": 18,
     "type": "Geometry & Spatial Reasoning",
     "question": "Every corner of a rectangular prism is cut off by a straight slice through the three edges meeting at that corner, removing a small triangular piece at each of the eight corners. How many edges does the new figure have?",
-    "image": null,
+    "image": "data/images/set_1990_images/amc8_1990_problem_18.png",
     "image_alt": null,
     "options": [
       "24",
@@ -435,8 +435,8 @@
     "id": 25,
     "type": "Combinatorics & Counting",
     "question": "How many different patterns can be made by shading exactly two of the nine unit squares in a 3×3 grid? Patterns that can be matched by flips and/or turns are not considered different.",
-    "image": "data/images/set_1990_images/amc8_1990_problem_25.png",
-    "image_alt": "A 3×3 grid of unit squares.",
+    "image": null,
+    "image_alt": null,
     "options": [
       "3",
       "6",

@@ -75,8 +75,8 @@
     "id": 5,
     "type": "Geometry & Measurement",
     "question": "What is the area, in square meters, of the rectangular region shown? Give your answer as a decimal.",
-    "image": null,
-    "image_alt": null,
+    "image": "data/images/set_1987_images/amc8_1987_problem_5.png",
+    "image_alt": "A rectangle with length 0.4 m and width 0.22 m.",
     "options": [
       "0.088 m²",
       "0.62 m²",
